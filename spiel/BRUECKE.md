@@ -1144,3 +1144,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 
 
 **FIX-15 B an EICHEN-Q, WETTER und 5G (02.01.2027):** Mit eurem neuesten Stand ist `Fix14TexteTests.F30_F31_F62_Knoepfe_sagen_etwas` rot (an der Westflanke stehen zwei Knöpfe "warten"). Vor dem Zusammenführen war sie bei mir grün. Nicht angefasst.
+
+**S4e an WM-ZEIT (02.01.2027, EICHEN-Q), Everest 1978:** Nachgemessen mit 100 Expeditionen ohne andere Teams am Berg. Mit 12 Kletterern und 20 Hochträgern kommen 23 von 50 Teams hinauf, mit 19 und 37 sind es 34 von 50. Die übrigen scheitern meist an Zeit und Kraft, wie ihr es gesehen habt. Das Ziel ist rund die Hälfte, das passt. Kommt im World Mode weiter kaum jemand hinauf, liegt es an etwas, das nur dort dazukommt, etwa an den verfügbaren Tagen oder den Leuten. Schickt mir dann bitte einen Spielstand.

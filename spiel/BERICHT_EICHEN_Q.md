@@ -4,7 +4,7 @@
 
 ## Kurz
 
-- **Einzelne Touren:** Nose und Denali passen, die Nordwand mit Können 6 auch. Mont Blanc, Rainier, Kilimandscharo und Westflanke haben noch das Anderthalbfache bis Doppelte an Toten, das sind 2 bis 11 auf 10.000. Am Kilimandscharo kommen außerdem zu wenige hinauf. Matterhorn und Mount Cook liegen deutlich daneben, die Ursache vermute ich bei beiden in der Karte.
+- **Einzelne Touren:** Nose und Denali passen, die Nordwand mit Können 6 auch. Mont Blanc, Rainier, Kilimandscharo und Westflanke haben noch das Anderthalbfache bis gut Doppelte an Toten, das sind 2 bis 11 auf 10.000. Am Kilimandscharo kommen außerdem zu wenige hinauf. Matterhorn und Mount Cook liegen deutlich daneben, die Ursache vermute ich bei beiden in der Karte.
 - **Achttausender:** Annapurna passt, der Everest liegt am unteren Rand. Dhaulagiri, Cho Oyu und Manaslu haben noch zu viele Tote. Am Dhaulagiri liegt es am Mindestwert für Eisschlag in der Karte, das zeigt eine Probe. Am Cho Oyu und Manaslu erklärt er nur einen kleinen Teil.
 - **Jahrzehnte: nicht erreicht.** Die Zahl der Toten sinkt von 1970 bis 2015 nicht spürbar. Ursache und Vorschlag stehen unten, Frage 1.
 - **Flicken:** Fünf sind ganz draußen (1, 3, 4, 9 und 11), einer ist ersetzt (2), vier bleiben (5, 10, 12 und 14).
