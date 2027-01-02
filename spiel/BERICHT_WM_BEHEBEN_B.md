@@ -34,6 +34,11 @@ Alle 36 Nummern aus der Tabelle sind behoben. Alles unter „Dazu“ ist gebaut:
 - **Große Vereinsexpeditionen kommen selten zusammen.** An den Achttausendern sagen fast alle ab, keine Lust oder zu gefährlich. Deshalb sieht man auch das Erkunden nur selten. Das war vorher schon so und gehört ins Eichen.
 - **Nachwuchs der Vereine.** Die Prüfung `VereineTests` will mindestens drei Fahrten in fünf Jahren, es sind zwei. Im Stand vor Teil B war es genauso rot.
 - **Kunden anderer Bergführer auf der eigenen Karte:** Stirbt dort einer, hat das für den anderen Führer noch keine Folgen.
+- **Eine arme Figur klettert nicht.** In der langen Probe machte die dritte Figur von 1985 bis 1995 keine einzige Tour, sie hatte kaum Geld und keine Freunde. Die Probe drückt zufällig auf Knöpfe, deshalb kann das Zufall sein. Nicht untersucht.
+
+## Geprüft
+
+Eine Karriere von 1963 bis 2000 lief ohne Absturz, mit 74 Mal Speichern und Laden. Dazu liefen die betroffenen Prüfungen. Rot sind nur `VereineTests` (siehe oben) und eine Prüfung der Abenteuersätze, an denen TEXTE gerade arbeitet. Einen Gesamtlauf gab es nicht.
 
 ## Jede Nummer
 
