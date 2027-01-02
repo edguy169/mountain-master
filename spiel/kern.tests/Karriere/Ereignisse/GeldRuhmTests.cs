@@ -27,7 +27,7 @@ public static class GeldRuhmTests
     public static void Stelle_Arbeit_und_Geldsorgen()
     {
         foreach (int w in new[] { 0, 1 }) { var (k, ich, _, _) = FamilieFundeTests.Welt(); ((Geldthema)k.Geld).BeginneMit(ich, "GENERAL_WORKER", 9000); k.Sag("geld/stelle", w, 0, 0, "stelle_nehmen,stelle_lassen|" + Berufe.Profi); Ist.Gleich(w == 0, k.Geld.Beruf(ich) == Berufe.Profi, "nimmt sie"); Ist.Gleich(w == 1, Innen.Feld<ICollection<string>>(k.Geld, "_ratNein").Contains(Berufe.Profi), "ein Nein gilt, bis sich etwas ändert"); }
-        foreach (int w in new[] { 0, 1 }) { var (k, ich, _, _) = FamilieFundeTests.Welt(); ((Geldthema)k.Geld).BeginneMit(ich, Berufe.Profi, 100); k.Sag("geld/arbeit", w, 0, 0, "arbeit_suchen,weitermachen|"); Ist.Gleich(w == 1, k.Geld.Beruf(ich) == Berufe.Profi, "wer weitermacht, bleibt Profi"); }
+        foreach (int w in new[] { 0, 1 }) { var (k, ich, _, _) = FamilieFundeTests.Welt(); ((Geldthema)k.Geld).BeginneMit(ich, Berufe.Profi, 100); k.Sag("geld/arbeit", w, 0, 0, "arbeit_suchen,weitermachen|"); if (w == 0) { var q = k.Offen("geld/arbeit_was"); Ist.Wahr(q is not null && q.Antworten.Count >= 2, "wer sucht, sieht, was es gibt"); k.Fragen.Beantworte(q!.Nr, 0); } Ist.Gleich(w == 1, k.Geld.Beruf(ich) == Berufe.Profi, "wer weitermacht, bleibt Profi"); }
         { var (k, ich, _, _) = FamilieFundeTests.Welt(); ((Geldthema)k.Geld).BeginneMit(ich, "GENERAL_WORKER", 900); k.Sag("geld/geldsorgen", 1, 0, 0, "grosse_tour,sparsam_leben|"); k.Bis("nie", 32); Ist.Gleich(Lebensart.Sparsam, k.Geld.Haushalt(ich).Lebensart, "ab dem nächsten Monat sparsam"); }
     }
 

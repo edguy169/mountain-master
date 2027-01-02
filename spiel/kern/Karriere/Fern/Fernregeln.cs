@@ -53,6 +53,7 @@ public sealed class Fernregeln
     internal void Notlage(Zettel z, bool leiter) { z.Dazu(Faehigkeit.Ueberleben, _notlage.P, _notlage.S); if (leiter) DurchNot(z); }
     internal void DurchNot(Zettel z) => z.Dazu(Faehigkeit.Fuehrung, _durchNot.P, _durchNot.S);
     internal void Klettern(Zettel z, double stunden, int wert, bool eis) { z.Dazu(eis ? Faehigkeit.Eis : Faehigkeit.Fels, stunden * (eis ? _eis : _fels), wert); }
+    internal void Wegsuche(Zettel z, double stunden, double schwere) => z.Dazu(Faehigkeit.Orientierung, stunden * _orientierung, schwere);
     internal void Gefahr(Zettel z, double stunden, int wert, bool amSeil) { if (wert >= 3) z.Dazu(Faehigkeit.Risiko, stunden * _risiko, wert); if (amSeil || wert >= 4) z.Dazu(Faehigkeit.Nerven, stunden * _nerven, wert); }
 
     /// <summary>

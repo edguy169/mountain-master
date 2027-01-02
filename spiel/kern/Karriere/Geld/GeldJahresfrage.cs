@@ -73,7 +73,13 @@ public sealed partial class Geldthema
             bool reicht = !HatFamilie(wer) || fuehrer + Partnerlohn(wer) >= Kosten(wer, g, Lebensart.Sparsam);
             if (reicht && (wichtig == Bedeutung.Lebensinhalt || fuehrer >= Grundlohn(wer, g))) return new Berufsrat(Berufe.Bergfuehrer, Berufsgrund.Bergfuehrer);
         }
-        if (wichtig == Bedeutung.Lebensinhalt && b != Berufe.Bergfuehrer)
+        // Wer Schulden hat und Teilzeit arbeitet, geht zuerst zurück in den gelernten Beruf oder in eine volle Stelle (WM-FUNDE V F9)
+        if (Konto(wer) < 0 && Berufe.Teilzeittage(b) > 0 && g.BerufSeit.AddMonths(12) <= K.Heute)
+        {
+            string voll = g.Gelernt.AsEnumerable().Reverse().Concat(new[] { Berufe.Fabrik, Berufe.Bau, Berufe.Hilfsarbeit }).First(x => x == b || DarfBeruf(wer, x) == Berufshindernis.Keins);
+            if (voll != b) return new Berufsrat(voll, Berufsgrund.GeldReichtNicht);
+        }
+        if (wichtig == Bedeutung.Lebensinhalt && b != Berufe.Bergfuehrer && Konto(wer) >= 0)
         {
             string neu = MeisteFreieTage(wer, g);
             int lohnt = R.D.GetProperty("annahmen_werte").GetProperty("wechsel_lohnt_ab_freien_tagen").GetInt32();

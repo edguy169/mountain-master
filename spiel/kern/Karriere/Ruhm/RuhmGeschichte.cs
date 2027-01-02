@@ -26,7 +26,7 @@ public sealed partial class Ruhmthema
     /// <summary>Wer bis Ende 1962 was als Erster gemacht hat. Wo die Liste niemanden kennt, steht ein gewürfelter Name, der zu Land und Zeit passt.</summary>
     private IReadOnlyList<Chronikeintrag> Geschichte(string ziel)
     {
-        if (_geschichte.TryGetValue(ziel, out var fertig)) return fertig; if (K.Regeln.Berge.Finde(ziel) is not { } berg || R.Abenteuerstufe(ziel) is not null) return _geschichte[ziel] = Array.Empty<Chronikeintrag>();
+        if (_geschichte.TryGetValue(ziel, out var fertig)) return fertig; if (Karriereregeln.IstAbenteuer(ziel) && K.Kern.Abenteuerregeln.Gibt(ziel) && K.Kern.Abenteuerregeln.Angabe(ziel).Erste is var (wann0, wer0)) return _geschichte[ziel] = new[] { Alt(wann0, false, Chronikart.Erstbesteigung, ziel, "", wer0) }; if (K.Regeln.Berge.Finde(ziel) is not { } berg || R.Abenteuerstufe(ziel) is not null) return _geschichte[ziel] = Array.Empty<Chronikeintrag>();
         var l = new List<Chronikeintrag>(); var routen = R.Altrouten(ziel).Where(r => r.Jahr > 0).ToArray(); var erfolge = R.ErfolgeAm[ziel].Where(e => e.Wer.Count > 0).OrderBy(e => e.Jahr).ToArray();
         if (!R.Unbestiegen(ziel))
         {

@@ -37,6 +37,8 @@ public sealed partial class Spielkern
     /// <summary>Die Karte, die zuletzt gelesen wurde, leer wenn noch keine.</summary>
     public string Abenteuerordner => _abenteuerkarte?.Ordner ?? "";
 
+    /// <summary>Was die Leute auf dem Abenteuer des Spielers lernen. Es bleibt da, bis er heimfährt (F31).</summary>
+    internal Karriere.Fern.Abenteuerlernen? Abenteuerlernbuch { get; set; }
     /// <summary>Das Abenteuer, das gerade läuft, null zuhause.</summary>
     public Abenteuer.Abenteuer? Abenteuer { get; private set; }
 
@@ -60,19 +62,17 @@ public sealed partial class Spielkern
     public Abenteuer.Abenteuer BeginneAbenteuer(string ziel, DateOnly los, IReadOnlyList<Mitglied> leute, int? leiter = null, IReadOnlyList<int>? nachschub = null, int? kamele = null, double? rationen = null, bool funk = true, long? saat = null, bool schlitten = true, Wasserwahl wasser = Wasserwahl.Fragen)
     {
         var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add, Schlitten = schlitten, Wasserwahl = wasser };
-        t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; KaufeKamele(t); return t;
+        t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; KaufeKamele(t); if (Karrierewelt?.SpielerAmBerg is not null) (Abenteuerlernbuch = new(new(Karriereregeln.Daten["fern"]))).Haenge(t); return t;
     }
     /// <summary>In der Karriere kaufen sie ihre Kamele vorher (P349). ANNAHME: Alle teilen sich den Preis und am Ende das Geld zurück. Bei einem einzelnen Abenteuer kostet nichts.</summary>
     private void KaufeKamele(Abenteuer.Abenteuer t)
     {
-        if (Karrierewelt is not { } k) return; int n = t.Gruppen.Sum(g => g.Kamele); var wer = t.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer).Where(k.Bestand.Lebt).ToArray(); if (n == 0 || wer.Length == 0) return;
-        foreach (int w in wer) k.Geld.Muss(w, (int)Math.Ceiling(n * Abenteuerregeln.KamelKauf / wer.Length), Karriere.Zahlgrund.Sonstiges);
+        var wer = t.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer).ToArray(); KameleKaufen(t.Gruppen.Sum(g => g.Kamele) - (Karrierewelt?.SpielerAmBerg?.Ziel == t.Karte.Ziel ? Abenteuerplan(t.Karte.Ziel, t.Beginn.Year, wer.Length).Kamele : 0), wer);
     }
     /// <summary>Für jedes Kamel, das noch lebt, bekommen sie die Hälfte zurück. ANNAHME: Wer geholt wird, lässt seine Kamele zurück.</summary>
     private void VerkaufeKamele(Abenteuer.Abenteuer t)
     {
-        if (Karrierewelt is not { } k) return; int n = t.Gruppen.Where(g => g.Stand is Abenteuerstand.AmZiel or Abenteuerstand.Aufgegeben).Sum(g => g.Kamele); var wer = t.Gruppen.SelectMany(g => g.Lebende).Select(l => l.Nummer).Distinct().Where(k.Bestand.Lebt).ToArray(); if (n == 0 || wer.Length == 0) return;
-        foreach (int w in wer) k.Geld.Bekomme(w, (int)(n * Abenteuerregeln.KamelKauf * Abenteuerregeln.KamelZurueck / wer.Length), Karriere.Einnahme.Verkauf);
+        KameleVerkaufen(KameleUebrig(t), t.Gruppen.SelectMany(g => g.Lebende).Select(l => l.Nummer).Distinct().ToArray());
     }
     /// <summary>Wer von außen kommt (P151). An den Polen kommt selten jemand, sobald es dort Flüge gibt (S8.1, Frage 18).</summary>
     public Rettungsdienst AbenteuerRettung(Abenteuerkarte karte, int jahr) { var d = Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), jahr); return d.Stufe == Rettungsstufe.Niemand && Abenteuerregeln.Gefahr.RettungAb(karte.Ziel) is { } ab && jahr >= ab ? d with { Stufe = Rettungsstufe.Selten } : d; }
@@ -82,7 +82,7 @@ public sealed partial class Spielkern
     public (Abenteuer.Abenteuer Tour, Abenteuergruppe Gruppe) AbenteuerVorschlag(string ziel, DateOnly los, IReadOnlyList<int> leute, IReadOnlyList<int> nachschub, int? kamele, bool funk, bool schlitten)
     {
         var karte = Abenteuerkarte(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(_vorschlagWetter ??= new Wetter(Daten!["wetter"], 1), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, false, new Zufall(1)) { Schlitten = schlitten };
-        var m = leute.Select(n => new Mitglied(new Geher(Kartei[n], new Koerper(Kartei[n], Koerperregeln), new Ausstattung()).NachCharakter(Blick.Von(Kartei[n], Eigenschaften).Zuege, Abenteuerumfeld.Bw), Wesenszuege.Von(Kartei[n], Eigenschaften)) { Blick = Blick.Von(Kartei[n], Eigenschaften) }).ToArray();
+        var m = leute.Select(n => new Mitglied(new Geher(Kartei[n], Karrierewelt is null ? new Koerper(Kartei[n], Koerperregeln) : Kern.Koerper.Laden(Koerper(n).Speichern(), Kartei[n], Koerperregeln) /* in der Karriere so, wie es ihnen heute geht */, new Ausstattung()).NachCharakter(Blick.Von(Kartei[n], Eigenschaften).Zuege, Abenteuerumfeld.Bw), Wesenszuege.Von(Kartei[n], Eigenschaften)) { Blick = Blick.Von(Kartei[n], Eigenschaften) }).ToArray();
         return (t, t.Packvorschlag(m, m.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub, kamele, null, funk));
     }
     private Wetter? _vorschlagWetter;
@@ -100,20 +100,20 @@ public sealed partial class Spielkern
     /// <summary>Das Abenteuer ist vorbei: Es kommt ins Buch, und jeder, der am Ziel ist, bekommt seinen Wert.</summary>
     public IReadOnlyList<Personenwert> BeendeAbenteuer()
     {
-        var t = Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer"); if (!t.Fertig) throw new InvalidOperationException("Es sind noch Leute unterwegs"); var wert = Abenteuerwert.Alle(t, Abenteuerbuch, Wertregeln); Abenteuerwert.Trage(t, Abenteuerbuch, Wertregeln); VerkaufeKamele(t); Abenteuer = null; NachEntscheidung(); return wert;
+        var t = Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer"); if (!t.Fertig) throw new InvalidOperationException("Es sind noch Leute unterwegs"); var wert = Abenteuerwert.Alle(t, Abenteuerbuch, Wertregeln); if (Karrierewelt?.SpielerAmBerg is null) Abenteuerwert.Trage(t, Abenteuerbuch, Wertregeln); /* in der Karriere zählt es, wenn die Welt davon erfährt */ VerkaufeKamele(t); if (Karrierewelt is not null) Berganlaesse.AddRange(Karriere.Fern.Fernthema.Anlaesse(t)); Abenteuer = null; NachEntscheidung(); return wert;
     }
 
     private void SpeichereAbenteuer(JsonObject stand)
     {
-        var buch = _abenteuerbuch?.Speichern(); if (Abenteuer is null && buch is not { Count: > 0 }) return; var o = new JsonObject(); if (buch is { Count: > 0 }) o["buch"] = buch; if (Abenteuer is { } t) { o["saat"] = _abenteuerSaat; o["lauf"] = t.Speichern(); } stand[AbenteuerImStand] = o;
+        var buch = _abenteuerbuch?.Speichern(); if (Abenteuer is null && Abenteuerlernbuch is null && buch is not { Count: > 0 }) return; var o = new JsonObject(); if (buch is { Count: > 0 }) o["buch"] = buch; if (Abenteuer is { } t) { o["saat"] = _abenteuerSaat; o["lauf"] = t.Speichern(); } if (Abenteuerlernbuch is { } lb) o["lernt"] = lb.Speichern(); stand[AbenteuerImStand] = o;
     }
     private void LadeAbenteuer(JsonObject stand, Zufall wuerfel)
     {
-        Abenteuer = null; _abenteuerbuch = null; if (stand[AbenteuerImStand] is not JsonObject o) return;
+        Abenteuer = null; Abenteuerlernbuch = null; _abenteuerbuch = null; if (stand[AbenteuerImStand] is not JsonObject o) return;
         try
         {
-            _abenteuerbuch = Kern.Abenteuer.Abenteuerbuch.Laden(o["buch"] as JsonObject, Abenteuerregeln); if (o["lauf"] is not JsonObject l) return; _abenteuerSaat = o["saat"]!.GetValue<long>(); string ziel = l["ziel"]!.GetValue<string>(); var karte = Abenteuerkarte(ziel); int jahr = DateOnly.FromDayNumber(l["beginn"]!.GetValue<int>()).Year;
-            Abenteuer = Kern.Abenteuer.Abenteuer.Laden(l, karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, jahr), wuerfel, m => { var x = Entscheiden.Bergtour.LadeMitglied(m, AbenteuerGeher, Eigenschaften, null, Abenteuerumfeld.Markt); int nr = x.Nummer; x.Vertraut = zu => Beziehungen.Vertrauen(nr, zu); x.Mag = zu => Beziehungen.Sympathie(nr, zu); return x; }, Beziehungen); Abenteuer.Bezahlt = Einsaetze.Add;
+            _abenteuerbuch = Kern.Abenteuer.Abenteuerbuch.Laden(o["buch"] as JsonObject, Abenteuerregeln); if (o["lernt"] is JsonObject lb) Abenteuerlernbuch = Karriere.Fern.Abenteuerlernen.Laden(lb, new(Karriereregeln.Daten["fern"])); if (o["lauf"] is not JsonObject l) return; _abenteuerSaat = o["saat"]!.GetValue<long>(); string ziel = l["ziel"]!.GetValue<string>(); var karte = Abenteuerkarte(ziel); int jahr = DateOnly.FromDayNumber(l["beginn"]!.GetValue<int>()).Year;
+            Abenteuer = Kern.Abenteuer.Abenteuer.Laden(l, karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, jahr), wuerfel, m => { var x = Entscheiden.Bergtour.LadeMitglied(m, AbenteuerGeher, Eigenschaften, null, Abenteuerumfeld.Markt); int nr = x.Nummer; x.Vertraut = zu => Beziehungen.Vertrauen(nr, zu); x.Mag = zu => Beziehungen.Sympathie(nr, zu); return x; }, Beziehungen); Abenteuer.Bezahlt = Einsaetze.Add; Abenteuerlernbuch?.Haenge(Abenteuer);
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

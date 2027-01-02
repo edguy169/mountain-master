@@ -38,7 +38,7 @@ public sealed record Wertbedingung(string Name, string[]? Worte, double Ab = dou
 {
     public bool Gilt(IReadOnlyDictionary<string, object>? a)
     {
-        object? w = null; bool da = a?.TryGetValue(Name, out w) == true; if (Da is { } soll) return da == soll; if (!da) return false;
+        object? w = null; bool da = a?.TryGetValue(Name, out w) == true; if (Da is { } soll) return (da && w is not Entscheiden.Bergangaben.Ich) == soll; if (!da) return false;
         return Worte is not null ? w is string s && Array.IndexOf(Worte, s) >= 0 : w is not string && Convert.ToDouble(w, System.Globalization.CultureInfo.InvariantCulture) is var z && z >= Ab && z <= Bis;
     }
 }
@@ -102,7 +102,7 @@ public sealed class Bergfassung
             };
             if (!ja) return false;
         }
-        foreach (var w in Wenn) if (!w.Gilt(l.Angaben)) return false; foreach (string n in Luecken) if (l.Angaben?.ContainsKey(n) != true) return false;
+        foreach (var w in Wenn) if (!w.Gilt(l.Angaben)) return false; foreach (string n in Luecken) if (!Entscheiden.Bergangaben.Nennbar(l.Angaben, n)) return false;
         foreach (var v in Vorher) if (!(l.Gedaechtnis?.Gilt(v, l.Um, l.Wann) ?? v.Nicht)) return false; if (Einmal is not null && l.Gedaechtnis?.Schon(Einmal) == true) return false;
         return Verlust is null || l.Kann?.Invoke(Verlust) == true;
     }

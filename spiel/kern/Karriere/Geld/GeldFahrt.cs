@@ -78,6 +78,8 @@ public sealed partial class Geldthema
         if (K.Expeditionen.FuehrerFehlt(ziel, abreise, Array.Empty<int>())) l.Add(new(Zahlgrund.Traeger, FuehrerVorOrt(ziel, abreise, bergtage)));
         // Den Wetterbericht im Radio oder einen eigenen Wetterdienst zahlt man für jeden Tag am Berg (P80)
         int wetter = art is Fahrtart.Klettergarten or Fahrtart.Abenteuer ? 0 : (int)Math.Round(bergtage * K.Expeditionen.Wetterkosten(plan?.Wetter ?? K.Expeditionen.Wettervorschlag(leiter, leute, plan?.Art ?? Expeditionsart.Alpinstil), jahr)); if (wetter > 0) l.Add(new(Zahlgrund.Wetter, wetter));
+        // In die Wüste kaufen sie vorher Kamele, und am Ende gibt es die Hälfte zurück (P349)
+        if (art == Fahrtart.Abenteuer && Karriereregeln.IstAbenteuer(ziel) && K.Kern.Abenteuerplan(ziel, jahr, leute).Kamele is > 0 and var kamele) l.Add(new(Zahlgrund.Sonstiges, (int)(kamele * K.Kern.Abenteuerregeln.KamelKauf)));
         if (art != Fahrtart.Expedition) return new Fahrtkosten(l, essen);
         double P(string n) => R.InStufen(n, jahr);
         double material = d.GetProperty("material_je_kopf").GetDouble() * P("material") + d.GetProperty("medizin_je_kopf").GetDouble() * P("medizin");

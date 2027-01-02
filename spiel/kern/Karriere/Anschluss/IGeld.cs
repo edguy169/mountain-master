@@ -235,9 +235,11 @@ public interface IGeld
     int TrautSichKredit(int wer, bool traum) => 0;
     /// <summary>Wie viele Stufen dem Partner am gemeinsamen Leben fehlen, 0 wenn er zufrieden ist. Jede kostet im halben Jahr 5 Sympathie (P264).</summary>
     /// <param name="zuege">Eigenschaften des Partners, die deutschen Namen in kleinen Buchstaben.</param>
-    int FehltAmLeben(int wer, IReadOnlyCollection<string> zuege, double sympathie) => 0;
+    int FehltAmLeben(int wer, IReadOnlyCollection<string> zuege, double sympathie, bool fuersHaus = false) => 0;
     /// <summary>Die größte Wohnung, für die Anzahlung und Bank heute reichen, nichts wenn es für keine reicht (P264).</summary>
     Wohnung? KannKaufen(int wer) => null;
+    /// <summary>Ob es mit <paramref name="dazu"/> M mehr auf dem Konto reichen würde.</summary>
+    Wohnung? KannKaufen(int wer, int dazu) => null;
     int Kaufpreis(int wer, Wohnung w) => 0;
     /// <summary>So viel Kredit gäbe es dafür höchstens.</summary>
     int Kaufkredit(int wer, Wohnung w) => 0;
@@ -335,6 +337,10 @@ public interface IGeld
     bool Bestellt(int wer, string teil) => false;
     /// <summary>Klettert er für den Staat, der ihm alles stellt (P141)?</summary>
     bool ImKader(int wer) => false;
+    /// <summary>Was der Wochenplan einem Bergführer im Monat bringt, denn bezahlt wird nur der geführte Tag. Sonst null.</summary>
+    int? Fuehrlohn(int wer) => null;
+    /// <summary>Was er für den nächsten Monat gewählt hat, wenn es anders ist als jetzt.</summary>
+    Lebensart? LebensartBald(int wer) => null;
     /// <summary>Woher das Geld für eine Fahrt kommt und was noch fehlt (Anfrage 110).</summary>
     Fahrtgeld? GeldFuer(int fahrtNr) => null;
 
@@ -415,6 +421,12 @@ public interface IGeld
     bool Versichere(int wer, int fahrtNr, int schwersteStelle, bool allein, bool winter) => false;
     /// <summary>Die Rechnung nach einem Einsatz (P151). Alle Geretteten teilen sie sich. Wer abgesichert ist, zahlt nichts, bei allen anderen geht sie sofort vom Konto ab, auch in die Schulden.</summary>
     /// <param name="geschwindelt">Sie sind etwas anderes geklettert als angegeben.</param>
+    string Kreditnein(int wer) => "lohn";
+    /// <summary>Tage Nebenjob im Monat, nur beim Studium.</summary>
+    int Nebenjob(int wer) => 0;
+    void SetzeNebenjob(int wer, int tage) { }
+    int Kreditmonate(int betrag, int jahre) => 12 * jahre;
+    int Hauskredit(int wer) => 0;
     void BezahleRettung(IReadOnlyList<int> gerettet, string ziel, int kosten, bool geschwindelt = false) { }
     /// <summary>Die eigene Figur beim Erstellen: der Beruf ist frei wählbar, das Geld wird gewürfelt (P158, P186).</summary>
     void BeginneMit(int wer, string beruf, int geld) { }

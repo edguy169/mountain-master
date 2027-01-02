@@ -433,7 +433,7 @@ public sealed partial class Bergtour
         {
             case Entscheidung.Trennung.AlleKehrenUm: WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[plan >= 0 && plan < b.Wahlen.Count ? plan : 0].Was == Was.Umkehren; Fuehre(g, b, b.Wahlen.FindIndex(x => x.Was == Was.Umkehren) is var u and >= 0 ? u : plan, "weigerung"); break;
             case Entscheidung.Trennung.Teilen:
-                Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer }); Melde(g, "berg.treffpunkt");
+                Melde(g, "berg.treffpunkt"); Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer });
                 var runter = Spalte(g, zurueck.Select(k => b.Leute[mit[k]]).Concat(b.Leute.Where((_, i) => !mit.Contains(i))).ToArray());
                 if (g.Abwaerts) { runter.NeuEntscheiden = true; runter.Anlass = Lagenart.Abstieg; } else KehreUm(runter, Umkehrwort(b, ps[zurueck[0]], ms[zurueck[0]], ps)); if (plan < b.Wahlen.Count && b.Wahlen[plan].Was != Was.Umkehren) Fuehre(g, b, plan); else if (b.Wahlen.FindIndex(x => x.Was is Was.Weiter or Was.Haken) is var hin and >= 0) Fuehre(g, b, hin); else RedetNeu(g, Lagenart.NeueStelle); break;          // gab es zusammen kein Weiter, sieht er allein neu nach
             default: Fuehre(g, b, spieler is null ? Eilig(b, plan, ps, ms, gr) : plan); break;
@@ -477,7 +477,7 @@ public sealed partial class Bergtour
     {
         var (g, b) = (u.G, u.B); LetzterBeschluss = null;
         if (!trennen) { WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[u.Ihrer].Was == Was.Umkehren; Fuehre(g, b, u.Ihrer, "weigerung"); return; }
-        Melde(g, "berg.teilt_sich", new[] { u.Ich.Nummer, u.Andere[0].Nummer }); if (u.Mit.Count == 1 && !b.Wahlen[u.Seine].Was.Equals(Was.Umkehren) && !g.Abwaerts) Melde(g, "berg.allein_weiter", new[] { u.Ich.Nummer }); Melde(g, "berg.treffpunkt");
+        Melde(g, "berg.treffpunkt"); Melde(g, "berg.teilt_sich", new[] { u.Ich.Nummer, u.Andere[0].Nummer }); if (u.Mit.Count == 1 && !b.Wahlen[u.Seine].Was.Equals(Was.Umkehren) && !g.Abwaerts) Melde(g, "berg.allein_weiter", new[] { u.Ich.Nummer });
         var sie = Spalte(g, u.Andere.ToArray());
         if (!u.Sicher) foreach (var l in u.Andere.Where(l => l.Lebt)) { Melde(g, "berg.zurueckgelassen", new[] { u.Ich.Nummer, l.Nummer }).Mit(("hoffnung", true), ("lebt", true)); if (Rettung is { } r) { var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(l.Nummer, u.Ich.Nummer, z.Vertrauen, z.Sympathie); r.Merkt?.Invoke(new(l.Nummer, u.Ich.Nummer, Kern.Notfall.Berganlassart.Zurueckgelassen)); } Erlebe(g, u.Ich, Erlebnis.Zurueckgelassen, 0, l); }
         Fuehre(sie, b, u.Ihrer); Fuehre(g, b, u.Seine);

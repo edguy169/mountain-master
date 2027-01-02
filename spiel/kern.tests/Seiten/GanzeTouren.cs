@@ -22,7 +22,7 @@ public sealed class GanzeTour : IDisposable
 
     /// <summary>Beim Vorspulen fragt das Spiel an jedem Tag mit eigenem Aufstieg. Prüfungen, denen das gleich ist, lassen die Figur ohne sich gehen.</summary>
     public bool FragtAmEigenenTag { get; set; }
-    private string Hier => Drueber ?? Seite;
+    internal string Hier => Drueber ?? Seite;
     private void Hole() { Werte = _s.Werte(Hier); Pruefe(); }
     private void Pruefe()
     {

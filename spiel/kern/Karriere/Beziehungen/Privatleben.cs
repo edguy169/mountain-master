@@ -282,14 +282,14 @@ public sealed partial class Beziehungsthema
         if (!GemeinsamesGeld()) return;
         if (l.HatPartner && Z.WohntSeit > 0 && Tag - Z.WohntSeit is >= 183 and var da && da / 183 > (da - 30) / 183)
         {
-            int fehlt = K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag);
+            int fehlt = K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag, Z.Kaufwunsch > 0);
             if (fehlt > 0 && Z.Durchhalten == 0)
             {
                 if (PartnerFragt) { if (!Anlass(5 * fehlt, "zu_wenig_leben", null, "", ("stufen", fehlt))) return; }
                 else { FrageMit("zu_wenig_leben", TextRef.Von("karriere_beziehungen.frage_zu_wenig_leben", Wer2, ("stufen", fehlt), ("haeuslich", LebtLieber(z) ? 0 : 1)), NaechsteHeimkehr is null ? new[] { "mehr_goennen", "abwinken" } : new[] { "mehr_goennen", "durchhalten", "abwinken" }, K.Geld.Ueberschuss(ich) > 0 ? "mehr_goennen" : "abwinken", "abwinken", 30, er, fehlt); if (!HabPartner) return; }
             }
         }
-        if (l.HatPartner) (Z.Lohn, Z.Fehlte) = (K.Geld.Lohn(ich), K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag));
+        if (l.HatPartner) (Z.Lohn, Z.Fehlte) = (K.Geld.Lohn(ich), K.Geld.FehltAmLeben(ich, Zugnamen(er), ErMag, Z.Kaufwunsch > 0));
         if (l.HatPartner && (Z.Kaufwunsch == 0 || Tag - Z.Kaufwunsch >= 365 && !K.Geld.Haushalt(ich).Eigen) && !LebtLieber(z) && !PartnerFragt && K.Geld.KannKaufen(ich) is { } haus) FragtNachKauf(haus);
         if (!HeiratenWollen()) return;
         KinderWollen();
@@ -495,7 +495,7 @@ public sealed partial class Beziehungsthema
         foreach (var b in K.Geld.Buchungen(ich)) if (b.Tag > ab) { if (Bergkosten.Contains(b.Was)) berg -= b.Betrag; else if (b.Was == nameof(Einnahme.Kredit)) kredit = true; }
         if (berg <= 0) return true;
         int hatte = Math.Max(0, K.Geld.Konto(ich)) + berg;
-        int stufe = kredit && !K.Geld.Haushalt(ich).Eigen ? 4 : berg * 2 <= hatte ? 1 : Z.Kaufwunsch > 0 && K.Geld.KannKaufen(ich) is null ? 3 : 2;
+        int stufe = kredit && !K.Geld.Haushalt(ich).Eigen ? 4 : Z.Kaufwunsch > 0 && K.Geld.KannKaufen(ich) is null && (berg * 2 > hatte || K.Geld.KannKaufen(ich, berg) is not null) ? 3 : berg * 2 <= hatte ? 1 : 2;
         bool traum = K.Planung.Lebenstraum(ich) is { Berg.Length: > 0 } t && K.Fahrten.Von(ich).Any(f => f.Ziel == t.Berg);
         int mehr = stufe - GeldGrenze(ich, traum);
         for (int s = stufe; s <= 5; s++) if (Z.Geld[s] > Tag - 365) return true;

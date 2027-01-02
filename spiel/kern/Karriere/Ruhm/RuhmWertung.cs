@@ -135,6 +135,8 @@ public sealed partial class Ruhmthema
     private Leistung? Schaetze(Tourangaben t, int wer)
     {
         if (W.AngabeZu(t.Ziel) is not { } berg) return null; var d = R.D.GetProperty("fern"); var fern = t.Route.Length > 0 ? K.Fern.Routen(t.Ziel).FirstOrDefault(r => r.Id == t.Route) : null; bool abenteuer = R.Abenteuerstufe(t.Ziel) is not null;
+        // Ein Abenteuer ohne Klettern: fester Wert mal Rekorde, genau wie im einzelnen Spiel. Gezählt wird, was in dieser Welt schon geschafft ist (P339, P344)
+        if (abenteuer && K.Kern.Abenteuerregeln.Gibt(t.Ziel)) return Kern.Abenteuer.Abenteuerwert.Rechne(K.Kern.Abenteuerweg(t.Ziel), K.Kern.Abenteuerregeln.Angabe(t.Ziel), K.Kern.Abenteuerbuch.Von(t.Ziel), W, t.Rang >= 5, t.Winter, t.Stunden > 0 ? t.Stunden / 24 : double.MaxValue);
         int fels = fern?.Fels ?? t.Fels, eis = fern?.Eis ?? t.Eis, mitHaken = Math.Min(fels, d.GetProperty("mit_haken_wert").GetInt32()), stelle = Math.Max(t.Frei ? fels : mitHaken, eis); if (fels + eis == 0) stelle = Math.Max(stelle, berg.Hoehe >= 7000 ? 4 : 3);
         int gefahr = berg.Hauptgipfel8000 ? d.GetProperty("gefahr_8000").GetInt32() : berg.Hoehe >= 7000 ? d.GetProperty("gefahr_7000").GetInt32() : 0;
         if (stelle >= d.GetProperty("schwer_ab").GetInt32() && R.ToteBis1962(t.Ziel) >= 10) gefahr = Math.Max(gefahr, d.GetProperty("gefahr_toter_berg").GetInt32()); if (fern?.Gefahr is > 0 and var g) gefahr = Math.Max(gefahr, W.GeschaetzteGefahrStufen(g));

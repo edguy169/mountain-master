@@ -157,7 +157,7 @@
   "liste": [
    {
     "ziel": "ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE",
-    "kurz": "suedpol",
+    "kurz": "suedpol", "erste_1963": [1911, "Roald Amundsen"], "name": ["Südpol", "South Pole"],
     "art": "pole",
     "berg": 100,
     "stufe": 8,
@@ -174,7 +174,7 @@
    },
    {
     "ziel": "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE",
-    "kurz": "nordpol",
+    "kurz": "nordpol", "name": ["Nordpol", "North Pole"],
     "art": "pole",
     "berg": 100,
     "stufe": 9,
@@ -191,7 +191,7 @@
    },
    {
     "ziel": "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING",
-    "kurz": "antarktis_quer",
+    "kurz": "antarktis_quer", "name": ["Antarktis von Küste zu Küste", "Antarctica, coast to coast"],
     "art": "pole",
     "berg": 100,
     "stufe": 9,
@@ -203,7 +203,7 @@
    },
    {
     "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING",
-    "kurz": "groenland_quer",
+    "kurz": "groenland_quer", "erste_1963": [1888, "Fridtjof Nansen"], "name": ["Grönland quer", "Greenland, east to west"],
     "art": "pole",
     "berg": 50,
     "stufe": 7,
@@ -223,7 +223,7 @@
    },
    {
     "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING",
-    "kurz": "groenland_laengs",
+    "kurz": "groenland_laengs", "name": ["Grönland längs", "Greenland, end to end"],
     "art": "pole",
     "berg": 50,
     "stufe": 8,
@@ -240,7 +240,7 @@
    },
    {
     "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING",
-    "kurz": "patagonien_sued",
+    "kurz": "patagonien_sued", "erste_1963": [1956, "H. W. Tilman", "Jorge Quinteros"], "name": ["Südliches Inlandeis in Patagonien", "Southern Patagonian Icefield"],
     "art": "gletscher",
     "berg": 25,
     "stufe": 7,
@@ -252,7 +252,7 @@
    },
    {
     "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE",
-    "kurz": "patagonien_sued_laengs",
+    "kurz": "patagonien_sued_laengs", "name": ["Südliches Inlandeis längs", "Southern Patagonian Icefield, end to end"],
     "art": "gletscher",
     "berg": 25,
     "stufe": 9,
@@ -269,7 +269,7 @@
    },
    {
     "ziel": "ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING",
-    "kurz": "patagonien_nord",
+    "kurz": "patagonien_nord", "name": ["Nördliches Inlandeis in Patagonien", "Northern Patagonian Icefield"],
     "art": "gletscher",
     "berg": 25,
     "stufe": 7,
@@ -286,7 +286,7 @@
    },
    {
     "ziel": "ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE",
-    "kurz": "jostedalsbreen",
+    "kurz": "jostedalsbreen", "erste_1963": [1798, "Ola Sjurson Sva"], "name": ["Jostedalsbreen", "Jostedalsbreen"],
     "art": "gletscher",
     "berg": 10,
     "stufe": 5,
@@ -298,7 +298,7 @@
    },
    {
     "ziel": "ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE",
-    "kurz": "alaska_yukon",
+    "kurz": "alaska_yukon", "erste_1963": [1935, "Bradford Washburn"], "name": ["Alaska bis Yukon", "Alaska to the Yukon"],
     "art": "gletscher",
     "berg": 25,
     "stufe": 7,
@@ -310,7 +310,7 @@
    },
    {
     "ziel": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION",
-    "kurz": "suedgeorgien",
+    "kurz": "suedgeorgien", "erste_1963": [1916, "Ernest Shackleton", "Frank Worsley", "Tom Crean"], "name": ["Südgeorgien auf Shackletons Weg", "South Georgia, Shackleton's route"],
     "art": "gletscher",
     "berg": 50,
     "stufe": 7,
@@ -328,7 +328,7 @@
    },
    {
     "ziel": "ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE",
-    "kurz": "neuseeland",
+    "kurz": "neuseeland", "name": ["Südinsel von Neuseeland", "New Zealand's South Island"],
     "art": "gletscher",
     "berg": 25,
     "stufe": 8,
@@ -346,7 +346,7 @@
    },
    {
     "ziel": "ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING",
-    "kurz": "sahara_west_ost",
+    "kurz": "sahara_west_ost", "name": ["Sahara von West nach Ost", "Sahara, west to east"],
     "art": "wueste",
     "berg": 50,
     "stufe": 9,
@@ -373,7 +373,7 @@
    },
    {
     "ziel": "ADV_AFRICA_SAHARA_SAHARA_DESERT_TRAVERSE",
-    "kurz": "sahara_nord_sued",
+    "kurz": "sahara_nord_sued", "name": ["Sahara von Nord nach Süd", "Sahara, north to south"],
     "art": "wueste",
     "berg": 25,
     "stufe": 8,
@@ -392,7 +392,7 @@
    },
    {
     "ziel": "ADV_AFRICA_TENERE_TENERE_CROSSING",
-    "kurz": "tenere",
+    "kurz": "tenere", "name": ["Ténéré", "Ténéré"],
     "art": "wueste",
     "berg": 25,
     "stufe": 7,
@@ -414,7 +414,7 @@
    },
    {
     "ziel": "ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING",
-    "kurz": "gobi",
+    "kurz": "gobi", "name": ["Gobi", "Gobi"],
     "art": "wueste",
     "berg": 25,
     "stufe": 8,
@@ -427,7 +427,7 @@
    },
    {
     "ziel": "ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING",
-    "kurz": "taklamakan",
+    "kurz": "taklamakan", "name": ["Taklamakan", "Taklamakan"],
     "art": "wueste",
     "berg": 25,
     "stufe": 9,
@@ -445,7 +445,7 @@
    },
    {
     "ziel": "ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING",
-    "kurz": "thar",
+    "kurz": "thar", "name": ["Wüste Thar", "Thar Desert"],
     "art": "wueste",
     "berg": 10,
     "stufe": 6,
@@ -458,7 +458,7 @@
    },
    {
     "ziel": "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_JUNGLE_TRAVERSE",
-    "kurz": "amazonas_fuss",
+    "kurz": "amazonas_fuss", "name": ["Amazonas zu Fuß", "Amazon, on foot"],
     "art": "dschungel",
     "berg": 100,
     "stufe": 10,
@@ -476,7 +476,7 @@
    },
    {
     "ziel": "ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM",
-    "kurz": "grand_canyon",
+    "kurz": "grand_canyon", "name": ["Grand Canyon hin und zurück", "Grand Canyon, rim to rim and back"],
     "art": "schlucht",
     "berg": 25,
     "stufe": 5,

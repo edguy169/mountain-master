@@ -58,6 +58,8 @@ public abstract class Lebensseite : Blattseite
     protected override void VonVorn() => (_sicher, Antwort, Urlaubsfrage) = ("", "", default);
     /// <summary>Was sich nicht so leicht zurücknehmen lässt, wird beim ersten Druck gefragt und beim zweiten getan.</summary>
     protected Knopf Sicher(string id, string text, Action tun, string grund = "") => _sicher == id ? Tut(id, T("karriere_arbeit.wirklich"), () => { _sicher = ""; tun(); }, grund) with { Ton = "warn" } : Zeigt(id, text, () => _sicher = id) with { Grund = grund };
+    /// <summary>Ob dieser Knopf gerade nachfragt. Dann steht die Folge dabei, vor dem Ja (WM-FUNDE S F13).</summary>
+    protected bool Gefragt(string id) => _sicher == id;
     /// <summary>Was die letzte Bitte gebracht hat. Die Antwort steht im Tagebuch (Anfrage 78).</summary>
     protected string Antwort { get; private set; } = "";
     /// <summary>Ein Knopf für eine Bitte, deren Antwort im Tagebuch steht. Sie wird gleich gezeigt.</summary>

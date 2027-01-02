@@ -28,6 +28,8 @@ public sealed partial class Geldthema
     public int ErholtInDerWohnung(Wohnung w) => (int)Math.Round(100 * R.ErholungWohnen(w));
     public int ErholtMitDemEssen(Lebensart a) => (int)Math.Round(100 * R.ErholungEssen(a));
     public int VerkaufWohnung(int wer) => (int)Math.Round(_geld[wer].Eigen * R.VerkaufAnteil);
+    /// <summary>Was vom Verkaufserlös gleich an die Bank geht (WM-FUNDE S F45).</summary>
+    public int Hauskredit(int wer) => VerkaufWohnung(wer) - Erloes(wer, _geld[wer]);
     public int LebenKostet(int wer, Lebensart a) => (int)Math.Round(R.Leben(a, K.Beziehungen.HatPartner(wer) ? 2 : 1, K.Beziehungen.Kinder(wer)) * R.Lebenskosten(Land(wer), K.Heute.Year));
     public (int Preis, int ImMonat, int Verkauf) FahrzeugKostet(Fahrzeug f) => (R.Fahrzeugpreis(f), R.FahrzeugImMonat(f), (int)Math.Round(R.Fahrzeugpreis(f) * R.FahrzeugVerkauf));
 

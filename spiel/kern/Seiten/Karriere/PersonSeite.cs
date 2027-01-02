@@ -95,7 +95,7 @@ public sealed partial class PersonSeite : Karriereseite
 
     // ---- Oben ------------------------------------------------------------------------------------------------------------------------------------
 
-    private string Berg(string ziel) => K.Regeln.Berge.Finde(ziel)?.Name ?? "";
+    private string Berg(string ziel) => Kern.Texte.Name(K.Regeln.Berge.Finde(ziel)?.Name ?? "");
     internal string Lebensjahre(int von, int? bis) => bis is { } b ? T(P + "von_bis", ("von", Jahr(von)), ("bis", Jahr(b))) : Jahr(von);
     private static string Jahr(int j) => j.ToString(CultureInfo.InvariantCulture);
     private static JsonObject Paar(string name, string wert, string art = "") => new() { ["name"] = name, ["wert"] = wert, ["art"] = art };

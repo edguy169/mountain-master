@@ -71,8 +71,16 @@ public sealed partial class Zeitthema
 
     // ---- Der Spieler kommt und geht (P115, P116, Anfragen 2 und 10) -----------------------------------------------------------------
 
+    /// <summary>Der Spieler geht gerade selbst auf ein Abenteuer. Eine Bergkarte braucht es dafür nicht (F31).</summary>
+    private bool _abenteuer;
+    private bool BetrittAbenteuer(Fahrt f)
+    {
+        if (!HatKarte(f.Ziel)) return false; var k = K.Kern; var leute = f.Leute.Where(K.Bestand.Lebt).ToArray(); foreach (int a in leute) foreach (int b in leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b)); k.KoerperAusDerWelt(leute); return _abenteuer = true;
+    }
+
     public override bool BetrittBerg()
     {
+        if (K.SpielerAmBerg is { } reise && Karriereregeln.IstAbenteuer(reise.Ziel)) return _abenteuer || BetrittAbenteuer(reise);
         if (K.SpielerAmBerg is not { } f || Regal.KarteVon(f.Ziel) is not { } karte || !Karten.GibtEs(karte)) return false; if (_hier == karte) { Haenge(); return true; } if (_hier.Length > 0) VerlaesstBerg();
         var geladen = Karten.Hole(karte); if (geladen.Gelaende is not { } gelaende) return false; var k = K.Kern; k.Uebernimm(geladen.Massiv!, gelaende.Mit(Geschichte(gelaende.Grund))); int jahr = Math.Clamp(K.Heute.Year, Weltjahr.Erstes, Weltjahr.Letztes); k.BaueWelt(jahr, K.Saat, f.Ziel);
         // Was sie voneinander halten, nehmen sie mit an den Berg (Anfrage 4)
@@ -236,7 +244,7 @@ public sealed partial class Zeitthema
 
     public override void BeendeBerg(Fahrt f, Bergergebnis ergebnis)
     {
-        if (_hier.Length > 0 && SpieltSelbst(f)) Abrechnen(f.Nr, true); _trifft.Remove(f.Nr); _trifftAm.Remove(f.Nr); if (_hier.Length > 0 && SpieltSelbst(f)) { SpielerFolgen(f, ergebnis); VerlaesstBerg(); }
+        if (_hier.Length > 0 && SpieltSelbst(f)) Abrechnen(f.Nr, true); _trifft.Remove(f.Nr); _trifftAm.Remove(f.Nr); if (_hier.Length > 0 && SpieltSelbst(f)) { SpielerFolgen(f, ergebnis); VerlaesstBerg(); } if (_abenteuer && SpieltSelbst(f)) { _abenteuer = false; SpielerFolgen(f, ergebnis); K.Kern.Abenteuerlernbuch = null; }
         if (ergebnis.Oben.Count > 0 && !K.Ruhm.SchonGeschafft(f.Ziel)) foreach (var g in WerIstAm(f.Ziel)) if (g != f && _nahe.GetValueOrDefault(g.Nr)?.Aus is null && WollenSie(g) == Zielart.AlsErster) Melde(new WarSchonJemandOben(g, f));
         f.TageZurueck += NochGefangen(f); base.BeendeBerg(f, ergebnis);
     }
@@ -249,6 +257,7 @@ public sealed partial class Zeitthema
     {
         var k = K.Kern; var leute = f.Leute.Where(K.Bestand.Lebt).ToArray();
         if (k.Lernbuch is { } lb) foreach (var (wer, was) in lb.Fertig()) { if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was)); }
+        else if (k.Abenteuerlernbuch is { } al) { foreach (var (wer, was) in al.Fertig()) if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was)); }
         else if (k.Bergtour is { Fertig: true, Verlauf.Expedition: false } t) Lernen(f, t);
         foreach (int w in leute)
         {
@@ -308,7 +317,7 @@ public sealed partial class Zeitthema
     private void SchreibeBerg(JsonObject teil)
     {
         if (_warten.Count > 0) teil["warten"] = Bergzustand.Zahlen(_warten); if (_amBerg.Count > 0) teil["am_berg"] = new JsonObject(_amBerg.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)Bergzustand.Zahlen(x.Value)))); if (_nachgeholt.Count > 0) teil["nachgeholt"] = new JsonObject(_nachgeholt.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value.DayNumber)));
-        if (_hier.Length > 0) { teil["hier"] = _hier; teil["tick"] = _tick; }
+        if (_abenteuer) teil["abenteuer"] = true; if (_hier.Length > 0) { teil["hier"] = _hier; teil["tick"] = _tick; }
         if (_nahe.Count > 0) teil["nahe"] = new JsonArray(_nahe.Values.Select(n =>
         {
             // Ein Team, das nicht mehr in der Gemeinschaft steht, ist nur dort schon fertig. Seine Tour muss dann hier stehen
@@ -321,7 +330,7 @@ public sealed partial class Zeitthema
     private void LiesBerg(JsonObject teil)
     {
         _warten.Clear(); foreach (var x in teil["warten"]?.AsArray() ?? new JsonArray()) _warten.Add(x!.GetValue<int>()); _amBerg.Clear(); foreach (var (z, l) in teil["am_berg"]?.AsObject() ?? new JsonObject()) _amBerg[z] = l!.AsArray().Select(x => x!.GetValue<int>()).ToList(); _nachgeholt.Clear(); foreach (var (z, t) in teil["nachgeholt"]?.AsObject() ?? new JsonObject()) _nachgeholt[z] = DateOnly.FromDayNumber(t!.GetValue<int>());
-        _hier = teil["hier"]?.GetValue<string>() ?? ""; _tick = teil["tick"]?.GetValue<long>() ?? 0; _neu.Clear(); foreach (var x in teil["neu"]?.AsArray() ?? new JsonArray()) _neu.Add(x!.GetValue<string>()); _nahe.Clear();
+        _abenteuer = teil["abenteuer"] is not null; _hier = teil["hier"]?.GetValue<string>() ?? ""; _tick = teil["tick"]?.GetValue<long>() ?? 0; _neu.Clear(); foreach (var x in teil["neu"]?.AsArray() ?? new JsonArray()) _neu.Add(x!.GetValue<string>()); _nahe.Clear();
         foreach (var x in teil["nahe"]?.AsArray() ?? new JsonArray())
         {
             var o = x!.AsObject(); var z = o["zahlen"]!.AsArray().Select(i => i!.GetValue<int>()).ToArray(); var n = new Nah { Nr = o["nr"]!.GetValue<int>(), VonFern = o["fern"]!.GetValue<bool>(), Route = o["route"]!.GetValue<string>(), Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Versuche = z[3], TeamNr = z[4], Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null, Koerper = Fernfahrt.KoerperAus(o["koerper"]) };

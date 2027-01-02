@@ -287,7 +287,7 @@ public sealed partial class Geldthema
         for (var t = x.Bis.AddDays(1); t <= letzter; t = t.AddDays(1)) if (!(g.KrankBezahltBis > t) && Lohntag(b, g, sueden, IstSpieler(wer), t) && !g.Frei.Any(y => y.Von <= t && t <= y.Bis)) tage++;
         if (tage == 0) return;
         double satz = Lohnsatz(wer, b, g, Land(wer));
-        Buche(wer, -(int)Math.Round(tage * satz), nameof(Einnahme.Lohn));
+        Abzug(wer, tage, satz);
         var r = R.D.GetProperty("fehltage");
         // Wer selbständig ist, hat keinen Chef. Bergführer sind es auch
         if (entschuldigt || b is Berufe.Arzt or Berufe.Anwalt or Berufe.Bergfuehrer or Berufe.Student) { Melde(new Fehltage(wer, tage, Fehlfolge.NurDerLohn)); return; }
@@ -314,7 +314,12 @@ public sealed partial class Geldthema
             if (!Lohntag(b, g, sueden, IstSpieler(wer), t)) continue;
             if (g.Frei.FirstOrDefault(x => x.Von <= t && t <= x.Bis) is { } frei) MerkeKrank(frei, t); else tage++;
         }
-        double satz = Lohnsatz(wer, b, g, Land(wer));
-        Buche(wer, -(int)Math.Round(tage * satz), nameof(Einnahme.Lohn));
+        Abzug(wer, tage, Lohnsatz(wer, b, g, Land(wer)));
+    }
+    /// <summary>Lohn, der abgezogen wird, steht mit Grund im Tagebuch (WM-FUNDE S F18).</summary>
+    private void Abzug(int wer, int tage, double satz)
+    {
+        int m = (int)Math.Round(tage * satz); Buche(wer, -m, nameof(Einnahme.Lohn));
+        if (m > 0 && IstSpieler(wer) && K.SpielerLebt) Sage("lohn_abzug", ("tage", tage), ("betrag", m));
     }
 }
