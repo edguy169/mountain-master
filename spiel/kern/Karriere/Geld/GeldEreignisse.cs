@@ -94,7 +94,7 @@ public sealed partial class Geldthema
         // Wem etwas gehört, der kann es beleihen, wenn die Bank darauf genug gibt (P259)
         if (_geld[m.Wer].Eigen > 0 && Kreditrahmen(m.Wer).LastOrDefault() is { Jahre: > 5 } haus && haus.Hoechstens >= m.Betrag) wahl.Insert(1, "haus_beleihen");
         // Wer leitet, kann auch kleiner gehen oder die Fahrt um ein Jahr schieben (P133)
-        if (m.Fahrt.Leiter == m.Wer) { int absagen = wahl.IndexOf("fahrt_absagen"); if (K.Planung.GehtEinJahrSpaeter(m.Fahrt.Nr)) wahl.Insert(absagen, "fahrt_jahr"); if (K.Expeditionen.GehtKleiner(m.Fahrt.Nr)) wahl.Insert(absagen, "fahrt_kleiner"); }
+        if (m.Fahrt.Leiter == m.Wer) { if (K.Expeditionen.GehtKleiner(m.Fahrt.Nr)) wahl.Add("fahrt_kleiner"); if (K.Planung.GehtEinJahrSpaeter(m.Fahrt.Nr)) wahl.Add("fahrt_jahr"); }
         Frage("geld_fehlt", wahl.ToArray(), TrautSichKredit(m.Wer, traum) >= m.Betrag ? "bank_fragen" : "noch_warten", "noch_warten", Math.Min(14, m.Fahrt.AbreiseNach(K.Heute) - 2), m.Betrag, m.Fahrt.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture), ("betrag", m.Betrag), ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("bis", Tagwort(m.Fahrt.Abreise.AddDays(-1))));
     }
 

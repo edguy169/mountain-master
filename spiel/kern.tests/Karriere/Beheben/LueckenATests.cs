@@ -136,4 +136,14 @@ public static class LueckenATests
         var q = k.Fragen.Offen.Last(x => x.Art == "geld/geld_fehlt"); var wahl = q.Angabe.Split('|')[0].Split(',').ToList(); Ist.Wahr(wahl.Contains("fahrt_jahr"), "verschieben steht zur Wahl: " + q.Angabe);
         var vorher = f.Abreise; k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, wahl.IndexOf("fahrt_jahr"))); Ist.Wahr(k.Fahrten.Finde(f.Nr)!.Abreise > vorher.AddDays(300), "ein Jahr später");
     }
+
+    [Pruefung]
+    public static void F12_die_Lesetage_kann_er_selbst_aussuchen()
+    {
+        var k = Griffe.Welt(30); int ich = k.Spieler; k.Allein(ich); var urlaub = k.Geld.Urlaubsrest(ich, k.Heute.Year);
+        foreach (var f0 in k.Fragen.Offen.ToArray()) k.Fragen.NimmZurueck(f0.Nr);
+        var q = k.Fragen.Stelle("ruhm/lesung", TextRef.Von("karriere_ruhm.frage_lesung_buch"), new[] { TextRef.Von("a"), TextRef.Von("b"), TextRef.Von("c") }, 0, 2, k.Heute.AddDays(14), 0, 1, "lesung_halten,lesung_selbst,lesung_ausfallen|buch");
+        k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, 1)); Ist.Gleich(urlaub, k.Geld.Urlaubsrest(ich, k.Heute.Year), "kein Urlaubstag verplant");
+        Ist.Wahr(k.Beziehungen.Tagebuch.Any(t => t.Text.Schluessel == "karriere_ruhm.lesung_selbst_notiert"), "er weiß, dass er selbst einträgt");
+    }
 }
