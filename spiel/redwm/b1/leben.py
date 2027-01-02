@@ -36,13 +36,22 @@ async def leben(bis, sek=360, nein=(), zeig=True):
                 log(f"FRAGE {tag} | {txt[:500]} || Antworten: {[a['t'] for a in aw]} -> {i}")
                 if H.get('halt') and H['halt'] in txt: print('HALT',tag,txt[:500],[a['t'] for a in aw]); break
                 if aw: await k(aw[min(i,len(aw)-1)]['m'])
+                if 'meet again' in txt: H['date']=1
                 elif 'schliessen' in m: await k('schliessen')
                 else: await k(m[-1])
+            elif s in('karriere_zuhause',) and not x['oben'] and H.get('date'):
+                H['date']=0; await k('kzu_woche'); await warte(); await k('kfeld6_0'); await asyncio.sleep(1)
+                d=H['g'].locator('[data-merk^="kw"]:visible:has-text("Date with")')
+                if await d.count():
+                    log(f'DATE {tag} | '+await d.first.inner_text()); await d.first.click(); await asyncio.sleep(1.5)
+                    if await H['g'].locator('[data-merk="kbehalten"]:visible').count(): await k('kbehalten')
+                else: log(f'DATE {tag} | kein Knopf Date with')
+                await warte(); await k('navkarriere_zuhause')
             elif s in('karriere_zuhause',) and not x['oben']:
                 if 'bis' in m: await k('bis'); await asyncio.sleep(1.0)
                 else: await k('navkarriere_reise')
             elif s=='karriere_reise':
-                z=[k_ for k_ in m if k_ in('kzum_berg','kankommen','kpacken','kbis_da')]
+                z=[k_ for k_ in m if k_ in('kzum_berg','kankommen','kpacken','kbis_da','kda')]
                 if z: await k(z[0])
                 elif 'bis' in m: await k('bis'); await asyncio.sleep(1.0)
                 else: await k('navkarriere_zuhause')
@@ -57,6 +66,8 @@ async def leben(bis, sek=360, nein=(), zeig=True):
                 H['tour']+=1
                 await H['ns']['klettern'](60,druck=False,wahl_ix=H['tour']%2)
             elif s=='planung' and 'zurueck' in m: await k('zurueck')
+            elif s=='linie' and 'navexpedition' in m: await k('navexpedition'); await asyncio.sleep(2)
+            elif s=='route' and ('planen' in m or 'vorschlagen' in m): await k('planen' if 'planen' in m else 'vorschlagen'); await asyncio.sleep(2)
             elif s=='bericht':
                 log(f'BERICHT {tag} | {txt[:900]}'); await k('Next')
             elif s.startswith('karriere_'):
