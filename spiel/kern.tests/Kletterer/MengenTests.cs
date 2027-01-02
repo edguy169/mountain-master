@@ -42,7 +42,8 @@ public static class MengenTests
         }
     }
 
-    [Pruefung("gegend")]
+    // Lädt keine Gegend. Die eigenen Zeiten (Spielstand laden, ein Kopf) prüft sie unten selbst, die ganze Messreihe hat keine Vorgabe (STABIL)
+    [Pruefung]
     public static void Speicher_Spielstand_und_Zeit_wachsen_nur_mit_der_Zahl()
     {
         Miss(100);                       // einmal warm laufen

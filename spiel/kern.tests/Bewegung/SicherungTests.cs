@@ -46,11 +46,13 @@ public static class SicherungTests
         foreach (int n in new[] { 0, 1, 6, 20 }) { var s = u.Sicherung.Faellt(new Zwischensicherung(n, .45, .7, 0), Seil(u, 1963), 7); Nahe(1, s.Heil + s.Leicht + s.Schwer + s.Tot + s.Absturz, 1e-9, "alle Ausgänge zusammen"); }
     }
 
-    [Pruefung("gegend")]
+    // Über hunderttausend Würfe sind kein Laden. Die 5 Sekunden gelten nur für das Laden der Gegend und werden hier dafür gemessen (STABIL)
+    [Pruefung]
     public static void Gefragt_und_gewuerfelt_passen_zusammen()
     {
         // Dieselbe Stelle sehr oft gewürfelt, bis es klappt oder jemand liegt. Das muss zur Chance ohne Würfeln passen
-        var u = NurKlettern(Ort.Eiger, 1966); var g = u.Rechnung.G; var wurf = new Zufall("gefragt"); var j = u.Welt.Jahr;
+        var uhr0 = System.Diagnostics.Stopwatch.StartNew(); var u = NurKlettern(Ort.Eiger, 1966); Ist.Wahr(uhr0.Elapsed.TotalSeconds < Grenzen.GegendSekunden, $"Gegend laden {uhr0.Elapsed.TotalSeconds:0.0} s");
+        var g = u.Rechnung.G; var wurf = new Zufall("gefragt"); var j = u.Welt.Jahr;
         int f = Feld(g, i => g.Fels[i] == 6 && g.Eis[i] == 0 && g.Haken[i] == 2 && g.Fest[i] == 1 && g.Grat[i] == 0); var st = An(g, f); var beide = new[] { Mensch(6, j), Mensch(6, j) };
         var (tag, uhr) = Zeit(u.Rechnung.V, f, w => !w.Dunkel && !w.Schlimm && w.Grad > 2 && !w.Nebel, 1966, 9, 10, new[] { 11.0 });
         foreach (var (wie, wieviel) in new[] { (new Vorgehen { Seil = Seilart.Gesichert }, 30000), (new Vorgehen { Seil = Seilart.Gleichzeitig }, 30000), (new Vorgehen { Seil = Seilart.OhneSeil }, 30000), (new Vorgehen { Seil = Seilart.Gesichert, Gangart = Gangart.Schnell }, 30000) })

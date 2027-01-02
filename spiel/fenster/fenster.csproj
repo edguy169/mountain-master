@@ -12,6 +12,8 @@
     <AssemblyName>MountainMaster</AssemblyName>
     <RootNamespace>MountainMaster.Fenster</RootNamespace>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Ohne die Messung für spätere Beschleunigung lädt eine Gegend beim ersten Mal gut ein Drittel schneller, lange Läufe dauern gleich lang -->
+    <TieredPGO>false</TieredPGO>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
   </PropertyGroup>
 

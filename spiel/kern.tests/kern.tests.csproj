@@ -9,6 +9,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Ohne die Messung für spätere Beschleunigung lädt eine Gegend beim ersten Mal gut ein Drittel schneller, lange Läufe dauern gleich lang -->
+    <TieredPGO>false</TieredPGO>
     <InvariantGlobalization>true</InvariantGlobalization>
   </PropertyGroup>
 

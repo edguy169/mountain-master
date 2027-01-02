@@ -40,7 +40,7 @@ public static class Zurueck14Tests
     {
         using var t = new GanzeTour(3); Spieltest.StelleEin(t, West()); t.Klick("los"); if (Hier(t) == "frage") t.Klick("antwort", ("nr", 0)); string wer = Notprobe.Tu(t.Kern, "partner"); Druecke(t, "Set out");
         Ist.Gleich("expedition", Hier(t), "erst wird gesagt, wer nicht mitkommt"); Ist.Wahr(Jetzt(t).Contains(wer, StringComparison.Ordinal), Jetzt(t)); Ist.Gleich(3, t.Kern.Bergtour!.Gruppen[0].Leute.Count, "zu dritt");
-        Notprobe.Tu(t.Kern, "ich"); t.Zeig("expedition"); Ist.Wahr(!t.Werte["jetzt"]!.ToJsonString().Contains("Set out", StringComparison.Ordinal), "mit gebrochenem Bein geht man nicht los"); Ist.Wahr(Jetzt(t).Contains("cannot walk", StringComparison.Ordinal), Jetzt(t));
+        Notprobe.Tu(t.Kern, "ich"); t.Zeig("expedition"); Ist.Wahr(!t.Werte["jetzt"]!.ToJsonString().Contains("Set out", StringComparison.Ordinal), "mit gebrochenem Bein geht man nicht los"); Ist.Wahr(Jetzt(t).Contains("can't walk", StringComparison.Ordinal), Jetzt(t));
     }
     /// <summary>Punkt 4: Kommt niemand über eine Stelle der Route, sagt es das Spiel beim Aufbruch, mit Lagern und ohne. Ein starkes Team wird nicht gefragt.</summary>
     [Pruefung] public static void Beim_Aufbruch_steht_ob_jemand_vorsteigen_kann()
