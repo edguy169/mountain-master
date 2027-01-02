@@ -393,7 +393,9 @@ public sealed partial class Bergtour
         (Person, int)? sp = null; if (spieler is int nr) for (int k = 0; k < mit.Length; k++) if (b.Leute[mit[k]].Spieler) sp = (ps[k], nr);
         bool eis = _g.Eis[g.Feld] > _g.Fels[g.Feld]; var vorab = b.Vorab is null ? null : mit.Select(i => b.Vorab[i]).ToArray();
         Person? passt = Rolle?.Invoke(g, b.Lage) is int ro ? ps.FirstOrDefault(p => p.Nummer == ro) : null;
-        Beschluss Einige() => E.Einigen(ps, ms, gr, b.Lage, fuehrer, g.Art, passt, wissen, g.Auftrag, eis, g.Abwaerts, sp, vorab: vorab);
+        // Ohne Führer zählt das Wort eines Anführers mehr, entschieden wird trotzdem gemeinsam (P182, FIX-15 F18)
+        Person? vorne = null; if (g.Fuehrer is null) for (int k = 0; k < mit.Length; k++) if (ReferenceEquals(b.Leute[mit[k]], g.Anfuehrer)) vorne = ps[k];
+        Beschluss Einige() => E.Einigen(ps, ms, gr, b.Lage, fuehrer ?? vorne, g.Art, passt, wissen, g.Auftrag, eis, g.Abwaerts, sp, letztesWort: vorne is null, vorab: vorab);
         var e = Einige();
         // Will einer weiter, während die anderen umkehren, schaut er sich an, wie es allein aussähe
         if (n > 1 && !g.Abwaerts && !ms[0][e.Plan].ZumZiel && Enumerable.Range(0, mit.Length).Any(k => ms[k][e.Wuensche[k].Nr].ZumZiel && !ps[k].Panik && !ps[k].Wesen.Hat(Wesen.Teamspieler | Wesen.Treu | Wesen.NieAllein)))

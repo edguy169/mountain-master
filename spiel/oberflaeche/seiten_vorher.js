@@ -171,6 +171,7 @@
     }
     return neu('talent', 2, d, 'seite.talent_wuerfeln', [
       h('div', '.kasten.zeilen-mittel', null, zeilen('talent', d.zeilen)),
+      d.hinweis ? h('p', '.bisziel', null, d.hinweis) : null,
       !d.faehigkeiten.length ? null : h('div', '.kasten.faehigkeiten', null, [
         h('div', '.titelzeile', null, [h('span', '', null, t('seite.talent_faehigkeiten')), h('span', '', null, d.uebrig)]),
         h('div', '.punkteraster', null, d.faehigkeiten.map(function (f) {
