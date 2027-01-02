@@ -53,7 +53,7 @@ public sealed partial class Zeitthema
         // Im selben Stück wie der Spieler klettert man auf seiner Karte. Nachbarstücke rechnen fern, das sind dieselben Regeln und dieselben Würfe (P122). Große Expeditionen kommen mit Lagern und Hochträgern auf die Karte (Anfrage 22)
         if (_hier.Length > 0 && K.Kern.Gemeinschaft is not null && Regal.KarteVon(f.Ziel) == _hier && (f.Art is Fahrtart.Tour or Fahrtart.Klettergarten || f.Art == Fahrtart.Expedition && K.Expeditionen.Von(f.Nr) is not null) && Waehle(f) is { } route)
         {
-            double g = K.Zeit.Reise(f.Leiter, f.Ziel, f.Abreise).Gehtage; int zurueck = (int)Math.Ceiling(g * FernR.RueckmarschMal); var ab = f.BergAb.AddDays((int)Math.Ceiling(g)); if (ab < K.Heute) ab = K.Heute; var bis = f.BergBis.AddDays(-zurueck);
+            double g = K.Zeit.Reise(f.Leiter, f.Ziel, f.Abreise).Gehtage; int zurueck = (int)Math.Ceiling(g * FernR.RueckmarschMal); var ab = f.BergAb.AddDays((int)Math.Ceiling(g) + (K.Expeditionen.Anmarsch(f.Nr)?.Ruhetage ?? 0)); if (ab < K.Heute) ab = K.Heute; var bis = f.BergBis.AddDays(-zurueck);
             _nahe[f.Nr] = new Nah { Nr = f.Nr, VonFern = false, Route = route, Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Gross = f.Art == Fahrtart.Expedition }; return;
         }
         RechneFern(f);

@@ -73,6 +73,12 @@ async def wm_reise(neu,ok,ordner):
                 if await g.locator('.b-berg .hin:not([disabled]):not(.gilt)').count():await g.locator('.b-berg .hin:not([disabled]):not(.gilt)').first.click();await g.wait_for_timeout(300)
                 ok(await g.inner_text('.b-ergebnis')!=vor,f'{wie} {berg}: eine andere Art ändert Preis und Tage');await bild('travel_'+name+'_changed');await k('zurueck','tour');await bild('plan_'+name);await k('zurueck')
         await k('nav'+H+'vorhaben','vorhaben');await g.locator('.b-geplant .reihe .klein').first.click();await s.steht(H+'fahrt');await bild('trip');await k('kanreise','anreise');await bild('travel_planned')
+        await auf(s,'geplant',H+'zuhause');await k('nav'+H+'vorhaben','vorhaben')
+        for i,name in enumerate(('invited','expedition')):
+            await g.locator('.b-geplant .reihe .klein').nth(i).click();await s.steht(H+'fahrt');await bild('trip_'+name);await k('kanreise','anreise');await bild('travel_'+name);await k('zurueck','fahrt');await k('zurueck','vorhaben')
+        await k('kneu','tour');await bild('plan_ideas')
+        await auf(s,'unterwegs',H+'reise');await bild('on_the_way')
+        await auf(s,'expedition',H+'reise');await k('kzum_berg');await bild('march')
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
 async def wm_mitlauf(neu,ok,ordner):
     """Mit eigenem Team bei einer großen Expedition (P235): fragen, jeden Punkt ändern, abschicken, und die Frage eines anderen Teams. Alles über die echten Knöpfe."""

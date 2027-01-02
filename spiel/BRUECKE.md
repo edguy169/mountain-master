@@ -235,7 +235,7 @@ Die Seite schickt als Auswahl
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
-| `zeile_aendern` | Ein Pfeil an einer Zeile, sprache, einheiten oder anzeige (Antwort texte und werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `zeile_aendern` | Ein Pfeil an einer Zeile, sprache, einheiten, anzeige oder routennamen (Antwort texte und werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
 | `zurueck` | Back (Antwort zeige mit der Seite davor) | keine |
 
 ### Seite `expedition`
@@ -710,7 +710,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Wer mitgeht, dazu weitere Teams (P328) | `teams` (liste, Namen aller Teams, das eigene zuerst, leer solange es nur das eigene gibt), `gezeigt` (zahl, Nummer des gezeigten Teams, 0 ist das eigene), `ziel` (liste, Nur bei weiteren Teams, wohin sie gehen. Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt). Bei vielen Werten dazu liste (alle, fertige Texte) und stelle (welcher gilt, minus 1 wenn keiner)), `leute` (liste, je Person nr, name, wer (Alter und Ort), woher (selbst erstellt, Vorlage oder gewürfelt), ich (ja oder nein), leitet und kann_leiten (ja oder nein, nur bei Expeditionen), werte (Liste aus name und wert) und gesicht), `abenteuer` (wahrheit, ja vor einem Abenteuer, dann gibt es keine weiteren Teams), `vorlage` (text, Name der gewählten Vorlage), `kann_weiter` (wahrheit, nein, solange einem Team Leute fehlen), `grund` (text, warum es nicht weitergeht, sonst leer) |
+| `werte` | Wer mitgeht, dazu weitere Teams (P328) | `teams` (liste, Namen aller Teams, das eigene zuerst, leer solange es nur das eigene gibt), `gezeigt` (zahl, Nummer des gezeigten Teams, 0 ist das eigene), `ziel` (liste, Nur bei weiteren Teams, wohin sie gehen. Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt). Bei vielen Werten dazu liste (alle, fertige Texte) und stelle (welcher gilt, minus 1 wenn keiner)), `leute` (liste, je Person nr, name, wer (Alter und Ort), woher (selbst erstellt, Vorlage oder gewürfelt), ich (ja oder nein), leitet und kann_leiten (ja oder nein, nur bei Expeditionen), werte (Liste aus name und wert) und gesicht), `abenteuer` (wahrheit, ja vor einem Abenteuer, dann gibt es keine weiteren Teams), `vorlage` (text, Name der gewählten Vorlage), `stufenwahl` (text, Beschriftung des Knopfs, ob Random zur Route passt oder die Stufe fest nimmt), `kann_weiter` (wahrheit, nein, solange einem Team Leute fehlen), `grund` (text, warum es nicht weitergeht, sonst leer) |
 
 Die Seite schickt als Auswahl
 
@@ -725,6 +725,7 @@ Die Seite schickt als Auswahl
 | `zeile_aendern` | Ein Pfeil beim Ziel eines weiteren Teams (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
 | `zeile_waehlen` | Ein Eintrag aus der aufgeklappten Liste (Antwort werte) | `zeile` (text, id der Zeile), `nr` (zahl, Stelle in der Liste, ab 0) |
 | `vorlage_aendern` | Ein Pfeil bei der Vorlage (Antwort werte) | `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `stufe_fest` | Stufe beim Würfeln: passend zur Route oder fest (Antwort werte) | keine |
 | `aus_vorlage` | Die gewählte Vorlage kommt ins Team (Antwort werte) | keine |
 | `gewuerfelt` | Random, jemand Gewürfeltes kommt ins Team (Antwort werte) | keine |
 | `neu` | Create new (Antwort zeige) | keine |
