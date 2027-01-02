@@ -106,6 +106,13 @@
     ])));
   }
 
+  // Schmerztablette und Aufputschmittel, am Berg und im Lager (FIX-15, F01)
+  function tabletten(seite, d) {
+    return d.tabletten && d.tabletten.length ? h('div', '.antworten.tabletten', null, d.tabletten.map(function (m) {
+      return h('button', '.moeglich', { bei: s(seite, 'tablette', { id: m.id }), merk: 'tablette_' + m.id }, [h('span', '.was', null, m.name), m.warnung ? h('span', '.dunkelwarnung', null, [B.zeichen('warn', 16, 2), m.warnung]) : null]);
+    })) : null;
+  }
+
   B.seiten.expedition = function (d) {
     var e = 'expedition', eine = d.gruppen.length === 1 && d.gruppen[0].morgen && d.gruppen[0].aendern !== false ? d.gruppen[0] : null;      // gibt es nur eine Gruppe, steht ihr Knopf oben, unten wäre er oft abgeschnitten (FIX-14, Punkt 101)
     function vor(wie) { return s(e, 'vorspulen', { wie: wie }); }
@@ -151,7 +158,7 @@
             return h('div', w.achtung ? '.tag.achtung' : '.tag', null, [h('span', '', null, w.tag), B.zeichen(w.zeichen, 30, 1.6, w.zeichen === 'klar' ? 'sonne' : ''), h('span', '', null, w.wort)]);
           }))
         ]),
-        h('section', '.kasten.vorrat', null, [kastenkopf(t('seite.expedition_vorraete'), weiter(t('seite.expedition_alle'), s(e, 'vorraete'))), d.vorraete.map(function (v) { return paar(v.name, v.wert, v.art); })]),
+        h('section', '.kasten.vorrat', null, [kastenkopf(t('seite.expedition_vorraete'), weiter(t('seite.expedition_alle'), s(e, 'vorraete'))), d.vorraete.map(function (v) { return paar(v.name, v.wert, v.art); }), tabletten(e, d)]),
         h('section', '.kasten.vorrat', null, [kastenkopf(t('seite.expedition_plan'), weiter(t('seite.expedition_aendern'), s(e, 'plan'))), d.ablauf.map(function (v) { return h('div', '.ablauf' + (v.stand ? '.' + v.stand : ''), null, [h('i'), h('span', '', null, v.name), h('strong', '', null, v.wert)]); }), d.ablauf.length && d.plan.length === 2 ? paar(d.plan[0].name + ' ' + d.plan[0].wert, d.plan[1].name + ' ' + d.plan[1].wert) : d.plan.map(function (v) { return paar(v.name, v.wert); })])
       ])
     ]));
@@ -257,6 +264,9 @@
             d.vorn && d.vorn.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.berg_vorn')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.vorn.map(function (a, i) {
               return h('button', '', { bei: a.geht ? s(b, 'vorn', { nr: i }) : null, an: a.an, aus: !a.geht, merk: 'vorn' + i }, a.name);
             })), d.vorn.filter(function (a) { return a.nicht; }).map(function (a) { return h('p', '.bisziel', null, a.nicht); })]) : null,
+            d.tempo && d.tempo.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.plan_tempo')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.tempo.map(function (a) {
+              return h('button', '', { bei: s(b, 'tempo', { nr: a.nr }), an: a.an, merk: 'tempo' + a.nr }, a.name);
+            }))]) : null,
             d.abstand && d.abstand.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.berg_abstand')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.abstand.map(function (a, i) {
               return h('button', '', { bei: s(b, 'abstand', { nr: i }), an: a.an, merk: 'abstand' + i }, a.name);
             }))]) : null,
@@ -266,7 +276,8 @@
                 w.zeit ? h('span', '.zeit', null, w.zeit) : null,
                 w.meinung ? h('span', w.art ? '.dunkelwarnung' : '.meint', null, [w.art ? B.zeichen('warn', 16, 2) : null, w.meinung]) : null
               ]);
-            }))
+            })),
+            tabletten('berg', d)
           ])
         ])),
         h('section', '.kasten.seil', null, [

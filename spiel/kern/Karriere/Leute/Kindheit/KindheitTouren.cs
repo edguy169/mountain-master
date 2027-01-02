@@ -34,8 +34,8 @@ public sealed partial class Kindheit
         if ((plan.Mit.Contains("opa") || plan.Lektionen.Any(x => x.Wer == "opa")) && !Lehrtour.Gaeste.ContainsKey("opa")) Lehrtour.Gaeste["opa"] = ErschaffeOpa(); if (Region == "Kalifornien") Lehrtour.Marke("wand");
         if ((plan.Mit.Contains("zweiter") || id == "18" && PruefungGeschafft) && !Lehrtour.Gaeste.ContainsKey("zweiter")) Lehrtour.Gaeste["zweiter"] = ErschaffeZweiten(); if (id == "16" && FreundKommtMit(id) && Besteht(_freundKoennen, true)) Lehrtour.Marke("freund_geschafft"); return Lehrtour;
     }
-    /// <summary>Welcher Lehrplan zu diesem Teil gehört. Wo es keinen leichten hohen Berg davor gibt, geht es gleich zum großen Ziel.</summary>
-    internal string Plan(string id, int teil) => id == "17" && (teil == 1 || AufDerKarte(id, 1) is null) ? "17b" : id;
+    /// <summary>Welcher Lehrplan zu diesem Teil gehört. Wo es keinen leichten hohen Berg davor gibt, geht es gleich zum großen Ziel. Wo es mit 13 zwei Touren gibt, kommt zuerst die mit Haken.</summary>
+    internal string Plan(string id, int teil) => id == "17" && (teil == 1 || AufDerKarte(id, 1) is null) ? "17b" : id == "13" && teil == 0 && AufDerKarte(id, 1) is not null ? "13h" : id;
     /// <summary>Zum zweiten Mentor kommt der Freund nur mit, wenn er gut genug ist, und auf die große Tour nur, wenn er die Prüfung geschafft hat (P188).</summary>
     public bool FreundKommtMit(string id) => Freund != 0 && (id switch { "16" => GutGenug(_freundKoennen), "17" or "17b" => FreundGeschafft, "18" => FreundGeschafft || !PruefungGeschafft, _ => true });
     /// <summary>Die erste neue Route mit 18: 0 noch offen, 1 abgelehnt, 2 gegangen oder übersprungen.</summary>

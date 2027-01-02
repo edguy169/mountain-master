@@ -138,14 +138,48 @@ public sealed partial class Spielwerte
 
     // ---- Am Berg --------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Die Knöpfe für Schmerztablette und Aufputschmittel, am Berg und im Lager (FIX-15, F01). Leer, wenn keine Medizin dabei ist oder er nicht selbst entscheidet.</summary>
+    private JsonArray Tablettenwahl()
+    {
+        int vorrat = 0; var k = (MountainMaster.Kern.Koerper?)null;
+        if (Lektion is null && _t.Laeuft && _t.Abenteuer is null)
+        {
+            if (Ex is not { } x) { if (_kern.Bergtour is { Fertig: false, KannTablette: true } b) { vorrat = b.Tablettenvorrat; k = _kern.Koerper(_t.Ich); } }
+            else if (_t.Unterwegs) { if (_kern.Bergtour is { Fertig: false, KannTablette: true } a) { vorrat = a.Tablettenvorrat; k = _kern.Koerper(_t.Ich); } }
+            else if (x.Lager[0].Medizin > 0 && x.Da.FirstOrDefault(l => l.M.Spieler) is { M: { Lebt: true } m } && m.Koerper.EntscheidetMit) { vorrat = x.Lager[0].Medizin; k = m.Koerper; }
+        }
+        if (k is null || vorrat <= 0) return new JsonArray();
+        JsonObject Eine(string id, int wirken) => new() { ["id"] = id, ["name"] = T("seite.tablette_" + id, ("zahl", vorrat)), ["warnung"] = wirken > 0 ? T("seite.tablette_wirkt") : "" };
+        return Liste(new[] { Eine("schmerz", k.Schmerztabletten), Eine("aufputsch", k.Aufputschmittel) });
+    }
+    public string TabletteNehmen(string id)
+    {
+        if (Tablettenwahl().Count > 0) _kern.NimmTablette(id == "aufputsch" ? Entscheiden.Tablette.Aufputsch : Entscheiden.Tablette.Schmerz);
+        return TourSeite;
+    }
+
+    // ---- Tempo (FIX-15, F10) ----
+    public int? Spielerumkehr => _t.Expedition || Kind is not null || InKarriere ? null : _z.Umkehrstunde;
+    public Bewegung.Gangart? Spielertempo => _t.Tempo == 1 ? Bewegung.Gangart.Vorsichtig : _t.Tempo == 2 ? Bewegung.Gangart.Schnell : null;
+    private static readonly string[] Tempi = { "normal", "vorsichtig", "schnell" };
+    private string Tempowort(int nr) => T("seite.tempo_" + Tempi[nr]);
+    private JsonArray Tempowahl() => Lektion is not null || !_t.Laeuft || _t.Abenteuer is not null ? new JsonArray() : Liste(new[] { 1, 0, 2 }.Select(n => new JsonObject { ["nr"] = n, ["name"] = Tempowort(n), ["an"] = _t.Tempo == n }));
+    public string TempoWaehlen(int nr)
+    {
+        if (Lektion is not null || !_t.Laeuft || nr < 0 || nr >= Tempi.Length || nr == _t.Tempo) return TourSeite;
+        // Steht gerade eine Frage offen, wird sie mit dem neuen Tempo neu gestellt
+        if (_t.Unterwegs && _kern.Szenen is { Offen: { Gewaehlt: null } s } f && s.Wahlen.Any(w => w.Geht)) { HoleFrage(f); _t.Tempo = nr; f.Umgeplant(); return Weiter(); }
+        _t.Tempo = nr; return TourSeite;
+    }
+
     public JsonObject AmBerg()
     {
         if (Lektion is { } lektion && Gruppe is not null) return Lehrszene(lektion);
-        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["ziel"] = "", ["abbrechen"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["abstand"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
+        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["hinunter"] = false, ["spielweise"] = 0, ["notfall"] = false, ["ziel"] = "", ["abbrechen"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["abstand"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["tabletten"] = new JsonArray(), ["tempo"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
         bool offen = s.Gewaehlt is null && s.Wahlen.Any(w => w.Geht); double essen = g.Lebende.Select(l => l.Rationen).DefaultIfEmpty(0).Average();
         return new JsonObject
         {
-            ["karte"] = true, ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["ziel"] = Einsatzziel, ["abbrechen"] = _kern.Bergtour?.Einsatz is { Abbrechen: true }, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
+            ["karte"] = true, ["tabletten"] = Tablettenwahl(), ["tempo"] = Tempowahl(), ["umplanen"] = KannUmplanen, ["hinunter"] = KannAbstieg, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["ziel"] = Einsatzziel, ["abbrechen"] = _kern.Bergtour?.Einsatz is { Abbrechen: true }, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
             ["abstand"] = offen ? Abstandwahl(s) : new JsonArray(),
             ["vorn"] = offen ? Vorsteigerwahl(s) : new JsonArray(),

@@ -15,12 +15,13 @@ public static class Lehrplan
         new("karte", Lektionsort.Unten, 0, Opa, new[] { K("los") }, Zeigt: "ansicht", Lernt: L("karte")),
         new("tempo", Lektionsort.Hinauf, .06, Opa, new[] { K("langsam", "tempo:langsam"), K("normal", "tempo:normal"), K("schnell", "tempo:schnell") }, Lernt: L("kraefte")),
         new("bekannter", Lektionsort.Hinauf, .34, Opa, new[] { K("hallo") }),
-        new("muede", Lektionsort.Hinauf, .55, Opa, new[] { K("pause", "rast:0.3"), Falsch("weiter", "kraft:-15") }, Vorher: "muede", Lernt: L("pause")),
-        new("essen", Lektionsort.Hinauf, .55, Opa, new[] { K("essen", "kraft:12") }, Lernt: L("essen")),
-        new("trinken", Lektionsort.Hinauf, .55, Opa, new[] { K("trinken", "kraft:12") }, Lernt: L("trinken")),
-        new("kraft", Lektionsort.Hinauf, .55, Opa, new[] { K("weiter") }, Zeigt: "seil"),
-        new("oben", Lektionsort.Oben, 0, Opa, new[] { K("hinunter"), Falsch("bleiben", "rast:0.3") }),
-        new("heim", Lektionsort.Zuhause, 0, Opa, new[] { K("ende") }),
+        new("muede", Lektionsort.Hinauf, .55, Opa, new[] { K("pause", "rast:0.3"), Falsch("weiter", "kraft:-15"), K("heim", "umkehren marke:umgekehrt") }, Vorher: "muede", Lernt: L("pause")),
+        new("essen", Lektionsort.Hinauf, .55, Opa, new[] { K("essen", "kraft:12") }, Lernt: L("essen"), Wenn: "!umgekehrt"),
+        new("trinken", Lektionsort.Hinauf, .55, Opa, new[] { K("trinken", "kraft:12") }, Lernt: L("trinken"), Wenn: "!umgekehrt"),
+        new("kraft", Lektionsort.Hinauf, .55, Opa, new[] { K("weiter") }, Zeigt: "seil", Wenn: "!umgekehrt"),
+        new("oben", Lektionsort.Oben, 0, Opa, new[] { K("hinunter"), Falsch("bleiben", "rast:0.3") }, Wenn: "!umgekehrt"),
+        new("heim", Lektionsort.Zuhause, 0, Opa, new[] { K("ende") }, Wenn: "!umgekehrt"),
+        new("umgedreht", Lektionsort.Zuhause, 0, Opa, new[] { K("ende") }, Wenn: "umgekehrt"),
     }, Bericht: false);
 
     /// <summary>Der nächste Klettergarten mit dem Mentor, der Opa schaut zu: anseilen, sichern, klettern, ins Seil fallen, abseilen.</summary>
@@ -56,6 +57,16 @@ public static class Lehrplan
         new("oben", Lektionsort.Oben, 0, Mentor, new[] { K("abseilen"), Falsch("abklettern") }, Lernt: L("rueckzug")),
         new("heim", Lektionsort.Zuhause, 0, Mentor, new[] { K("ende") }),
     }, Abseilen: true, Uhr: 6);
+
+    /// <summary>Nur in Kalifornien und vor dem Eis: ein Riss am Tahquitz, den man mit Haken und Trittleiter hochsteigt (P188).</summary>
+    private static readonly Lehrplantour DreizehnHaken = new("13h", "karriere_kindheit.t13h_", 13, 4, 12, L(Mentor), new Lektion[]
+    {
+        new("haken", Lektionsort.Fels, .15, Mentor, new[] { K("klang", "zeit:0.2"), Falsch("halb") }, Lernt: L("haken_schlagen")),
+        new("leiter", Lektionsort.Fels, .45, Mentor, new[] { K("steigen", "kraft:-5 zeit:0.4"), Falsch("ziehen") }),
+        new("heraus", Lektionsort.Fels, .7, Mentor, new[] { K("mit", "kraft:-3 zeit:0.3"), Falsch("lassen") }),
+        new("oben", Lektionsort.Oben, 0, Mentor, new[] { K("abseilen") }),
+        new("heim", Lektionsort.Zuhause, 0, Mentor, new[] { K("ende") }),
+    }, Abseilen: true, Bericht: false, Uhr: 8);
 
     /// <summary>Eis mit dem Mentor: Steigeisen, am Seil über den Gletscher, der Mentor bricht ein, der Lawinenhang.</summary>
     private static readonly Lehrplantour Dreizehn = new("13", "karriere_kindheit.t13_", 13, 6, 28, L(Mentor), new Lektion[]
@@ -150,7 +161,7 @@ public static class Lehrplan
         new("heim_nicht", Lektionsort.Zuhause, 0, Fuehrer, new[] { K("ende") }, Wenn: "!oben"),
     }, VonDerSeite: true, Frei: true);
 
-    private static readonly Dictionary<string, Lehrplantour> Alle = new[] { Achtzehn,  Sieben, Neun, Elf, Zwoelf, Dreizehn, Vierzehn, Fuenfzehn, Sechzehn, Siebzehn, SiebzehnGross }.ToDictionary(t => t.Id, StringComparer.Ordinal);
+    private static readonly Dictionary<string, Lehrplantour> Alle = new[] { Achtzehn,  Sieben, Neun, Elf, Zwoelf, DreizehnHaken, Dreizehn, Vierzehn, Fuenfzehn, Sechzehn, Siebzehn, SiebzehnGross }.ToDictionary(t => t.Id, StringComparer.Ordinal);
     public static IEnumerable<Lehrplantour> Touren => Alle.Values;
     public static Lehrplantour? Hole(string id) => Alle.GetValueOrDefault(id);
 }

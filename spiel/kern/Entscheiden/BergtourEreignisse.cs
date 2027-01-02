@@ -79,11 +79,21 @@ public sealed partial class Bergtour
     /// <returns>Stunden, die es kostet.</returns>
     private double SeilKlemmt(Berggruppe g, Stelle st, Mitglied[] l)
     {
-        var klemmt = Melde(g, "berg.seil_klemmt").Mit(("meter", Math.Round((double)_g.Z[g.Feld] - _g.Z[g.Weg.Stellen[^1].FeldBis]))); var (tag, uhr) = Vorausschau.Zeit(g.Jetzt);
-        var wer = l.Where(x => x.Lebt && x.Koerper.Klettern.Kann == Kann.Selbst && x.Koerper.Energie > 10).MaxBy(x => _u.Rechnung.Summe(x.Geher, st, tag, uhr).Summe); int i = Array.IndexOf(l, wer);
-        if (wer is not null && V.Stelle(l, st, Technik.Gesichert, g.Jetzt) is { } b) { var p = wer.Jetzt(g.Jetzt); if (E.Gefahr(p, new Moeglichkeit(Was.Weiter) { ZumZiel = false, Stunden = b.Stunden, Chance = b.Schlimm[i], Summe = b.Summe[i], Wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)), Rueckweg = 2, Nacht = V.Lage(g.Feld, g.Jetzt).Dunkel }) <= E.Grenze(p, new Zielumstand(Zielgewicht.Normal))) { klemmt.Mit(("folge", "geholt"), ("helfer", wer.Nummer)); return SeilHolen; } }
-        if (Ausstattung.Beste(l.Select(x => x.Geher).ToArray(), Teil.Seil) is not { Halb: false } s) { klemmt.Mit(("folge", "geholt")); return SeilHolen; }
-        s.Halb = true; V.Vergiss(); klemmt.Mit(("folge", "abgeschnitten")); Melde(g, "berg.seil_kuerzer").Mit(("grund", "geklemmt"), ("meter", _u.Regeln.Sichern.SeillaengeM / 2)); return 0;
+        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var wer = l.Where(x => x.Lebt && x.Koerper.Klettern.Kann == Kann.Selbst && x.Koerper.Energie > 10).MaxBy(x => _u.Rechnung.Summe(x.Geher, st, tag, uhr).Summe); int i = Array.IndexOf(l, wer);
+        bool hinauf = false; if (wer is not null && V.Stelle(l, st, Technik.Gesichert, g.Jetzt) is { } b) { var p = wer.Jetzt(g.Jetzt); hinauf = E.Gefahr(p, new Moeglichkeit(Was.Weiter) { ZumZiel = false, Stunden = b.Stunden, Chance = b.Schlimm[i], Summe = b.Summe[i], Wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)), Rueckweg = 2, Nacht = V.Lage(g.Feld, g.Jetzt).Dunkel }) <= E.Grenze(p, new Zielumstand(Zielgewicht.Normal)); }
+        bool ganz = Ausstattung.Beste(l.Select(x => x.Geher).ToArray(), Teil.Seil) is { Halb: false };
+        // Gibt es beides, fragt er (FIX-15, F14)
+        if (wer is not null && ganz && DarfKlein(l)) { g.Klein = new(true, wer.Nummer, hinauf ? 0 : 1, SeilHolen); return 0; }
+        if (hinauf) return SeilGeholt(g, wer!.Nummer);
+        if (!ganz) return SeilGeholt(g, null);
+        SeilGekappt(g); return 0;
+    }
+    private Bergereignis Klemmt(Berggruppe g) => Melde(g, "berg.seil_klemmt").Mit(("meter", Math.Round((double)_g.Z[g.Feld] - _g.Z[g.Weg.Stellen[^1].FeldBis])));
+    private double SeilGeholt(Berggruppe g, int? helfer) { var e = Klemmt(g).Mit(("folge", "geholt")); if (helfer is { } h) e.Mit(("helfer", h)); return SeilHolen; }
+    private void SeilGekappt(Berggruppe g)
+    {
+        if (Ausstattung.Beste(g.Lebende.Select(x => x.Geher).ToArray(), Teil.Seil) is not { Halb: false } s) { SeilGeholt(g, null); return; }
+        s.Halb = true; V.Vergiss(); Klemmt(g).Mit(("folge", "abgeschnitten")); Melde(g, "berg.seil_kuerzer").Mit(("grund", "geklemmt"), ("meter", _u.Regeln.Sichern.SeillaengeM / 2));
     }
 
     /// <summary>
@@ -178,9 +188,16 @@ public sealed partial class Bergtour
     /// ANNAHME: Sie graben nur, wenn danach noch mindestens drei Stunden Nacht bleiben.
     /// </summary>
     /// <returns>Stunden, die es gekostet hat, 0, wenn sie nicht graben.</returns>
+    private bool LohntGraben(Berggruppe g, List<Mitglied> leute, int feld, Unterkunft was) => g.Hoehle != feld && g.HoehleMisslang != feld && was is Unterkunft.Biwaksack or Unterkunft.OhneSchutz && !leute.Any(l => l.Koerper.Energie <= 10) && !V.KannSchlafen(leute, feld, g.Zelt, g.Jetzt);
+    /// <summary>Ginge hier in dieser Zeit eine Höhle? Dieselben Gründe wie beim Graben selbst, ohne zu graben.</summary>
+    private bool KannGraben(Berggruppe g, List<Mitglied> leute, int feld, double stunden)
+    {
+        if (!LohntGraben(g, leute, feld, V.Nachtlager(leute, feld, g.Zelt, g.Jetzt).Was)) return false; var (d, h) = Vorausschau.Zeit(g.Jetzt);
+        var platz = V.L.Moeglich(_u.Rechnung, feld, _u.Rechnung.V.Schnee(d, h).Cm(feld)).FirstOrDefault(x => x.Was == Unterkunft.Schneehoehle); double u = leute.Max(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)); bool sturm = V.Lage(feld, g.Jetzt).Sturm; return g.Not is not null || V.L.Baustunden(platz, leute.Count, _g.Z[feld], sturm, u) + 3 <= stunden;
+    }
     private double GrabenHoehle(Berggruppe g, List<Mitglied> leute, int feld, Unterkunft was, double stunden)
     {
-        if (g.Hoehle == feld || g.HoehleMisslang == feld || was is not (Unterkunft.Biwaksack or Unterkunft.OhneSchutz) || leute.Any(l => l.Koerper.Energie <= 10) || V.KannSchlafen(leute, feld, g.Zelt, g.Jetzt)) return 0; var (d, h) = Vorausschau.Zeit(g.Jetzt); var platz = V.L.Moeglich(_u.Rechnung, feld, _u.Rechnung.V.Schnee(d, h).Cm(feld)).FirstOrDefault(x => x.Was == Unterkunft.Schneehoehle); if (platz.Was != Unterkunft.Schneehoehle) return 0;
+        if (!LohntGraben(g, leute, feld, was)) return 0; var (d, h) = Vorausschau.Zeit(g.Jetzt); var platz = V.L.Moeglich(_u.Rechnung, feld, _u.Rechnung.V.Schnee(d, h).Cm(feld)).FirstOrDefault(x => x.Was == Unterkunft.Schneehoehle); if (platz.Was != Unterkunft.Schneehoehle) return 0;
         var kann = leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Ueberleben))!; double u = kann.Koerper.Koennen(Faehigkeit.Ueberleben); bool sturm = V.Lage(feld, g.Jetzt).Sturm; if (g.Not is null && V.L.Baustunden(platz, leute.Count, _g.Z[feld], sturm, u) + 3 > stunden) return 0;
         var (dauer, steht) = V.L.Baue(platz, leute.Count, _g.Z[feld], sturm, u, _w); Arbeiten(g, leute, dauer, Um(feld, g.Jetzt)); if (steht) g.Hoehle = feld; else g.HoehleMisslang = feld; Vor(g, dauer); if (g.Lebende.Any()) Melde(g, steht ? "berg.schneehoehle" : "berg.schneehoehle_misslingt", new[] { kann.Nummer }).Mit(("stunden", Math.Max(1, (int)Math.Round(dauer))), ("leute", leute.Count)); return dauer;
     }

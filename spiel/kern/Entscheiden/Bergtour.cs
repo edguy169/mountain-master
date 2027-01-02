@@ -88,6 +88,7 @@ public sealed partial class Bergtour
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : !Verlauf.Expedition && l.Wer.Hochtraeger is not null ? Tourrolle.Hochtraeger : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
+        if (!g.NurHinunter && g.Leute.Any(l => l.Spieler) && Umkehrwunsch?.Invoke() is not null) SetzeUmkehrzeit(g);
         SchautErst?.Invoke(this, g); if (g.Lebende.Any()) Melde(g, "berg.aufbruch", null, new object[] { OrtAn(g.Feld), Uhr(g) });
     }
 
@@ -139,7 +140,7 @@ public sealed partial class Bergtour
 
     /// <summary>Nach dem Laden: War eine Frage offen, steht sie gleich wieder da, bevor sich sonst etwas ändern kann.
     /// Auch wenn der Spieler bei offener Frage auf „nur wenn es gefährlich wird" umgestellt hat, die Frage steht noch.</summary>
-    internal void StelleFrageWieder() { foreach (var g in Gruppen) if (g.Stand == Gruppenstand.Unterwegs && (g.FrageOffen || g.NotfrageOffen)) { Mach(g); return; } }
+    internal void StelleFrageWieder() { foreach (var g in Gruppen) if (g.Stand == Gruppenstand.Unterwegs && (g.FrageOffen || g.NotfrageOffen || g.Klein is not null)) { Mach(g); return; } }
 
     /// <summary>Wer nicht oben war, kommt von einer gescheiterten Tour (P297). Eine Erkundung ist keine, und bei einer Expedition zählt nicht die einzelne Etappe.</summary>
     private void MerkeAusgang() { if (Verlauf.Expedition) return; foreach (var g in Gruppen) if (!g.SchautOben && !g.NurHin && !g.NurHinunter) foreach (var l in g.Lebende) l.Koerper.NachScheitern = !g.WarOben; }
@@ -148,6 +149,7 @@ public sealed partial class Bergtour
     {
         var leute = g.Lebende.ToList();
         if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; }
+        if (g.Klein is not null) { StelleKleinfrage(g); return; }
         if (g.Hilfsgang is { Schritt: <= Einsatzschritt.Ausruestung }) { g.NotfrageOffen = false; if (PlaneEinsatz(g)) return; }
         if (g.Hilfsgang is { Sucht: true }) SuchtUnterwegs(g);
         if (g.Unglueck is not null) { g.NotfrageOffen = false; Loese(g); return; }
@@ -262,9 +264,18 @@ public sealed partial class Bergtour
     /// <summary>
     /// Jeder bekommt eine, sobald er heute noch hinkommt, auch am Gipfeltag nach einem Biwak (EICHEN-H): die Dunkelheit minus Abstieg mit Reserve.
     /// </summary>
+    /// <summary>Die Uhrzeit, zu der der Spieler umkehren will, null heißt: wie bisher (FIX-15, F16).</summary>
+    public Func<int?>? Umkehrwunsch { get; init; }
+    /// <summary>Er hat mitten in der Tour eine andere Umkehrzeit gewählt.</summary>
+    public void NimmUmkehrwunsch()
+    {
+        foreach (var g in Gruppen.Where(g => !g.Abwaerts && g.Leute.Any(l => l.Spieler))) SetzeUmkehrzeit(g);
+    }
     private void SetzeUmkehrzeit(Berggruppe g)
     {
         g.Umkehrzeit = null; g.UmkehrGefragt = false; if (g.Abwaerts || g.Nachtplan.Any(n => n.Key > g.Stelle && n.Value > 0)) return;          // vor einem geplanten Lager ist heute nicht Gipfeltag
+        // Wer selbst eine Zeit ausgemacht hat, bei dem gilt sie
+        if (g.Leute.Any(l => l.Spieler) && Umkehrwunsch?.Invoke() is { } h) { var wunsch = g.Jetzt.Date.AddHours(h); if (wunsch > g.Jetzt) g.Umkehrzeit = wunsch; return; }
         var (_, dunkel) = V.Hell(g.Jetzt); double roh = g.PlanAuf!.StundenAb[g.Stelle], hin = Vorsichtig(roh), ab = Vorsichtig(g.PlanAb!.Stunden); if (g.Jetzt.AddHours(roh) > dunkel) return;          // heute kommen sie noch nicht hin, sie schlafen vorher
         // Passt der ganze Abstieg nicht mehr in den Tag, schlafen sie danach, aber nicht höher als heute früh
         if (g.Jetzt.AddHours(hin + ab) > dunkel) ab = Math.Min(ab, hin);

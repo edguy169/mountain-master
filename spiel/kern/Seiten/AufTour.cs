@@ -37,8 +37,10 @@ public sealed class ExpeditionSeite : TourSeite
         new Angabe("wetter", Typ.Liste, "fünf Tage, je tag, zeichen, wort und achtung"),
         new Angabe("vorraete", Typ.Liste, "je name, wert und art"),
         new Angabe("ablauf", Typ.Liste, "der ganze Ablauf mit Lagern, je name, wert und stand (fertig, jetzt oder leer), sonst leer"),
-        new Angabe("plan", Typ.Liste, "die nächsten Termine, je name und wert"))
+        new Angabe("plan", Typ.Liste, "die nächsten Termine, je name und wert"),
+        new Angabe("tabletten", Typ.Liste, "Knöpfe zum Tablette nehmen, je id, name und warnung (leer, wenn nichts dagegen spricht), leer ohne Medizin"))
     {
+        Entscheidung("tablette", "Eine Tablette nehmen (Antwort zeige)", d => W.TabletteNehmen(Text(d, "id")), new Angabe("id", Typ.Text, "schmerz oder aufputsch"));
         Entscheidung("jetzt", "Ein Knopf unter Was jetzt (Antwort zeige)", d => W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")), new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));
         Auswahl("lagerplatz", "Ein Lager in der Bergzeichnung setzen oder wegnehmen (Antwort werte)", d => { W.LagerplatzTu(Zahl(d, "feld")); return null; }, new Angabe("feld", Typ.Zahl, "feld des Platzes"));
         Entscheidung("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
@@ -134,8 +136,12 @@ public sealed class BergSeite : TourSeite
         new Angabe("leute", Typ.Liste, "die Seilschaft, je name, text, art und gesicht"),
         new Angabe("bis_ziel", Typ.Text, "wie lange es bis oben oder unten noch dauert, steht einmal über den Möglichkeiten, leer ohne Auswahl"),
         new Angabe("essen", Typ.Text, "wie lange das Essen reicht"),
-        new Angabe("heute", Typ.Liste, "die letzten drei Dinge, je uhr und text"))
+        new Angabe("heute", Typ.Liste, "die letzten drei Dinge, je uhr und text"),
+        new Angabe("tabletten", Typ.Liste, "Knöpfe zum Tablette nehmen, je id, name und warnung (leer, wenn nichts dagegen spricht), leer ohne Medizin"),
+        new Angabe("tempo", Typ.Liste, "vorsichtig, normal oder schnell, je nr, name und an, leer wo man es nicht wählen kann"))
     {
+        Entscheidung("tablette", "Eine Tablette nehmen (Antwort zeige)", d => W.TabletteNehmen(Text(d, "id")), new Angabe("id", Typ.Text, "schmerz oder aufputsch"));
+        Entscheidung("tempo", "Das Tempo der eigenen Seilschaft (Antwort zeige)", d => W.TempoWaehlen(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "0 normal, 1 vorsichtig, 2 schnell"));
         var nr = new Angabe("nr", Typ.Zahl, "Nummer");
         Entscheidung("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
         Entscheidung("vorn", "Wer an der nächsten Stelle vorsteigt (Antwort zeige)", d => W.VorsteigenLassen(Zahl(d, "nr")), nr);
