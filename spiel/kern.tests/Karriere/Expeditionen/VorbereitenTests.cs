@@ -43,7 +43,7 @@ public static class VorbereitenTests
     {
         foreach (string wie in new[] { "fehlt_kleiner", "fehlt_jahr", "fehlt_trotzdem", "fehlt_absagen" })
         {
-            var (k, ich, _, fr) = Lage(300000); var f = Plane(k, ich, new[] { ich, fr[0], fr[1] }, Pumori, Expeditionsart.Selbststaendig, 14); Raeume(k); var ab = f.Abreise; k.Verteiler.Schritt(() => { }); var q = k.Bis("expeditionen/fehlt", 300) ?? throw new PruefungFehlt("niemand fragt"); if (wie == "fehlt_kleiner") Console.WriteLine("  " + Satz(k, q)); Ist.Gleich(ab.AddMonths(-6).AddDays(-14), k.Heute, "zwei Wochen vor der Frist"); Antworte(k, q, wie);
+            var (k, ich, _, fr) = Lage(300000); /* Verschoben wird nur, wenn das Land ein Jahr später offen ist (REDWM 16). Nepal ist 1965 bis 1968 zu, darum geht dieser Fall in die Anden */ var f = Plane(k, ich, new[] { ich, fr[0], fr[1] }, wie == "fehlt_jahr" ? "OBJ_ANDES_PRINCIPAL_CORDILLERA_ACONCAGUA" : Pumori, Expeditionsart.Selbststaendig, 14); Raeume(k); var ab = f.Abreise; k.Verteiler.Schritt(() => { }); var q = k.Bis("expeditionen/fehlt", 300) ?? throw new PruefungFehlt("niemand fragt"); if (wie == "fehlt_kleiner") Console.WriteLine("  " + Satz(k, q)); Ist.Gleich(ab.AddMonths(-6).AddDays(-14), k.Heute, "zwei Wochen vor der Frist"); Antworte(k, q, wie);
             switch (wie) { case "fehlt_kleiner": Ist.Gleich(Expeditionsart.Alpinstil, k.Expeditionen.Von(f.Nr)!.Art, "jetzt in einem Zug"); break; case "fehlt_jahr": Ist.Gleich(ab.AddYears(1), f.Abreise, "ein Jahr später"); break; case "fehlt_trotzdem": Ist.Wahr(f.Stand == Fahrtstand.Geplant && f.Abreise == ab, "es bleibt dabei"); break; default: Ist.Gleich(Fahrtstand.Geplatzt, f.Stand, "abgesagt"); break; }
         }
     }
@@ -58,7 +58,7 @@ public static class VorbereitenTests
             else if (wie == "heimschicken") Ist.Wahr(da.Count == 0 && weg == 75 && anteil > .99 && fracht == 75, "steht zuhause und muss wieder hin"); else Ist.Wahr(weg == 0 && anteil == 0, "weg ist weg");
         }
         // Nach einem Jahr wird die Miete fällig. Wer sie nicht zahlen kann, verliert alles
-        foreach (int geld in new[] { 60000, 0 }) { var (k, ich, _, _) = Lage(300000); k.Verteiler.Schritt(() => Innen.Rufe(k.Expeditionen, "LagereEin", ich, Pumori, 150.0)); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "UNEMPLOYED", geld); Innen.Tue(k, k.Expeditionen, "MieteFaellig", ich, k.Zeit.Anmarsch(Pumori, 1963).Start); Ist.Gleich(geld > 0 ? 1 : 0, k.Expeditionen.Eingelagertes(ich).Count, $"mit {geld} M"); }
+        foreach (int geld in new[] { 60000, 0 }) { var (k, ich, _, _) = Lage(300000); k.Verteiler.Schritt(() => Innen.Rufe(k.Expeditionen, "LagereEin", ich, Pumori, 150.0)); ((Kern.Karriere.Geld.Geldthema)k.Geld).BeginneMit(ich, "UNEMPLOYED", geld); /* Die Miete wird erst fällig, wenn das Jahr um ist */ foreach (System.Collections.IEnumerable gueter in Innen.Feld<System.Collections.IDictionary>(k.Expeditionen, "_lager").Values) foreach (var g in gueter) g!.GetType().GetField("Bis")!.SetValue(g, k.Heute.DayNumber); Innen.Tue(k, k.Expeditionen, "MieteFaellig", ich, k.Zeit.Anmarsch(Pumori, 1963).Start); Ist.Gleich(geld > 0 ? 1 : 0, k.Expeditionen.Eingelagertes(ich).Count, $"mit {geld} M"); }
     }
 
     [Pruefung]
