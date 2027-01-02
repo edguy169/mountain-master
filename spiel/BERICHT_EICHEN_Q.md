@@ -4,8 +4,8 @@
 
 ## Kurz
 
-- **Einzelne Touren:** Kilimandscharo (Tote), Nose, Denali, Westflanke, Mittellegi und Nordwand passen. Mont Blanc und Rainier liegen knapp darüber. Matterhorn und Mount Cook liegen daneben, beides hängt an der Karte.
-- **Achttausender:** Annapurna passt. Dhaulagiri, Cho Oyu und Manaslu haben noch zu viele Tote, der größte Teil davon kommt aus den Mindestwerten für Eisschlag in der Karte. Am Everest sind es eher zu wenige.
+- **Einzelne Touren:** Nose und Denali passen, die Nordwand mit Können 6 auch. Mont Blanc, Rainier, Kilimandscharo und Westflanke haben noch das Anderthalbfache bis Doppelte an Toten, das sind 2 bis 11 auf 10.000. Am Kilimandscharo kommen außerdem zu wenige hinauf. Matterhorn und Mount Cook liegen deutlich daneben, die Ursache vermute ich bei beiden in der Karte.
+- **Achttausender:** Annapurna passt, der Everest liegt am unteren Rand. Dhaulagiri, Cho Oyu und Manaslu haben noch zu viele Tote. Am Dhaulagiri liegt es am Mindestwert für Eisschlag in der Karte, das zeigt eine Probe. Am Cho Oyu und Manaslu erklärt er nur einen kleinen Teil.
 - **Jahrzehnte: nicht erreicht.** Die Zahl der Toten sinkt von 1970 bis 2015 nicht spürbar. Ursache und Vorschlag stehen unten, Frage 1.
 - **Flicken:** Fünf sind ganz draußen (1, 3, 4, 9 und 11), einer ist ersetzt (2), vier bleiben (5, 10, 12 und 14).
 
@@ -16,7 +16,7 @@
 | Kilimandscharo | 61 / 0,014 | 28 / 1,76 | 27 / 0,03 | Nach einem Umweg vergaßen sie ihre geplanten Nächte |
 | Rainier | 50 / 0,03 | 75 / 0,34 | 68 / 0,06 | Sie schliefen mitten im Steinschlag, dazu Wechten und Steine |
 | Mont Blanc | 50 / 0,04 | 51 / 0,14 | 51 / 0,08 | Steine zu häufig |
-| Nose | 55 / 0,1 | 62 / 0,10 | läuft | passt |
+| Nose | 55 / 0,1 | nicht gemessen | 62 / 0,10 | passt |
 | Mittellegi | 50 / 0,2 | 96 / 0,29 | 96 / 0,24 | Wechten und Steine. Zu viele oben, für diesen Grat gibt es keine eigene echte Zahl |
 | Westflanke | 50 / 0,2 | 57 / 0,32 | 57 / 0,21 | Wechten und Steine |
 | Matterhorn | 50 / 0,2 | 60 / 0,12 | 61 / 0,03 | jetzt eher zu wenige Tote, siehe Offen |
@@ -40,13 +40,15 @@
 
 | Berg | echt (oben / tot) | Ende Runde 1 | jetzt | Was es war |
 |---|---|---|---|---|
-| Mont Blanc | 50 / 0,04 | 51 / 0,08 | 50 / 0,10 | im Zufall gleich |
+| Mont Blanc | 50 / 0,04 | 51 / 0,08 | 50 / 0,10 | im Zufall gleich, etwas zu viele |
 | Rainier | 50 / 0,03 | 68 / 0,06 | 67 / 0,07 | im Zufall gleich |
-| Westflanke | 50 / 0,2 | 57 / 0,21 | 58 / 0,20 | Schneebretter im Sommer, jetzt mit Ursache statt Flicken |
-| Mittellegi | 50 / 0,2 | 96 / 0,24 | 96 / 0,20 | |
-| Nordwand, Können 6 | 35 / 3 | 39 / 3,4 | 40 / 3,4 | |
+| Westflanke | 50 / 0,2 | 57 / 0,21 | 59 / 0,31 | ohne Flicken 3 etwas zu viele, 0,09 davon durch Lawinen. Ohne die neue Regel für alten Schnee wären es 0,34 |
+| Mittellegi | 50 / 0,2 | 96 / 0,24 | 95 / 0,23 | Tote passen, zu viele oben, für diesen Grat gibt es keine eigene echte Zahl |
+| Nordwand, Können 6 | 35 / 3 | 39 / 3,4 | 40 / 3,6 | |
+| Nordwand, Können 7 | 60 / 3 | 78 / 2,1 | 79 / 2,1 | zu viele oben |
+| Nordwand, Können 8 | 85 / 3 | 85 / 1,1 | 84 / 1,1 | zu wenige Tote |
 | Matterhorn | 50 / 0,2 | 61 / 0,03 | 62 / 0,06 | Der Hörnligrat ist auf der Karte zu leicht, Wunsch 3 an G1 |
-| Mount Cook | ? / 0,4 | 54 / 0,88 | 48 / 1,15 | Wechten fallen auf der Karte zu weit, Wunsch 1 an G1 |
+| Mount Cook | ? / 0,4 | 54 / 0,88 | 54 / 1,19 | Wechten fallen auf der Karte zu weit, Wunsch 1 an G1 |
 | Kilimandscharo | 61 / 0,014 | 27 / 0,03 | 27 / 0,03 | Frage 2 |
 | Nose | 55 / 0,1 | 62 / 0,10 | 61 / 0,09 | passt |
 | Denali | 52 / 0,3 | nicht gemessen | 44 bis 50 / 0 bis 0,2 | passt |
@@ -54,17 +56,15 @@
 | Cassin als Expedition | keine | nicht gemessen | 66 / 1,5 | |
 | Cassin 1978 | keine | nicht gemessen | 46 / 6,2 | |
 
-Westflanke, Mittellegi, Nordwand und Mount Cook sind mit dem Konzeptwert für die Reserve gemessen (Flicken 14), der danach wieder hereinkam.
-
 ## Runde 3, Achttausender mit echter Mischung
 
 | Berg | echt, Tote | vorher (Leute oben / tot) | jetzt | Woran sie jetzt sterben |
 |---|---|---|---|---|
-| Everest | 1,5 bis 3,0, große Expeditionen der 1960er und 1970er | 19 / 2,2 | 22 / 1,2 | Absturz, Eis |
-| Annapurna | 4,0 | 28 / 7,8 | 35 / 2,7 | Eis, Lawine |
-| Manaslu | 2,9 | 8 / 7,5 | 7 / 5,7 | Lawine, Eis |
-| Dhaulagiri | 2,7 | 13 / 5,4 | 14 / 4,8 | Eis |
-| Cho Oyu | 0,5 | 22 / 5,5 | 22 / 3,1 | Eis, Absturz |
+| Everest | 1,5 bis 3,0, große Expeditionen der 1960er und 1970er | 19 / 2,2 | 22 / 1,5 | Absturz, Eis, Kälte |
+| Annapurna | 4,0 | 28 / 7,8 | 34 / 3,1 | Eis, Lawine |
+| Manaslu | 2,9 | 8 / 7,5 | 7 / 6,2 | Lawine, Eis |
+| Dhaulagiri | 2,7 | 13 / 5,4 | 15 / 4,7 | Eis |
+| Cho Oyu | 0,5 | 22 / 5,5 | 22 / 3,2 | Absturz, Eis |
 
 „Vorher“ ist der Stand nach den Flaschen von S4c, schon mit Mischung. Am Manaslu ist nur gemessen, nichts für ihn allein gedreht. Nur beim Everest steht in den Aufträgen, aus welchen Jahren die echte Zahl stammt. Bei den anderen fehlt das, gemessen ist Annapurna, Manaslu und Dhaulagiri um 1985, Cho Oyu um 1998.
 
@@ -91,6 +91,8 @@ An markanten Stellen gilt ein Mindestwert für Eisschlag, und zwar auf jedem ein
 Das ist Wunsch 4 an G1 in `BRUECKE.md`. Wunsch 5 fragt nach den Schneemengen am Manaslu, dort fallen im Frühling an einem schlechten Tag bis zu 78 cm.
 
 ## Dieselben Expeditionen 1970, 1985 und 2015
+
+Gemessen kurz vor dem letzten Flicken (11).
 
 | Berg | 1970 (oben / tot) | 1985 | 2015 |
 |---|---|---|---|
@@ -151,3 +153,5 @@ Gezählt in der Welt ohne Spieler mit zwei Durchläufen, nicht von Hand. Die Mes
 | Lawinen (Gefahren) | Erwartet jetzt wieder die Werte aus dem Konzept |
 | Beben auf der Expedition | Am selben Tag wurde erst gefragt, ob er krank weitermacht. Die Prüfung beantwortet das jetzt zuerst |
 | Kleine Lawinen in der Szene | Kleine Rutsche kommen wieder auch aus altem Schnee, den die Sonne weich macht |
+
+Gelaufen sind die betroffenen Prüfungen, am Ende alle grün. Einen Gesamtlauf über alles gab es nicht.
