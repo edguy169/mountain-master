@@ -198,4 +198,31 @@ public static class Fix15DTests
         typeof(Expedition).GetMethod("MerkeWort", verborgen)!.Invoke(x, null);
         Ist.Wahr(Zahl(Folgeart.AmWetterGescheitert) > 0, "am Wetter gescheitert");
     }
+
+    /// <summary>F29: An der neuen schweren Stelle wählt der Spieler, wie gesichert wird (P170).</summary>
+    [Pruefung]
+    public static void F29_Der_Spieler_waehlt_die_Sicherung()
+    {
+        int gefragt = 0, gewechselt = 0; string? erstes = null;
+        foreach (var tour in Szenen.Szenentouren.Alle)
+        {
+            foreach (int leute in new[] { 2, 1 })
+            {
+                using var k = Szenen.Szenentouren.Kern(tour, 1, Kern.Entscheiden.Spielweise.Selbst, leute, szenen: true); var t = k.Bergtour!;
+                Szenen.Szenentouren.Lauf(k, null, s =>
+                {
+                    if (t.Sicherungen is not { Count: > 0 } l) return;
+                    gefragt++; erstes ??= $"{tour.Name}: " + string.Join(", ", l.Select(w => $"{w.Art} an {w.An} geht {w.Geht}"));
+                    var anders = l.Where(w => w.Geht && !w.An).ToArray();
+                    if (anders.Length == 0 || gewechselt >= 6) return;
+                    var art = anders[^1].Art; Ist.Wahr(t.Sichere(art), "die Wahl wird angenommen"); typeof(Kern.Szenen.Szenenfolge).GetMethod("NeueWahlen", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.Invoke(k.Szenen, null); gewechselt++;
+                    Ist.Wahr(t.Sicherungen.Any(w => w.Art == art && w.An), $"danach gilt {art}");
+                });
+                if (gewechselt >= 2) break;
+            }
+            if (gewechselt >= 2) break;
+        }
+        Console.WriteLine($"       gefragt {gefragt}, gewechselt {gewechselt}: {erstes}");
+        Ist.Wahr(gewechselt > 0, "irgendwo kann er wechseln");
+    }
 }
