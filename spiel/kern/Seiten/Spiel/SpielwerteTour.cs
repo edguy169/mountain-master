@@ -88,6 +88,8 @@ public sealed partial class Spielwerte
         if (InKarriere || Kind is not null || Lehre is not null || Eigen || IstAbenteuer || _t.Erkundet || _kern.Bergtour is not { } t || _kern.Koerper(_t.Ich).Tot || t.Verlauf.Gipfel.Any(z => z.Leute.Contains(_t.Ich))) return;
         var uhr = t.Verlauf.Aufbruch?.Uhr ?? t.Verlauf.BeginnUhr; b.Frueher = MitLagern ? null : ((int)Math.Floor(uhr) + 23) % 24;
         b.Nochmal = _kern.Umplanen.Aenderungen(Gewichte.Gipfel, Gewichte.Route, Routen(Berg).Count > 1).Where(a => a != Kern.Leiten.Planaenderung.FrueherLos || b.Frueher is not null).ToList();
+        // Kennt er Teile der Route nicht, kann er sie zuerst ansehen (P171, P231)
+        if (Aussichtspunkt is not null) b.Nochmal.Insert(b.Nochmal.Count - 1, Kern.Leiten.Planaenderung.ErstErkunden);
     }
     private JsonArray Aenderungsknoepfe() => Liste((_t.Bericht?.Nochmal ?? new()).Select((a, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["name"] = a == Kern.Leiten.Planaenderung.FrueherLos ? T("seite.nochmal_frueher", ("uhr", Fmt.Uhr(_t.Bericht!.Frueher!.Value))) : T("seite.nochmal_" + a.ToString().ToLowerInvariant()) }));
 
@@ -96,6 +98,7 @@ public sealed partial class Spielwerte
     {
         if (_t.Bericht is not { } b || nr < 0 || nr >= b.Nochmal.Count) return Seitennamen.Bericht; var was = b.Nochmal[nr]; var frueher = b.Frueher; var linie = _z.Linien.Gewaehlt; NeueTour(); _z.Linien.Gewaehlt = linie;
         if (was == Kern.Leiten.Planaenderung.FrueherLos) _z.Losgehzeit = frueher;
+        _z.ErstErkunden = was == Kern.Leiten.Planaenderung.ErstErkunden;
         return was == Kern.Leiten.Planaenderung.MehrReserve ? Seitennamen.Packliste : was == Kern.Leiten.Planaenderung.MehrOderStaerkereLeute ? Seitennamen.Team : Seitennamen.Ziel;
     }
 

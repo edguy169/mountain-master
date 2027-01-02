@@ -106,11 +106,11 @@ public static class Fix15DTests
     public static void F25_Wer_nie_frei_allein_klettert_tut_es_nicht()
     {
         var summen = new int[2]; int gelaufen = 0;
-        foreach (var tour in Szenen.Szenentouren.Alle.Take(3))
+        foreach (var tour in Szenen.Szenentouren.Alle)
             foreach (long saat in new long[] { 1, 2 })
                 for (int mit = 0; mit < 2; mit++)
                 {
-                    using var k = Szenen.Szenentouren.Kern(tour, saat, Kern.Entscheiden.Spielweise.Selbst, 1, szenen: true); var t = k.Bergtour!;
+                    using var k = Szenen.Szenentouren.Kern(tour, saat, Kern.Entscheiden.Spielweise.Selbst, 1, stufe: 8, szenen: true); var t = k.Bergtour!;
                     // Ohne Seil und Haken bleibt nur, ohne Seil zu klettern, oder gar nicht
                     foreach (var l in t.Gruppen[0].Leute) { l.Geher.NieFreiAllein = mit == 1; l.Geher.Ausstattung[Teil.Seil] = null; l.Geher.Ausstattung[Teil.Felssicherung] = null; }
                     Szenen.Szenentouren.Lauf(k);
@@ -351,7 +351,38 @@ public static class Fix15DTests
         plane.Invoke(x, null);
         var f = x.Gipfelfrage!; Ist.Wahr(f is not null && f.Reicht == false, "mit 6 von 100 an Kraft sieht er, dass es nicht reicht");
         x.AntworteGipfel(4); Ist.Wahr(x.Gipfelfrage!.Trotzdem, "er darf es übergehen");
+        double um = x.Gipfelfrage!.Umkehr; x.AntworteGipfel(6); x.AntworteGipfel(6); Ist.Gleich(um + 1, x.Gipfelfrage!.Umkehr, "die Umkehrzeit geht um höchstens eine Stunde später");
         Setze(x, "Leiter", team.First(l => !l.M.Spieler).Nummer); plane.Invoke(x, null); var m = x.Gipfelfrage; Ist.Wahr(m is { Leitet: false, Reicht: false }, "auch wer nur mitgeht, sieht die Einschätzung");
         void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
+    }
+
+    /// <summary>Rest aus Teil B: Ein gescheiterter Gipfelversuch auf der Expedition kostet Verfassung wie auf der Bergtour (P54, P225).</summary>
+    [Pruefung("gegend")]
+    public static void Rest_Gescheiterter_Gipfelversuch_kostet_Verfassung()
+    {
+        const System.Reflection.BindingFlags Alles = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+        using var t = Fix13BKnoepfeTests.Everest(3); var x = Ex(t);
+        var team = x.Da.Where(l => !l.Hochtraeger && l.M.Lebt).Take(3).ToList();
+        foreach (var l in x.Lager) Setze(l, "Steht", true); foreach (var l in team) { Setze(l, "Wo", x.Letztes); Setze(l.M.Koerper, "Energie", 2.0); }
+        var vorher = team.Select(l => (double)l.M.Koerper.Verfassung).ToArray();
+        Setze(x, "Angriff", new MountainMaster.Kern.Leiten.Gipfelangriff { Leute = team.Select(l => l.Nummer).ToArray(), Helfer = System.Array.Empty<int>(), Weg = System.Array.Empty<int>() });
+        typeof(MountainMaster.Kern.Leiten.Expedition).GetMethod("Gipfelgang", Alles)!.Invoke(x, new object[] { team });
+        var an = x.Angriff!;
+        Ist.Wahr(an.Zurueck && !an.Geschafft, "mit 2 von 100 an Kraft brechen sie ab"); Ist.Wahr(team.Where((l, i) => l.M.Lebt && (double)l.M.Koerper.Verfassung < vorher[i]).Any(), "wer abbrechen muss, verliert Verfassung");
+        void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
+    }
+
+    /// <summary>Rest aus Teil A: Der Kletterer aus der Kindheit darf in Einzeltouren mit.</summary>
+    [Pruefung("gegend")]
+    public static void Rest_Der_Kindheitskletterer_darf_in_Einzeltouren_mit()
+    {
+        const System.Reflection.BindingFlags Alles = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+        using var t = Fix13BKnoepfeTests.Everest(3); var k = t.Kern; var w = (MountainMaster.Kern.Seiten.Spiel.Spielwerte)k.Werte;
+        var zustand = w.GetType().GetField("_z", Alles)!; object Z() => zustand.GetValue(w)!; var team = (System.Collections.IList)Z().GetType().GetProperty("Teams")!.GetValue(Z())!;
+        System.Collections.Generic.List<int> Leute() { var teams = (System.Collections.IList)Z().GetType().GetProperty("Teams")!.GetValue(Z())!; return (System.Collections.Generic.List<int>)teams[0]!.GetType().GetProperty("Leute")!.GetValue(teams[0])!; }
+        int kind = Leute()[0]; var stand = w.GetType().GetField("_t", Alles)!; stand.SetValue(w, System.Activator.CreateInstance(stand.FieldType, true));
+        Z().GetType().GetProperty("Kindkletterer")!.SetValue(Z(), kind);
+        w.NeueTour(); Ist.Wahr(Leute().Contains(kind) && k.Kartei.Finde(kind) is not null, "er ist wieder dabei");
+        w.NeueTour(); Ist.Wahr(Leute().Contains(kind) && Leute().Count >= 2, "auch bei der nächsten Tour, mit einem Partner");
     }
 }

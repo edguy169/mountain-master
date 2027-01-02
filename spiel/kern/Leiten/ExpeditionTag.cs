@@ -166,7 +166,7 @@ public sealed partial class Expedition
         for (int i = von; i < bis && oben.Count > 0; i++)
         {
             var b = Berg.Etappe(i, Heute, false); double h = b.Auf(oben.Max(Tempo)) * (1 + .34 * last) * teil;
-            int mit = oben.Count(MitFlasche); bool welche = MitLuft(i, i + 1, mit); if (welche) Lager[i].Flaschen = Math.Max(0, Lager[i].Flaschen - mit * h * Sauerstoff.JeStundeGehen / Sauerstoff.Voll);       // hoch oben gehen sie mit Flasche, wenn genug da sind
+            int mit = oben.Count(MitFlasche); bool welche = MitLuft(i, i + 1, mit) && (HoeheVon(i) > Basislager.FlascheAb || oben.Any(x => x.Heute != Tagwerk.LastenTragen) || oben.Any(x => MitFlasche(x) && !Schafft(x, i, i + 1, last, zurueck, false))); if (welche) Lager[i].Flaschen = Math.Max(0, Lager[i].Flaschen - mit * h * Sauerstoff.JeStundeGehen / Sauerstoff.Voll);       // hoch oben gehen sie mit Flasche, wenn genug da sind
             foreach (var x in oben.ToArray())
             {
                 bool luft = welche && MitFlasche(x); if (luft) { x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; }
@@ -368,13 +368,15 @@ public sealed partial class Expedition
         // Wer es sich zutraut, geht den Gipfeltag schnell und in einem Zug (Punkt 21)
         if (SchnellerZug(t, b, luft && nimmt.Length == t.Count) is { } eilig) { b = eilig; SchnelleZuege++; }
         var f = L.Gruppenfuehrer(pers, b.Schwerste, chef, b.Eis); var fuehrer = Von(f.Nummer); double hinauf = b.Auf(t.Max(Tempo)), hinunter = b.Ab(t.Max(Tempo));
-        double umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter);
+        double umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter) + an.Umkehrversatz;
         // Losgegangen wird so früh, dass man vor der Umkehrzeit oben sein kann: Bei langem Abstieg heißt das am Abend davor (EICHEN-D)
         // Wie lange es hinauf dauert, schätzt der Leiter, und er irrt sich dabei so weit wie bei den Tagen (P68). Sonst käme nie jemand später an als ausgemacht (EICHEN-N Punkt 5)
         double gedacht = hinauf * (an.Irrt ?? P.Lager.Irrtum(Chef.M.Koerper.Koennen(Faehigkeit.Fuehrung), _w.Uniform(-1, 1)));
         double los = L.Aufbruch(f, gedacht, b.Gefroren * t.Max(Tempo), Math.Min(L.Ankunft, umkehr)) ?? (umkehr < L.Ankunft ? L.Frueheste : 0); if (an.Los is { } zugesagt) los = Verschoben(an.Leute.Length == t.Count ? zugesagt : los, an.Versatz, umkehr); double oben = los + hinauf; bool freund = f.Sympathie(chef) >= Leiterregeln.FreundAb;          // sein Wort gab er, als sie die Zeit ausmachten
         Melde("berg.umkehrzeit_ausgemacht", Math.Max(0, los), Letztes, werte: new object[] { umkehr }, dazu: Nr(t)).Mit(("los_uhr", ((los % 24) + 24) % 24), ("stunden", Math.Max(1, (int)Math.Round(gedacht))));
-        void Schluss(bool geschafft, Umkehrgrund grund = Umkehrgrund.Keiner) { foreach (var x in t) LegtFlaschenAb(x); an.Zurueck = true; an.Geschafft = geschafft; an.Grund = grund; }
+        void Schluss(bool geschafft, Umkehrgrund grund = Umkehrgrund.Keiner) { foreach (var x in t) LegtFlaschenAb(x); an.Zurueck = true; an.Geschafft = geschafft; an.Grund = grund;
+            // Ein Ziel, das nicht geklappt hat, kostet bei jedem Versuch Verfassung, wie auf der Bergtour (P54, P225)
+            if (!geschafft) foreach (var x in t.Where(x => x.M.Lebt && !x.WarOben)) G.Erlebt(x.M.Koerper, x.M.Gemuet, x.M.Wesen, Erlebnis.ZielNichtGeschafft, Uhr(18), _w, (int)x.M.Ziel, sicher: true); }
         Umkehrgrund Warum(double rest) => t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel) ? Umkehrgrund.Unfall : t.Any(x => x.M.Koerper.Energie < 1.2 * Kosten(x, rest, hinunter, b)) ? Umkehrgrund.Kraft : Umkehrgrund.Verhaeltnisse;
         var schonUnten = new List<Expeditionsteilnehmer>(); Expeditionsteilnehmer? ueberzogen = null;        // wer anders entschied, und wer alle über die Zeit mitnahm
         void Um(double uhr, Umkehrgrund grund) { _amWetter |= grund == Umkehrgrund.Wetter; hinunter *= Berg.ObenSturm(Heute, uhr) ? 1 + 1 / Berg.MerktStunden(Blick(t)) : 1; Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)).Mit(("grund", grund), ("gipfeltag", true)); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) VomGipfel(x, b, hinunter * .6, uhr, t, b.Her is null ? .2 : .5); Schluss(false, grund); }

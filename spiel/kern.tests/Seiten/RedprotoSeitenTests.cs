@@ -70,7 +70,9 @@ public static class RedprotoSeitenTests
         {
             using var t = Everest(4); Los(t); var x = t.Kern.Expedition!; var er = x.Leute.First(l => !l.Hochtraeger && !l.M.Spieler); t.Kern.Koerperregeln.Verletze(er.M.Koerper, Zustandsart.Schulter, Stufe.Schwer); t.Zeig(Seitennamen.Expedition); var gruppen = t.Werte["gruppen"]!.AsArray(); int g = gruppen.ToList().FindIndex(q => q!["leute"]!.AsArray().Any(l => S(l!["name"]).Contains(er.M.Wer.Name.Split(' ')[0], StringComparison.Ordinal))); Ist.Wahr(g >= 0, "seine Gruppe");
             t.Klick("aendern", ("gruppe", g)); foreach (var l in t.Werte["leute"]!.AsArray().ToArray()) { bool soll = S(l!["id"]) == er.Nummer.ToString(); bool an = t.Werte["leute"]!.AsArray().First(q => S(q!["id"]) == S(l["id"]))!["an"]!.GetValue<bool>(); if (soll && !an) t.Klick("person", ("id", S(l["id"]))); }
-            foreach (var l in t.Werte["leute"]!.AsArray().ToArray()) if (S(l!["id"]) != er.Nummer.ToString() && l["an"]!.GetValue<bool>()) t.Klick("person", ("id", S(l["id"])));
+            // Allein darf seit F23 keiner über Spalten, deshalb geht ein Gesunder mit
+            string mit = S(t.Werte["leute"]!.AsArray().First(l => S(l!["id"]) != er.Nummer.ToString())!["id"]); if (!t.Werte["leute"]!.AsArray().First(l => S(l!["id"]) == mit)!["an"]!.GetValue<bool>()) t.Klick("person", ("id", mit));
+            foreach (var l in t.Werte["leute"]!.AsArray().ToArray()) if (S(l!["id"]) != er.Nummer.ToString() && S(l["id"]) != mit && l["an"]!.GetValue<bool>()) t.Klick("person", ("id", S(l["id"])));
             var hinauf = t.Werte["am_berg"]!.AsArray().First(a => !S(a!["id"]).EndsWith("_0", StringComparison.Ordinal))!; Ist.Wahr(S(hinauf["warnung"]).Contains("sick", StringComparison.Ordinal), $"Warnung: {hinauf["warnung"]}"); t.Klick("aufgabe", ("id", S(hinauf["id"]))); t.Klick("fertig");
             Ist.Gleich(Seitennamen.Frage, t.Drueber ?? t.Seite, "das Spiel fragt nach"); t.Klick("antwort", ("nr", ja ? 0 : 1)); Ist.Gleich(ja, t.Kern.Werte.Stand()["tour"]!["VonHand"]!.AsArray().Any(h => h!["Wer"]!.GetValue<int>() == er.Nummer), ja ? "trotzdem eingeteilt" : "nicht eingeteilt");
         }

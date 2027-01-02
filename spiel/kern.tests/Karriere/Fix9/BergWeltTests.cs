@@ -65,7 +65,7 @@ public static class BergWeltTests
         var los = new Dictionary<string, (int Oben, int Hoch)>();
         foreach (string wie in new[] { "normal", "ziel", "andere Route", "traum" })
         {
-            Vorsaetze? v = null; Probe9.Ohr? o = null; var k = Weltprobe.Neu(1500, 15, Themenwahl.Nur("zeit", "fern").Statt("planung", () => v = new Vorsaetze()).Und(() => o = new Probe9.Ohr()), false); k.BisZu(new DateOnly(1966, 6, 28)); var l = Probe9.Freie(k, 640); foreach (int w in l) for (int f = 0; f < 10; f++) k.Bestand[w].Kletterer.Koennen[f] = 7;
+            Vorsaetze? v = null; Probe9.Ohr? o = null; var k = Weltprobe.Neu(1500, 15, Themenwahl.Nur("zeit", "fern", "leute").Statt("planung", () => v = new Vorsaetze()).Und(() => o = new Probe9.Ohr()), false); k.BisZu(new DateOnly(1966, 6, 28)); var l = Probe9.Freie(k, 640); foreach (int w in l) for (int f = 0; f < 10; f++) k.Bestand[w].Kletterer.Koennen[f] = 7;
             for (int i = 0; i + 1 < l.Length; i += 2) { if (wie == "ziel") v!.Ziel[l[i + 1]] = new Vorsatz(14, Probe9.Eiger, Heckmair); if (wie == "andere Route") v!.Ziel[l[i]] = new Vorsatz(14, Probe9.Eiger, "MM_NEU_EIGER_ABSTIEG"); if (wie == "traum") v!.Traum[l[i]] = new Vorsatz(14, Probe9.Eiger, Heckmair); }
             for (int i = 0; i + 1 < l.Length; i += 2) k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, Probe9.Eiger, Heckmair, l[i], new[] { l[i], l[i + 1] }, k.Heute.AddDays(1), 21)); k.Weiter(60); los[wie] = (o!.Von<Gipfel>().Count(), o.Von<FerneTourVorbei>().Count(x => x.Hoechster > 3000)); Console.WriteLine($"       {wie}: {los[wie].Hoch} von {l.Length / 2} Teams kommen über 3.000 m, {los[wie].Oben} hinauf");
         }

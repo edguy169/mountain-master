@@ -92,7 +92,7 @@ public static class Fix13BRechteTests
         int geprueft = 0, ohneIhn = 0, laengste = 0; for (int nr = 1; nr <= 30 && geprueft < 12; nr++)
         {
             var (e, berg, _) = ExpeditionTests.Baue(nr, 12, 20, spieler: 1); while (e.Stand == Expeditionsstand.Laeuft && !(e.Angriff is { Zurueck: false } a && a.Leute.All(n => e.Von(n).Da && e.Von(n).Wo is > 0 && e.Von(n).Wo < e.Letztes))) e.Tag(); if (e.Stand != Expeditionsstand.Laeuft) continue;
-            geprueft++; var an = e.Angriff!; var schwach = e.Von(an.Leute[^1]); int gut = 0; while (e.Stand == Expeditionsstand.Laeuft && e.Angriff == an && !an.Zurueck && an.Leute.Contains(schwach.Nummer) && schwach.Da && gut < 30) { Setze(schwach.M.Koerper, "Obergrenze", 40.0); Setze(schwach.M.Koerper, "Energie", 40.0); if (berg.Wetter(e.Heute) == Phase.Gut) gut++; e.Tag(); }
+            geprueft++; var an = e.Angriff!; var schwach = e.Von(an.Leute[^1]); int gut = 0; while (e.Stand == Expeditionsstand.Laeuft && e.Angriff == an && !an.Zurueck && an.Leute.Contains(schwach.Nummer) && schwach.Da && gut < 30) { Setze(schwach.M.Koerper, "Obergrenze", 40.0); Setze(schwach.M.Koerper, "Energie", 40.0); if (berg.Wetter(e.Heute) == Phase.Gut && !an.WartetHeute) gut++;          /* FIX-17: Wer auf ein Wetterfenster wartet, sitzt nicht fest */ e.Tag(); }
             laengste = Math.Max(laengste, gut); if (e.Angriff == an && !an.Zurueck && !an.Leute.Contains(schwach.Nummer)) ohneIhn++;
         }
         Console.WriteLine($"       {geprueft} Gipfelteams, {ohneIhn} mal gehen die anderen weiter, am längsten {laengste} gute Tage"); Ist.Wahr(geprueft >= 5, "oft genug geprüft"); Ist.Wahr(laengste <= 8, "keines sitzt fest");

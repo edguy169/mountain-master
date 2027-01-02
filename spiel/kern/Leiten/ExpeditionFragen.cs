@@ -14,6 +14,8 @@ public sealed record Gipfelfrage(double Los, double Umkehr, bool Oben)
 {
     /// <summary>Leitet der Spieler, sonst geht er nur mit und verschiebt nichts.</summary>
     public bool Leitet { get; init; } = true;
+    /// <summary>So weit ist die Umkehrzeit schon verschoben.</summary>
+    public int Versatz { get; init; }
     /// <summary>Seine Einschätzung zum Rückweg, wenn er selbst hinaufgeht (K359), und was er damit macht.</summary>
     public bool? Reicht { get; init; }
     public bool Trotzdem { get; init; }
@@ -25,21 +27,21 @@ public sealed partial class Expedition
     /// <summary>Einmal eingestellt, gilt für alle weiteren Gipfelgänge.</summary>
     public Spaetregel Spaet { get; set; }
     public Gipfelfrage? Gipfelfrage => Stand != Expeditionsstand.Laeuft || Angriff is not { Zurueck: false } an || an.Gefragt == TagNr || Gipfelteam(an) is not { Count: > 0 } t ? null
-        : Chef.M.Spieler ? an.Los is { } los && Erreicht(Leiter, t[0].Nummer) ? new(Verschoben(los, an.Versatz, an.Umkehr), an.Umkehr, t.Any(x => x.Nummer == Leiter)) { Reicht = t.Any(x => x.M.Spieler) ? an.Reicht : null, Trotzdem = an.Trotzdem } : null
+        : Chef.M.Spieler ? an.Los is { } los && Erreicht(Leiter, t[0].Nummer) ? new(Verschoben(los, an.Versatz, an.Umkehr + an.Umkehrversatz), an.Umkehr + an.Umkehrversatz, t.Any(x => x.Nummer == Leiter)) { Versatz = an.Umkehrversatz, Reicht = t.Any(x => x.M.Spieler) ? an.Reicht : null, Trotzdem = an.Trotzdem } : null
         // Wer nur mitgeht, bekommt dieselbe Einschätzung und darf sie übergehen
         : an.Reicht is { } r && t.Any(x => x.M.Spieler) ? new(0, 0, true) { Leitet = false, Reicht = r, Trotzdem = an.Trotzdem } : null;
-    /// <summary>0 so machen, 1 eine Stunde früher, 2 eine Stunde später, 3 die Regel für Verspätete weiterstellen, 4 bei knapper Kraft umkehren oder trotzdem weiter.</summary>
+    /// <summary>0 so machen, 1 eine Stunde früher, 2 eine Stunde später, 3 die Regel für Verspätete weiterstellen, 4 bei knapper Kraft umkehren oder trotzdem weiter, 5 eine Stunde früher umkehren, 6 eine Stunde später.</summary>
     public void AntworteGipfel(int was)
     {
         if (Gipfelfrage is not { } f || Angriff is not { } an) return;
-        switch (was) { case 0: an.Gefragt = TagNr; break; case 1 when f.Leitet: if (f.Los - 1 >= L.Frueheste) an.Versatz--; break; case 2 when f.Leitet: if (f.Los + 1 < f.Umkehr) an.Versatz++; break; case 3 when !f.Oben: Spaet = (Spaetregel)(((int)Spaet + 1) % 3); break; case 4 when f.Reicht is not null: an.Trotzdem = !an.Trotzdem; break; }
+        switch (was) { case 0: an.Gefragt = TagNr; break; case 1 when f.Leitet: if (f.Los - 1 >= L.Frueheste) an.Versatz--; break; case 2 when f.Leitet: if (f.Los + 1 < f.Umkehr) an.Versatz++; break; case 3 when !f.Oben: Spaet = (Spaetregel)(((int)Spaet + 1) % 3); break; case 4 when f.Reicht is not null: an.Trotzdem = !an.Trotzdem; break; case 5 when f.Leitet && f.Versatz > -1 && f.Umkehr - 1 > f.Los: an.Umkehrversatz--; break; case 6 when f.Leitet && f.Versatz < 1: an.Umkehrversatz++; break; }
     }
     private double Verschoben(double los, int versatz, double umkehr) => versatz == 0 ? los : Math.Clamp(los + versatz, Math.Min(los, L.Frueheste), Math.Max(los, umkehr));
     private List<Expeditionsteilnehmer> Gipfelteam(Gipfelangriff an) => an.Leute.Select(Von).Where(x => x.Da && x.M.Lebt).ToList();
     /// <summary>Am Abend: Geht es morgen zum Gipfel, steht die Zeit jetzt fest, so wie der Leiter sie schätzt (P68).</summary>
     private void PlaneGipfel()
     {
-        if (Angriff is not { } an) return; an.Los = null; an.Versatz = 0; an.Irrt = null; an.EigenIrrt = null; an.Reicht = null; an.Trotzdem = false;
+        if (Angriff is not { } an) return; an.Los = null; an.Versatz = 0; an.Umkehrversatz = 0; an.Irrt = null; an.EigenIrrt = null; an.Reicht = null; an.Trotzdem = false;
         if (Stand != Expeditionsstand.Laeuft || an.Zurueck || !Gipfelwetter || Gipfelteam(an) is not { Count: > 0 } t || t.Any(x => x.Wo != Letztes)) return;
         var ich = t.FirstOrDefault(x => x.M.Spieler); if (!Chef.M.Spieler && ich is null) return;
         double vorrat = Lager[Letztes].Flaschen - FuerKranke(Letztes, t); var nimmt = t.Where(MitFlasche).ToArray(); bool luft = nimmt.Length > 0 && vorrat >= nimmt.Length; var b = Berg.Etappe(Letztes, Heute, luft && nimmt.Length == t.Count);
