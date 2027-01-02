@@ -206,7 +206,7 @@ public sealed partial class Beziehungsthema
     }
     private void DurchgehaltenVorbei()
     {
-        int fehlte = Z.Durchhalten; Z.Durchhalten = 0; if (!K.SpielerLebt || !HabPartner || fehlte == 0) return; int fehlt = K.Geld.FehltAmLeben(K.Spieler, Zugnamen(Er), ErMag);
+        int fehlte = Z.Durchhalten; Z.Durchhalten = 0; if (!K.SpielerLebt || !HabPartner || fehlte == 0) return; int fehlt = K.Geld.FehltAmLeben(K.Spieler, Zugnamen(Er), ErMag, Z.Kaufwunsch > 0);
         if (fehlt == 0) { HaeltWort(K.Spieler, Er, true); return; } Schreibe(Er, TextRef.Von("karriere_beziehungen.nichts_geaendert", Wer2)); HaeltWort(K.Spieler, Er, false); PruefeTrennung(true);
     }
     /// <summary>Eine Stufe besser bei Food und Lifestyle, ab dem nächsten Monat. Gibt nein, wenn sie schon gut leben.</summary>
@@ -218,7 +218,7 @@ public sealed partial class Beziehungsthema
     /// <summary>Wer mehr verdient, von dem wird auch mehr erwartet. ANNAHME: Deutlich mehr ist es, wenn dem Partner deshalb jetzt eine Stufe am gemeinsamen Leben fehlt, die vorher nicht fehlte.</summary>
     private void VerdientMehr(BerufGewechselt m)
     {
-        if (!HabPartner || !Ich.HatPartner || PartnerFragt) return; int lohn = K.Geld.Lohn(K.Spieler), vorher = Z.Lohn; Z.Lohn = lohn; if (vorher == 0 || lohn <= vorher || K.Geld.FehltAmLeben(K.Spieler, Zugnamen(Er), ErMag) is not (> 0 and var fehlt) || fehlt <= Z.Fehlte) return;
+        if (!HabPartner || !Ich.HatPartner || PartnerFragt) return; int lohn = K.Geld.Lohn(K.Spieler), vorher = Z.Lohn; Z.Lohn = lohn; if (vorher == 0 || lohn <= vorher || K.Geld.FehltAmLeben(K.Spieler, Zugnamen(Er), ErMag, Z.Kaufwunsch > 0) is not (> 0 and var fehlt) || fehlt <= Z.Fehlte) return;
         FrageMit("mehr_verdient", TextRef.Von("karriere_beziehungen.frage_mehr_verdient", Wer2, ("lohn", lohn), ("vorher", vorher)), new[] { "besser_leben", "alles_sparen" }, K.Planung.Bedeutung(K.Spieler) == Bedeutung.Lebensinhalt ? "alles_sparen" : "besser_leben", "alles_sparen", 30, Er);
     }
     private void FragtNachKauf(Wohnung w)

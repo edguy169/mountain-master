@@ -51,7 +51,7 @@ public sealed partial class Geldthema
         return k;
     }
 
-    private double Einnahmen(int wer, Geldstand g) => (g.GesperrtBis > K.Heute || K.Beziehungen.KontoBei(wer) != 0 || K.Beziehungen.BleibtZuhause(wer) ? 0 : Grundlohn(wer, g)) + Partnerlohn(wer) + KlettergeldImMonat(wer);
+    private double Einnahmen(int wer, Geldstand g) => (g.GesperrtBis > K.Heute || K.Beziehungen.KontoBei(wer) != 0 || K.Beziehungen.BleibtZuhause(wer) ? 0 : Fuehrlohn(wer) ?? Grundlohn(wer, g)) + Partnerlohn(wer) + KlettergeldImMonat(wer);
     private static int Raten(Geldstand g) => g.Kredite.Sum(k => k.Rate);
 
     /// <summary>
@@ -230,6 +230,7 @@ public sealed partial class Geldthema
     partial void NachBerufswechsel(int wer, Geldstand g) { if (g.Wohnung == Wohnung.Camping && !ZeltGeht(wer, g)) SetzeWohnung(wer, g, Wohnung.Klein, 0, false); }
 
     public void SetzeLebensart(int wer, Lebensart a) => _geld[wer].LebensartNeu = a;       // gewechselt wird zum nächsten Monat (P137)
+    public Lebensart? LebensartBald(int wer) => _geld[wer] is { LebensartNeu: { } neu } g && neu != g.Lebensart ? neu : null;
 
     public bool KaufeFahrzeug(int wer, Fahrzeug f)
     {
@@ -372,13 +373,15 @@ public sealed partial class Geldthema
         Rechne(wer, g);
     }
 
-    public int FehltAmLeben(int wer, IReadOnlyCollection<string> zuege, double sympathie)
+    /// <param name="fuersHaus">Der Partner will kaufen. Dann zählt, was in zwölf Monaten dafür liegen blieb, mit zum Leben (Konzept: Was zählt als Leben, WM-FUNDE K C29). ANNAHME: was im Monat regelmäßig übrig ist, höchstens was nach den Buchungen ohne Kredite wirklich liegen blieb.</param>
+    public int FehltAmLeben(int wer, IReadOnlyCollection<string> zuege, double sympathie, bool fuersHaus = false)
     {
         var g = _geld[wer];
         double land = R.Lebenskosten(Land(wer), K.Heute.Year), lohn = (Grundlohn(wer, g) + Partnerlohn(wer)) / land;       // alles im Verhältnis, das Land kürzt sich nur beim Leben heraus
         var a = WieErLebt(wer, g);
+        var ab = K.Heute.AddMonths(-12); double sparen = fuersHaus && g.Eigen == 0 ? Math.Max(0, Math.Min(Ueberschuss(wer), Buchungen(wer).Where(b => b.Tag > ab && b.Was != nameof(Einnahme.Kredit)).Sum(b => b.Betrag) / 12.0)) / land : 0;
         return R.FehlendeStufen(R.Wohnpunkte(zuege, sympathie >= 80, g.Eigen > 0),
-            R.IstAnteil(lohn, g.Wohnung, a, R.LebtLieber(zuege), K.Beziehungen.Kinder(wer), R.FahrzeugImMonat(g.Fahrzeug) / land, g.Eigen > 0, g.Kredite.Where(k => k.Wohnung).Sum(k => k.Rate) / land), g.Wohnung, a);
+            R.IstAnteil(lohn, g.Wohnung, a, R.LebtLieber(zuege), K.Beziehungen.Kinder(wer), R.FahrzeugImMonat(g.Fahrzeug) / land, g.Eigen > 0, g.Kredite.Where(k => k.Wohnung).Sum(k => k.Rate) / land, sparen), g.Wohnung, a);
     }
 
     // ---- Wenn das Geld ausgeht (P79, P138) --------------------------------------------------------------------------------------------

@@ -72,6 +72,26 @@ public static class Funde2Tests
         Ruf(6); Ist.Gleich(2, l.Kern.Einsaetze.Count - vorher, "kommt dann wirklich jemand, kostet das");
     }
 
+    [Pruefung]
+    public static void F12_die_Frage_nach_der_Stelle_nennt_Arbeit_und_Lohn()
+    {
+        var (k, ich) = Angestellt(34); var g = (Geldthema)k.Geld; string was = (string)Rufe(g, "WelcheStelle", Berufe.Bergfuehrer)!;
+        string satz = k.Kern.Texte.Hole(TextRef.Von("karriere_geld.frage_stelle_neu", ("was", was)));
+        Ist.Wahr(satz.Contains(k.Geld.LohnAls(ich, Berufe.Bergfuehrer).ToString()) && !satz.Contains('{') && !satz.Contains('@'), "Arbeit und Lohn stehen da: " + satz);
+        string lernen = k.Kern.Texte.Hole(TextRef.Von("karriere_geld.frage_stelle_neu", ("was", (string)Rufe(g, "WelcheStelle", Berufe.Ingenieur)!))); Ist.Wahr(!lernen.Contains('{') && lernen.Length > 10, lernen);
+    }
+
+    [Pruefung]
+    public static void O15_ein_winziger_Kredit_kostet_nicht_ein_Mehrfaches()
+    {
+        var k = Griffe.Welt(35); var g = (Geldthema)k.Geld; var r = Innen.Feld<object>(g, "R");
+        foreach (int betrag in new[] { 1, 9, 100, 12345 })
+        {
+            int monate = k.Geld.Kreditmonate(betrag, 3), summe = Enumerable.Range(1, 36).Sum(m => (int)Rufe(r, "Faellig", betrag, 3, m)!);
+            Ist.Wahr(summe >= betrag && summe <= betrag * 1.2 + 2 && monate <= 36, $"{betrag} M geliehen, {summe} M bezahlt in {monate} Monaten");
+        }
+    }
+
     /// <summary>Jemand mit Bürostelle, in einem Land, wo der Staat nicht zahlt.</summary>
     private static (Karrierewelt K, int Ich) Angestellt(long saat)
     {

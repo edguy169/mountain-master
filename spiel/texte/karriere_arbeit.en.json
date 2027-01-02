@@ -45,5 +45,14 @@
   "karriere_arbeit.buecher": "Books and films",
   "karriere_arbeit.buch_moeglich": "You could tell a story about {berge}.",
   "karriere_arbeit.buch_nichts": "No story anyone would pay for yet.",
-  "karriere_arbeit.buecher_auf": "Open"
+  "karriere_arbeit.buecher_auf": "Open",
+  "karriere_arbeit.bis_im_monat": "Up to {m} M a month",
+  "karriere_arbeit.je_fuehrtag": "Only guided days are paid. Your week brings about {m} M.",
+  "karriere_arbeit.folge_lohn": "New pay {neu} M a month, now {alt} M. Your costs are {m} M a month.",
+  "karriere_arbeit.folge_lehre": "You learn for {zahl} {zahl?year|years} first, on apprentice pay. Your costs are {m} M a month.",
+  "karriere_arbeit.folge_studium": "You study for {zahl} {zahl?year|years} first. Your costs are {m} M a month.",
+  "karriere_arbeit.kuendigen_folge": "Without this job your pay stops. Your costs stay at {m} M a month.",
+  "karriere_arbeit.nebenher": "Side job",
+  "karriere_arbeit.neben_nein": "None",
+  "karriere_arbeit.neben_tage": "{zahl} days a month"
 }

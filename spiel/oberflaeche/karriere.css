@@ -23,6 +23,7 @@
 .reihe.waehlen { min-height: 46px; } .reihe.waehlen .zeile { flex: 1; min-width: 0; } .reihe.waehlen .zeile .wert { height: 40px; font-size: 16px; } .reihe.waehlen .zeile .name { width: 138px; font-size: 16px; } .reihe.waehlen .pfeil { height: 40px; }
 .wm .saetze { display: flex; flex-direction: column; gap: 5px; font-size: 17px; }
 .wm .unten { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; flex: none; } .wm .unten .klein { height: 42px; font-size: 16px; } .klein.wichtig { background: var(--gewaehlt); border-color: var(--blau); font-weight: 600; }
+.papier .wahlreihe > .name, .papier .zeile .name { color: #55503F; }
 .gesperrt { display: inline-flex; align-items: center; gap: 8px; } .gesperrt .grund { font-size: 14px; color: var(--leise); max-width: 230px; line-height: 1.2; } .papier .gesperrt .grund { color: #55503F; }
 .suche { height: 44px; flex: none; padding: 0 14px; border-radius: 4px; border: 1px solid var(--rand); background: #20262B; font-size: 17px; }
 

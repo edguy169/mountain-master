@@ -76,7 +76,7 @@
       if (x.pfeile) return B.zeile(x, function (id, r) { Bruecke.senden(P, 'zeile_aendern', { zeile: id, richtung: r }); }, null, function (id, nr) { Bruecke.senden(P, 'zeile_waehlen', { zeile: id, nr: nr }); });
       return h('div', '.bitte', null, [
         h('button', '.klein', { bei: s(P, 'tun', { id: x.id }), aus: !x.geht || x.fragt, merk: 'tu_' + x.id }, x.name),
-        x.fragt ? h('span', '.nachfrage', null, [h('span', '.art-achtung', null, t('karriere_person.sicher')), h('button', '.klein', { bei: s(P, 'tun', { id: x.id }), merk: 'ja' }, t('karriere_person.ja')), h('button', '.klein', { bei: s(P, 'doch_nicht'), merk: 'nein' }, t('karriere_person.nein'))]) : h('span', x.geht ? '.leise' : '.art-achtung', null, x.hilfe)
+        x.fragt ? h('span', '.nachfrage', null, [h('span', '.art-achtung', null, x.frage || t('karriere_person.sicher')), h('button', '.klein', { bei: s(P, 'tun', { id: x.id }), merk: 'ja' }, t('karriere_person.ja')), h('button', '.klein', { bei: s(P, 'doch_nicht'), merk: 'nein' }, t('karriere_person.nein'))]) : h('span', x.geht ? '.leise' : '.art-achtung', null, x.hilfe)
       ]);
     }
     return h('div', '.reden', { id: 'reden' }, [

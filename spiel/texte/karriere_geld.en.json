@@ -237,5 +237,13 @@
  "karriere_geld.er_bank_nein_garnichts": "With what you make, the bank won't lend you anything.",
  "karriere_geld.angebot_foerderer_leben": "{name} wants to support you. {fixum} M a year for you to live on. Nothing asked in return. Do you accept?",
  "karriere_geld.angebot_foerderer_berge": "{name} wants to support you. {beitrag} M a year for expeditions, nothing for yourself. Nothing asked in return. Do you accept?",
- "karriere_geld.buchung_wetter": "Weather report"
+ "karriere_geld.buchung_wetter": "Weather report",
+  "karriere_geld.frage_stelle_neu": "{was}",
+  "karriere_geld.stelle_lohn": "You could now work as {job}, for {lohn} M a month.",
+  "karriere_geld.stelle_bis": "You could now work as {job}, for up to {lohn} M a month.",
+  "karriere_geld.stelle_lernen": "You could become {job}. You would learn for {jahre_lernen} {jahre_lernen?year|years} first.",
+  "karriere_geld.stelle_profi": "You could live from climbing now.",
+  "karriere_geld.er_rettung_rechnung": "You have to pay {betrag} M for the rescue. You had no insurance that covers it.",
+  "karriere_geld.er_rettung_verein": "The Alpine Club pays the rescue, {betrag} M.",
+  "karriere_geld.er_lohn_abzug": "{betrag} M come off your pay for {tage} missed {tage?day|days} of work."
 }

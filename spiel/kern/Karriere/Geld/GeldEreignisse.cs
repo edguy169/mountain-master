@@ -15,8 +15,8 @@ public sealed partial class Geldthema
         Wahl("auszug", SuchtAus);
         Wahl("alpenverein", (f, w) => { if (w == "verein_ja") SetzeAlpenverein(K.Spieler, true); });
         Auf<FahrtGeplant>(m => FragtVorDenAlpen(m.Fahrt));
-        Wahl("arbeit", (f, w) => { if (w == "arbeit_suchen") { var g = _geld[K.Spieler]; WechsleBeruf(K.Spieler, SucheArbeit(K.Spieler, g)); } });
-        Wahl("geldsorgen", (f, w) => { if (w == "grosse_tour") K.Planung.SchlagVor(K.Spieler); else if (w == "sparsam_leben") SetzeLebensart(K.Spieler, Lebensart.Sparsam); else WechsleBeruf(K.Spieler, SucheArbeit(K.Spieler, _geld[K.Spieler])); });
+        Wahl("arbeit", (f, w) => { if (w == "arbeit_suchen") SuchtMitListe(); });
+        Wahl("geldsorgen", (f, w) => { if (w == "grosse_tour") K.Planung.SchlagVor(K.Spieler); else if (w == "sparsam_leben") SetzeLebensart(K.Spieler, Lebensart.Sparsam); else if (w == "bergfuehrer_werden") WechsleBeruf(K.Spieler, Berufe.Bergfuehrer); else SuchtMitListe(); });
         Wahl("nach_der_schule", (f, w) => { if (w == "studium") FragtWas("studium_was", Studium); else if (w == "lehre") FragtWas("lehre_was", Lehren); else FragtWas("arbeit_was", JobsHier(false)); });
         foreach (string art in new[] { "studium_was", "lehre_was", "arbeit_was" }) Wahl(art, (f, w) => WechsleBeruf(K.Spieler, w["beruf_".Length..].ToUpperInvariant()));
         Wahl("ausgelernt", (f, w) => { var g = _geld[K.Spieler]; if (w == "im_beruf") SetzeBeruf(K.Spieler, g, f.Angabe.Split('|')[1]); else FragtWas("arbeit_was", JobsHier(true).Where(b => b != f.Angabe.Split('|')[1]).ToArray()); });
@@ -45,7 +45,7 @@ public sealed partial class Geldthema
     private static string Tagwort(DateOnly t) => t.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
     private void Wahl(string art, Action<Karrierefrage, string> tun) => K.Fragen.BeiAntwort("geld/" + art, (f, w) => tun(f, f.Angabe.Split('|')[0].Split(',')[w]));
     private void Frage(string art, string[] antworten, string vorschlag, string ohne, int tage, long zahl, string extra, params (string, object)[] werte) =>
-        K.Fragen.Stelle("geld/" + art, TextRef.Von("karriere_geld.frage_" + art + (art == "versicherung" || art == "buch_knapp" && extra.Length > 0 ? "_" + extra.ToLowerInvariant() : ""), werte), antworten.Select(a => a.StartsWith("beruf_", StringComparison.Ordinal) ? Geldtexte.Beruf(a[6..]) : TextRef.Von("karriere_geld.antwort_" + a, werte)).ToArray(), Array.IndexOf(antworten, vorschlag), Array.IndexOf(antworten, ohne), K.Heute.AddDays(Math.Max(0, tage)), 0, zahl, string.Join(',', antworten) + "|" + extra);
+        K.Fragen.Stelle("geld/" + art, TextRef.Von("karriere_geld.frage_" + (art == "stelle" ? "stelle_neu" : art) + (art == "versicherung" || art == "buch_knapp" && extra.Length > 0 ? "_" + extra.ToLowerInvariant() : ""), werte), antworten.Select(a => a.StartsWith("beruf_", StringComparison.Ordinal) ? Geldtexte.Beruf(a[6..]) : TextRef.Von("karriere_geld.antwort_" + a, werte)).ToArray(), Array.IndexOf(antworten, vorschlag), Array.IndexOf(antworten, ohne), K.Heute.AddDays(Math.Max(0, tage)), 0, zahl, string.Join(',', antworten) + "|" + extra);
     private bool Offen(string art) => K.Fragen.Offen.Any(f => f.Art == "geld/" + art);
 
     // ---- Beruf (P228, P270, P271, P300, P320) ---------------------------------------------------------------------------------------------------------------------------
@@ -54,7 +54,14 @@ public sealed partial class Geldthema
     private void JahresfrageSpieler()
     {
         if (!K.SpielerLebt || Offen("stelle") || Rat(K.Spieler) is not { } r || r.Grund == Berufsgrund.GeldReichtNicht || _ratNein.Contains(r.Beruf)) return; var g = _geld[K.Spieler];
-        Frage("stelle", new[] { "stelle_nehmen", "stelle_lassen" }, "stelle_nehmen", "stelle_lassen", 30, 0, r.Beruf, ("grund", r.Grund.ToString().ToLowerInvariant()), ("beruf", r.Beruf), ("klettergeld", g.KletterJahr), ("jahre", g.ProfiJahre));
+        Frage("stelle", new[] { "stelle_nehmen", "stelle_lassen" }, "stelle_nehmen", "stelle_lassen", 30, 0, r.Beruf, ("grund", r.Grund.ToString().ToLowerInvariant()), ("beruf", r.Beruf), ("klettergeld", g.KletterJahr), ("jahre", g.ProfiJahre), ("was", WelcheStelle(r.Beruf)));
+    }
+    /// <summary>Welche Arbeit, mit welchem Lohn oder wie lange Lernen, damit man weiß, wozu man Ja sagt (WM-FUNDE O F12, S F11).</summary>
+    private string WelcheStelle(string beruf)
+    {
+        if (beruf == Berufe.Profi) return "@karriere_geld.stelle_profi";
+        string job = "@" + Geldtexte.Beruf(beruf).Schluessel; int jahre = Lernjahre(K.Spieler, beruf);
+        return jahre > 0 ? $"@karriere_geld.stelle_lernen|job={job}|jahre_lernen={jahre}" : $"@karriere_geld.{(beruf == Berufe.Bergfuehrer ? "stelle_bis" : "stelle_lohn")}|job={job}|lohn={LohnAls(K.Spieler, beruf)}";
     }
     /// <summary>Einmal im Monat ein Blick aufs Konto: Reicht es ohne Stelle kein halbes Jahr mehr (P271), oder mit Familie kein ganzes (P270)?</summary>
     private void SorgenDesSpielers(int ich, Geldstand g)
@@ -73,6 +80,12 @@ public sealed partial class Geldthema
     private static readonly string[] Studium = { Berufe.Lehrer, Berufe.Ingenieur, Berufe.Arzt, Berufe.Anwalt }, Lehren = { Berufe.Handwerk, Berufe.Buero };
     private string[] JobsHier(bool gelernt) => (gelernt ? _geld[K.Spieler].Gelernt : Enumerable.Empty<string>()).Concat(new[] { Berufe.Hilfsarbeit, Berufe.Fabrik, Berufe.Bau, Berufe.Ski, Berufe.Wald, Berufe.Teilzeit11 }).Where(b => DarfBeruf(K.Spieler, b) == Berufshindernis.Keins).ToArray();
     private void FragtWas(string art, string[] berufe) { if (berufe.Length > 0) Frage(art, berufe.Select(b => "beruf_" + b.ToLowerInvariant()).ToArray(), "beruf_" + berufe[0].ToLowerInvariant(), "beruf_" + berufe[0].ToLowerInvariant(), 30, 0, ""); }
+    /// <summary>Wer Arbeit sucht, sieht, was es gibt, und wählt selbst (WM-FUNDE S F10). Oben steht, was das Spiel genommen hätte.</summary>
+    private void SuchtMitListe()
+    {
+        string rat = SucheArbeit(K.Spieler, _geld[K.Spieler]);
+        FragtWas("arbeit_was", JobsHier(true).Prepend(rat).Where(b => b != Beruf(K.Spieler) && DarfBeruf(K.Spieler, b) == Berufshindernis.Keins).Distinct().ToArray());
+    }
     /// <summary>Mit 18 ist das Abitur da. Bis er sich entscheidet, zählt er als Student auf Lehramt, wie jeder Student ohne Fach.</summary>
     private void NachDerSchule(int wer, Geldstand g)
     {
