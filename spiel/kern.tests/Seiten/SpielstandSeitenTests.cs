@@ -431,7 +431,7 @@ public static class SpielstandSeitenTests
         {
             var r = new Random(11);
             int neustarts = 0, geladen = 0, vonSelbst = 0, fragen = 0;
-            var s = new Spieler(ordner, 7);
+            var s = new Spieler(ordner, 7); string zuletzt = "";
             bool zu = false;
             void Hoere() { zu = false; s.Kern.BeendenGewuenscht += () => zu = true; }
             Hoere();
@@ -443,7 +443,7 @@ public static class SpielstandSeitenTests
                 var art = arten[r.Next(arten.Count)];
                 if (art.Art == "zeile_waehlen" || art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" or "zurueck" or "neu" && r.Next(6) > 0 || seite == "start" && art.Art is "beenden" && r.Next(10) > 0) continue;
                 if (seite == "ziel" && r.Next(3) == 0) WaehleTod(s, r.Next(2) == 0);
-                bool liefVorher = s.Kern.SpeichertVonSelbst; string kennung = s.Kern.Standkennung;
+                Ist.Wahr(!s.Kern.SpeichertVonSelbst || File.Exists(s.Kern.SpielstandPfad!), "es speichert von selbst, aber die Datei fehlt nach" + zuletzt); zuletzt = (zuletzt + $" {seite}/{art.Art}")[Math.Max(0, zuletzt.Length - 260)..]; bool liefVorher = s.Kern.SpeichertVonSelbst; string kennung = s.Kern.Standkennung;
                 string vorher = liefVorher ? Bild(s.Kern) : "", datei = liefVorher ? File.ReadAllText(s.Kern.SpielstandPfad!) : "";
                 var daten = new JsonObject();
                 foreach (var a in art.Angaben) daten[a.Name] = SeitenTests.Wert(a, werte, r);
