@@ -134,3 +134,22 @@
 197	bewegung.json mischung_fixseil, hinunter_mal, steil_ab_grad	Werte wie im Konzept	stimmt
 198	Eichen Bergmessung vorhanden, 25 Prozent nicht nachgemessen	Eichregel	offen
 199	bewegung.json mischung_fels/eis	72/28 und 68/32	stimmt
+177	Linie.cs:128; Gruppenplan.cs:117	Anteil unbekannt je Linie wird beim Gruppenentscheid benutzt	stimmt
+178	EigeneKarte.cs:144 Erfaehrt; _irrSchwer je Person	eigener letzter Stand, Älteres überschreibt nie, Irrtum bleibt	stimmt
+181	Szenen; Begegnung.cs:62 Rufen; ExpeditionNot.cs:137 Funk	Warnungen aus Gruppe, von anderem Team und per Funk	stimmt
+187	Entscheidung.cs:238-262 Aufloesen	wer nicht will, Teilung oder Umkehr, sonst das Ungefährlichste	stimmt
+200	BewegungTests Gehzeiten und Kletterzeiten (grün)	Zeitformel	stimmt
+201	BewegungTests Gehzeiten; bewegung.json mischung_weg	62/38, Höhenmeter, Strecke	stimmt
+202	bewegung.json wert_mal	Wert 2 1,3-mal	stimmt
+203	BewegungTests Gehzeiten	Beispielzeiten	stimmt
+204	BewegungTests Kletterzeiten; bewegung.json	Tabelle je 100 m	stimmt
+205	bewegung.json gleichzeitig/Summe	Faktor nach Summe	stimmt
+206	bewegung.json schnell_zeit	Tabelle 100 bis 45 Prozent	stimmt
+207	bewegung.json hoehe_zeit; Test HoeheMal	Höhenfaktoren	stimmt
+208	Test HoeheMal	halber Zuschlag beim Klettern und bergab	stimmt
+209	bewegung.json jahr_mal; Stellenrechnung.cs:126	Jahrgänge und gerader Pickel	stimmt
+210	koerper.json fortkommen; Abzuege.cs:160-175	Tabelle Verletzter wie im Konzept	stimmt
+211	Abzuege.cs:166-172	Faktoren mal, geht nicht gilt immer	stimmt
+212	UnterwegsWurf.cs:61-62, 460-464	beide doppelt, Helfer mit voller Last	stimmt
+213	Abzuege.cs:177-182 KannAbseilen	Ausnahmen wie im Konzept	stimmt
+214	Abzuege.cs:184-189 WillHinunter; KoerperAbfragen EntscheidetMit	sofort hinunter, Benommene entscheiden nicht	stimmt
