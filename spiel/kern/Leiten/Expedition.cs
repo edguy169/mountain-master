@@ -165,12 +165,12 @@ public sealed partial class Expedition
     }
     /// <summary>
     /// Auch wer hoch oben trägt, geht und schläft mit Flasche. Geplant wird für alle, die oben welche benutzen, dazu die Reserve (Konzept, Sauerstoff). So viele braucht es in diesem Lager, um das noch ins nächste zu bringen.
-    /// Vorher fehlten diese Flaschen: Wer knapp plante, hatte sie beim Tragen verbraucht, bevor das letzte Lager voll war, und kam nie zu einem Versuch (FIX-16). ANNAHME: Mit Last schaffen sie so weit oben 100 Höhenmeter in der Stunde.
+    /// Vorher fehlten diese Flaschen: Wer knapp plante, hatte sie beim Tragen verbraucht, bevor das letzte Lager voll war, und kam nie zu einem Versuch (FIX-16). ANNAHME: Das gilt, wenn das Lager, aus dem sie tragen, über 7.500 m liegt, denn dort erholt sich keiner. Je Last eine Nacht und der Weg hinauf, 100 Höhenmeter in der Stunde. Wer tiefer schläft, nimmt zum Tragen nur eine, wenn die Kraft sonst nicht reicht.
     /// </summary>
     private double Tragflaschen(int lager, double kg)
     {
-        if (!Plan.Flaschen || kg <= 0 || lager < 1 || HoeheVon(lager + 1) <= Basislager.FlascheAb) return 0; double hin = Math.Max(0, HoeheVon(lager + 1) - HoeheVon(lager)) / 100;
-        return kg / P.Aufbau.Traegt(5, (HoeheVon(lager) + HoeheVon(lager + 1)) / 2) * (hin * Sauerstoff.JeStundeGehen / Sauerstoff.Voll + (HoeheVon(lager) > Basislager.FlascheAb ? JeNacht : 0)) * AnteilMit(Plan) * (1 + Reserve);
+        if (!Plan.Flaschen || kg <= 0 || lager < 1 || HoeheVon(lager) <= Basislager.FlascheAb) return 0; double hin = Math.Max(0, HoeheVon(lager + 1) - HoeheVon(lager)) / 100;
+        return kg / P.Aufbau.Traegt(5, (HoeheVon(lager) + HoeheVon(lager + 1)) / 2) * (hin * Sauerstoff.JeStundeGehen / Sauerstoff.Voll + JeNacht) * AnteilMit(Plan) * (1 + Reserve);
     }
     /// <summary>Was man aus einem Lager weiter hinauftragen darf. Oben bleibt immer die Hälfte von dem, was dort liegen soll.</summary>
     private (double MaterialKg, double Rationen, double Flaschen) Uebrig_(int von) { var l = Lager[von]; if (von == 0) return (l.MaterialKg, Math.Max(0, l.Rationen - Da.Count() * 5), l.Flaschen); var b = Plan.Bedarf[von - 1]; return (Math.Max(0, l.MaterialKg - b.MaterialKg / 2), Math.Max(0, l.Rationen - Math.Max(b.Rationen / 2, 2 * Da.Count(x => x.Wo == von))), Math.Max(0, l.Flaschen - (von == Letztes ? b.Flaschen : 0))); }   /* FIX-17: Wer dort schläft, behält zwei Tage zu essen, das trägt ihm keiner weg */
@@ -198,9 +198,11 @@ public sealed partial class Expedition
     /// <summary>Kann er heute am Berg arbeiten?</summary>
     private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && !t.AmNachbarn && !t.OhneAusruestung && t.TrauertBis <= TagNr && (t.Pause <= 0 || t.Pause == 1 && (Frisch(t) || Verplant(t))) && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
     /// <summary>Reicht seine Kraft für diese Etappen, und es bleibt noch etwas übrig? Wer sich völlig verausgabt, wird krank (P65).</summary>
-    private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck)
+    private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck) => Schafft(t, von, bis, last, zurueck, true);
+    /// <param name="flasche">Darf er hoch oben eine Flasche nehmen?</param>
+    private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck, bool flasche)
     {
-        double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Auf(Tempo(t)) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, MitFlasche(t) && MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.Ab(Tempo(t)), 0, b, false, true); }
+        double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Auf(Tempo(t)) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, flasche && MitFlasche(t) && MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.Ab(Tempo(t)), 0, b, false, true); }
         return t.M.Koerper.Energie - e >= Basislager.BleibtUebrig;
     }
     /// <summary>Käme einer mit voller Last an einem Tag zu einem Lager und zurück, mit derselben Stunde Spielraum wie beim Vorschlag für den Tag? Danach sucht der Leiter den Platz für Lager 1 aus.</summary>

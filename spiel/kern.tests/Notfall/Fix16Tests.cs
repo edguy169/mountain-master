@@ -28,8 +28,8 @@ public static class Fix16Tests
     [Pruefung("test")]
     public static void Ein_zu_schwerer_Rucksack_haelt_einen_Kranken_nicht_fest()
     {
-        using var l = Eiger(35, 2, 1985, Westflanke, .3); Bricht(l, 1, Stufe.Schwer, Zustandsart.Handgelenk); l.Gruppe.Leute[1].Geher.LastKg = 80; Laufe(l);
-        Ist.Wahr(l.Gruppe.Leute[1].Geher.LastKg < 60, "er trägt nicht mehr alles"); Ist.Wahr(l.Hat("berg.last_abgenommen") > 0, "der andere nimmt ihm etwas ab: " + Kurz(l)); Ist.Wahr(l.Gruppe.Leute.All(m => m.Lebt), "beide kommen hinunter: " + Kurz(l));
+        using var l = Eiger(35, 2, 1985, Westflanke, .3); var beide = l.Gruppe.Leute.ToArray(); var krank = beide[1]; Bricht(l, 1, Stufe.Schwer, Zustandsart.Handgelenk); krank.Geher.LastKg = 80; Laufe(l);
+        Ist.Wahr(krank.Geher.LastKg < 60, "er trägt nicht mehr alles"); Ist.Wahr(l.Hat("berg.last_abgenommen") > 0, "der andere nimmt ihm etwas ab: " + Kurz(l)); Ist.Wahr(beide.All(m => m.Lebt), "beide kommen hinunter: " + Kurz(l));
     }
 
     [Pruefung("test")]

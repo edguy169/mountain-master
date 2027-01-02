@@ -106,11 +106,11 @@ public static class Fix15DTests
     public static void F25_Wer_nie_frei_allein_klettert_tut_es_nicht()
     {
         var summen = new int[2]; int gelaufen = 0;
-        foreach (var tour in Szenen.Szenentouren.Alle.Take(3))
+        foreach (var tour in Szenen.Szenentouren.Alle)
             foreach (long saat in new long[] { 1, 2 })
                 for (int mit = 0; mit < 2; mit++)
                 {
-                    using var k = Szenen.Szenentouren.Kern(tour, saat, Kern.Entscheiden.Spielweise.Selbst, 1, szenen: true); var t = k.Bergtour!;
+                    using var k = Szenen.Szenentouren.Kern(tour, saat, Kern.Entscheiden.Spielweise.Selbst, 1, stufe: 8, szenen: true); var t = k.Bergtour!;
                     // Ohne Seil und Haken bleibt nur, ohne Seil zu klettern, oder gar nicht
                     foreach (var l in t.Gruppen[0].Leute) { l.Geher.NieFreiAllein = mit == 1; l.Geher.Ausstattung[Teil.Seil] = null; l.Geher.Ausstattung[Teil.Felssicherung] = null; }
                     Szenen.Szenentouren.Lauf(k);

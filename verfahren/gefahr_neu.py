@@ -14,7 +14,7 @@ H=os.path.dirname(os.path.abspath(__file__));P_=os.path.join(H,'programm');sys.p
 import gefahren as GF,packung
 KP=os.environ.get('MM_FERTIG',os.path.join(H,'..','..','mountain-master-maps'))
 ALT={None:None,100:np.array([0,25,50,100],'f4')}      # so breit war die Karte bisher, nach lawine_breit_m
-GRAD_ALT=lambda K:not (K.get('landschaft') or K.get('felsen'))      # Karten aus dem alten Programm (verfahren/bau.py), das die Regel in fels_neu noch nicht kannte
+GRAD_ALT=lambda K:bool(K) and not (K.get('landschaft') or K.get('felsen'))      # Karten aus dem alten Programm (verfahren/bau.py), das die Regel in fels_neu noch nicht kannte. Klettergärten ohne Konfig haben ihre Grade je Seillänge und bleiben
 GEAENDERT=('law_1','law_2','law_3','law_4','law_richtung','serac','gefahr_law','gefahr_serac')
 def konfigs():
     o={}
@@ -129,15 +129,19 @@ def fels_neu(d,F,nur_pruefen=False):
     """Ein steiles Feld in einem leichten Abschnitt ist mindestens so schwer wie seine Steilheit (ab 60 Grad 3, ab 66 Grad 4, ab 75 Grad 5), höchstens so schwer wie die leichteste Route, die darüber führt.
     Dieselbe Regel wie in programm/bau.py (bod). Karten aus dem alten Programm kannten sie nicht, dort bekam jedes Feld nur den Wert des Abschnitts, am Hörnligrat also fast überall 2 (KARTEN-S 11)"""
     sys.path.insert(0,P_)
-    R=json.load(open(os.path.join(d,'routen.json'),encoding='utf8'));R=R if isinstance(R,list) else R['routen'];wf,we={},{}
+    import wanderwege as WW
+    R=json.load(open(os.path.join(d,'routen.json'),encoding='utf8'));R=R if isinstance(R,list) else R['routen'];wf,we,weg={},{},{}
     for r in R:
+        for b in (r.get('abschnitte') or []) if r.get('felder') else []:
+            if WW.ist_weg(b):
+                for f in r['felder'][max(0,b['felder_von']):b['felder_bis']+1]:weg[f]=min(weg.get(f,99),max(2,WW.wert(b)))      # auf einem eingetragenen Weg geht man (FIX-13 Teil E)
         for f in r.get('felder') or []:
             a,b=int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0);wf[f]=min(wf.get(f,99),a);we[f]=min(we.get(f,99),b)
     N={k:F[k].copy() for k in ('fels','eis','griffe','haken','baustein','anteil_eis','boden')};g_=0
     GR=lambda st:np.select([st<=35,st<=45,st<=60,st<68,st<=75,st<83,st<=89.5],[1,2,3,4,5,6,7],8)
     for f in wf:
         if F['art'][f]!=2:continue
-        st=int(F['steil'][f]);bod=3 if 60<=st<66 else 4 if 66<=st<75 else 5 if st>=75 else 0;af,ae=int(F['fels'][f]),int(F['eis'][f]);w0,e0=wf[f],we[f]
+        st=int(F['steil'][f]);bod=min(weg.get(f,9),3 if 60<=st<66 else 4 if 66<=st<75 else 5 if st>=75 else 0);af,ae=int(F['fels'][f]),int(F['eis'][f]);w0,e0=wf[f],we[f]
         if max(af,ae)>=bod or max(w0,e0)<=max(af,ae):continue
         firn=F['boden'][f] in (4,5)
         if (firn and e0>ae) or w0<=af:na,ne=af,min(bod,e0)

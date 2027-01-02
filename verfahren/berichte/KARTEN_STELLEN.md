@@ -2277,7 +2277,7 @@ Die Bahnen verteilen die Steine also richtig. Zu viel war nur der Mindestwert au
 Für S4e: Mit dem Wert aus dem Konzept (0,01) ergibt das am Goûter überschlagen rund 0,05 Tote von 100 hinauf und hinunter. Das liegt in der Nähe der echten Zahl. Die Nordwand wird damit aber deutlich gefährlicher als mit 0,002.
 
 ### 4. Felsgrate
-**Ursache:** Die Recherche nennt für lange Abschnitte einen Wert, am Hörnligrat meist II, obwohl Stellen mit III darin liegen. Das heutige Bauprogramm gibt steilen Feldern in so einem Abschnitt deshalb den Wert ihrer Steilheit, höchstens den Grad der Route. Die 38 Karten, die vor dem 24.12. mit dem alten Programm gebaut wurden, hatten das nicht. Dort gilt es jetzt auch. Geändert sind 32 davon, rund 3.700 Felder.
+**Ursache:** Die Recherche nennt für lange Abschnitte einen Wert, am Hörnligrat meist II, obwohl Stellen mit III darin liegen. Das heutige Bauprogramm gibt steilen Feldern in so einem Abschnitt deshalb den Wert ihrer Steilheit, höchstens den Grad der Route. Die 38 Karten, die vor dem 24.12. mit dem alten Programm gebaut wurden, hatten das nicht. Dort gilt es jetzt auch, außer auf eingetragenen Wegen und in Klettergärten. Geändert sind 29 davon, rund 3.500 Felder.
 
 | Grat | Strecke ab Wert 3, vorher | jetzt | Ganzer Weg |
 |---|---|---|---|
@@ -2316,4 +2316,11 @@ Die Menge je Monat kommt aus Wetterdaten. Der Faktor dafür war aus nur vier gew
 - Im Konzept gilt der Fels am Goûter als sehr brüchig, auf der Karte ist er brüchig.
 
 ### Prüfungen
-@@PRUEF@@
+- Alle 320 Karten mit dem Stand vorher verglichen: geändert sind nur die Werte für Eis, Steine, Wechten und die Schwierigkeit steiler Felder. Lawinen, Gelände, Nummern, Routen und Lager sind Wert für Wert gleich.
+- Neue feste Prüfungen in `gefahr_neu.py pruefe`: Der Mindestwert steht drin, aber nicht mehr voll auf jedem Feld, und steile Felder haben ihren Grad. 320 Karten, 0 Fehler. `wanderwege.py pruefe` 0 Fehler.
+- Die beiden alten Prüfungen der Karten finden auf den Karten mit schwereren Felsen nichts Neues.
+- Alle 320 Etappenblätter passen zu den Karten, auf den Karten mit schwereren Felsen sind auch die Linien neu gesucht.
+- **Im Spiel, nur die betroffenen Prüfungen:** Daten, Gelände, Wetter, Schnee, Lawinen, Wechten, Steine, Etappen, Lager, Umkehr, Expedition, Abenteuer, FIX-13 und alte Spielstände. Die Vergleiche mit der Vorlage sind gleich bis auf `karte_vergleich.py`. Dort habe ich den Namen der Wand am El Capitan berichtigt.
+- **Unterwegs selbst gemacht und behoben:** Die Regel für steile Felder hatte 311 Felder auf eingetragenen Wegen zu Kletterstellen gemacht. Auf Wegen geht man weiter.
+- **Angepasst:** `Karten_einer_Rettung` braucht über 40 Rettungen und bekam mit den neuen Karten nur 32. Sie spielt jetzt 24 statt 16 Touren und ist grün.
+- **Rot, auch ohne diese Änderung** (nachgeprüft): `BebenTests.So_viele_gehen_ab`, `AnfragenTests.Ohne_Seil`, `BergTests.Fehlt_die_Karte`, `EichenTests.Allein_mit_Lagern`, `Fix6Tests.Andere_Teams`, `EverestTeamsTests.Ab_1995`, `KarriereWegTests.Eine_Firmenfahrt`, `AnzeigeFix15Tests.Beim_Abstieg`. Dazu `AbbruchTests` und `GeschichteTests` mit derselben Meldung wie `Fehlt_die_Karte`, und die schon gemeldeten `Uebriges_Material` und `Zufaellige_Klicks`.
