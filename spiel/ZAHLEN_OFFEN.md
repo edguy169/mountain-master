@@ -239,3 +239,4 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S6, WM-FUNDE 3 | Gepäck fliegen | Wie viel die Träger dann weniger kosten | ANNAHME: Der Teil des Wegs, den das Gepäck fliegt. Ein Flug trägt 400 kg, je Kopf sind es 90 kg, beides stand schon in den Regeln | So lassen |
 | 02.01.2027 | S6, WM-FUNDE 3 | Niemand kann vorsteigen | Ab wann beim Planen gewarnt wird | ANNAHME: Expedition ein Punkt besser als die Stelle, Tour höchstens zwei Punkte zu schwer, beides wie am Berg | So lassen |
 | 02.01.2027 | S6, WM-FUNDE 3 | Alaska | Wo es beginnt und wie man hinkommt | ANNAHME: Westlich von 141 Grad und der Küstenstreifen bis 134 Grad, Fähre oder Flug | So lassen |
+| 02.01.2027 | 5G, FIX-15 D (V10) | Ausrüstung beim Sturz | Wie oft Helm und Sicherungsmaterial bei einem Sturz leiden | ANNAHME: Helm des Gestürzten und die haltende Sicherung je eine Stufe, mit derselben Chance wie das Seil | So lassen |

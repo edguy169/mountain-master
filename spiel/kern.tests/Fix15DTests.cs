@@ -1,4 +1,10 @@
-using System;
+﻿using System;
+using MountainMaster.Tests.Entscheiden;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Tests.Welt;
+using MountainMaster.Kern.Welt;
+using MountainMaster.Tests.Bewegung;
+using MountainMaster.Kern;
 using System.Linq;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Leiten;
@@ -310,5 +316,24 @@ public static class Fix15DTests
         Console.WriteLine("    " + t.Werte.ToJsonString()[..Math.Min(300, t.Werte.ToJsonString().Length)]);
         t.Klick("antwort", ("nr", 0)); Console.WriteLine("    " + t.Werte.ToJsonString()[..Math.Min(200, t.Werte.ToJsonString().Length)]);
         t.Klick("antwort", ("nr", 0)); Ist.Gleich(MountainMaster.Kern.Seiten.Seitennamen.AmBerg, t.Hier, "danach geht die Tour weiter"); Ist.Wahr(x.Bittfrage is null, "nur einmal gefragt");
+    }
+
+    /// <summary>V10: Bei einem Sturz leiden auch Helm und Sicherungsmaterial, nicht nur das Seil (§28).</summary>
+    [Pruefung("gegend")]
+    public static void V10_Ein_Sturz_trifft_nicht_nur_das_Seil()
+    {
+        var welt = BewegungHilfe.Welt(Ort.Yosemite, 2010, 7001); var u = Unterwegs.Baue(JahrTests.Daten, welt); var g = welt.Gelaende;
+        var st = Weg.Auf(g, g.Routen.First(x => x.Name == "Freerider"), BewegungHilfe.Regeln, false, welt.Jahr.Steht).Stellen.First(x => x.Klettern && x.Wert >= 8); var w = new Zufall("v10");
+        int stuerze = 0, helm = 0, haken = 0;
+        for (int i = 0; i < 600; i++)
+        {
+            var leute = new Geher[2];
+            for (int j = 0; j < 2; j++) { var m = BewegungHilfe.Mensch(5, welt.Jahr); m.Ausstattung[Teil.Helm] = Ausstattung.Neueste(welt.Jahr, new[] { Teil.Helm })[Teil.Helm]; leute[j] = m; }
+            var e = u.Versuche(leute, st, new Vorgehen { Seil = Seilart.Gesichert }, new DateOnly(2010, 9, 5), 10, w, new Stellenlauf());
+            if (e.Ausgang != Ausgang.Sturz) continue;
+            stuerze++; if (leute.Any(l => l.Ausstattung[Teil.Helm]!.Zustand != Geraetezustand.Gut)) helm++; if (leute.Any(l => l.Ausstattung[Teil.Felssicherung]!.Zustand != Geraetezustand.Gut)) haken++;
+        }
+        Ist.Wahr(stuerze > 20, $"es wird gestürzt, {stuerze}");
+        Ist.Wahr(helm > 0, $"der Helm leidet bei {helm} von {stuerze} Stürzen"); Ist.Wahr(haken > 0, $"die Sicherung leidet bei {haken} von {stuerze} Stürzen");
     }
 }

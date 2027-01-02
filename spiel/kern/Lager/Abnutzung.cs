@@ -38,6 +38,9 @@ public sealed class Abnutzung
         return true;
     }
 
+    /// <summary>Ein Sturz oder Schlag trifft das Teil und macht es eine Stufe schlechter (§28, FIX-15 D).</summary>
+    public static void Leidet(Geraet g) => g.Zustand = (Geraetezustand)Math.Min((int)Geraetezustand.Kaputt, (int)g.Zustand + 1);
+
     /// <summary>Flicken macht aus angeschlagen wieder gut. Kaputtes ist Müll, zu Altes bleibt, wie es ist.</summary>
     public bool Flicke(string teil, Geraet g, int jahr)
     {
