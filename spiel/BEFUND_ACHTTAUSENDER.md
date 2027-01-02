@@ -12,12 +12,31 @@ Gemessen auf main vom 02.01., `berge --gemischt --mischung --genau` mit `ORTE=1`
 
 Echt an Achttausendern: rund 45 % der toten Mitglieder am Gipfeltag (`EICHEN_ECHTE_ZAHLEN_v2.md`).
 
-**Gemeinsame Ursache (Vermutung, noch zu prüfen):** zu viele Wege beim Aufbau. Messteam 8 Kletterer und 5 Hochträger, im Plan oft 4 bis 6 Hochlager. Am Everest sind es 3 Lager, viele Hochträger und halb so viele Etappen, und dort passt es.
+## Nachtrag, 11:20 Uhr: Warum so viele Wege (ersetzt die erste Vermutung)
 
-**Zu prüfen**
-1. Warum plant der Leiter am Cho Oyu und Dhaulagiri 4 bis 6 Lager? Üblich sind nach Wissen des Betreuers rund drei, nicht nachgeschlagen.
-2. Gehen sie öfter als nötig, um Lasten zu tragen und wieder unten zu schlafen? Jeden Gang nach Grund zählen.
-3. Absteigen bei Sturm und Orkan zwischen den Lagern (Cho Oyu, Absturz „Hinunter“ ab Lager 2 bis 5). Warum nicht vor dem angesagten Sturm oder danach?
-4. Bessere Vorhersage in späteren Jahren muss auch den Aufbau ändern: nach Schneefall warten, an schlechten Tagen nicht unter die Gefahr. Bisher bringt sie nur mehr Gipfelversuche.
-5. 17 % der Toten am Cho Oyu (Absturz) haben in der Messung keinen Ort. Klären.
-6. Cho Oyu 1998 wird als 8 und 5 gemessen. Passen Team und 70 Tage zu dieser Zeit?
+Die Zahl der Lager ist **nicht** der Hauptgrund. Probe mit weiten Abständen (9 statt 4, 6 oder 9 Stunden): Cho Oyu 3,3 statt 3,6 tote Mitglieder, Dhaulagiri 4,3 statt 4,4, Manaslu 6,6 statt 6,2, alles im Zufall. Die erste Angabe „4 bis 6 Lager“ galt nicht allgemein: am Cho Oyu sind es meist 3, nur am Dhaulagiri meist 5.
+
+Gezählt in einzelnen Verläufen, 40 je Berg, Everest 20. Ein Weg ist eine Strecke zwischen zwei Lagern, hinauf oder hinunter.
+
+| | Lager im Plan, meist | Lager stehen am Tag | Geplante Tage | Echte Dauer im Spiel | Wege beim Aufbau | Bis zum ersten Gipfelgang | Danach |
+|---|---|---|---|---|---|---|---|
+| Cho Oyu | 3 | 12 | 25 | 57 | 10 | 8 | 15 |
+| Dhaulagiri | 5 | 25 | 36 | 64 | 24 | 17 | 11 |
+| Manaslu | 4 | 26 | 40 | 47 | 22 | 8 | 7 |
+| Annapurna | 3 bis 4 | 13 | 27 | 55 | 10 | 8 | 17 |
+| Everest | 3 | 28 | 50 | 60 | 14 | 11 | 4 |
+
+- **Nach dem ersten Gipfelgang geht es noch wochenlang weiter.** Am Cho Oyu und an der Annapurna fallen dort fast die Hälfte aller Wege an. In zwei gelesenen Verläufen waren die meisten am 17. September oben oder zurück, danach saßen sie vier Wochen in Lager 1, prüften Seile und gingen Mitte Oktober heim.
+- **Nach dem Aufbau wird weiter getragen und gependelt,** bis das Wetter passt.
+- **Die Last reicht.** Gebraucht werden 400 bis 500 kg, einer trägt rund 25 bis 30 kg (Kraft 6, `expedition.json` traegt_kg). Nötig wären rund zwei bis drei Lastgänge je Person.
+- **Kraft:** Am Abend des Gipfeltags im Schnitt 47 bis 58 von 100, am nächsten Tag 62 bis 93. Zu prüfen gegen das Konzept (ab etwa 7.000 m erholt man sich kaum noch).
+
+## Echte Lager (nachgesehen am 02.01.2027)
+
+| Berg | Echt | Im Spiel, Beispiel |
+|---|---|---|
+| Cho Oyu | 6.400, 7.000, 7.400 m, Basislager 5.650 (adventureconsultants.com) | 6.180, 6.870, 7.372 |
+| Dhaulagiri | 5.900, 6.600, 7.300 m, Basislager 4.700 (explorersweb.com) | 5.619, 6.194, 6.786, 7.107, 7.553 |
+| Manaslu | 5.900, 6.400, 6.800, 7.400 m (Adventure Base), 5.500 und 6.250 m bei explorersweb.com | 5.014, 5.503, 6.254, 6.742, 7.506 |
+
+Cho Oyu heute mit Firma: nur eine Runde zum Anpassen bis Lager 2, ein Hochträger je Gast, die Hochträger füllen die Lager.
