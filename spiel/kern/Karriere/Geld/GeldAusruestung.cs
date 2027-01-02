@@ -140,13 +140,13 @@ public sealed partial class Geldthema
         return billigstes is not null && billigstes.Zusammen <= geld ? billigstes : null;
     }
 
-    public IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "")
+    public IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "", bool billig = false)
     {
         var offen = new List<string>();
         foreach (string t in teile)
         {
             if (Hat(wer, t, ziel)) continue;
-            if (Angebot(wer, t, Math.Max(0, Konto(wer)), false) is not { } a || !Kaufe(wer, a)) offen.Add(t);
+            if (Angebot(wer, t, Math.Max(0, Konto(wer)), billig) is not { } a || !Kaufe(wer, a)) offen.Add(t);
         }
         return offen;
     }

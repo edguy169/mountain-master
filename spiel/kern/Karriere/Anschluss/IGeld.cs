@@ -311,7 +311,7 @@ public interface IGeld
     /// <summary>Die Rate im Monat für diesen Kredit.</summary>
     int Kreditrate(int betrag, int jahre) => 0;
     /// <summary>Was diese Teile zusammen kosten, wenn er sie jetzt alle kauft. Was es hier nicht gibt, zählt nicht.</summary>
-    int Preis(int wer, IReadOnlyList<string> teile) => 0;
+    int Preis(int wer, IReadOnlyList<string> teile, bool billig = false) => 0;
     /// <summary>Woher das Geld für eine Fahrt kommt und was noch fehlt (Anfrage 110).</summary>
     Fahrtgeld? GeldFuer(int fahrtNr) => null;
 
@@ -344,7 +344,7 @@ public interface IGeld
     /// <summary>Kauft oder bestellt ein Stück. Mit <paramref name="altesVerkaufen"/> geht das alte gleich weg. Gibt nein, wenn das Geld fehlt.</summary>
     bool Kaufe(int wer, Marktangebot a, bool altesVerkaufen = false) => false;
     /// <summary>Kauft das neueste Modell von allem, was von dieser Liste fehlt oder kaputt ist. Was es zuhause nicht gibt, wird bestellt. Gibt, was er nicht bezahlen konnte.</summary>
-    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "") => Array.Empty<string>();
+    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "", bool billig = false) => Array.Empty<string>();
     /// <summary>Eigene Teile, die an diesem Ort eingelagert sind (Merkliste 58).</summary>
     IReadOnlyList<Ausruestungsstueck> TeileBei(int wer, string ort) => Array.Empty<Ausruestungsstueck>();
     double Teilegewicht(int wer, string ort) => 0;

@@ -90,4 +90,13 @@ public static class LueckenATests
         var q = k.Fragen.Offen.Last(f => f.Art == "geld/auszug"); Ist.Wahr(q.Antworten.Count >= 2, "er hat die Wahl"); Ist.Gleich(0, q.Vorschlag, "vorgeschlagen ist, was das Spiel bisher nahm");
         int vorher = k.Geld.Konto(ich); k.Verteiler.Schritt(() => k.Fragen.Beantworte(q.Nr, 1)); Ist.Wahr(k.Geld.Haushalt(ich).Wohnung > Wohnung.Klein, "er nimmt die größere"); Ist.Gleich(vorher, k.Geld.Konto(ich), "und zahlt den Umzug nicht zweimal");
     }
+
+    [Pruefung]
+    public static void F29_beim_Kauf_mit_einem_Knopf_waehlt_er_auch_das_billigste()
+    {
+        var k = Griffe.Welt(23); int ich = k.Spieler; k.Allein(ich); k.Sauber(ich, 20_000);
+        var teile = k.Geld.Braucht(ich, "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "", Fahrtart.Expedition).Where(t => !k.Geld.Hat(ich, t, "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST")).ToArray();
+        Ist.Wahr(teile.Length > 0, "es fehlt etwas"); int neu = k.Geld.Preis(ich, teile), billig = k.Geld.Preis(ich, teile, true); Ist.Wahr(billig <= neu, "das billigste kostet nicht mehr");
+        int vorher = k.Geld.Konto(ich); k.Verteiler.Schritt(() => k.Geld.KaufeFehlendes(ich, teile, "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", true)); Ist.Gleich(billig, vorher - k.Geld.Konto(ich), "er zahlt den angezeigten Preis");
+    }
 }

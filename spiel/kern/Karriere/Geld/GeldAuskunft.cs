@@ -38,6 +38,6 @@ public sealed partial class Geldthema
         if (!k.Bezahlt) foreach (int w in f.Leute) { if (ImKader(w) || k.Gezahlt.ContainsKey(w)) continue; fehlt += Math.Max(0, teile[w] + (Umsonst(k, w) ? 0 : K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten) - k.NurFuer(w) - Math.Max(0, Konto(w))); }
         return new Fahrtgeld(kosten.Posten, kosten.Summe, geber, teile, fehlt, k.Antrag.Length == 0 ? "" : Gebername(k.Antrag));
     }
-    public int Preis(int wer, IReadOnlyList<string> teile) => ImKader(wer) ? 0 : teile.Where(t => !Hat(wer, t)).Sum(t => Angebot(wer, t, int.MaxValue, false)?.Zusammen ?? 0);
+    public int Preis(int wer, IReadOnlyList<string> teile, bool billig = false) => ImKader(wer) ? 0 : teile.Where(t => !Hat(wer, t)).Sum(t => Angebot(wer, t, int.MaxValue, billig)?.Zusammen ?? 0);
     private string Gebername(string kennung) => R.Geber.FirstOrDefault(g => g.Id == kennung)?.Name ?? kennung;
 }
