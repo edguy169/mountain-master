@@ -17,6 +17,14 @@ public sealed partial class Geldthema
             return new Wohnangebot(w, (int)Math.Round(R.Miete(w) * land), nein, umzug, preis, kredit, preis > 0 && g.Eigen == 0 && w >= R.Mindestens(kinder) && Konto(wer) >= preis - kredit + umzug);
         }).ToArray();
     }
+    public Kaufvorschau KaufVorschau(int wer, Wohnung w, int kredit)
+    {
+        var g = _geld[wer]; double land = R.Lebenskosten(Land(wer), K.Heute.Year); int preis = Preis(wer, w), hoechstens = Kaufkredit(wer, w), umzug = R.UmzugImOrt(g.Wohnung, land);
+        kredit = Math.Clamp(kredit, 0, hoechstens); int rate = kredit > 0 ? R.Rate(kredit, KaufJahre) : 0;
+        // Die Miete fällt weg, dafür kommt die Instandhaltung und die Rate
+        double wohnen = K.Bestand.Alter(wer) < 18 || K.Beziehungen.KontoBei(wer) != 0 ? 0 : (Wohnkosten(g, land) - R.Instandhaltung(w) * land) * Hausanteil(wer);
+        return new(preis, umzug, hoechstens, kredit, rate, KaufJahre, (int)Math.Round(Ueberschuss(wer, g) + wohnen - rate), Konto(wer) - preis + kredit - umzug);
+    }
     public int VerkaufWohnung(int wer) => (int)Math.Round(_geld[wer].Eigen * R.VerkaufAnteil);
     public int LebenKostet(int wer, Lebensart a) => (int)Math.Round(R.Leben(a, K.Beziehungen.HatPartner(wer) ? 2 : 1, K.Beziehungen.Kinder(wer)) * R.Lebenskosten(Land(wer), K.Heute.Year));
     public (int Preis, int ImMonat, int Verkauf) FahrzeugKostet(Fahrzeug f) => (R.Fahrzeugpreis(f), R.FahrzeugImMonat(f), (int)Math.Round(R.Fahrzeugpreis(f) * R.FahrzeugVerkauf));

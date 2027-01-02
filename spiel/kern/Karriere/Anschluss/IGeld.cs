@@ -96,6 +96,9 @@ public enum Wohnhindernis : byte { Keins, MitDerStelle, MitKindern, ZuTeuer }
 /// <param name="Umzug">Was der Umzug am selben Ort kostet.</param>
 /// <param name="Kredit">So viel gäbe die Bank höchstens dafür.</param>
 /// <param name="KannKaufen">Reicht, was er hat, zusammen mit dem Kredit?</param>
+/// <summary>Was ein Kauf mit diesem Kredit bedeutet, bevor er ihn abschließt (WM-LÜCKEN F15). Hoechstens ist, was die Bank leiht, Bleibt steht nach dem Kauf auf dem Konto.</summary>
+public sealed record Kaufvorschau(int Preis, int Umzug, int Hoechstens, int Kredit, int Rate, int Jahre, int ImMonatUebrig, int Bleibt);
+
 public sealed record Wohnangebot(Wohnung Wohnung, int ImMonat, Wohnhindernis Nein, int Umzug, int Kaufpreis, int Kredit, bool KannKaufen);
 /// <param name="Name">Leer, wenn der Geber keinen Namen hat.</param>
 public sealed record Geldquelle(string Name, int Betrag);
@@ -219,6 +222,8 @@ public interface IGeld
     int Kaufpreis(int wer, Wohnung w) => 0;
     /// <summary>So viel Kredit gäbe es dafür höchstens.</summary>
     int Kaufkredit(int wer, Wohnung w) => 0;
+    /// <summary>Preis, Rate, was im Monat und auf dem Konto bleibt, wenn er mit diesem Kredit kauft (WM-LÜCKEN F15).</summary>
+    Kaufvorschau KaufVorschau(int wer, Wohnung w, int kredit) => new(0, 0, 0, 0, 0, 25, 0, 0);
     /// <summary>Reichen seine Punkte, um mit ins Zelt zu ziehen (P264)?</summary>
     bool ZeltPunkte(IReadOnlyCollection<string> zuege, double sympathie) => true;
     /// <summary>Was eine Versicherung für diese Tour kosten würde (P151).</summary>
