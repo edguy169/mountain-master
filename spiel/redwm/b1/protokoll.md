@@ -28,3 +28,7 @@ Chimborazo nach Laden: Pack, Start, Set out. Erwartet: Tour neu, Bericht, Next f
 - Erwartung "Move in together": Frage an Caroline oder Antwort sofort, Kosten oder Wohnort vorher genannt.
 - Erwartung "Propose": Rückfrage vor dem Antrag, dann Ja oder Nein mit Grund.
 - Erwartung "Talk about a child" (zwei Frauen, verheiratet, 1983 Schweiz): Gespräch mit Antwort und Grund; wenn ein Kind kommt, Erklärung wie (Adoption, Pflegekind, Spender) und Wahl.
+- Erwartung (Laden 7.2.1985, "Some other time" statt Tour): keine Tour im Kalender, Monique lebt weiter; Heiratsantrag an Douglas moeglich; "Talk about a child" mit 41 gibt Antwort mit Grund.
+- Erwartung "New climber, same world" 1985: Wahl Kind/Erwachsen, dann Herkunft/Aussehen/Talent/Charakter wie beim ersten Mal, Start 1985 mit 18 bis 23.
+- Erwartung Renato (1985) Wechsel zu Professional climber: Rueckfrage mit Folgen (kein Lohn, Kosten je Monat), dann Beruf gewechselt, Wochenplan wird geaendert oder ich werde gefragt.
+- Erwartung Tre Cime solo 1985: "Start climb" -> Bergansicht; ich entscheide selbst wann los, wann umkehren. Umkehren am ersten Tag bringt mich heil zurueck, Bericht nennt "du hast entschieden".
