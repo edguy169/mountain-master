@@ -72,6 +72,8 @@ public interface IPlanung
 {
     // ---- Fragen ----
     Bedeutung Bedeutung(int wer);
+    /// <summary>Der Spieler fragt, ob der andere jede Woche mitkommt (P85). Die Antwort steht im Tagebuch.</summary>
+    bool FragtSeilpartner(int x);
     /// <summary>Sein Lebenstraum (P216), nichts, wenn er keinen hat oder ihn aufgegeben hat.</summary>
     Vorsatz? Lebenstraum(int wer);
     /// <summary>Woran er gerade arbeitet, das Wichtigste zuerst (P217).</summary>

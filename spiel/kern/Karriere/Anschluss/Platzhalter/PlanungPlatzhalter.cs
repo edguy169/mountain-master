@@ -5,6 +5,7 @@ namespace MountainMaster.Kern.Karriere.Platzhalter;
 /// <summary>Platzhalter für Thema 4. Jeder plant alle halbe Jahre eine Fahrt in die nächste gute Zeit, meistens im eigenen Land, manchmal zu einem hohen Berg, mit Bekannten oder Leuten von dort.</summary>
 public class PlanungPlatzhalter : Thema, IPlanung
 {
+    public bool FragtSeilpartner(int x) => true;
     public override string Kennung => "planung";
 
     private sealed class Plan { public long Naechste; }

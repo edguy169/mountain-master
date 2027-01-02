@@ -1,4 +1,9 @@
 {
+  "karriere_planung.seilpartner_fehlt_mag_nicht": "{wer} does not come, things are not right between you at the moment.",
+  "karriere_planung.seilpartner_fehlt_unterwegs": "{wer} is away and does not come.",
+  "karriere_planung.seilpartner_fehlt_krank": "{wer} cannot climb right now and does not come.",
+  "karriere_planung.seilpartner_nein": "{wer} says no, things are not right between you at the moment.",
+  "karriere_planung.seilpartner_ja": "{wer} says yes and will come every week from now on.",
  "karriere_planung.frage_mitkommen": "{wer} asks if you want to come along. {ziel!the} in {monat}, {tage} {tage?day|days}, about {kosten} M for you.",
  "karriere_planung.frage_mitkommen_team": "{wer} asks if you want to come along. {ziel!the} in {monat}, {tage} {tage?day|days}, about {kosten} M for you. {mit} {leute?is|are} coming too.",
  "karriere_planung.antwort_ja": "Say yes",
