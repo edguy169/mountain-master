@@ -18,6 +18,10 @@
   "AmWetterGescheitert": {"werte": [0, 0.5], "denkt": "beide"},
   "RechtBehalten": {"werte": [5, 0.5], "denkt": "zu"},
   "AlleInGefahr": {"werte": [-10, -6], "denkt": "zu"},
+  "GescheitertDurchFehler": {"werte": [-2, -2], "denkt": "wer"},
+  "UnglueckVerhindert": {"werte": [8, 4], "denkt": "wer"},
+  "AufgabeVerpatzt": {"werte": [-5, -3], "denkt": "zu"},
+  "RedetHinein": {"werte": [-5, -8], "denkt": "wer"},
   "GutZusammengearbeitet": {
    "werte": [4, 5],
    "denkt": "beide"

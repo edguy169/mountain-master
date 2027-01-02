@@ -2750,6 +2750,202 @@
   "13": {"person": "er", "text": "{wer} says no, and {wen} writes another name on the list."},
   "14": {"person": "er", "text": "{wer} and {wen} talk outside the tent. {wer} isn't going to do it."}
  },
+ "berg.aufgabe_verpatzt": {
+  "1": {
+   "person": "du",
+   "text": "You don't get your load to {ort}. {wen} was counting on it."
+  },
+  "2": {
+   "person": "du",
+   "text": "You leave your load short of {ort}. {wen} had given you the job, and it isn't done."
+  },
+  "3": {
+   "person": "du",
+   "text": "Your load hasn't arrived at {ort}. {wen} will think less of you for it."
+  },
+  "4": {
+   "person": "dich",
+   "text": "{wer} didn't get the load to {ort}. You were counting on it."
+  },
+  "5": {
+   "person": "dich",
+   "text": "{wer} has left the load short of {ort}. The job you gave {ihm} isn't done."
+  },
+  "6": {
+   "person": "dich",
+   "text": "The load {wer} was carrying never reached {ort}. You trust {ihn} less with the next one."
+  },
+  "7": {
+   "person": "er",
+   "text": "{wer} didn't get the load to {ort}. {wen} was counting on it."
+  },
+  "8": {
+   "person": "er",
+   "text": "{wer} has left the load short of {ort}, and {wen} holds it against {ihm}."
+  },
+  "9": {
+   "person": "er",
+   "text": "The load {wer} was carrying never reached {ort}. {wen} isn't pleased."
+  }
+ },
+ "berg.redet_rein": {
+  "1": {
+   "person": "du",
+   "text": "You keep telling {wen} how to do {sein_wen} job, and it doesn't get done."
+  },
+  "2": {
+   "person": "du",
+   "text": "You take {wen}'s job over and then leave it half way. Nothing gets done."
+  },
+  "3": {
+   "person": "du",
+   "text": "You change what you told {wen} twice before breakfast. {Er_wen} gives up on it for today."
+  },
+  "4": {
+   "person": "dich",
+   "text": "{wer} keeps telling you how to do your job, and it doesn't get done."
+  },
+  "5": {
+   "person": "dich",
+   "text": "{wer} takes your job out of your hands and then leaves it. Nothing gets done."
+  },
+  "6": {
+   "person": "dich",
+   "text": "{wer} changes your orders twice before breakfast. You give up on it for today."
+  },
+  "7": {
+   "person": "er",
+   "text": "{wer} keeps telling {wen} how to do {sein_wen} job, and it doesn't get done."
+  },
+  "8": {
+   "person": "er",
+   "text": "{wer} takes {wen}'s job over and then leaves it half way."
+  },
+  "9": {
+   "person": "er",
+   "text": "{wer} changes {wen}'s orders twice before breakfast. The job stays undone."
+  }
+ },
+ "berg.unglueck_verhindert": {
+  "1": {
+   "person": "du",
+   "text": "{ort} has been hit, and nobody was there. You had kept {wen} out of it."
+  },
+  "2": {
+   "person": "du",
+   "text": "The tents at {ort} are gone. {wen} would have been lying in one, if you hadn't said no."
+  },
+  "3": {
+   "person": "du",
+   "text": "You held {wen} back from {ort}. Now there's nothing left of the camp."
+  },
+  "4": {
+   "person": "dich",
+   "text": "{ort} has been hit, and nobody was there. {wer} had kept you out of it."
+  },
+  "5": {
+   "person": "dich",
+   "text": "The tents at {ort} are gone. You'd have been lying in one, if {wer} hadn't said no."
+  },
+  "6": {
+   "person": "dich",
+   "text": "{wer} held you back from {ort}. Now there's nothing left of the camp."
+  },
+  "7": {
+   "person": "er",
+   "text": "{ort} has been hit, and nobody was there. {wer} had kept {wen} out of it."
+  },
+  "8": {
+   "person": "er",
+   "text": "The tents at {ort} are gone. {wen} would have been lying in one, if {wer} hadn't said no."
+  },
+  "9": {
+   "person": "er",
+   "text": "{wer} held {wen} back from {ort}. Now there's nothing left of the camp."
+  }
+ },
+ "berg.gescheitert_fehler": {
+  "1": {
+   "person": "du",
+   "wenn": {
+    "grund": "vorraete"
+   },
+   "text": "Nobody got to the top, and the weather wasn't the reason. The supplies ran out, and they put that down to you."
+  },
+  "2": {
+   "person": "du",
+   "wenn": {
+    "grund": "vorraete"
+   },
+   "text": "There wasn't enough food and gas up there to go on. It was your expedition, and they say so."
+  },
+  "3": {
+   "person": "du",
+   "wenn": {
+    "grund": "zu_spaet"
+   },
+   "text": "Nobody got to the top, and the weather wasn't the reason. It got too late, and they put that down to you."
+  },
+  "4": {
+   "person": "du",
+   "wenn": {
+    "grund": "zu_spaet"
+   },
+   "text": "They turned round because of the time. It was your expedition, and they say so."
+  },
+  "5": {
+   "person": "du",
+   "text": "No summit, and you can't blame the weather. Some of them blame you."
+  },
+  "6": {
+   "person": "er",
+   "wenn": {
+    "grund": "vorraete"
+   },
+   "text": "Nobody got to the top, and the weather wasn't the reason. The supplies ran out, and people put that down to {wer}."
+  },
+  "7": {
+   "person": "er",
+   "wenn": {
+    "grund": "vorraete"
+   },
+   "text": "There wasn't enough food and gas up there to go on. Some say {wer} should have seen it coming."
+  },
+  "8": {
+   "person": "er",
+   "wenn": {
+    "grund": "zu_spaet"
+   },
+   "text": "Nobody got to the top, and the weather wasn't the reason. It got too late, and people put that down to {wer}."
+  },
+  "9": {
+   "person": "er",
+   "wenn": {
+    "grund": "zu_spaet"
+   },
+   "text": "They turned round because of the time. Some say {wer} should have seen it coming."
+  },
+  "10": {
+   "person": "er",
+   "text": "No summit, and nobody can blame the weather. Some of them blame {wer}."
+  },
+  "11": {
+   "person": "du",
+   "text": "Nobody got to the top, and this time you can't blame the weather."
+  },
+  "12": {
+   "person": "du",
+   "text": "The expedition ends below the summit. The weather was good enough, your planning wasn't."
+  },
+  "13": {
+   "person": "er",
+   "text": "Nobody got to the top, and this time nobody can blame the weather."
+  },
+  "14": {
+   "person": "er",
+   "text": "The expedition ends below the summit. Some say {wer} planned it badly."
+  }
+ },
  "berg.auftrag_erledigt": {
   "1": {"person": "du", "wenn": {"arbeit": "weg_vorbereiten"}, "text": "The route's ready as far as you were meant to take it."},
   "2": {"person": "du", "text": "The job's done. You report back and drink two cups of tea."},

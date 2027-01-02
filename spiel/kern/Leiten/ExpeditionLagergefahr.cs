@@ -46,10 +46,11 @@ public sealed partial class Expedition
     /// </summary>
     private void BleibenOderHinunter(Dictionary<int, Tagesauftrag> r)
     {
+        _gehalten.Clear();
         // In ein Lager, das nach der Vorhersage bald in der Bahn liegt, geht heute keiner zum Schlafen hinauf
         foreach (var gr in r.Values.Where(a => a.Nach > a.Von && a.Nach <= Letztes && Lager[a.Nach].Steht && Schlaeft(a) == a.Nach && !Von(a.Wer).M.Spieler).GroupBy(a => (a.Von, a.Nach)).ToArray())
         {
-            var kopf = WerSagtEs(gr.Key.Von); var p = Jetzt(kopf); p.Energie = 80; if (ZuViel(kopf, p, ImZelt(p, gr.Key.Nach, ErwarteterSchnee(kopf, gr.Key.Nach)), gr.Key.Nach)) foreach (var a in gr) r[a.Wer] = new(a.Wer, Tagwerk.Ruhen, a.Von, a.Von);
+            var kopf = WerSagtEs(gr.Key.Von); var p = Jetzt(kopf); p.Energie = 80; if (ZuViel(kopf, p, ImZelt(p, gr.Key.Nach, ErwarteterSchnee(kopf, gr.Key.Nach)), gr.Key.Nach)) foreach (var a in gr) { r[a.Wer] = new(a.Wer, Tagwerk.Ruhen, a.Von, a.Von); if (kopf == Chef) _gehalten.Add((a.Wer, gr.Key.Nach)); }
         }
         // Auch wenn alle Lager stehen, trägt, prüft und steigt heute keiner dort, wo es dem, der das Sagen hat, zu gefährlich ist, etwa im Orkan am Grat. Um den neuen Weg und das Gipfelteam kümmern sich ZuGefaehrlich und WegZuGefaehrlich
         foreach (var gr in r.Values.Where(a => a.Nach > a.Von && a.Nach <= Letztes && a.Was is (Tagwerk.LastenTragen or Tagwerk.ZumLager or Tagwerk.Runde or Tagwerk.SeilePruefen) && !Von(a.Wer).M.Spieler && Angriff?.Leute.Contains(a.Wer) != true).GroupBy(a => (a.Von, a.Nach)).ToArray())
@@ -58,12 +59,26 @@ public sealed partial class Expedition
         {
             int wo = hier.Key; var kopf = WerSagtEs(wo); var p = Jetzt(kopf); p.Energie = 80; double schnee = ErwarteterSchnee(kopf, wo), bleiben = ImZelt(p, wo, schnee);
             if (bleiben > 0 && ZuViel(kopf, p, bleiben, wo) && Sicherer(p, wo, bleiben, schnee) is { } ziel)
-                foreach (var a in hier) { if (a.Was != Tagwerk.Gipfelgang && Schlaeft(a) == wo && Von(a.Wer).M.Koerper.Gehen.Kann != Kann.GehtNicht) r[a.Wer] = new(a.Wer, Tagwerk.Hinunter, wo, ziel, 9200 + 50 * wo + ziel); }
+                foreach (var a in hier) { if (a.Was != Tagwerk.Gipfelgang && Schlaeft(a) == wo && Von(a.Wer).M.Koerper.Gehen.Kann != Kann.GehtNicht) { r[a.Wer] = new(a.Wer, Tagwerk.Hinunter, wo, ziel, 9200 + 50 * wo + ziel); if (kopf == Chef) _gehalten.Add((a.Wer, wo)); } }
             else foreach (var gr in hier.Where(a => a.Was == Tagwerk.Hinunter && a.Nach < wo).GroupBy(a => (a.Gruppe, a.Nach)))
             {
                 if (gr.Any(a => DraengtHinunter(Von(a.Wer)))) continue; double weg = AufDemAbstieg(p, wo, gr.Key.Nach);
                 if (weg > bleiben && ZuViel(kopf, p, weg, wo - 1)) foreach (var a in gr) r[a.Wer] = new(a.Wer, Tagwerk.Ruhen, wo, wo);
             }
+        }
+    }
+    /// <summary>Wen der Leiter im Vorschlag aus welchem Lager heraushält, und was davon für den laufenden Tag gilt. Der Tag hält es fest, ein späterer Blick auf den Vorschlag ändert daran nichts.</summary>
+    private readonly List<(int Wer, int Lager)> _gehalten = new(); private (int Wer, int Lager)[] _gehaltenHeute = Array.Empty<(int, int)>();
+    /// <summary>Eine Lawine oder Eis hat ein Lager mitgenommen, aus dem der Leiter sie herausgehalten hat: Er hat ein Unglück verhindert. Wer nur dabei war, dankt es ihm weniger.</summary>
+    private void Verhindert(IReadOnlyCollection<int> weg)
+    {
+        if (_bez is null) return;
+        foreach (int z in weg)
+        {
+            var gerettet = _gehaltenHeute.Where(g => g.Lager == z).Select(g => Von(g.Wer)).Where(x => x.Da && x.Wo != z && x.Nummer != Leiter).Distinct().ToArray(); if (gerettet.Length == 0) continue;
+            foreach (var x in gerettet) Folge(x.Nummer, Leiter, Folgeart.UnglueckVerhindert);
+            foreach (var x in Da.Where(x => x.Nummer != Leiter && !gerettet.Contains(x))) Folge(x.Nummer, Leiter, Folgeart.UnglueckVerhindert, _bez.R.DabeiMal);
+            var wen = gerettet.FirstOrDefault(x => x.M.Spieler) ?? gerettet[0]; Melde("berg.unglueck_verhindert", 20, z, new[] { Leiter, wen.Nummer }, new[] { Ort(z) });
         }
     }
     /// <summary>Das nächste Lager darunter, in dem sie mit dem Weg dorthin sicherer sind als hier. null, wenn es keines gibt.</summary>

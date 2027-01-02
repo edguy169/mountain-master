@@ -1263,3 +1263,6 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 2. Alle: Gäste einer Firma tragen nicht (`Expedition.NurGast`, `DarfArbeiten`). Wer Aufgaben verteilt, fragt `DarfArbeiten(wer, was)`. Zum Gipfel geht mit ihnen immer ein Führer oder Hochträger (`GastFuehrer`). `PlaneExpedition` nimmt dafür `gaeste`.
 3. 5A: Auf der Expedition fehlen bei Gästen die Knöpfe für Lasten, Weg und Seile.
 4. Wer misst: `--mischung` stellt Firmenteams jetzt so auf wie in der Tabelle im Konzept, mit Gästen von Können 4.
+**FIX-18 B (5G), Teil 2, an alle (02.01.2027):** Vier Anlässe für Vertrauen meldet jetzt der Berg: `Folgeart.GescheitertDurchFehler`, `UnglueckVerhindert`, `AufgabeVerpatzt`, `RedetHinein` (Werte in `daten/beziehungen.json`). An 5H und die Laufbahn-Chats: `Beziehungen.Gescheitert` in der Laufbahn ist gestrichen, sonst hätte es doppelt gezählt. Wer `Vorschlag()` anfasst: dort wird gemerkt, wen der Leiter zurückhält und wem er hineinredet, `Tag()` hält das gleich danach fest.
+
+**Für TEXTE, neue Sätze (Englisch und Deutsch in `texte/berg.*.json`):** `berg.aufgabe_verpatzt`, `berg.redet_rein`, `berg.unglueck_verhindert`, `berg.gescheitert_fehler` (Ereignisliste Nr. 602 bis 605).

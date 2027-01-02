@@ -31,13 +31,26 @@ public sealed partial class Expedition
     /// <summary>Wer unsicher ist, traut sich nach einer gescheiterten Expedition weniger, bis wieder eine Tour klappt (P297). ANNAHME: Geklappt hat sie für alle, wenn einer aus dem Team oben war. Geht es noch zu einem kleineren Ziel, entscheidet erst das.</summary>
     private void MerkeAusgang() { if (Stand is Expeditionsstand.Laeuft or Expeditionsstand.KleineresZiel) return; MerkeWort(); foreach (var x in Leute) if (x.M.Lebt && !x.Hochtraeger) x.M.Koerper.NachScheitern = Gipfel.Count == 0; }
 
-    private bool _amWetter;
+    private bool _amWetter, _gemerkt;
     /// <summary>P130: Wer oben stand, weil der Leiter sein Wort gehalten hat, dankt es ihm. Kam keiner hinauf, weil das Wetter nicht mitspielte, nimmt es niemand übel.</summary>
     private void MerkeWort()
     {
+        if (_gemerkt) return; _gemerkt = true;                                          // das Ende wird am selben Tag zweimal angesehen
         foreach (var x in Leute) if (x.Versprochen && x.WarOben && x.Nummer != Leiter) Folge(Leiter, x.Nummer, Folgeart.WortGehalten);
-        if (!_amWetter || Leute.Any(x => x.WarOben)) return;
+        if (Leute.Any(x => x.WarOben)) return;
+        var grund = Stand == Expeditionsstand.KriseOhneAusweg && Lager[0].Rationen < .05 * Da.Count() ? Umkehrgrund.Vorraete : Umgekehrt.LastOrDefault();      // im Basislager ist das Essen ausgegangen
+        if (grund is Umkehrgrund.ZuSpaet or Umkehrgrund.Vorraete) { EigeneFehler(grund); return; }
+        if (!_amWetter && grund != Umkehrgrund.Verhaeltnisse) return;
         var da = Da.ToArray(); for (int i = 0; i < da.Length; i++) for (int j = i + 1; j < da.Length; j++) Folge(da[i].Nummer, da[j].Nummer, Folgeart.AmWetterGescheitert);
+    }
+    /// <summary>
+    /// Keiner war oben, und zuletzt sind sie umgekehrt, weil es zu spät war oder die Vorräte nicht reichten. Das hängt am Leiter, am Wetter ist keiner schuld. Nur wer glaubt, dass er falsch entschieden hat, trägt es ihm nach (P130).
+    /// </summary>
+    private void EigeneFehler(Umkehrgrund grund)
+    {
+        if (_bez is null || !Chef.Da) return; bool jemand = false;
+        foreach (var x in Da.Where(x => x.Nummer != Leiter)) if (_w.Random() < Erkennt(x.M.Koerper.Koennen(Faehigkeit.Risiko)) || Jetzt(x).Vertrauen(Jetzt(Chef)) < _bez.R.UnschuldigAb) { Folge(x.Nummer, Leiter, Folgeart.GescheitertDurchFehler); jemand = true; }
+        if (jemand) Melde("berg.gescheitert_fehler", 18, 0, new[] { Leiter }).Mit(("grund", grund));
     }
     /// <summary>
     /// Nach dem Gipfel zeigt sich, wer recht hatte: Ist von denen, die weitergingen, einer tot oder verletzt, die Umgekehrten, sonst die anderen. Nahm einer alle über die Zeit mit und es ging schief, trifft es ihn.

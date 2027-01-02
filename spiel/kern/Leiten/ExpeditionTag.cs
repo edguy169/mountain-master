@@ -71,7 +71,7 @@ public sealed partial class Expedition
                 // Wo man nur geht, tragen sie dabei schon ihre Lasten mit, so wie am Denali alle
                 if (gehend && lager.Steht && a.Von == bis - 1) { double kg = Nimm(a.Von, bis, da); Bringe(bis, kg, a.Von, kg); }
                 Muede(da, bis); Weiter(a, bis, da); Bleibe(a, bis, da); break;
-            case Tagwerk.LastenTragen: { double kg = Nimm(bis - 1, bis, t); var oben = Gang(t, a.Von, bis, .8, true, legtAb: true); int mit = MitLast(oben); Bringe(bis, kg * mit / t.Count, bis - 1, kg); if (oben.Count > 0) { if (mit > 0) Melde("berg.lasten_oben", An(14), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben.Where(x => !_abgelegt.Contains(x.Nummer)))).Mit(("kilo", kg * mit / t.Count), ("fehlt_kilo", Kg(Fehlt(bis)))); foreach (var x in oben) x.Lasten++; Muede(oben, bis); Weiter(a, bis, oben); Bleibe(a, bis, oben); } break; }
+            case Tagwerk.LastenTragen: { double kg = Nimm(bis - 1, bis, t); var oben = Gang(t, a.Von, bis, .8, true, legtAb: true); int mit = MitLast(oben); Bringe(bis, kg * mit / t.Count, bis - 1, kg); if (!a.Frei) Verpatzt(t, bis); if (oben.Count > 0) { if (mit > 0) Melde("berg.lasten_oben", An(14), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben.Where(x => !_abgelegt.Contains(x.Nummer)))).Mit(("kilo", kg * mit / t.Count), ("fehlt_kilo", Kg(Fehlt(bis)))); foreach (var x in oben) x.Lasten++; Muede(oben, bis); Weiter(a, bis, oben); Bleibe(a, bis, oben); } break; }
             case Tagwerk.ZumLager: case Tagwerk.Runde:
                 if (a.Von == bis) { foreach (var x in t) if (a.Was == Tagwerk.Runde) x.RundeNaechte++; break; }
                 if (bis < a.Von) goto case Tagwerk.Hinunter; if (bis > Fest) { MitDemZelt(t, a.Von, bis); break; } { var traegt = t.Where(x => !NurGast(x)).ToList(); double kg = traegt.Count == 0 ? 0 : Nimm(a.Von, bis, traegt) / 2; if (a.Leicht) kg *= .6; else if (bis - a.Von == 1) kg *= 1.6; var oben = Gang(t, a.Von, bis, a.Leicht || traegt.Count == 0 ? .3 : bis - a.Von == 1 ? .8 : .5, false, legtAb: !a.Leicht && traegt.Count > 0); if (traegt.Count > 0) Bringe(bis, kg * MitLast(oben.Where(x => !NurGast(x)).ToList()) / traegt.Count, a.Von, kg); Proviant(oben, a.Von, bis); /* wer oben am Weg arbeiten soll, geht mit wenig Last hinauf */ if (oben.Count > 0) Melde("berg.lager_erreicht", An(15), bis, werte: new[] { Ort(bis), An(15) }, dazu: Nr(oben)).Mit(("hoehe_lager", Lager[bis].Hoehe), ("arbeit", a.Was), ("richtung", "auf")); foreach (var x in oben) { x.Wo = bis; if (a.Was == Tagwerk.Runde) { if (x.RundeZiel <= 0) x.RundeNaechte = 0; x.RundeZiel = Math.Max(x.RundeZiel, bis); if (bis == x.RundeZiel) x.RundeNaechte++; } } break; }
@@ -123,6 +123,13 @@ public sealed partial class Expedition
 
     // ---- Lasten --------------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Wer in diesem Gang nicht mehr weiterkonnte.</summary>
+    private readonly HashSet<int> _ausgegangen = new();
+    /// <summary>Wer seine Last unterwegs liegen lässt oder vor Erschöpfung nicht ankommt, hat die Aufgabe nicht erfüllt. Wen ein Unglück aufhält, dem trägt das keiner nach.</summary>
+    private void Verpatzt(IReadOnlyList<Expeditionsteilnehmer> t, int bis)
+    {
+        foreach (var x in t.Where(x => (_abgelegt.Contains(x.Nummer) || _ausgegangen.Contains(x.Nummer)) && x.M.Lebt && x.Nummer != Leiter)) { Folge(x.Nummer, Leiter, Folgeart.AufgabeVerpatzt); Melde("berg.aufgabe_verpatzt", 16, bis, new[] { x.Nummer, Leiter }, new[] { Ort(bis) }); }
+    }
     /// <summary>So viel nehmen sie zusammen mit, höchstens was da ist und oben fehlt.</summary>
     private double Nimm(int von, int bis, List<Expeditionsteilnehmer> t)
     {
@@ -161,7 +168,7 @@ public sealed partial class Expedition
     /// <param name="zurueck">Gehen sie am selben Tag wieder hinunter?</param>
     private List<Expeditionsteilnehmer> Gang(List<Expeditionsteilnehmer> t, int von, int bis, double last, bool zurueck, double teil = 1, bool legtAb = false)
     {
-        _abgelegt.Clear(); _angekommen = null; if (_schon is { } genau) { return t.Where(x => genau.Contains(x.Nummer) && x.M.Lebt).ToList(); }
+        _abgelegt.Clear(); _ausgegangen.Clear(); _angekommen = null; if (_schon is { } genau) { return t.Where(x => genau.Contains(x.Nummer) && x.M.Lebt).ToList(); }
         var oben = new List<Expeditionsteilnehmer>(t); _inGruppe = t.Count; double uhr = Aufbruch(t, von, bis, last, teil), rest = 0; for (int i = von; i < bis; i++) rest += Berg.Etappe(i, Heute, false).Stunden * oben.Max(Tempo) * (1 + .34 * last) * teil;
         for (int i = von; i < bis && oben.Count > 0; i++)
         {
@@ -176,7 +183,7 @@ public sealed partial class Expedition
                 if (ab > 0) Geht(x, i, i + 1, eigen * ab, uhr, last, bx); if (ab < 1) { _abgelegt.Add(x.Nummer); if (x.M.Lebt) Geht(x, i, i + 1, eigen * (1 - ab) * (1 + .34 * OhneLast) / (1 + .34 * last), uhr + eigen * ab, OhneLast, bx); } if (luft) { x.M.Koerper.Flasche = false; x.M.Koerper.Sauerstoff.Ablegen(0); }
                 if (zurueck && x.M.Lebt) Geht(x, i + 1, i, bx.Ab(Tempo(x)) * teil, uhr + h, 0, bx, true);
                 if (Trifft(x, bx, i, uhr + h / 2, oben, teil, zurueck ? Richtung.HinUndHer : Richtung.Hinauf, 1 + .34 * last)) { Erreicht(x, i, .5 * teil); oben.Remove(x); if (x.M.Lebt) x.Wo = i; }
-                else if (teil >= 1) Erreicht(x, i, 1); if (oben.Contains(x) && x.M.Koerper.Energie <= 5) { oben.Remove(x); x.Wo = i; Melde("berg.erschoepft", uhr + h, i, new[] { x.Nummer }).Mit(("stunden", Math.Max(1, (int)Math.Round(h)))); }
+                else if (teil >= 1) Erreicht(x, i, 1); if (oben.Contains(x) && x.M.Koerper.Energie <= 5) { oben.Remove(x); x.Wo = i; _ausgegangen.Add(x.Nummer); Melde("berg.erschoepft", uhr + h, i, new[] { x.Nummer }).Mit(("stunden", Math.Max(1, (int)Math.Round(h)))); }
             }
             // Ein Schaden, den man sehen kann, fällt auf, wenn einer daran hinaufgeht, auch wenn er nicht danach sucht. Dann werden diese Seile geprüft (FIX-13, Fund 69)
             if (teil >= 1 && oben.Count > 0 && i + 1 <= Letztes && Lager[i + 1] is { Steht: true, SeileFraglich: false } && Berg.SiehtSchaden(oben.Select(x => x.M).ToArray(), i + 1, Heute)) { Lager[i + 1].SeileFraglich = true; SeilschadenGesehen(i + 1, oben); }
@@ -605,7 +612,7 @@ public sealed partial class Expedition
                 if (x == hier[^1] && i > 0 && hier.Any(o => o.M.Gemuet.Sturmtage >= 3)) { if (_bez is not null && hier.Any(o => o.M.Gemuet.Sturmtage > 3)) Zusammenhalt.NochEinTag(hier.Select(o => o.M), Folge); SchwererTag(Tourlage.Sturmtage, hier); } x.OhneEssen = satt <= 0 && i > 0 ? x.OhneEssen + 1 : 0; x.KrankGestern = vorher; if (!x.M.Lebt) Tot(x, Todesgrund.Krankheit, 23, hier); else if (vorher < 24 && k.Hoehenkrankheit >= 24 && vorher < k.Hoehenkrankheit) x.Schwieg = false;
             }
         }
-        var weg_ = Berg.Zerstoert(Heute, Lager, _w).Where(z => z > 0 && z <= Letztes && Lager[z].Steht).ToArray(); foreach (int z in weg_) { Lager[z].Steht = false; Lager[z].MaterialKg *= .2; Lager[z].Rationen *= .3; Lager[z].Flaschen *= .5; _zerstoert.Add(z); Melde("berg.lager_weg", 2, z, werte: new[] { Ort(z) }).Mit(("grund", "gefahr")); } foreach (int z in weg_) { ImLagerGetroffen(z); Raeume(z); }
+        var weg_ = Berg.Zerstoert(Heute, Lager, _w).Where(z => z > 0 && z <= Letztes && Lager[z].Steht).ToArray(); foreach (int z in weg_) { Lager[z].Steht = false; Lager[z].MaterialKg *= .2; Lager[z].Rationen *= .3; Lager[z].Flaschen *= .5; _zerstoert.Add(z); Melde("berg.lager_weg", 2, z, werte: new[] { Ort(z) }).Mit(("grund", "gefahr")); } foreach (int z in weg_) { ImLagerGetroffen(z); Raeume(z); } Verhindert(weg_);
         foreach (var x in Leute) if (x.KommtAm is not null && x.M.Lebt) K.Tagesende(x.M.Koerper, new Tageslage(Heute, Lager[0].Hoehe * .8, Aufenthalt.Anmarsch), _w, Meldungen);          // wer noch auf dem Anmarsch ist
         VomNachbarn();
         // Wer oben lebt und jetzt angepasst ist, hat seine Runde hinter sich, ohne ganz hinunterzugehen

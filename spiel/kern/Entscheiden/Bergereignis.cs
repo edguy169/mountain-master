@@ -381,6 +381,10 @@ public static class Bergereignisse
         new("berg.ein_hochtraeger_bleibt", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Einer der Hochträger bleibt unten, die anderen gehen"),
         new("berg.fixseil_ausgebessert", Ereignisgruppe.Leiten, false, Keine, Keine, "Ein schlechtes Stück Fixseil ist ausgebessert"),
         new("berg.auftrag_erledigt", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Eine Aufgabe ist gut erledigt"),
+        new("berg.aufgabe_verpatzt", Ereignisgruppe.Leiten, false, new[] { "wer", "wen" }, new[] { "ort" }, "Die Last kommt nicht oben an, wer ist der Träger, wen der Leiter (FIX-18 B)"),
+        new("berg.redet_rein", Ereignisgruppe.Leiten, false, new[] { "wer", "wen" }, Keine, "Der Leiter redet jemandem in seine Aufgabe, sie bleibt liegen (FIX-18 B)"),
+        new("berg.unglueck_verhindert", Ereignisgruppe.Leiten, false, new[] { "wer", "wen" }, new[] { "ort" }, "Das Lager, aus dem der Leiter sie herausgehalten hat, ist weg (FIX-18 B)"),
+        new("berg.gescheitert_fehler", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Keiner war oben, und am Wetter lag es nicht (FIX-18 B)"),
 
         // Andere
         new("berg.andere_gruppe", Ereignisgruppe.Andere, false, Keine, Keine, "Sie treffen eine andere Gruppe"),

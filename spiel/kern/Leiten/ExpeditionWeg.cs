@@ -32,6 +32,13 @@ public sealed partial class Expedition
     /// Selbst schafft der Leiter am Tag zwei Aufgaben und eine halbe je Punkt Führung, andere gibt er an die, denen er vertraut. Was übrig bleibt, wird morgen gemacht. Kontrollierende reden manchmal hinein, dann bleibt es auch liegen (P176).
     /// ANNAHME: Eine Aufgabe ist jede Gruppe, die am Weg arbeitet, Lasten trägt oder Seile prüft, dazu Kranke versorgen und Flicken. Gipfelgang, Kranke hinunterbringen und wer in ein Lager umzieht, gehören zum Plan und bleiben nie liegen.
     /// </summary>
+    /// <summary>Wem der Leiter heute in die Aufgabe geredet hat, mit denen, deren Arbeit deshalb liegen bleibt.</summary>
+    private readonly List<(int Wem, Tagwerk Was, int[] Leute)> _hineingeredet = new();
+    private void HatHineingeredet(IReadOnlyList<(int Wem, Tagwerk Was, int[] Leute)> drein, IReadOnlyDictionary<int, Tagesauftrag> heute)
+    {
+        foreach (var (wem, was, leute) in drein.Where(h => h.Wem != Leiter && Von(h.Wem).Da && h.Leute.All(w => !heute.TryGetValue(w, out var a) || a.Was is Tagwerk.Ruhen or Tagwerk.Frei)).DistinctBy(h => h.Wem).ToArray())
+        { Folge(wem, Leiter, Folgeart.RedetHinein); Melde("berg.redet_rein", 8, Von(wem).Wo, new[] { Leiter, wem }).Mit(("arbeit", was)); }
+    }
     private void GibtAb(Dictionary<int, Tagesauftrag> r)
     {
         static int Rang(Tagwerk w) => w switch { Tagwerk.KrankeVersorgen => 0, Tagwerk.WegVorbereiten => 1, Tagwerk.LastenTragen => 2, Tagwerk.SeilePruefen => 3, Tagwerk.Flicken => 4, _ => -1 };
@@ -39,7 +46,8 @@ public sealed partial class Expedition
         var chef = Jetzt(Chef); var (selbst, an, _) = L.Abgeben(chef, aufgaben.Length, Da.Where(x => x.Nummer != Leiter && FuehrtTrupp(x) && x.M.Koerper.EntscheidetMit).Select(Jetzt).ToArray());
         for (int i = selbst; i < aufgaben.Length; i++)
         {
-            bool liegt = i >= selbst + an.Count || chef.Wesen.Hat(Wesen.Kontrollierend) && _redetRein[((long)(_saat ^ Heute.DayNumber) << 8) | (uint)i] < L.RedetReinJeTag; if (!liegt) continue;
+            bool hinein = i < selbst + an.Count && chef.Wesen.Hat(Wesen.Kontrollierend) && _redetRein[((long)(_saat ^ Heute.DayNumber) << 8) | (uint)i] < L.RedetReinJeTag, liegt = i >= selbst + an.Count || hinein; if (!liegt) continue;
+            if (hinein) _hineingeredet.Add((an[i - selbst].Nummer, aufgaben[i].Key.Was, aufgaben[i].Select(a => a.Wer).ToArray()));
             BleibtLiegen++; foreach (var a in aufgaben[i].ToArray()) r[a.Wer] = new(a.Wer, Tagwerk.Ruhen, a.Von, a.Von);
         }
     }
