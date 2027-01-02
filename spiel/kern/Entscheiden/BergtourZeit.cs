@@ -59,6 +59,17 @@ public sealed partial class Bergtour
     }
 
     /// <summary>
+    /// Am Ausgangspunkt hat der Spieler noch nicht entschieden, wo er schläft. Gerechnet wird wie auf der Routenseite: als planten sie die Nächte wie alle anderen (F75). Danach ist alles wie vorher.
+    /// </summary>
+    private T MitGedachtenNaechten<T>(Berggruppe g, Func<T> rechne)
+    {
+        if (g.NaechteGeplant || g.Nachtplan.Count > 0 || g.Stelle != 0 || g.Abwaerts || g.PlanAuf is null || g.PlanAb is null) return rechne();
+        var stand = g.Leute.Select(l => (l.Rationen, l.Geher.LastKg)).ToArray();
+        try { PlaneNaechte(g); return rechne(); }
+        finally { g.Nachtplan.Clear(); for (int i = 0; i < stand.Length; i++) (g.Leute[i].Rationen, g.Leute[i].Geher.LastKg) = stand[i]; }
+    }
+
+    /// <summary>
     /// Reicht ihr Schlafzeug für die Nächte auf dieser Route (EICHEN-O Punkt 4)? Geht den ganzen Weg hinauf und hinunter durch wie <see cref="BisZumZiel"/> und rechnet für jeden, wie kalt ihm in diesen Nächten und auf dem Weg dazwischen wird, bei gutem Wetter dieser Jahreszeit. Leer, wenn sie unterwegs nicht schlafen.
     /// </summary>
     internal Kaeltefolge[] Nachtkaelte(Berggruppe g)

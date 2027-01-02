@@ -38,18 +38,28 @@ public sealed partial class Spielwerte
         int tage = MitLagern ? 0 : Esstage(leute, p); if (!MitLagern) foreach (var x in packs) x.Add(new Packstueck { Teil = Essen, Menge = tage, Kg = tage * ration });
         var kann = Kann(leute, hoch); foreach (var x in gemeinsam.OrderByDescending(x => x.Kg)) packs[Enumerable.Range(0, n).MinBy(i => (packs[i].Sum(y => y.Kg) + x.Kg) / kann[i])].Add(x);
         if (Lehre?.Hat("wand") == true && Kindernaechte > 0 && packs.All(p => p.All(x => x.Teil != Teil.Nachzug)) && _kern.Lagerplaner.Packliste.Markt.Teil(Teil.Nachzug).Modelle.LastOrDefault(m => m.GibtEs(_z.Jahr)) is { } zug) packs[^1].Add(new Packstueck { Teil = Teil.Nachzug, Modell = zug.Id, Kg = zug.Kg });      // in Kalifornien ziehen sie die Säcke nach
-        packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = MitLagern ? p.Naechte : Naechte(Planlinie); _z.GepacktFuer = Packschluessel;
+        packs.Add(bleibt); _z.Packliste = packs; _z.GepacktFuer = Packschluessel; _z.Naechte = MitLagern ? p.Naechte : Naechte(Planlinie);
+        // Rechnet die Gruppe mit ihrem Gepäck mehr Nächte als gedacht, packt sie auch dafür Essen ein (F112). Tag für Tag, weil das Essen selbst wiegt und die Nächte verschiebt
+        for (int runde = 0; runde < 10 && !MitLagern && _z.Naechte < Entscheiden.Bergtour.NaechteZaehltBis && _z.Naechte + 1 > tage; runde++)
+        {
+            tage++; foreach (var x in packs.SkipLast(1)) { int i = x.FindIndex(y => y.Teil == Essen); x[i] = new Packstueck { Teil = Essen, Menge = tage, Kg = tage * ration }; }
+            _z.Naechte = Naechte(Planlinie);
+        }
     }
-    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; if (_esstageFuer == Packschluessel) return _esstage; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _esstage = _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei, Naechte(Planlinie)); _esstageFuer = Packschluessel; return _esstage; }
+    private int Esstage(Kletterer[] leute, Packergebnis p) { if (AufZeit && _leicht) return p.Naechte + 1; if (_esstageFuer == Packschluessel) return _esstage; var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie)); _esstage = _kern.EssenFuerSpieler(leute, p, auf, ab, Anfang, _z.Frei, Naechte(Planlinie, false)); _esstageFuer = Packschluessel; return _esstage; }
     /// <summary>So viele Nächte zählt die Rechnung höchstens. Dann reicht ihnen die Kraft auf diesem Weg gar nicht.</summary>
     private bool KraftReichtKaum => _z.Naechte >= Entscheiden.Bergtour.NaechteZaehltBis;
     private string Naechtewort(int n) => n == 0 ? T("seite.route_naechte_keine") : n >= Entscheiden.Bergtour.NaechteZaehltBis ? T("seite.route_naechte_viele", ("zahl", Fmt.Zahl(n))) : Fmt.Zahl(n);
     private int _esstage; private string? _esstageFuer;
     private readonly Dictionary<string, int> _naechte = new(StringComparer.Ordinal);
-    private int Naechte(Planlinie l)
+    private int Naechte(Planlinie l, bool mitGepaeck = true)
     {
-        string s = Packschluessel + "|" + Anfang.DayNumber + "|" + _t.Laeuft + "|" + (l.Eigene ? string.Join(',', l.Felder) : l.Route); if (_naechte.TryGetValue(s, out int n)) return n; if (_naechte.Count > 60) _naechte.Clear();
+        // Ist für diesen Weg schon gepackt, wird mit genau diesen Leuten und Rucksäcken gerechnet, wie beim Losgehen. Sonst mit einer üblichen Ausrüstung (F75)
+        var gepackt = mitGepaeck && !_t.Laeuft && _z.Packliste is not null && _z.GepacktFuer == Packschluessel && Weg(l) == Weg(Planlinie) ? Gepackt() : null;
+        string s = Packschluessel + "|" + Anfang.DayNumber + "|" + _t.Laeuft + "|" + Weg(l) + "|" + (gepackt is null ? "" : string.Join(',', gepackt.Select(r => r.Kg.ToString("R", System.Globalization.CultureInfo.InvariantCulture)))); if (_naechte.TryGetValue(s, out int n)) return n; if (_naechte.Count > 60) _naechte.Clear();
+        if (gepackt is not null) return _naechte[s] = Math.Max(Kindernaechte, _kern.NaechteDerAufstellung("naechte|" + s, () => Aufstellung(Anfang, true), _z.Teams[0].Leute));
         var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(l)); return _naechte[s] = Math.Max(Kindernaechte, _kern.NaechteFuerSpieler(_z.Teams[0].Leute.Select(K).ToArray(), auf, ab, Anfang, _z.Frei));
+        static string Weg(Planlinie x) => x.Eigene ? string.Join(',', x.Felder) : x.Route ?? "";
     }
     public int? Naechteplan(string route) => MitLagern || !Betritt() || _z.Teams[0].Leute.Count == 0 ? null : Naechte(_z.Frei && FreieLinie(route) is { } frei ? frei : new Planlinie { Route = route, Gegend = _z.Gebiet, Ziel = _z.Berg });
     /// <summary>Was die eigene Figur für diese Linie, dieses Team und diese Zeit für nötig hält, und wie hoch es hinaufgeht.</summary>

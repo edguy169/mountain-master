@@ -122,6 +122,8 @@ public sealed partial class Spielkern
     }
     /// <summary>So viele Nächte rechnet diese Gruppe auf diesem Weg, genauso gerechnet wie später am Berg (FIX-13, Fund 75).</summary>
     internal int NaechteFuerSpieler(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei) => Probe(leute, auf, ab, tag, frei, (t, g) => t.Naechteplan(g));
+    /// <summary>Dasselbe für die Gruppe, wie sie mit dem Gepackten losgeht. Gerechnet an einer Kopie, nichts beginnt (F75).</summary>
+    internal int NaechteDerAufstellung(string saat, Func<Berggruppe> stelle, IReadOnlyCollection<int> wer) => NurGerechnet(saat, () => { var g = stelle(); return new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende!.Ordner, Beginn = DateOnly.FromDateTime(g.Beginn), Ausgangspunkt = g.Auf.Stellen[0].FeldVon }, Wuerfel).Naechteplan(g); }, wer);
     /// <summary>Gehört für die Nächte auf dieser Route ein Zelt dazu? Dieselbe Frage wie bei allen anderen Gruppen (EICHEN-O Punkt 4).</summary>
     internal bool ZeltNoetig(Kletterer[] leute, Weg auf, Weg ab, DateOnly tag, bool frei) => Probe(leute, auf, ab, tag, frei, (t, g) => t.Zeltplan(g));
     /// <summary>Wird jemandem mit dem, was sie gepackt haben, in den Nächten auf der Route zu kalt?</summary>

@@ -46,11 +46,19 @@ public sealed partial class Spielwerte
     }
     private const string KleineresZiel = "kleineres_ziel", KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", HeimFrage = "heim", Sturm = "sturm", Beben = "beben", Suchen = "suchen", EssenAus = "essen";
 
+    /// <summary>Die Gruppe, wie sie mit dem Gepackten losgeht. Auch die Seiten davor rechnen mit ihr (F75).</summary>
+    private Entscheiden.Berggruppe Aufstellung(DateOnly tag, bool neu)
+    {
+        var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, Gepackt().Any(l => l.Ausstattung.Hat(Teil.Seil))); var g = _kern.Gelaende!; if (_z.Abstieg.Length > 0) ab = _kern.GewaehlterAbstieg(auf, ab, _z.Abstieg);
+        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit, ohneSeil: _z.Stil == Leiten.Expeditionsart.AlleinOhneSeil, flaschenplan: _z.Flaschenplan, ohneFlasche: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb ? WerOhne(_z.Teams[0].Leute.Contains(_z.Leitet) ? _z.Leitet : _t.Ich, Gepackt().Select(p => _kern.MitgliedMit(p, p.Wer == _t.Ich)).ToArray(), new HashSet<int>(), linie, tag).Ohne : null, uhr: _z.Losgehzeit); gr.ZeltDabei = ZeltGepackt; gr.Bescheid = _z.Bescheid;
+        return gr;
+    }
+
     /// <summary>Die eigene Seilschaft steht am Ausgangspunkt. Losgehen ist eine eigene Entscheidung.</summary>
     private void StelleTour(DateOnly tag, bool neu)
     {
-        var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, Gepackt().Any(l => l.Ausstattung.Hat(Teil.Seil))); var g = _kern.Gelaende!; if (_z.Abstieg.Length > 0) ab = _kern.GewaehlterAbstieg(auf, ab, _z.Abstieg); int gipfel = _kern.GipfelVon(auf);
-        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb, funk: _z.Funk, radio: _z.Radio, ziel: Wichtigkeit, ohneSeil: _z.Stil == Leiten.Expeditionsart.AlleinOhneSeil, flaschenplan: _z.Flaschenplan, ohneFlasche: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb ? WerOhne(_z.Teams[0].Leute.Contains(_z.Leitet) ? _z.Leitet : _t.Ich, Gepackt().Select(p => _kern.MitgliedMit(p, p.Wer == _t.Ich)).ToArray(), new HashSet<int>(), linie, tag).Ohne : null, uhr: _z.Losgehzeit); gr.ZeltDabei = ZeltGepackt; gr.Bescheid = _z.Bescheid; _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel); TraegerMit(gr, g.Z[linie.Start], tag, neu); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
+        var gr = Aufstellung(tag, neu); var (auf, ab) = (gr.Auf, gr.Ab); var linie = _kern.Ansicht.LinieAus(Planlinie); var g = _kern.Gelaende!; int gipfel = _kern.GipfelVon(auf);
+        _kern.LandDerSeite = _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel); TraegerMit(gr, g.Z[linie.Start], tag, neu); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
         BestimmeAnfuehrer(gr); tour.Beginne(gr); UebeEin(); tour.Spielweise = _kern.Voreinstellung(gr.Leute.First(l => l.Nummer == _t.Ich), auf, ab, gr.Beginn);
     }
 
