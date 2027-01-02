@@ -49,13 +49,14 @@ public static class AnfragenTests
         double offen = Nach(false), zu = Nach(true); Console.WriteLine($"  nach zwölf Abenden {offen:0.0}, verschlossen {zu:0.0}"); Ist.Wahr(offen > zu && zu > 50, "langsamer, aber auch");
     }
 
+    // Feste Route, an der Haken wirklich helfen. "Die erste Route mit Fels 6" ist seit den neuen Routen eine, die man ohnehin frei klettert
     [Pruefung]
     public static void Ohne_Seil_wird_auch_fern_ohne_Seil_geklettert()       // Anfrage 67 Punkt 1
     {
         var erwartet = new Dictionary<Kletterstil, Tourstil>(); foreach (var stil in Enum.GetValues<Kletterstil>())
         {
             var t = Themenwahl.Nur("fern", "zeit", "leute"); var k = Weltprobe.Neu(60, 2, t); var wer = k.Bestand.Lebende.First(m => k.Leute.KannKlettern(m.Nummer) && k.Fahrten.Von(m.Nummer).Count == 0).Nummer; for (int i = 0; i < 10; i++) k.Bestand[wer].Kletterer.Koennen[i] = 8; Tourstil? wie = null; k.Verteiler.Hoere<FerneTourVorbei>("pruefung", m => { if (m.Fahrt.Leiter == wer) wie = m.Stil; });
-            var (berg, route) = MountainMaster.Tests.Karriere.Fern.Fernwelt.Ziele(k).Where(z => z.StartsWith("OBJ_ALPS", StringComparison.Ordinal)).SelectMany(z => k.Fern.Routen(z).Where(r => r.Bekannt && r.Fels == 6 && r.Eis == 0).Select(r => (z, r.Id))).First(); for (int mal = 0; mal < 6 && wie is null && k.Bestand.Lebt(wer); mal++) { var f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Tour, berg, route, wer, new[] { wer }, new DateOnly(1963 + mal, 7, 20), 8) { Stil = stil }).Fahrt!; for (int i = 0; i < 400 && k.Fahrten.Finde(f.Nr) is not null; i++) k.Weiter(1); }
+            var (berg, route) = MountainMaster.Tests.Karriere.Fern.Fernwelt.Ziele(k).Where(z => z.StartsWith("OBJ_ALPS", StringComparison.Ordinal)).SelectMany(z => k.Fern.Routen(z).Where(r => r.Id == "ROUTE_CAMPANILE_BASSO_VIA_GRAFFER_MIOTTO").Select(r => (z, r.Id))).First(); for (int mal = 0; mal < 6 && wie is null && k.Bestand.Lebt(wer); mal++) { var f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Tour, berg, route, wer, new[] { wer }, new DateOnly(1963 + mal, 7, 20), 8) { Stil = stil }).Fahrt!; for (int i = 0; i < 400 && k.Fahrten.Finde(f.Nr) is not null; i++) k.Weiter(1); }
             Ist.Wahr(wie is not null, stil + ": die Tour ging zu Ende"); erwartet[stil] = wie!; Console.WriteLine($"  {stil}: ohne Seil {wie!.OhneSeil}, frei {wie.Frei}, {route}");
         }
         Ist.Wahr(erwartet[Kletterstil.OhneSeil].OhneSeil && erwartet[Kletterstil.Frei].Frei && !erwartet[Kletterstil.Ueblich].OhneSeil && !erwartet[Kletterstil.Ueblich].Frei, "wer es will, geht ohne Seil oder ohne Haken, sonst nimmt man, was hilft");
