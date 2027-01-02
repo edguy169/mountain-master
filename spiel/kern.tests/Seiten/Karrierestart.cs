@@ -29,7 +29,9 @@ internal static class Karrierestart
         var t = was.Split(' '); switch (t[0])
         {
             case "tour": { var (k, ich, fr) = Welt(kern); Fahre(k, Plane(k, ich, t.Length > 1 ? t[1] : Matterhorn, Fahrtart.Tour, fr[0], ich)); return k; }
-            case "expedition": { var (k, ich, fr) = Welt(kern, Berufe.Reich, 200000); var f = Plane(k, ich, t.Length > 1 ? t[1] : Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Expeditionsprobe.Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); if (k.Offen("expeditionen/antrag") is { } q) k.Fragen.Beantworte(q.Nr, 0); Fahre(k, f); return k; }
+            case "expedition": { var (k, ich, fr) = Welt(kern, Berufe.Reich, 200000, t.Length > 2 ? int.Parse(t[2], System.Globalization.CultureInfo.InvariantCulture) : 8); var f = Plane(k, ich, t.Length > 1 ? t[1] : Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Expeditionsprobe.Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); if (k.Offen("expeditionen/antrag") is { } q) k.Fragen.Beantworte(q.Nr, 0); Fahre(k, f); return k; }
+            // Wie „expedition“, aber ein Freund leitet
+            case "expedition_mit": { var (k, ich, fr) = Welt(kern, Berufe.Reich, 200000); var f = Plane(k, fr[0], t.Length > 1 ? t[1] : Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Expeditionsprobe.Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); if (k.Offen("expeditionen/antrag") is { } q) k.Fragen.Beantworte(q.Nr, 0); Fahre(k, f); return k; }
             case "fuehrer": { var (k, _, _) = Welt(kern, Berufe.Bergfuehrer); foreach (var d in new[] { DayOfWeek.Friday, DayOfWeek.Saturday, DayOfWeek.Sunday }) k.Kalender.SetzeWochentag(d, new Tagesplan(new Tat("arbeit"))); for (int i = 0; i < 400 && !(Fuehrung(k) is { Skikurs: false } f && k.Zeit.HatKarte(f.Ziel)); i++) { k.Weiter(1); Antworte(k); } return k; }
             // Ein Angebot einer Firma am Everest (P166), 1996 und gleich angekommen
             case "firma":

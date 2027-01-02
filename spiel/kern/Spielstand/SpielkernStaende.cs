@@ -130,6 +130,8 @@ public sealed partial class Spielkern
     /// <summary>Nach dem Laden steht der passende Modus offen: in der Karriere eine ihrer Seiten, sonst nie eine davon.</summary>
     private void OeffneModus()
     {
+        // Ein Bericht, den noch niemand gelesen hat, kommt zuerst. Erst danach weiß die Welt, wer tot ist (WM-FUNDE, S F1)
+        if (Karrierewelt is not null && !Werte.TourLaeuft && Ablauf.Seite == Seiten.Seitennamen.Bericht) return;
         if (Karrierewelt is not null && !Werte.TourLaeuft && (!Karriereseitennamen.Gehoert(Ablauf.Seite) || !Karrierewelt.SpielerLebt && Ablauf.Seite == Karriereseitennamen.Zuhause)) Ablauf.Geladen(Karrierewelt.SpielerLebt ? Karriereseitennamen.Zuhause : Karriereseitennamen.Ende);
         else if (Karrierewelt is null && Karriereseitennamen.Gehoert(Ablauf.Seite)) Ablauf.Geladen(Seiten.Seitennamen.Start);
     }

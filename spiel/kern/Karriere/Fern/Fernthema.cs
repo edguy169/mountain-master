@@ -146,7 +146,7 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
         if (a.Geschafft && a.Gipfeltag is { } g && g <= K.Heute) Eroeffne(x, a, g);
         while (x.Bekannt < a.Ereignisse.Count && a.Ereignisse[x.Bekannt] is var e && e.Tag <= K.Heute)
         {
-            x.Bekannt++; if (e.Art != Fernart.Verletzt) { K.Leute.Stirbt(e.Wer, e.Art == Fernart.Tot || AndereDort(x, e.Tag) ? Todesart.AmBerg : Todesart.Verschollen, x.Ziel, (Todesursache)e.Zahl); continue; } if (!K.Bestand.Lebt(e.Wer)) continue;
+            x.Bekannt++; if (e.Art != Fernart.Verletzt) { K.Leute.Stirbt(e.Wer, e.Art == Fernart.Tot || AndereDort(x, e.Tag) ? Todesart.AmBerg : Todesart.Verschollen, x.Ziel, (Todesursache)e.Zahl, e.Tag); continue; } if (!K.Bestand.Lebt(e.Wer)) continue;
             int stufe = e.Zahl % 10; Melde(new AmBergVerletzt(e.Wer, (Zustandsart)(e.Zahl / 10), (Stufe)stufe, e.Tage)); if (stufe >= (int)Stufe.Mittel) K.Leute.Verletze(e.Wer, e.Tag.AddDays(e.Tage), stufe);
         }
     }

@@ -10,6 +10,8 @@ public sealed record Knopf(string Id, string Text, Func<string?> Tun, string Gru
     public bool An { get; init; }
     /// <summary>Eine Farbe aus karriere.css, leer für die übliche.</summary>
     public string Ton { get; init; } = "";
+    /// <summary>Zeigt nur etwas und ändert nichts. Wer aufgehört hat, kann nur noch solche drücken (WM-FUNDE, O F25).</summary>
+    public bool NurAnsehen { get; init; }
 }
 
 /// <summary>Knöpfe nebeneinander, von denen einer gilt, mit einem Wort davor oder ohne.</summary>
@@ -66,7 +68,7 @@ public sealed record Block(string Id, string Titel, string Ort, bool Papier, IRe
 public abstract class Blattseite : Karriereseite
 {
     /// <summary>Ein Knopf, der auf eine andere Seite führt.</summary>
-    protected static Knopf Zu(string id, string text, string seite, Action? vorher = null) => new(id, text, () => { vorher?.Invoke(); return seite; });
+    protected static Knopf Zu(string id, string text, string seite, Action? vorher = null) => new(id, text, () => { vorher?.Invoke(); return seite; }) { NurAnsehen = seite != Karriereseitennamen.Tour };
     private protected Blattseite(Spielkern kern, Karriereablauf ablauf, string name, string text, params Angabe[] mehr) : base(kern, ablauf, name, text, mehr.Prepend(new Angabe("bloecke", Typ.Liste, BlockText)).Prepend(new Angabe("titel", Typ.Text, "Überschrift der Seite, kann leer sein")).Prepend(new Angabe("reiter", Typ.Liste, "Knöpfe neben der Überschrift, von denen einer gilt")).Prepend(new Angabe("oben", Typ.Liste, "Knöpfe ganz rechts neben der Überschrift")).Prepend(new Angabe("zurueck", Typ.Text, "Beschriftung des Pfeils, leer ohne")).ToArray())
     {
         Auswahl("knopf", "Ein Knopf in einem Kasten (Antwort werte oder zeige)", d => Finde(Text(d, "id")) is { Grund.Length: 0 } k ? k.Tun() : null, new Angabe("id", Typ.Text, "Kennung des Knopfs"));
@@ -77,6 +79,8 @@ public abstract class Blattseite : Karriereseite
     }
     private const string BlockText = "die Kästen der Seite, je id, titel, ort (links, rechts, breit), papier (ja oder nein), text (fertige Sätze), zeilen (je id, name, wert, art, gesicht (fehlt ohne), pfeile (ja oder nein), liste und stelle, knoepfe, vorn, unten, klick (die ganze Zeile ist ein Knopf), kopf (Zwischenüberschrift) und balken (0 bis 10), die letzten fehlen ohne), knoepfe (je id, text, grund (warum er nicht geht, leer, wenn er geht), haupt, an und ton), hin (die Überschrift als Knopf, fehlt ohne), zahlen (wie zeilen, nebeneinander), wahl (je name und knoepfe), schilder, neben, gesicht, suche (Text im Suchfeld, fehlt ohne), suchwort (was im leeren Suchfeld steht) und foto (ordner, nebenan, ziel, route, felder, umriss (Punkte von 0 bis 1) und titel, fehlt ohne)";
 
+    /// <summary>Was auf allen Seiten steht, wenn die eigene Figur tot ist.</summary>
+    protected Block EndeBlock => new Block("ende", T("karriere_zuhause.ende"), "breit", true, Array.Empty<Blattzeile>()) { Text = new[] { K.Bestand.Finde(K.Spieler) is { Todestag: { } t } m ? T("karriere_zuhause.gestorben", ("name", m.Name), ("tag", F.Tag(t))) : T("karriere_zuhause.niemand") } };
     protected abstract IEnumerable<Block> Bloecke();
     protected virtual string Titel => "";
     protected virtual string? Zurueck => null;
@@ -86,8 +90,12 @@ public abstract class Blattseite : Karriereseite
     protected virtual void Suche(string text) { }
     protected virtual void Mehr(JsonObject o) { }
 
-    private Knopf? Finde(string id) => Bloecke().SelectMany(b => b.AlleKnoepfe).Concat(Reiter).Concat(Oben).FirstOrDefault(k => k.Id == id);
-    private Blattzeile? Zeile(string id) => Bloecke().SelectMany(b => b.Zeilen).FirstOrDefault(z => z.Id == id && z.Pfeile is not null);
+    /// <summary>Nach dem Aufhören bleibt alles zum Ansehen da, aber ohne die Knöpfe und Pfeile, die etwas ändern.</summary>
+    private bool NurLesen => K.SpielerLebt && Vorbei;
+    private Knopf[] Erlaubt(IEnumerable<Knopf> l) => NurLesen ? l.Where(k => k.NurAnsehen).ToArray() : l.ToArray();
+    private IEnumerable<Block> Kaesten() => !NurLesen ? Bloecke() : Bloecke().Select(b => b with { Knoepfe = Erlaubt(b.Knoepfe), Wahl = b.Wahl.Select(w => w with { Knoepfe = Erlaubt(w.Knoepfe) }).Where(w => w.Knoepfe.Length > 0).ToArray(), Zeilen = b.Zeilen.Select(z => z with { Knoepfe = Erlaubt(z.Knoepfe), Pfeile = null, Liste = null, Klick = z.Klick is { NurAnsehen: true } k ? k : null }).ToArray() });
+    private Knopf? Finde(string id) => Kaesten().SelectMany(b => b.AlleKnoepfe).Concat(Erlaubt(Reiter)).Concat(Erlaubt(Oben)).FirstOrDefault(k => k.Id == id);
+    private Blattzeile? Zeile(string id) => Kaesten().SelectMany(b => b.Zeilen).FirstOrDefault(z => z.Id == id && z.Pfeile is not null);
 
     protected sealed override void Fuelle(JsonObject o)
     {
@@ -97,9 +105,9 @@ public abstract class Blattseite : Karriereseite
             var q = new JsonObject { ["id"] = z.Id, ["name"] = z.Name, ["wert"] = z.Wert, ["art"] = z.Art, ["frei"] = true, ["pfeile"] = z.Pfeile is not null, ["knoepfe"] = Liste(z.Knoepfe.Select(K1)) }; if (z.Bild is not null) q["gesicht"] = z.Bild; else if (z.Gesicht != 0) q["gesicht"] = Gesicht(z.Gesicht);
             if (z.Liste is { } l) { q["liste"] = Texte(l); q["stelle"] = z.Stelle; } if (z.Vorn.Length > 0) q["vorn"] = z.Vorn; if (z.Unten.Length > 0) q["unten"] = z.Unten; if (z.Klick is not null) q["klick"] = K1(z.Klick); if (z.Kopf) q["kopf"] = true; if (z.Balken >= 0) q["balken"] = z.Balken; return q;
         }
-        o["reiter"] = Liste(Reiter.Select(K1)); o["oben"] = Liste(Oben.Select(K1));
+        o["reiter"] = Liste(Erlaubt(Reiter).Select(K1)); o["oben"] = Liste(Erlaubt(Oben).Select(K1));
         o["titel"] = Titel; o["zurueck"] = Zurueck is null ? "" : T("karriere_zuhause.zurueck");
-        o["bloecke"] = Liste(Bloecke().Select(b =>
+        o["bloecke"] = Liste(Kaesten().Select(b =>
         {
             var j = new JsonObject
             {

@@ -9,6 +9,7 @@
 .wm .offen { min-width: 30px; height: 30px; padding: 0 8px; border-radius: 15px; border: 0; background: var(--achtung); color: #23221E; font-weight: 700; font-size: 15px; }
 .wm .nav div.ich { cursor: default; }
 .halte { flex: none; padding: 9px 28px; display: flex; flex-wrap: wrap; gap: 4px 28px; background: rgba(232, 174, 92, 0.13); border-bottom: 1px solid var(--kante); color: #F0D3A4; font-size: 16px; max-height: 62px; overflow: hidden; }
+.halte button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; text-align: left; }
 
 /* ---- Kästen mit Zeilen ---- */
 .wm .block { min-height: 0; gap: 12px; } .wm .kasten.block { padding: 18px 22px; } .wm .papier.block .blatt { height: auto; padding: 20px 24px; gap: 12px; }

@@ -135,7 +135,8 @@ public interface ILeute
     void Verletze(int wer, DateOnly bis, int schwere);
     /// <summary>Der eine Weg, auf dem jemand stirbt, egal wo und woran. Meldet <see cref="Gestorben"/>. Ist er schon tot, passiert nichts.</summary>
     /// <param name="ziel">Kennung des Bergs, leer wenn es nicht am Berg war.</param>
-    void Stirbt(int wer, Todesart art, string ziel = "", Todesursache ursache = Todesursache.Keine);
+    /// <param name="am">An welchem Tag es war, wenn man es erst später erfährt, etwa nach der Tour. Ohne Angabe heute.</param>
+    void Stirbt(int wer, Todesart art, string ziel = "", Todesursache ursache = Todesursache.Keine, DateOnly? am = null);
     /// <summary>Er zieht um (P205). Wohnung und Kosten sind Sache von Thema 6.</summary>
     void ZiehtUm(int wer, string heimat);
     /// <summary>Er hat etwas gelernt, etwa im Klettergarten. Passung, Talent und Bremse rechnet Thema 2 dazu (P55, P56).</summary>

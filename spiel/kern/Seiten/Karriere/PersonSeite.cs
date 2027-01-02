@@ -151,7 +151,7 @@ public sealed partial class PersonSeite : Karriereseite
     private JsonObject Faehig(Mensch p)
     {
         int w = p.Nummer; if (p.Art == Personenart.Angehoeriger) return new JsonObject();
-        if (!p.Lebt) return Faehigkasten(T(P + "beste_jahre"), false, Alle.Select(f => Zeile(Faehigwort(f), -1, Kann(p.Kletterer[f]))), Array.Empty<string>());
+        if (!p.Lebt) return Faehigkasten(T(P + "zuletzt"), false, Alle.Select(f => Zeile(Faehigwort(f), -1, Kann(p.Kletterer[f]))), Array.Empty<string>());
         if (!Ich(w)) { var l = Alle.Select(f => (F: f, E: K.SpielerLebt ? K.Beziehungen.Schaetzt(K.Spieler, w, f) : new Einschaetzung(p.Kletterer[f], p.Kletterer[f]))).ToArray(); return Faehigkasten(T(P + (l.All(x => x.E.Genau) ? "kennst_gut" : "geschaetzt")), false, l.Select(x => Zeile(Faehigwort(x.F), -1, Kann(x.E))), Array.Empty<string>()); }
         if (_zahlen) { var b = Faehigkasten("", true, Enumerable.Range(1, 10).Select(i => Zeile(Jahr(i), -1, Kann(i))), Array.Empty<string>()); b["erklaert"] = true; return b; }
         // Die eigenen Werte kennt man genau, so wie sie heute sind, mit Form, Alter und Verletzungen
@@ -200,7 +200,7 @@ public sealed partial class PersonSeite : Karriereseite
     private IEnumerable<JsonObject> Beste(Mensch p)
     {
         var chronik = K.Ruhm.ChronikVon(p.Nummer); var touren = K.Ruhm.TourenVon(p.Nummer);
-        return K.Ruhm.Leistungen(p.Nummer).Where(l => l.Art is Leistungsart.Tour or Leistungsart.Frueher or Leistungsart.NurImTeam || l.Art == Leistungsart.Sammelziel && Ich(p.Nummer)).Where(l => l.FahrtNr == 0 || touren.FirstOrDefault(t => t.Ziel == l.Ziel && t.Tag.Year == l.Jahr) is not { } t || KenntTour(p.Nummer, t)).Take(Bestenliste)
+        return K.Ruhm.Leistungen(p.Nummer).Where(l => l.Art is Leistungsart.Tour or Leistungsart.Frueher || l.Art == Leistungsart.Sammelziel && Ich(p.Nummer)).Where(l => l.FahrtNr == 0 || touren.FirstOrDefault(t => t.Ziel == l.Ziel && t.Tag.Year == l.Jahr) is not { } t || KenntTour(p.Nummer, t)).Take(Bestenliste)
             .Select(l => Tourzeile(l, chronik, touren.FirstOrDefault(t => t.Ziel == l.Ziel && t.Tag.Year == l.Jahr && l.FahrtNr != 0) is { } t ? Mit(t, p.Nummer) : ""));
     }
     private JsonObject Tourzeile(Leistungseintrag l, IReadOnlyList<Chronikeintrag> chronik, string mit) => new() { ["jahr"] = Jahr(l.Jahr), ["was"] = Leistungsname(l, chronik), ["mit"] = mit };

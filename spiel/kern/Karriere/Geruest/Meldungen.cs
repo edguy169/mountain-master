@@ -54,6 +54,8 @@ public sealed class Verteiler
 
     /// <summary>Wie viele Meldungen seit dem Start zugestellt sind, für Prüfungen.</summary>
     public long Zugestellt { get; private set; }
+    /// <summary>Zählt mit, wie oft sich in der Welt etwas getan hat. Daran sieht die Seite, ob ein Klick etwas geändert hat, das gespeichert werden muss.</summary>
+    public long Schritte { get; private set; }
 
     /// <summary>Hört eine Art von Meldung. Themen nehmen dafür ihr eigenes Auf, das hier ist für Prüfungen und Werkzeuge.</summary>
     public void Hoere<T>(string von, Action<T> tun) where T : Meldung
@@ -65,7 +67,7 @@ public sealed class Verteiler
     /// <summary>Sagt allen, die es hören wollen, was passiert ist.</summary>
     public void Melde(Meldung m)
     {
-        m.Tag = _k.Heute;
+        m.Tag = _k.Heute; Schritte++;
         _offen.Enqueue(m);
         if (_tiefe == 0) Leere();
     }
@@ -73,7 +75,7 @@ public sealed class Verteiler
     /// <summary>Führt etwas am Stück aus. Was dabei gemeldet wird, kommt erst danach an.</summary>
     public void Schritt(Action tun)
     {
-        _tiefe++;
+        _tiefe++; Schritte++;
         try { tun(); }
         finally { _tiefe--; }
         if (_tiefe == 0) Leere();

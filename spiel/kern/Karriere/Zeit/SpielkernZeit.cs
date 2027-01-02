@@ -24,6 +24,9 @@ public sealed partial class Spielkern
     /// </summary>
     public Bewegung.Ausstattung? AusstattungAusDerWelt(int wer) => Karrierewelt is { SpielerAmBerg: { } f } k && f.Leute.Contains(wer) && k.Bestand.Lebt(wer) ? k.Geld.FuerDenBerg(wer, f.Leute) : null;
 
+    /// <summary>An welchem Tag jemand auf der Karte des Spielers gestorben ist, null, wenn das niemand aufgeschrieben hat (WM-FUNDE, S F17).</summary>
+    internal DateOnly? TodestagAmBerg(int wer) => Expedition?.Leute.FirstOrDefault(l => l.Nummer == wer)?.Tod?.Tag ?? Bergtour?.Verlauf.Vorfaelle.LastOrDefault(v => v.Kletterer == wer && v.Art == Leiten.Vorfallart.Tot)?.Tag;
+
     /// <summary>Was die Leute auf der Expedition des Spielers lernen (FIX-9). Es bleibt auf dem Rückmarsch da und geht erst zuhause an die Welt. Außerhalb der Karriere zählt niemand mit.</summary>
     internal Karriere.Fern.Expeditionslernen? Lernbuch { get; private set; }
 

@@ -86,11 +86,11 @@ public sealed class Bestand
     }
 
     /// <summary>Nur für Thema 2, alle anderen rufen <see cref="ILeute.Stirbt"/>. Gibt nein, wenn er schon tot ist.</summary>
-    internal bool IstGestorben(int nummer)
+    internal bool IstGestorben(int nummer, DateOnly? am = null)
     {
         var p = this[nummer];
         if (!p.Lebt) return false;
-        p.Todestag = _k.Heute;
+        p.Todestag = am is { } tag && tag < _k.Heute ? tag : _k.Heute;
         _lebende.Remove(p);
         return true;
     }

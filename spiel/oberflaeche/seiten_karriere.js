@@ -40,7 +40,7 @@
             h('button', '.menuezeichen', { bei: s(seite, 'menue'), beschriftung: t('seite.alle_menue'), merk: 'menue' }, B.zeichen('menue', 22, 1.7))
           ])
         ]),
-        k.halte.length ? h('div', '.halte', { role: 'status' }, k.halte.map(function (x) { return h('span', '', null, x.text); })) : null,
+        k.halte.length ? h('div', '.halte', { role: 'status' }, k.halte.map(function (x) { return x.id ? h('button', '', { bei: s(seite, 'person', { id: x.id }), merk: 'halt' + x.id }, x.text) : h('span', '', null, x.text); })) : null,
         inhalt
       ])
     ]);

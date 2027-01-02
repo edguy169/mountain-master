@@ -70,6 +70,8 @@ public abstract class Karriereseite : WerteSeite
     protected abstract void Fuelle(JsonObject o);
 
 
+    /// <summary>„Du bist am Berg“ steht nur da, solange es stimmt, nicht auf dem Heimweg und nicht nach dem Tod (WM-FUNDE, S F25).</summary>
+    private bool Gilt(Halt h) => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung) && (h.Grund != Anhaltegrund.AmBerg || K.SpielerLebt && K.SpielerAmBerg is not null) && (K.SpielerLebt || h.Wer != K.Spieler);
     private JsonObject Kopf()
     {
         var ich = K.Bestand.Finde(K.Spieler);
@@ -80,7 +82,7 @@ public abstract class Karriereseite : WerteSeite
             ["gesund"] = ich is { Lebt: true } && K.Leute.KrankBis(ich.Nummer) is null, ["zustand"] = ich is null ? new JsonObject() : Zustand(ich.Nummer), ["lage"] = K.Lage.ToString().ToLowerInvariant(),
             ["fragen"] = T("karriere_zuhause.fragen_offen"), ["seiten"] = Liste(Karriereseitennamen.MenueVon(K).Select(s => new JsonObject { ["id"] = s, ["name"] = T("karriere_zuhause.nav_" + s["karriere_".Length..]), ["an"] = s == Menuepunkt })), ["vorbei"] = Vorbei, ["offen"] = K.Fragen.Offen.Count,
             ["name"] = ich?.Name ?? "", ["gesicht"] = ich is null ? new JsonObject() : Gesicht(ich.Nummer),
-            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Where(h => h.Grund is not (Anhaltegrund.Frage or Anhaltegrund.Einladung)).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["text"] = h.Text is { } t ? Satz(t) : T("karriere_zuhause.halt_" + h.Grund.ToString().ToLowerInvariant(), ("name", NameVon(h.Wer))) })),
+            ["halte"] = Liste((_ablauf.Zuletzt?.Halte ?? Array.Empty<Halt>()).Where(Gilt).Select(h => new JsonObject { ["grund"] = h.Grund.ToString().ToLowerInvariant(), ["wer"] = NameVon(h.Wer), ["id"] = h.Wer != 0 && h.Wer != K.Spieler && K.Bestand.Finde(h.Wer) is not null ? Nr(h.Wer) : "", ["text"] = Satz(h.Text ?? K.Haltsatz(h.Grund, h.Wer)) })),
         };
     }
 
