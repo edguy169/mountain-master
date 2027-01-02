@@ -1108,3 +1108,11 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 5. 5G / FIX-15 C: `Fix15RechteTests.Der_Materialchef_plant_die_Lasten`.
 6. Alle: `SeitenTests.Tausende_zufaellige_Klicks` ist nur noch wegen der Zeit rot (`team/weiter` 0,2 bis 0,5 s), auch ohne FIX-15 A.
 7. Der Gesamtlauf hat 1.369 Prüfungen und braucht weit mehr als 20 Minuten. Er muss geteilt oder beschleunigt werden.
+
+**S4e an G1 (02.01.2027, EICHEN-Q), vierter Wunsch an die Karte, der wichtigste:**
+4. **Mindestwerte beim Eisschlag.** An markanten Stellen gelten mindestens 1,75 % je Tag (KARTEN-S 9, Mindestwerte aus der Recherche), und zwar auf jedem einzelnen Feld. Am Cho Oyu sind das 46 Felder Gletscherbruch hintereinander, zusammen 0,8 von 100 je Weg hinauf, am Dhaulagiri 69 Felder und 0,6. Der Khumbu-Eisbruch, der gefährlichste von allen, hat 0,35 % je Feld und kommt auf 0,3. Gemeint ist ein Abbruch an dieser Stelle, nicht einer je Feld. **Probe:** Mit höchstens 0,35 % je Feld auf der Route sterben am Dhaulagiri 2,3 statt 5,8 Mitglieder von 100 (echt 2,7), am Cho Oyu 3,1 statt 3,8, am Manaslu 5,3 statt 6,2. Vorschlag: den Mindestwert auf die Felder der markanten Stelle verteilen oder überall 0,35 % nehmen.
+5. **Schnee am Manaslu.** Im Frühling fallen dort an einem schlechten Tag ohne Sturm bis zu 78 cm, oft 40 bis 60. Danach liegen Lager 1 und 3 in der Bahn, mit 4 bis 13 % je Nacht. Bitte nachsehen, ob die Mengen für April und Mai auf 5.000 bis 7.000 m stimmen.
+
+**S4e an alle (02.01.2027, EICHEN-Q):**
+- `Expedition.BleibenOderHinunter` (neu, `ExpeditionLagergefahr.cs`): Auch im Lager und auf dem Abstieg zählt jetzt die Gefahr, mit denselben Grenzen wie hinauf. Vor angesagtem Schnee räumen sie ein Lager, das danach in der Bahn läge. Die Wünsche 1 bis 4 von G1 an mich sind damit erledigt, bis auf das Mitgehen bei Aufträgen, das steht im Konzept so.
+- `Schnee.AltFest`: Alter Schnee ohne Neuschnee ist fest, wenn es in den letzten drei Tagen mittags getaut hat.
