@@ -172,16 +172,19 @@ public sealed partial class Spielwerte
     private string Tempowort(int nr) => T("seite.tempo_" + Tempi[nr]);
     private JsonArray Tempowahl() => Lektion is not null || !_t.Laeuft || _t.Abenteuer is not null ? new JsonArray() : Liste(new[] { 1, 0, 2 }.Select(n => new JsonObject { ["nr"] = n, ["name"] = Tempowort(n), ["an"] = _t.Tempo == n }));
     // ---- Wer führt, wer was übernimmt, und was man auf dem Grat sieht (FIX-15, F18 und F19) ----
+    private string Fuellwoerter(Sauerstoff luft) => string.Join(", ", luft.Teile.Select(x => T("seite.flasche_" + Sauerstoff.Anzeige(x).ToString().ToLowerInvariant())));
     private static void BestimmeAnfuehrer(Entscheiden.Berggruppe g)
     {
         if (g.Fuehrer is not null) return; int a = MountainMaster.Kern.Lagerplaner.Anfuehrer(g.Leute.Select(l => l.Wer).ToArray(), (i, j) => g.Leute[i].Jetzt(g.Beginn).Vertrauen(g.Leute[j].Jetzt(g.Beginn))); if (a >= 0) g.Anfuehrer = g.Leute[a];
     }
     private JsonArray Berghinweise()
     {
-        var t = _kern.Bergtour; if (t is null || !_t.Laeuft || _t.Expedition || _t.Abenteuer is not null || Lektion is not null || Kind is not null || t.Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Spieler)) is not { } g) return new JsonArray();
+        var t = _kern.Bergtour; if (t is null || !_t.Laeuft || _t.Abenteuer is not null || Lektion is not null || Kind is not null || t.Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Spieler)) is not { } g) return new JsonArray();
         var l = new List<string>(); var weg = g.Weg.Stellen;
+        // Wie voll die eigenen Flaschen sind, die angebrochene zuerst (FIX-15, F17)
+        if (g.Leute.First(x => x.Spieler).Koerper.Sauerstoff is { Teile.Count: > 0 } luft) l.Add(T("seite.berg_sauerstoff", ("stand", Fuellwoerter(luft))));
         // Beim Aufbruch: wer führt und wer sich um was kümmert. Zu zweit macht man alles zusammen
-        if (g.Stelle == 0 && !g.Abwaerts && g.Fuehrer is null)
+        if (g.Jetzt.Date == g.Beginn.Date && !g.Abwaerts && g.Fuehrer is null)
         {
             if (g.Anfuehrer is { } a) l.Add(T("seite.berg_anfuehrer", ("wer", K(a.Nummer).Vorname)));
             if (MountainMaster.Kern.Lagerplaner.Aufgaben(g.Leute.Select(x => x.Wer).ToArray()) is { } auf) l.Add(T("seite.berg_aufgaben", ("weg", K(g.Leute[auf.Route].Nummer).Vorname), ("wetter", K(g.Leute[auf.Wetter].Nummer).Vorname), ("packen", K(g.Leute[auf.Packen].Nummer).Vorname)));
