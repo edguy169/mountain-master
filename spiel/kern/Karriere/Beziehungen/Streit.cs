@@ -150,12 +150,19 @@ public sealed partial class Beziehungsthema
     {
         if (wo == Kennenlernort.VonFrueher || !IstSpieler(a) && !IstSpieler(b)) return;
         int w = IstSpieler(a) ? b : a;
+        if (wo == Kennenlernort.Huette && _tagebuch.FindLastIndex(z => z.Tag == K.Heute && z.Text.Schluessel.StartsWith(InDerHuette, StringComparison.Ordinal)) is int i && i >= 0)
+        {
+            // Wer an einem Tag mehrere in Hütten kennenlernt, liest eine Zeile mit allen Namen (WM-NACHFIX 2)
+            var z = _tagebuch[i]; var werte = new Dictionary<string, string>(z.Text.Werte) { ["wer"] = z.Text.Werte["wer"] + ", " + Name(w) }; werte.Remove("naehe");
+            _tagebuch[i] = z with { Text = new TextRef(InDerHuette + "_mehrere", werte) }; return;
+        }
         Schreibe(w, TextRef.Von("karriere_beziehungen.getroffen_" + wo.ToString().ToLowerInvariant(), ("wer", Name(w))));
     }
+    private const string InDerHuette = "karriere_beziehungen.getroffen_huette";
     private void SchreibeStreit(int wer, int zu) { if (Liiert(wer, zu)) return; if (IstSpieler(zu)) Schreibe(wer, TextRef.Von("karriere_beziehungen.kann_dich_nicht_leiden", ("wer", Name(wer)))); else if (IstSpieler(wer)) Schreibe(zu, TextRef.Von("karriere_beziehungen.kannst_ihn_nicht_leiden", ("wer", Name(zu)))); }
     private void SchreibeFreundschaft(int a, int b, Freundschaft alt, Freundschaft neu)
     {
-        if (!IstSpieler(a) && !IstSpieler(b)) return;
+        if (!IstSpieler(a) && !IstSpieler(b) || neu > alt && Liiert(a, b)) return;      // wer zusammen oder verheiratet ist, dem sagt niemand, sie seien jetzt befreundet
         int w = IstSpieler(a) ? b : a;
         Schreibe(w, neu > alt ? TextRef.Von("karriere_beziehungen.wird_" + neu.ToString().ToLowerInvariant(), ("wer", Name(w))) : TextRef.Von(neu == Freundschaft.Bekannter ? "karriere_beziehungen.freundschaft_vorbei" : "karriere_beziehungen.freundschaft_kuehler", ("wer", Name(w))));
     }
