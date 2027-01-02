@@ -63,7 +63,7 @@ public sealed partial class Beziehungsthema
             // Leichteres kennt man nur in der eigenen Gegend, auch drei leichte Alleingänge verraten dort eine Vorliebe
             ref int arten = ref (ueberall ? ref t.Arten : ref t.ArtenGegend);
             if (K.Regeln.Jahreszeiten.Winterbegehung(berg.Breite, e.Gipfeltag ?? K.Heute)) arten = Taten.Mehr(arten, 0);
-            if (f.Leute.Count == 1) arten = Taten.Mehr(arten, 1);
+            if (f.Leute.Count == 1 && !K.Expeditionen.Firmenfahrt(f.Nr)) arten = Taten.Mehr(arten, 1);
             if (berg.Hoehe >= GrosseHoehe) arten = Taten.Mehr(arten, 2);
             if (e.NeueRoute) arten = Taten.Mehr(arten, 3);
         }

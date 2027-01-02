@@ -124,6 +124,7 @@ public sealed partial class Geldthema
 
     private Fahrtkosten Kosten(Fahrt f, Fahrtkasse k)
     {
+        if (K.Expeditionen.Firmenfahrt(f.Nr)) return new Fahrtkosten(Array.Empty<Kostenposten>(), 0);      // die Firma zahlt Reise, Genehmigung und Ausrüstung (P166)
         var x = Kosten(f.Leiter, f.Ziel, f.Art, Math.Max(1, f.Leute.Count), f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1, f.Art == Fahrtart.Expedition ? K.Expeditionen.Von(f.Nr) : null);
         // Ist selbst ein Bergführer dabei, braucht es keinen von dort
         if (x.Posten.Any(p => p.Was == Zahlgrund.Traeger) && K.Expeditionen.FuehrerFehlt(f.Ziel, f.Abreise, Array.Empty<int>()) && !K.Expeditionen.FuehrerFehlt(f.Ziel, f.Abreise, f.Leute)) { int weg = FuehrerVorOrt(f.Ziel, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1); bool schon = false; x = new Fahrtkosten(x.Posten.Where(p => { if (schon || p.Was != Zahlgrund.Traeger || p.Betrag != weg) return true; schon = true; return false; }).ToArray(), x.Selbstkosten); }

@@ -62,7 +62,7 @@ public sealed partial class Expeditionsthema
     private void VereinsfahrtVorbei(Fahrt f, Platzgrund grund)
     {
         if (_exp.TryGetValue(f.Nr, out var x) && x.Marken.ContainsKey("erkundung")) { foreach (var v in _vereine.Values) if (v.Fahrt == f.Nr) v.Fahrt = 0; return; }
-        if (x is not null && f.Art == Fahrtart.Expedition && grund == Platzgrund.Abgesagt && K.Bestand.Lebt(Verantwortlich(f, x))) NotiereBilanz(Verantwortlich(f, x), R.BilanzAbgesagt); foreach (var v in _vereine.Values) if (v.Fahrt == f.Nr) { v.Fahrt = 0; if (++v.Versuche >= R.VereinVersuche) { v.Weg = v.Ziel; (v.Ziel, v.Route, v.Versuche, v.Neu) = ("", "", 0, false); } }
+        if (Firmenfahrt(f.Nr)) { FirmaAbgesagt(f, grund); return; } if (x is not null && f.Art == Fahrtart.Expedition && grund == Platzgrund.Abgesagt && K.Bestand.Lebt(Verantwortlich(f, x))) NotiereBilanz(Verantwortlich(f, x), R.BilanzAbgesagt); foreach (var v in _vereine.Values) if (v.Fahrt == f.Nr) { v.Fahrt = 0; if (++v.Versuche >= R.VereinVersuche) { v.Weg = v.Ziel; (v.Ziel, v.Route, v.Versuche, v.Neu) = ("", "", 0, false); } }
     }
 
     // ---- Am Anfang (P161, P209) ---------------------------------------------------------------------------------------------------------------------------------

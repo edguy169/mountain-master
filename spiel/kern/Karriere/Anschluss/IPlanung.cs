@@ -191,6 +191,8 @@ public interface IPlanung
     /// <summary>Er sagt das Alte ab.</summary>
     void LaesstFallen(int wer, Fahrt alt) { }
     /// <summary>Weiß er über diese Route genug, um gleich mit allem hinzufahren (P222, P231)?</summary>
+    /// <summary>So viele Tage braucht man am Berg, um eine Linie nur anzusehen (P225, P231).</summary>
+    int NachsehenTage(string ziel) => 14;
     bool KenntGenug(int wer, string ziel, string route) => true;
     bool VerschiebeUmEinJahr(int fahrtNr) => false;
     /// <summary>Ginge das, und können dann alle? Ändert nichts.</summary>

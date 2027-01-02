@@ -130,7 +130,7 @@ public sealed partial class Planungsthema
     /// </summary>
     private double Unbekannt(int wer, UInt128 w, Bergblick b, Fernroute r)
     {
-        if (r.Bekannt) return 0; string seite = Seite(b.Id, r.Id); double offen = K.Geld.HatBild(wer, b.Id, seite) ? R.BildVerdeckt : 1; if (K.Geld.HatBuch(wer, b.Id)) offen *= .9; int gefragt = 0;
+        if (r.Bekannt) return 0; string seite = Seite(b.Id, r.Id); double offen = K.Geld.HatBild(wer, b.Id, seite) ? R.BildVerdeckt : 1; if (K.Geld.HatBuch(wer, b.Id)) offen *= .9; if (_kopf[wer].Angesehen.Contains(r.Id)) offen *= R.BildVerdeckt; /* ANNAHME: Vom Fuß der Wand bleibt so viel verdeckt wie auf einem Bild */ int gefragt = 0;
         foreach (int f in K.Beziehungen.Bekannte(wer).OrderByDescending(x => K.Beziehungen.Sympathie(x, wer)).ThenBy(x => x)) { if (++gefragt > 6 || K.Beziehungen.Sympathie(f, wer) < R.BildSympathie) break; if (_kopf.TryGetValue(f, out var kf) && kf.Oben.Contains(b.Id) && K.Geld.FragtNachBild(wer, f, b.Id, seite) == Bildantwort.Ja) { offen *= R.FreundVerdeckt; break; } }
         // Nur wer in der Gegend war, hat etwas davon gesehen. Alle anderen kennen höchstens Bilder
         return _kopf[wer].Oben.Any(o => R.Finde(o) is { } x && x.Info.Gebiet == b.Info.Gebiet) ? K.Fern.Unbekannt(wer, b.Id, r.Id, offen) : offen;

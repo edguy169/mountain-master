@@ -55,9 +55,9 @@
   "karriere_fahrt.verfaellt": "Zu dieser Zeit gilt die Genehmigung nicht. Du verlierst {m} M und musst neu beantragen. Drück noch einmal, wenn du das willst.",
   "karriere_fahrt.jahr_spaeter": "Ein Jahr später",
   "karriere_fahrt.jahr_geht_nicht": "Dann kann jemand nicht, oder die Fahrt ist schon einmal verschoben worden.",
- "karriere_fahrt.nicht_laenger": "So lange kann jemand von euch nicht weg.",
- "karriere_fahrt.tiere_wert": "{tiere}, {traeger} Träger, {m} am Tag",
- "karriere_fahrt.am_tag": "{m} M am Tag",
+  "karriere_fahrt.nicht_laenger": "So lange kann jemand von euch nicht weg.",
+  "karriere_fahrt.tiere_wert": "{tiere}, {traeger} Träger, {m} am Tag",
+  "karriere_fahrt.am_tag": "{m} M am Tag",
   "karriere_fahrt.mitlauf": "Auf der Genehmigung von {name}",
   "karriere_fahrt.mitlauf_sie": "Das Team von {name} geht auf eurer Genehmigung mit",
   "karriere_fahrt.gen_laeuft": "Beantragt, Antwort am Ende des Monats",
@@ -69,5 +69,10 @@
   "karriere_fahrt.antwortet_am": "antwortet bis {tag}",
   "karriere_fahrt.zu_spaet_fragen": "Für diese Fahrt ist es zu spät, noch jemanden zu fragen.",
   "karriere_fahrt.verletzt": "Deine Gesundheit",
-  "karriere_fahrt.verletzt_bis": "Nicht fit bis {tag}"
+  "karriere_fahrt.verletzt_bis": "Nicht fit bis {tag}",
+  "karriere_fahrt.firma_fest": "Das legt die Firma fest.",
+  "karriere_fahrt.firma_absagen": "Du hast der Firma schon zugesagt. Sagst du ohne guten Grund ab, zählt das wie eine schlechte Tour, und im nächsten Januar fragt dich keine Firma.",
+  "karriere_fahrt.firma_zahlt": "Die Firma zahlt",
+  "karriere_fahrt.firma_alles": "Reise, Genehmigung und Ausrüstung",
+  "karriere_fahrt.firma_lohn": "Dein Lohn"
 }

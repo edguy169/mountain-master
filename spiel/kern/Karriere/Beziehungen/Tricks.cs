@@ -298,7 +298,7 @@ public sealed partial class Beziehungsthema
         Geheim(g);
         // Treue, Verantwortungsbewusste und Mitfühlende sagen es gleich nach der Rückkehr
         // Auf einer Tour ohne Genehmigung sagen es nur die gleich, die nicht dabei waren. Wer mit oben war, müsste die Tour verraten (P283)
-        var dabei = fahrtNr != 0 && K.Expeditionen.IstHeimlich(fahrtNr) ? K.Fahrten.Finde(fahrtNr)?.Leute : null;
+        var dabei = fahrtNr != 0 ? K.Expeditionen.WarHeimlichDabei(fahrtNr) : null;
         foreach (int m in g.Mitwisser) if (!IstSpieler(m) && RedetSofort(m) && dabei?.Contains(m) != true) { FliegtAuf(g); return; }
         if (g.Mitwisser.Contains(K.Spieler) && K.SpielerLebt) FragtMitwisser(g);
     }
@@ -309,7 +309,8 @@ public sealed partial class Beziehungsthema
         foreach (var g in _geheim.ToArray())
         {
             if (!Lebt(g.Taeter)) { _geheim.Remove(g); continue; }
-            foreach (int m in g.Mitwisser) if (Lebt(m) && !IstSpieler(m) && Redet(m, g.Taeter)) { FliegtAuf(g); break; }
+            var still = g.Fahrt != 0 ? K.Expeditionen.WarHeimlichDabei(g.Fahrt) : null;      // wer mit oben war, schweigt, solange die Tour geheim ist (P283)
+            foreach (int m in g.Mitwisser) if (Lebt(m) && !IstSpieler(m) && still?.Contains(m) != true && Redet(m, g.Taeter)) { FliegtAuf(g); break; }
         }
     }
 
