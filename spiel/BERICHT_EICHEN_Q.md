@@ -7,7 +7,7 @@
 - **Einzelne Touren:** Kilimandscharo (Tote), Nose, Denali, Westflanke, Mittellegi und Nordwand passen. Mont Blanc und Rainier liegen knapp darüber. Matterhorn und Mount Cook liegen daneben, beides hängt an der Karte.
 - **Achttausender:** Annapurna passt. Dhaulagiri, Cho Oyu und Manaslu haben noch zu viele Tote, der größte Teil davon kommt aus den Mindestwerten für Eisschlag in der Karte. Am Everest sind es eher zu wenige.
 - **Jahrzehnte: nicht erreicht.** Die Zahl der Toten sinkt von 1970 bis 2015 nicht spürbar. Ursache und Vorschlag stehen unten, Frage 1.
-- **Flicken:** Vier sind ganz draußen, fünf bleiben.
+- **Flicken:** Fünf sind ganz draußen (1, 3, 4, 9 und 11), einer ist ersetzt (2), vier bleiben (5, 10, 12 und 14).
 
 ## Runde 1, einzelne Touren auf den neuen Karten
 
@@ -129,7 +129,7 @@ Gezählt in der Welt ohne Spieler mit zwei Durchläufen, nicht von Hand. Die Mes
 | 5 | Spalten dreimal seltener | Denali gleich, Rainier 0,11 statt 0,05 | bleibt, sonst stimmt der Rainier nicht |
 | 9 | Vorsprung schützt nur bis 2 Punkte | Cho Oyu 3,6 statt 4,4, Everest 1,3 statt 2,1 | **draußen**. Am Everest sterben dadurch eher zu wenige |
 | 10 | Höhenkrankheit in der Todeszone | Everest und Cho Oyu gleich | bleibt, ohne ihn stirbt dort keiner mehr an der Höhe |
-| 11 | Ab wann früh losgehen | nicht einzeln gemessen | bleibt |
+| 11 | Ab wann früh losgehen | Cho Oyu 3,2 statt 3,1, Everest 1,5 statt 1,2, im Zufall gleich | **draußen**. Sie gehen früh, sobald es morgens sicherer ist |
 | 12 | Lange Wände doppelte Zeit | Nordwand und Nose gleich, Cassin 1978 10,2 statt 7,2 | bleibt, sonst verdursten an der Cassin mehr |
 | 14 | Reserve beim Planen | Mont Blanc 41 statt 50 oben, Kilimandscharo 16 statt 27 | bleibt |
 
@@ -149,3 +149,5 @@ Gezählt in der Welt ohne Spieler mit zwei Durchläufen, nicht von Hand. Die Mes
 | Ein kleineres Ziel (Eiger) | Der ungefährliche Weg zum Mönch dauert jetzt 13 statt höchstens 12 Stunden. Zu Recht kein Vorschlag, die Prüfung fragt jetzt nur noch die Regel |
 | Jeder findet andere Linien (Eiger) | Mit den breiten Lawinen gibt es weniger gangbare Wege, 27 statt über 30 % verschieden. Grenze auf 20 % |
 | Lawinen (Gefahren) | Erwartet jetzt wieder die Werte aus dem Konzept |
+| Beben auf der Expedition | Am selben Tag wurde erst gefragt, ob er krank weitermacht. Die Prüfung beantwortet das jetzt zuerst |
+| Kleine Lawinen in der Szene | Kleine Rutsche kommen wieder auch aus altem Schnee, den die Sonne weich macht |

@@ -91,7 +91,7 @@ public static class LawinenSeitenTests
         foreach (int antwort in new[] { 1, 0, 2 })
         {
             var x = t.Kern.Expedition!; Setze(t, x.Heute.ToDateTime(new TimeOnly(10, 30))); for (int n = 0; n < 12 && x.Bebenfrage is null; n++) { if (Hier(t) == Seitennamen.Frage) t.Klick("antwort", ("nr", 0)); else t.Klick("vorspulen", ("wie", "tag")); }
-            Ist.Wahr(x.Bebenfrage is not null, "gefragt"); Ist.Gleich(Seitennamen.Frage, Hier(t), "als Blatt"); Console.WriteLine($"       {S(t.Werte["titel"])} {t.Werte["antworten"]!.ToJsonString()}"); Ist.Gleich(3, t.Werte["antworten"]!.AsArray().Count, "drei Antworten"); if (antwort == 1) { Lege(t, "beben_expedition"); t.Lade(); x = t.Kern.Expedition!; }
+            Ist.Wahr(x.Bebenfrage is not null, "gefragt"); for (int n = 0; n < 3 && t.Werte["antworten"]?.AsArray().Count == 2; n++) t.Klick("antwort", ("nr", 0)); /* am selben Tag kann noch eine andere Frage davor stehen, etwa ob er krank weitermacht */ Ist.Gleich(Seitennamen.Frage, Hier(t), "als Blatt"); Console.WriteLine($"       {S(t.Werte["titel"])} {t.Werte["antworten"]!.ToJsonString()}"); Ist.Gleich(3, t.Werte["antworten"]!.AsArray().Count, "drei Antworten"); if (antwort == 1) { Lege(t, "beben_expedition"); t.Lade(); x = t.Kern.Expedition!; }
             t.Klick("antwort", ("nr", antwort)); Ist.Wahr(x.Bebenfrage is null, "beantwortet"); if (antwort == 1) Console.WriteLine("       heute: " + S(t.Werte["heute"])); if (antwort != 2) { t.Lade(); x = t.Kern.Expedition!; } if (antwort == 2) Ist.Wahr(x.NachBebenHeim, "sie fahren heim"); else Ist.Gleich(Expeditionsstand.Laeuft, x.Stand, "es geht weiter");
         }
     }

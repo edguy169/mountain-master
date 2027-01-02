@@ -56,7 +56,7 @@ public sealed class KleineLawinen
     // ---- Wie oft ----------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Liegt Schnee, der rutschen kann? Wie bei den großen Lawinen zählt lockerer Schnee oder Boden über der Schneegrenze des Monats.</summary>
-    private bool Schnee(double hoehe, double neuschnee, DateOnly tag) => neuschnee >= _r.Klein.SchneeAb || hoehe >= _v.Schneegrenze(tag.Month) && !_welt.Schnee.AltFest(_welt.Schnee.Hoehenstufe(hoehe), tag);
+    private bool Schnee(double hoehe, double neuschnee, DateOnly tag) => neuschnee >= _r.Klein.SchneeAb || hoehe >= _v.Schneegrenze(tag.Month);          // ob er fest gefroren ist, zählt hier nicht: Kleine Rutsche kommen auch aus altem Schnee, den die Sonne weich macht (EICHEN-Q)
     /// <summary>Chance je Hang und Tag in diesem Schritt von acht Stunden, ohne die Sonne: viel Neuschnee am Tag davor oder ein gewöhnlicher Tag, null ohne Schnee.</summary>
     private double Chance(int stufe, int richtung, int tag, int schritt)
     {

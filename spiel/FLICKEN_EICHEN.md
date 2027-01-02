@@ -10,7 +10,7 @@ Stand 01.01.2027. Hier steht jede Stelle aus den Runden EICHEN Everest bis EICHE
 | Echt, Konzept, Auftraggeber | So gemessen, so im Konzept oder so von dir entschieden |
 | Ablauf | Keine Zahl, sondern ein behobener Fehler oder eine Regel, die fehlte |
 
-**Nachtrag EICHEN-Q (02.01.2027):** Nr. 1, 3, 4 und 9 sind weg, Nr. 2 ist durch einen gemeinsam geeichten Wert ersetzt (0,002). Welche noch bleiben, steht in `BERICHT_EICHEN_Q.md`. Zum Messen lassen sie sich einzeln herausnehmen: `berge --nur nose --ohne_flicken 5,12`.
+**Nachtrag EICHEN-Q (02.01.2027):** Nr. 1, 3, 4, 9 und 11 sind weg, Nr. 2 ist durch einen gemeinsam geeichten Wert ersetzt (0,002). Welche noch bleiben, steht in `BERICHT_EICHEN_Q.md`. Zum Messen lassen sie sich einzeln herausnehmen: `berge --nur nose --ohne_flicken 5,12`.
 
 ## 1. Was nur oder halb wegen einer Zahl da ist
 
