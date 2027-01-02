@@ -1,20 +1,42 @@
 # RED World Mode mit Seiten, Prüfer 9 (Oberfläche)
 
-Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: `redwm`, 307b44a2.
+Bericht vom 2. Januar 2027 zum Spielstand `redwm` 307b44a2.
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind vierzig Fehler. Drei wiegen schwer.
+43 Fehler sind gefunden und nachgestellt: 3 schwere, 14 mittlere, 26 kleine.
 
-1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
-2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
+**Die drei schweren Fehler**
+
+1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch bei "Tod ist endgültig" (F18).
+2. Der Knopf zum Kaufen der Ausrüstung sagt 0 M und bucht 795 M ab (F8).
 3. Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
-Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17). Und wer etwas verkauft oder kündigt und dann beendet, verliert das ohne Rückfrage (F20). Neu: Am Berg heißt die gebuchte Route anders als zuhause (F21), und die Meldung, dass Freunden etwas passiert ist, sagt nicht was (F23). Und wer für immer aufgehört hat, kann trotzdem noch Fahrten buchen (F25).
+**Die wichtigsten mittleren Fehler**
 
-Zu entscheiden: Nach "Load" steht man immer auf der Seite "Trip" oder "Home", nicht auf der Seite von vorher. Ich werte das nicht als Fehler und schlage vor, es so zu lassen.
+- Der Partner kann beim Warten am Berg sterben, ohne dass das Spiel ein Wort sagt (F17).
+- Beenden oder Laden fragt nach Verkaufen oder Kündigen nicht nach (F20).
+- Ein scharfer "Really?" Knopf bleibt scharf. Ein späterer Druck kündigt sofort (F36).
+- Wer krank ist, kann trotzdem eine Tour planen. Am Abreisetag verschwindet sie ohne Meldung (F37).
+- Wer für immer aufgehört hat, kann noch Fahrten buchen (F25).
+- Dieselbe Sache hat an zwei Stellen verschiedene Zahlen, Namen oder Fristen (F28, F29, F30, F21).
 
-Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
+**Zu entscheiden** ist eine Sache. Nach "Load" steht man immer auf "Trip" oder "Home", nicht auf der Seite von vorher. Mein Vorschlag ist, das so zu lassen.
+
+## Wie viel wirklich geprüft ist
+
+| Liste | Geprüft | Offen und warum |
+|---|---|---|
+| 1 Seiten | 48 von 48 Seiten und Fenstern gesehen. Die 31 Hauptseiten in 434 von 434 Größen und Sprachen | Fuß und Fahrenheit nur in der kleinsten Größe. Nicht jeder Spielzustand in jeder Größe |
+| 2 Knöpfe | 871 von 871 auf den Seiten (550 gedrückt, 38 grau, 280 dieselben im Rahmen, 3 eigens) | Knöpfe am Berg und einzelne Antworten in Fragen |
+| 3 Ansehen ändert nichts | 31 von 31 Seiten, 30 von 30 Fenstern | nichts |
+| 4 Gleiche Zahl | 7 von 7 Zahlenarten | nicht jede Zahl auf jeder Seite, Zahlen auf der Weltkarte |
+| 5 Was nicht geht | 38 von 38 grauen Knöpfen der Seiten | weitere Fälle "geht nicht" habe ich nicht vollständig aufgezählt |
+| 6 Wege | 27 von 27 Seiten mit Zurück, Laden 25 von 25, offene Frage 40 von 40 | nichts |
+| 7 Meldungen | 39 von rund 59 Fragearten am Bildschirm | 20 Fragearten kamen nie vor. Die übrigen Meldungssätze sind nicht gezählt |
+| 8 Einheitlich | 25 von 25 Entwürfen mit Gegenstück | ein Entwurf hat keine Seite im Spiel |
+
+Die Listen sind damit nicht lückenlos. Die Gründe stehen unten bei jeder Liste.
 
 ## Funde
 
@@ -384,5 +406,51 @@ Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
 - Berg: kein Bild in 3D direkt auf der Seite (nur über "Routes in 3D"), keine Tafel "Nobody has done this yet".
 - Hall of Fame: Die Jahre unter "What will be remembered" stehen durcheinander (1953, 1952, 1950, 1951, 1939). Vorschlag: nach Jahr ordnen.
 
-## Noch nicht nachgeprüft
-- Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
+## Fünf Aufgaben für jemanden, der das Spiel nicht kennt
+
+Ausgang war "Home" in einer neuen Karriere. Ehrlich dazu, ich hatte das Spiel da schon gesehen, ein echter Neuling war ich nicht.
+
+| Aufgabe | Klicks | Wo man hängt |
+|---|---|---|
+| Wann ist meine nächste Tour? | 0 | nirgends, steht auf "Home" unter "Your next trip", sobald eine geplant ist |
+| Eine Tour zum Eiger planen | 4 und Tippen | nirgends, die Suche findet den Berg |
+| Wie viel Geld habe ich, wohin ging es? | 1 | nirgends ("Work and money") |
+| Was habe ich an Ausrüstung? | 1 | nirgends ("Gear") |
+| Einen Freund mitnehmen | 1 weiterer | nirgends ("Take along") |
+
+## Die acht Listen im Einzelnen
+
+Werkzeuge in `redwm9/`, erzeugt aus dem laufenden Programm. Ein Lauf im Browser ohne Grafikkarte, Windows selbst war nicht dabei.
+
+**1 Seiten und Zustände.** 31 Seiten aus dem Skript (`seiten.py`) und 17 weitere Fenster (Startmenü, Karrierewahl, vier Erstellseiten, Kindheit, Fragefenster, Packliste, Expedition, Morgenplan, Klettern, Frage am Berg, Bericht, Nachlesen, Karriereende, 3D). Die 31 Hauptseiten liegen in Deutsch und Englisch in allen sieben Größen vor (434 von 434), angesehen als Übersichtsbögen, Überlauf zusätzlich automatisch geprüft. Zustände: leer, normal, zwölf Leute, lange Namen, hohe Zahlen, Schulden, tot, krank, allein, Beginn und Ende von Tour und Karriere. 336 Paare aus Seite und Zustand haben ein Bild, die übrigen sind in dem Zustand nicht erreichbar oder nicht gelaufen. Offen: die 17 weiteren Fenster nur in höchstens drei Größen. Grund: Jedes muss erst erspielt werden.
+
+**2 Knöpfe.** Seiten aus drei Spielständen: 871 Knöpfe, 550 gedrückt, 38 grau, 280 sind die immer gleichen Knöpfe der Seitenleiste und Kopfzeile, 3 (Beenden, Spielstandordner) eigens. Keine Fehlermeldung im Hintergrund. Verkaufspreise stimmen mit dem Konto überein. Erstellseiten: rund 170 Drücke, ohne Fund. Doppeldruck 8 Fälle (in Ordnung), Drücken während das Spiel rechnet 6 Fälle (F26). Offen: Die Knöpfe am Berg, im Morgenplan und jede einzelne Antwort der Fragefenster sind nur beim Durchspielen gedrückt und nicht gezählt. Grund: Jede Lage entsteht nur durch Spielen, und die 3D Ansicht bricht bei mir nach etwa 60 Schritten wegen Speicher ab.
+
+**3 Ansehen ändert nichts.** 38 Seitenaufrufe aus drei Spielständen über alle 31 Seiten: Spielstand gleich. 30 Fenster mit Kreuz geschlossen: 27 gleich, 3 waren echte Handlungen. "No", "Keep it", "Back" und die 3D Ansicht: gleich.
+
+**4 Dieselbe Zahl überall.** Höhe, Dauer, Nächte, Essen, Geld, Lager, Alter über Home, Planung, Fahrt, Leiten, Genehmigung, Reise und Expedition verglichen. Teilbeträge einer Expedition ergeben die Summe (Rundung bis 3 M). Lager 2 in Zeichnung und Plan. Funde F1, F29, F30, F32, F34, F40. Offen: die Zahlen in den Kreisen auf der Weltkarte habe ich nicht gegen die Daten gezählt.
+
+**5 Was nicht geht.** 38 graue Knöpfe: 24 Zeitknöpfe ohne Grund (F16), 13 mit Grund, 1 selbsterklärend ("Previous 100"). Prüfung vor der Zusage: F37, F38.
+
+**6 Wege.** 27 von 27 Seiten haben einen Weg zurück, die vier anderen haben Kreuz oder Seitenleiste. Laden aus 25 von 25 Seiten führt auf "Trip" oder "Home". Offene Frage steht nach dem Laden wieder da (40 von 40).
+
+**7 Meldungen und Fragen.** Fragefenster: 39 Arten am Bildschirm, groß Englisch und klein Deutsch, nichts läuft über. Nicht ausgelöst: zwölf rund um große Expeditionen (anschreiben, Auftrag, Beben, erzählen, Firma, Gast, Gegenangebot, Hochträger, niemand mehr da, Material, Strafe, Westen), Buchverlag, neue Route, drei zur Planung, zwei zum Ruhm. Grund: Sie kamen in keinem der automatisch gespielten Leben vor, und von Hand eingesetzt wären die Sätze nicht echt. Die Meldungen unter "What happened", in Post und Tagebuch habe ich nur angesehen, wo sie auftraten, und nicht gezählt.
+
+**8 Einheitlich.** 25 Seiten neben ihrem Entwurf, Abweichungen oben. "expedition_tomorrow" hat keine Seite im Spiel.
+
+## Antwort je Fehlerart
+
+| Art | Worum es geht | Ergebnis |
+|---|---|---|
+| 7 | Man sieht etwas nicht | F2, F6, F10, F13, F20, F22, F24, F27, F28, F41, F43 |
+| 8 | Kosten werden vorher nicht richtig genannt | F8. Sonst nennen Verkaufen und Kaufen den Betrag vorher |
+| 9 | Falsche oder widersprüchliche Zahl | F1, F4, F5, F7, F8, F9, F14, F15, F19, F21, F28, F29, F30, F32, F34, F35, F40 |
+| 16 | Keine Prüfung vor der Zusage | F18, F25, F36, F37, F38 |
+| 17 | Falsche Reihenfolge | kein Fund: Karten auf "Home" nach Frist, Rückblick nach Datum |
+| 18 | Grund fehlt | F3, F16, F38, F39, F42 |
+| 20 | Falsche Richtung | kein Fund: Pfeile bei Betrag, Monat, Abreise, Tagen, Stil, Gebiet, Route, Sprache, Einheiten, Ruhetagen und "When" |
+| 21 | Meldung sagt nicht genug oder fehlt | F12, F17, F23, F37 |
+
+## Nur unter Windows zu sehen
+
+Fenster und Vollbild, Vergrößerung 125 und 150 % (hier nur als gleiche Bildgröße nachgestellt), Knopf "Open the folder with saved games", Rollbalken (F41), Tempo und Bild der 3D Ansicht mit Grafikkarte.
