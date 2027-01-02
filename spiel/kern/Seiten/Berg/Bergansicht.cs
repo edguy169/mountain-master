@@ -81,8 +81,8 @@ public sealed partial class Bergansicht
     /// <summary>Dasselbe für jeden, der mitgeht.</summary>
     internal void LerneBilder(int wer, string ziel)
     {
-        if (_kern.Welt is not { } w || !_bilder.Add($"{wer}|{ziel}")) return; var rs = w.Routensicht; var gibt = rs.GibtBild(w.Jahr.AnteilBilder(ziel)).ToHashSet(); var karte = w.Karte(wer); var blick = Kern.Welt.Blick.Von(_kern.Kartei[wer], _kern.Eigenschaften);
-        foreach (int seite in w.Gelaende.RoutenAmZiel(ziel).SelectMany(r => w.Gelaende.Routen[r].Felder).Distinct().Select(rs.SeiteVon).Distinct().Where(gibt.Contains).Order()) w.Lernen.Bild(karte, blick, rs.BildFelder(seite), "seite " + seite);
+        if (_kern.Welt is not { } w || !_bilder.Add($"{wer}|{ziel}|{w.Jahr.AnteilBilder(ziel)}")) return; var rs = w.Routensicht; var gibt = rs.GibtBild(w.Jahr.AnteilBilder(ziel)).ToHashSet(); var karte = w.Karte(wer); var blick = Kern.Welt.Blick.Von(_kern.Kartei[wer], _kern.Eigenschaften);
+        foreach (int seite in w.Gelaende.RoutenAmZiel(ziel).SelectMany(r => w.Gelaende.Routen[r].Felder).Distinct().Select(rs.SeiteVon).Distinct().Where(gibt.Contains).Order()) if (karte.NeuesBild("seite " + seite)) w.Lernen.Bild(karte, blick, rs.BildFelder(seite), "seite " + seite);
     }
 
     // ---- Wissen je Feld -------------------------------------------------------------------------------------------------------------------

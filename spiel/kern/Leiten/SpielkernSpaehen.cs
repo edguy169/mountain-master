@@ -10,9 +10,12 @@ namespace MountainMaster.Kern;
 /// <summary>Den Berg kennenlernen, bevor man hinaufgeht (P104, P168, P171, P221): Fernglas, zuschauen, Erkundungstour und weitererzählen. Und ein kleineres Ziel, wenn die Zeit für das große nicht reicht (P342).</summary>
 public sealed partial class Spielkern
 {
-    /// <summary>Die besten Plätze, um sich das anzusehen, was ihm an dieser Linie noch unbekannt ist, höchstens drei Tage hin und zurück.</summary>
+    /// <summary>
+    /// Die besten Plätze, um sich das anzusehen, was ihm an dieser Linie noch unbekannt ist, höchstens drei Tage hin und zurück.
+    /// Ein Vorschlag ändert nichts an dem, was er weiß, sonst wäre der Spielstand davon abhängig, welche Seiten gezeigt wurden. Altern tut sein Wissen erst, wenn er wirklich schaut.
+    /// </summary>
     public IReadOnlyList<Aussichtsplatz> Aussicht(Mitglied wer, Linie linie, int start, DateOnly tag) =>
-        wer.Karte is not { } k || linie.Unbekannte(k) == 0 ? Array.Empty<Aussichtsplatz>() : Linienplaner.WoErkunden(linie, k, Plankopf.Von(wer), start, Wetter.TagNr(tag)).Where(a => a.Feld != start && a.Tage <= Linienplaner.Regeln.ErkundenTage).ToArray();
+        wer.Karte is not { } k || linie.Unbekannte(k) == 0 ? Array.Empty<Aussichtsplatz>() : Linienplaner.WoErkunden(linie, k, Plankopf.Von(wer), start).Where(a => a.Feld != start && a.Tage <= Linienplaner.Regeln.ErkundenTage).ToArray();
 
     /// <summary>
     /// Eine Erkundungstour zu zweit, Feld für Feld wie jede andere Tour: zum Aussichtsplatz, dort einen Tag mit dem Fernglas schauen und zurück. null, wenn er auf seiner Karte keinen Weg dorthin weiß.

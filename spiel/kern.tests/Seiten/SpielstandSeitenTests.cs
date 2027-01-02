@@ -441,7 +441,7 @@ public static class SpielstandSeitenTests
             {
                 var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art != "karriere").ToList();
                 var art = arten[r.Next(arten.Count)];
-                if (art.Art == "zeile_waehlen" || art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" or "zurueck" or "neu" && r.Next(6) > 0 || seite == "start" && art.Art is "beenden" && r.Next(10) > 0) continue;
+                if (art.Art == "zeile_waehlen" || art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" or "zurueck" or "neu" && r.Next(6) > 0 || art.Art is "beenden" && r.Next(seite == "start" ? 10 : 4) > 0) continue;
                 if (seite == "ziel" && r.Next(3) == 0) WaehleTod(s, r.Next(2) == 0);
                 Ist.Wahr(!s.Kern.SpeichertVonSelbst || File.Exists(s.Kern.SpielstandPfad!), "es speichert von selbst, aber die Datei fehlt nach" + zuletzt); zuletzt = (zuletzt + $" {seite}/{art.Art}")[Math.Max(0, zuletzt.Length - 260)..]; bool liefVorher = s.Kern.SpeichertVonSelbst; string kennung = s.Kern.Standkennung;
                 string vorher = liefVorher ? Bild(s.Kern) : "", datei = liefVorher ? File.ReadAllText(s.Kern.SpielstandPfad!) : "";

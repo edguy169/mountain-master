@@ -78,6 +78,9 @@ public sealed class EigeneKarte
     private readonly Dictionary<int, (double Zuschlag, int Bis)[]> _warnung = new();       // je Feld nur Warnungen, die keine andere ganz überdeckt
     private readonly HashSet<int> _abgesucht = new();
     private readonly Dictionary<int, int> _zugeschaut = new();      // Platz -> Tage
+    private readonly HashSet<string> _bilder = new(StringComparer.Ordinal);
+    /// <summary>Welche Bilder vom Berg er schon angesehen hat. Ja, wenn dieses neu für ihn ist. Das steht im Spielstand, sonst lernte er nach jedem Laden wieder, was er inzwischen vergessen hat.</summary>
+    internal bool NeuesBild(string name) => _bilder.Add(name);
 
     // Schätzung nur für bekannte Felder, wird erst gebaut, wenn jemand fragt
     private int[] _bekannt = Array.Empty<int>();
@@ -367,6 +370,7 @@ public sealed class EigeneKarte
         if (_abgesucht.Count > 0) o["abgesucht"] = new JsonArray(_abgesucht.OrderBy(f => f).Select(f => (JsonNode?)f).ToArray());
         if (_gehoert is not null) o["gehoert"] = Packen(_gehoert);
         if (_wetterTag != 0) o["wetter_tag"] = _wetterTag;
+        if (_bilder.Count > 0) o["bilder"] = new JsonArray(_bilder.Order(StringComparer.Ordinal).Select(b => (JsonNode?)b).ToArray());
         if (_zugeschaut.Count > 0) o["zugeschaut"] = new JsonArray(_zugeschaut.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray());
         return o;
     }
@@ -380,6 +384,7 @@ public sealed class EigeneKarte
         if (o["abgesucht"] is JsonArray ab) foreach (var a in ab) k._abgesucht.Add(a!.GetValue<int>());
         if (o["wetter_tag"] is JsonValue wt) k._wetterTag = wt.GetValue<int>();
         if (o["gehoert"] is JsonValue ge) k._gehoert = Auspacken(ge.GetValue<string>(), 4 * berg.N);
+        if (o["bilder"] is JsonArray bi) foreach (var a in bi) k._bilder.Add(a!.GetValue<string>());
         if (o["zugeschaut"] is JsonArray zu) foreach (var a in zu) k._zugeschaut[a![0]!.GetValue<int>()] = a[1]!.GetValue<int>();
         return k;
     }
