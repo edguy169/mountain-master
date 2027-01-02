@@ -66,7 +66,7 @@ def lauf():
             p = Person('p', e, eis=7, fels=6); U = K.unterwegs(p, F[n], O['lager2'], O['suedsattel'], O['lager1'], rest, ch, tag=30, tageslicht=10)
             R['unterwegs'][n + '|' + ','.join(e)] = [[{'weiter': 0, 'umweg': 1, 'zurück': 2}[m.art], bits(m.stunden), bits(m.chance), bits(m.summe), bool(m.nacht), bool(m.zum_ziel), summe(l)] for m, l in U]
     O7 = os.path.join(WURZEL, 'massive', 'massiv_09_yosemite'); Y, sp = K.berg_aus_massiv(O7); R['el_capitan'] = {}                 # 7 am fertigen Massiv
-    ec = [r for r in json.load(open(os.path.join(O7, 'routen.json'), encoding='utf8')) if r.get('wand') == 'elcap' and r['felder']]; nose = next(r for r in ec if r['name'] == 'The Nose'); a, b = nose['felder'][0], nose['felder'][-1]
+    ec = [r for r in json.load(open(os.path.join(O7, 'routen.json'), encoding='utf8')) if r.get('wand') in ('elcap', 'e01elcap') and r['felder']]; nose = next(r for r in ec if r['name'] == 'The Nose'); a, b = nose['felder'][0], nose['felder'][-1]
     wand = np.flatnonzero((abs(sp['x'] - sp['x'][a]) < 1500) & (abs(sp['y'] - sp['y'][a]) < 1200)); alt = [r for r in ec if r['jahr'] and r['jahr'] <= 1963]
     for n, tun in (('nose', lambda q: q.lerne(nose['felder'], 2)), ('routen_1963', lambda q: [q.lerne(r['felder'], 2) for r in alt]), ('dazu_fotos', lambda q: (q.lerne(wand, 1), [q.lerne(r['felder'], 2) for r in alt])), ('alles', lambda q: q.lerne(np.arange(Y.n), 3))):
         for fe in (8, 5):
