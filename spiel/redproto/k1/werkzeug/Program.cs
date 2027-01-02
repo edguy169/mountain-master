@@ -32,6 +32,7 @@ switch (args.Length > 0 ? args[0] : "")
     case "traeger": Traegerzeile(); break;
     case "meinung": ZweiteMeinung(); break;
     case "grat": Gratbreite(); Gratflaeche(); break;
+    case "seillegen": { var br = new Bewegungsregeln(MountainMaster.Tests.Welt.JahrTests.Daten["bewegung"], MountainMaster.Tests.Welt.JahrTests.Daten["entscheiden_am_berg"]); var se = new Seilschaften(br); foreach (int l in new[] { 2, 3, 4 }) Console.WriteLine($"{l} Leute, 500 m, Kraft 6, 6500 m: {se.LastBeimSeillegen(l, 500, 6, 6500, 4)}"); break; }
     case "schneewissen": Schneewissen(); break;
     case "funk": OhneFunk(args.Length > 1 ? int.Parse(args[1]) : 1); break;
 }

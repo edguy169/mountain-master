@@ -330,3 +330,13 @@
 462	Unterwegs.cs:173, zu_dritt_mal 1.3	Seilschaft wählbar	stimmt
 463	seil_haelt 0.7/0.9/0.98, Spuren wechselt über vorderster; BewegungTests 11 in Ordnung	Seilschaft wählbar	stimmt
 464	jahreszeiten.json winterbegehung	keine Wahl	stimmt
+460	ExpeditionLager.cs:56ff: erkennt nach Risikoeinschätzung, sonst Vertrauen unter 50; glaubt_unschuldig_ab_vertrauen 50	keine Wahl	stimmt
+468	BergtourEntscheiden.cs:135-150: an der Stelle nur Weiter, Schnell, Haken, Umweg, Warten, Biwak, Pause, Umkehren	wer vorsteigt und die Art der Sicherung kann man nicht wählen	Fund F29
+469	Entscheidung.cs:24-40, entscheiden_am_berg.json: alle Punkte wie Tabelle, Optimisten/Pessimisten 15 %	keine Wahl	stimmt
+470	Entscheidung.Grenze, json ziel/grenze, Deckel 95; Rivale, Zuschauer, Scheitern gesetzt (BergtourEntscheiden.cs:92, ExpeditionUmstand.cs:37)	keine Wahl	stimmt
+471	Entscheidung.Will: vier Schritte, Verboten wie Konzept	keine Wahl	stimmt
+472	json stimme/umstimmen/mitgehen wie Tabelle; Rolle zählt auf der einzelnen Tour nicht	Rolle siehe F12	Fund F12
+473	bewegung.json Seil Firn 2-4, Gletscher 3-6, zu dritt 1.3	keine Wahl	stimmt
+474	Seilschaften.Einteilen: Vorsteiger nach schwerster Stelle, dann nach Nähe	keine Wahl	stimmt
+475	BergtourGehen.cs:14-24 teilt selbst ein; auf den Tourseiten kein Knopf dafür	neu mischen kann der Spieler nicht	Fund F29
+476	Werkzeug seillegen: 500 m, Kraft 6, 6500 m ergibt 1.68 / 1.18 / 1.00	keine Wahl	stimmt
