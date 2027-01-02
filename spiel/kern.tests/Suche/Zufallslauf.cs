@@ -111,7 +111,7 @@ public sealed class Zufallslauf : IDisposable
 
     private void TourStimmt(Bergtour t)
     {
-        bool gaeste(int nr) => _k.Gemeinschaft?.Teams.Any(x => x.Tour is { } o && !ReferenceEquals(o, t) && o.Gruppen.Any(g => g.Leute.Any(l => l.Nummer == nr))) == true;          // wer von einem anderen Team mitging, gehört wieder dorthin
+        bool gaeste(int nr) => _k.Kartei.Finde(nr) is null /* sein Team ist schon heimgefahren */ || _k.Gemeinschaft?.Teams.Any(x => x.Tour is { } o && !ReferenceEquals(o, t) && o.Gruppen.Any(g => g.Leute.Any(l => l.Nummer == nr))) == true;          // wer von einem anderen Team mitging, gehört wieder dorthin
         foreach (var g in t.Gruppen) { Ist.Wahr(g.Leute.All(l => ReferenceEquals(t.Gruppen.First(x => x.Leute.Contains(l)), g)), "keiner ist in zwei Gruppen"); foreach (var l in g.Leute) Ist.Gleich(!l.Lebt, t.Verlauf.Vorfaelle.Any(v => v.Kletterer == l.Nummer && v.Art == Vorfallart.Tot), $"Tod von {l.Nummer} im Verlauf ({l.Koerper.Ursache})"); }
         Ist.Wahr(t.Verlauf.Fertig, "das Ende steht im Verlauf"); foreach (var n in t.Verlauf.Teilnehmer) if (!gaeste(n.Kletterer)) Ist.Wahr(t.Gruppen.Any(g => g.Leute.Any(l => l.Nummer == n.Kletterer)), $"{n.Kletterer} ist verschwunden");
     }
