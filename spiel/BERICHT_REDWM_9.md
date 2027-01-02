@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind achtundzwanzig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind neunundzwanzig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -244,6 +244,15 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** "Done" heißt bei den Fristen "Antrag gestellt", links zählt erst die erteilte Genehmigung (`Seiten/Karriere/FahrtSeite.cs:50-51`). Den Zustand dazwischen kennt keine der Seiten.
 - **Wo noch:** Fahrt, Lead an expedition, Permits.
 - **Vorschlag:** ein dritter Zustand "beantragt" auf allen drei Seiten, ohne Knopf.
+
+### F29, Art 9 (falsche Zahl), Schwere B: Dieselbe Fahrt kostet auf drei Seiten dreimal etwas anderes
+- **Was der Spieler erlebt:** Beim Planen steht "Travel 18 M, Cost 32 M". Nach dem Buchen steht auf der Seite der Fahrt "All together 28 M", die Reise kommt gar nicht vor. Abgebucht werden "Travel 12 M" und "Food and lifestyle 14 M".
+- **Nachstellen:** `!karriere heim`, Planning, New plan, ersten Vorschlag öffnen (Zugspitze), "Plan this trip", Kosten lesen, bis nach der Fahrt spielen, Work and money. Skripte `redwm9/proben/p60.py` und `p62.py`.
+- **Erwartet:** eine Zahl, oder ein Satz, warum sie sich ändert.
+- **Bekommen:** 32, 28 und 26 M. Am Eiger mit einem Begleiter ebenso: 98 M beim Planen, 64 M auf der Seite der Fahrt.
+- **Ursache:** offen. Die Seite der Fahrt rechnet selbst (`Seiten/Karriere/FahrtSeite.cs:76`) und lässt die Reise weg.
+- **Wo noch:** Planen, Fahrt, Konto. Bei teuren Expeditionen nicht nachgestellt. Die Zugspitze endete früher als geplant, die Abbuchung kann deshalb kleiner sein.
+- **Vorschlag:** alle Seiten aus derselben Rechnung, Reise immer mit auf der Liste.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
