@@ -20,6 +20,7 @@ public sealed partial class Geldthema
             if (g.Lernt.Length == 0) return;
             if (g.LerntBis > K.Heute) { Merke(g.LerntBis, "geld/fertig", v.Wer); return; }
             string neu = g.Lernt;
+            MerkeLohn(v.Wer, g);
             g.Lernt = ""; g.Nebenjob = 0; g.PauseBis = null;
             if (R.Studienjahre(neu) > 0 || Geldregeln.BrauchtLehre(neu)) g.Gelernt.Add(neu);
             if (!Ausgelernt(v.Wer, neu)) SetzeBeruf(v.Wer, g, neu);
@@ -111,6 +112,7 @@ public sealed partial class Geldthema
             else { Beginne(wer, g, beruf, Math.Min(j, R.FertigMit(beruf) - alter)); beruf = Berufe.Student; }
         }
         (g.Beruf, g.BerufSeit) = (beruf, K.Heute);
+        (g.LohnVor, g.LohnAb, g.LohnBis) = (0, null, null);
         (g.Stand, g.Seit, g.SchuldenSeit) = (geld, K.Heute, null);
         if (IstSpieler(wer)) { _buchungen.Clear(); _spieltSeit = K.Heute; }
         Rechne(wer, g);
@@ -159,18 +161,33 @@ public sealed partial class Geldthema
     private double Nebenlohn(Geldstand g, string land) => g.Nebenjob == 0 ? 0 : R.Monatslohn(g.Nebenjob == 5 ? Berufe.Teilzeit5 : Berufe.Teilzeit11, land, K.Heute.Year);
 
     /// <summary>Was der Spieler für einen ganzen Monat wirklich bekommt, ohne Tage, an denen er unbezahlt fehlte. Führen wird am selben Tag bezahlt.</summary>
-    private double LohnFuer(int wer, Geldstand g, int jahr, int monat)
+    private double LohnFuer(int wer, Geldstand g, int jahr, int monat, DateOnly? bis = null, string? als = null, string? dort = null)
     {
-        string land = Land(wer), b = Beruf(wer);
+        string land = dort ?? Land(wer), b = als ?? Beruf(wer);
         if (b is Berufe.Bergfuehrer or Berufe.Profi or Berufe.Arbeitslos || K.Beziehungen.BleibtZuhause(wer)) return 0;
         DateOnly erster = new(jahr, monat, 1), letzter = erster.AddMonths(1).AddDays(-1);
         double voll = b == Berufe.Student ? Nebenlohn(g, land) : R.InSaison(b, monat, ImSueden(wer)) ? R.Monatslohn(b, land, jahr) : 0;
+        int tageImMonat = letzter.Day; if (bis is { } b2 && b2 < letzter) letzter = b2;
         var ab = g.BerufSeit > erster ? g.BerufSeit : erster;
+        if (g.LohnAb is { } l && l > ab) ab = l;
         if (g.GesperrtBis is { } s && s > ab) ab = s;
         if (ab > letzter) return 0;
-        voll *= (letzter.DayNumber - ab.DayNumber + 1) / (double)(letzter.Day);
-        foreach (var x in g.Frei) if (x.Bis >= erster && x.Von <= letzter) voll -= VerlustIn(wer, g, x, erster, letzter);
+        voll *= (letzter.DayNumber - ab.DayNumber + 1) / (double)tageImMonat;
+        foreach (var x in g.Frei) if (x.Bis >= ab && x.Von <= letzter) voll -= VerlustIn(wer, g, x, ab, letzter);
         return Math.Max(0, voll);
+    }
+
+    /// <summary>
+    /// Wer mitten im Monat die Stelle wechselt, bekommt die Tage davor noch nach der alten, mit dem nächsten Lohn (WM-FUNDE V F2).
+    /// Vor jedem Wechsel aufzurufen, solange noch alles beim Alten ist.
+    /// </summary>
+    private void MerkeLohn(int wer, Geldstand g, string? als = null, string? land = null)
+    {
+        if (!IstSpieler(wer)) return;
+        var gestern = K.Heute.AddDays(-1);
+        bool bezahlt = g.LohnBis is { } b ? b >= gestern : K.Heute.Day == 1;
+        if (!bezahlt) g.LohnVor += LohnFuer(wer, g, gestern.Year, gestern.Month, gestern, als, land);
+        g.LohnAb = K.Heute;
     }
 
     // ---- Wechseln -------------------------------------------------------------------------------------------------------------------
@@ -197,6 +214,7 @@ public sealed partial class Geldthema
     {
         if (tage is not (0 or 5 or 11)) throw new ArgumentException("Neben dem Studium gehen 5 oder 11 Tage im Monat");
         var g = _geld[wer];
+        if (g.Beruf == Berufe.Student && g.Nebenjob != tage) MerkeLohn(wer, g);
         g.Nebenjob = g.Beruf == Berufe.Student ? tage : 0;
         Rechne(wer, g);
     }
@@ -206,6 +224,7 @@ public sealed partial class Geldthema
     private void SetzeBeruf(int wer, Geldstand g, string neu, bool lernt = false)
     {
         string alt = g.Beruf;
+        if (alt != neu) MerkeLohn(wer, g);
         if (!lernt && g.Lernt.Length > 0) { g.Lernt = ""; g.Nebenjob = 0; g.PauseBis = null; }
         if (alt == neu) { Rechne(wer, g); return; }
         // Was er schon freihatte, muss er bei der neuen Stelle neu anmelden
@@ -242,6 +261,7 @@ public sealed partial class Geldthema
     /// <summary>Der Staat zahlt nicht mehr, ab jetzt zählt der eigene Beruf (P160).</summary>
     private void StaatIstVorbei(int wer, Geldstand g)
     {
+        MerkeLohn(wer, g, Berufe.Staat);
         g.BerufSeit = K.Heute;
         if (IstSpieler(wer) || g.Beruf is not (Berufe.Arbeitslos or Berufe.Profi)) return;
         g.Beruf = SucheArbeit(wer, g);
@@ -261,6 +281,7 @@ public sealed partial class Geldthema
         if (!Berufe.OhneDienst(g.Beruf) && km > u.GetProperty("stelle_bleibt_bis_km").GetDouble())
         {
             // Beim Urlaub zählt das wie eine neue Stelle. Die Tage, die er dieses Jahr schon hatte, bleiben weg (REDWM 30)
+            MerkeLohn(wer, g, R.Staatsland(alt, K.Heute.Year) ? Berufe.Staat : g.Beruf, alt);
             var frei = NimmFreiesWeg(wer, g); g.BerufSeit = K.Heute; MeldeWiederAn(wer, g, frei);
             bool ausland = alt != neu && !(alt is "DDR" or "Deutschland" && neu is "DDR" or "Deutschland");
             if (ausland)

@@ -142,14 +142,29 @@ public sealed partial class Geldthema
 
     public IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "", bool billig = false)
     {
-        var offen = new List<string>();
-        foreach (string t in teile)
-        {
-            if (Hat(wer, t, ziel)) continue;
-            if (Angebot(wer, t, Math.Max(0, Konto(wer)), billig) is not { } a || !Kaufe(wer, a)) offen.Add(t);
-        }
+        var zettel = Einkaufszettel(wer, teile, ziel, billig); var offen = zettel.Offen.ToList();
+        foreach (var x in zettel.Kauft) if (!Kaufe(wer, x)) offen.Add(x.Teil);
         return offen;
     }
+
+    /// <summary>
+    /// Was "alles kaufen" jetzt wirklich nimmt und kostet. Preis und Kauf kommen aus dieser einen Liste (WM-FUNDE S F3, O F8).
+    /// Was schon bestellt ist, wird nicht noch einmal gekauft. Dem Kader stellt der Staat alles (P141).
+    /// </summary>
+    public Einkauf Einkaufszettel(int wer, IReadOnlyList<string> teile, string ziel = "", bool billig = false)
+    {
+        var kauft = new List<Marktangebot>(); var offen = new List<string>(); int geld = Math.Max(0, Konto(wer)), summe = 0;
+        if (ImKader(wer)) return new(0, kauft, offen);
+        foreach (string t in teile.Distinct())
+        {
+            if (Hat(wer, t, ziel) || Bestellt(wer, t)) continue;
+            if (Angebot(wer, t, geld, billig) is not { } a) { offen.Add(t); continue; }
+            kauft.Add(a); geld -= a.Zusammen; summe += a.Zusammen;
+        }
+        return new(summe, kauft, offen);
+    }
+
+    public bool Bestellt(int wer, string teil) => K.Vormerkliste.Fuer(wer).Any(v => v.Art == "geld/paket" && R.TeilVon(v.Angabe) == teil);
 
     // ---- Was eine Route braucht --------------------------------------------------------------------------------------------------------
 

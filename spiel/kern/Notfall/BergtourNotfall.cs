@@ -325,7 +325,12 @@ public sealed partial class Bergtour
         Bezahle(g, n, true); Dankt(g, n, wer); WiederDa(g, wer); g.Not = null; g.Hilflos = null; var v = g; if (g.Lebende.Any(l => !wer.Contains(l))) { v = Spalte(g, wer); g.Suche = null; if (!g.Abwaerts) KehreUm(g, "unfall"); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.OhneFortschritt = 0; }
         v.Not = null; v.Suche = null; v.Stand = Gruppenstand.Gerettet; foreach (var l in wer) { Melde(v, "berg.gerettet", new[] { l.Nummer }).Mit(Not(g, n, l)).Mit(("womit", n.Fluege > 0 ? "hubschrauber" : "andere_gruppe")); Geholt(v, l); Gemuet.NachTour(l.Gemuet, l.Wesen, l.Ziel >= Zielgewicht.Gross); }
     }
-    private void Bezahle(Berggruppe g, Notlage n, bool gerettet) { if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false; Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
+    private void Bezahle(Berggruppe g, Notlage n, bool gerettet)
+    {
+        if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false;
+        // Auch ein vergeblicher Einsatz kostet, aber nicht jeder neue Ruf: Erholt er sich immer wieder, bevor jemand da ist, ist das derselbe Einsatz (WM-FUNDE V F3)
+        if (n.Retter == 0 && n.Fluege == 0) { if (g.UmsonstGerufen.Contains(n.Wer)) return; g.UmsonstGerufen.Add(n.Wer); }
+        Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
 
     // ---- Der Trupp steigt auf (P151) ---------------------------------------------------------------------------------------------------------------------
 

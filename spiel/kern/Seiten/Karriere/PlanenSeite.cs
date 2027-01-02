@@ -110,7 +110,7 @@ public sealed class PlanenSeite : Blattseite
         {
             if (hat) z.Add(new(name, T("karriere_tour.bild_hast"), "gut") { Id = id });
             else if (K.Geld.BildUnterwegs(ich, ziel, seite)) z.Add(new(name, T("karriere_tour.bild_post")) { Id = id });
-            else if (gibt) z.Add(new(name, "", "", new Knopf(id, T("karriere_tour.bild_kaufen", ("m", M(m))), () => { K.Verteiler.Schritt(bestellen); return null; }, K.Geld.Konto(ich) < m ? T("karriere_tour.kein_geld") : "")) { Id = id });
+            else if (gibt) z.Add(new(name, "", "", new Knopf(id, T("karriere_tour.bild_kaufen", ("m", M(m))), () => { K.Verteiler.Schritt(bestellen); return null; }, Geldgrund(ich, m))) { Id = id });
         }
         foreach (var seite in new[] { "nord", "ost", "sued", "west" })
             Ding("bild_" + seite, seite, T("karriere_tour.bild_" + seite) + (seite == hier ? " " + T("karriere_tour.bild_deine") : ""), preis.Bild, K.Geld.HatBild(ich, ziel, seite), K.Geld.GibtBild(ziel, seite), () => K.Geld.BestelleBild(ich, ziel, seite));
