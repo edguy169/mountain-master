@@ -65,7 +65,8 @@ public sealed partial class Geldthema
     /// <summary>An diesem Tag muss das ganze Geld da sein (P247). ANNAHME: bei Expeditionen 60 Tage vorher, bei Touren eine Woche.</summary>
     private DateOnly Frist(Fahrt f) => f.Abreise.AddDays(-R.D.GetProperty("fahrt").GetProperty("frist_tage").GetProperty(f.Art == Fahrtart.Tour ? "tour" : "expedition").GetInt32());
 
-    public DateOnly Zahltag(Fahrt f) => Frist(f);
+    /// <summary>Wer spät plant, zahlt sofort. In der Vergangenheit liegt der Tag nie (WM-NACHFIX, 5E N9).</summary>
+    public DateOnly Zahltag(Fahrt f) => Frist(f) is var frist && frist > K.Heute ? frist : K.Heute;
     public bool IstBezahlt(int fahrtNr) => _kassen.TryGetValue(fahrtNr, out var k) && k.Bezahlt;
     public bool ReiseFrei(int fahrtNr, int wer) => ImKader(wer) || _kassen.TryGetValue(fahrtNr, out var k) && Umsonst(k, wer);      // für den Kader zahlt der Staat alles
     public Reisezahler WerZahltReise(int fahrtNr, int wer) => ImKader(wer) ? Reisezahler.Staat : ReiseFrei(fahrtNr, wer) ? K.Expeditionen.Firmenfahrt(fahrtNr) ? Reisezahler.Firma : Reisezahler.Expedition : K.Leute.Startexpedition(fahrtNr) is not null ? Reisezahler.Expedition : Reisezahler.Selbst;

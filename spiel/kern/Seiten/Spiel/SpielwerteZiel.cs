@@ -217,7 +217,7 @@ public sealed partial class Spielwerte
     public string Erstbegehung(Route r, int jahr)
     {
         if (r.Versuch || r.Jahr is not int j || j > jahr || r.Erstbegeher is not { Length: > 0 } wer) return "";
-        wer = System.Text.RegularExpressions.Regex.Replace(wer, @"\s*\([^()]*\)", "").Trim(); if (Englisch) wer = wer.Replace(" mit den Führern ", " with guides ").Replace(" mit dem Führer ", " with guide ").Replace(" mit ", " with ").Replace(" und ", " and ");
+        wer = Erstbegeher.Namen(wer, Englisch); if (wer.Length == 0) return j.ToString(System.Globalization.CultureInfo.InvariantCulture);
         return j.ToString(System.Globalization.CultureInfo.InvariantCulture) + ", " + wer;
     }
     private JsonObject Routenzeile(bool mitErst)

@@ -56,7 +56,7 @@
   "karriere_fahrt.jahr_spaeter": "A year later",
   "karriere_fahrt.jahr_geht_nicht": "Somebody can't come then, or the trip has already been put off once.",
  "karriere_fahrt.nicht_laenger": "Somebody can't be away that long.",
- "karriere_fahrt.tiere_wert": "{tiere}, {traeger} porters, {m} a day",
+ "karriere_fahrt.tiere_wert": "{tiere}, {traeger} {traeger?porter|porters}, {m} a day",
  "karriere_fahrt.am_tag": "{m} M a day",
   "karriere_fahrt.mitlauf": "On the permit of {name}",
   "karriere_fahrt.mitlauf_sie": "The team of {name} is coming on your permit",

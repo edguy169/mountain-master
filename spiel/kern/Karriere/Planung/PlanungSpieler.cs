@@ -40,7 +40,7 @@ public sealed partial class Planungsthema
 
     /// <summary>Ein Text in einem Text. Er geht als Schlüssel mit und wird erst beim Zeigen zu Worten (REDWM 77).</summary>
     private static string T(TextRef t) => Ruhm.Ruhmtexte.Verpackt(t);
-    private TextRef Zielname(Vorsatz v) => v.Berg.Length > 0 && R.Ziel(v.Nr).Suche.Berge.Length != 1 ? TextRef.Von("karriere_planung.ziel_mit_berg", ("ziel", T(Planungstexte.Ziel(v.Nr))), ("berg", K.Regeln.Berge[v.Berg].Name)) : Planungstexte.Ziel(v.Nr);
+    private TextRef Zielname(Vorsatz v) => v.Berg.Length > 0 && R.Ziel(v.Nr).Suche.Berge.Length != 1 ? TextRef.Von("karriere_planung.ziel_mit_berg", ("ziel", T(Planungstexte.ZielMitBerg(v.Nr))), ("berg", K.Regeln.Berge[v.Berg].Name)) : Planungstexte.Ziel(v.Nr);
     private string Routenname(string ziel, string route) => Route(ziel, route) is { Route.Name.Length: > 0 } r ? K.Regeln.Berge[ziel].Name + ", " + (K.Ruhm.Routenname(ziel, r.Route.Id) is { Length: > 0 } hier ? hier : K.Kern.Werte?.Routenname(r.Route.Id, K.Zeit.KarteVon(ziel)) is { Length: > 0 } n ? n : r.Route.Jahr < Startregeln.ErstesJahr ? K.Kern.Bergnamen.Buchname(r.Route.Name, K.Kern.Texte.Sprache == Texte.Grundsprache) : r.Route.Name) : K.Regeln.Berge[ziel].Name;
 
     // ---- Der Traum --------------------------------------------------------------------------------------------------------------------------------
@@ -125,7 +125,7 @@ public sealed partial class Planungsthema
     public IReadOnlyList<Zielwahl> AlleTraeume(int wer)
     {
         if (_kopf.GetValueOrDefault(wer) is not { } k) return Array.Empty<Zielwahl>(); var w = Wesen(wer); var gruppen = R.Ziele.Select(z => z.Gruppe).Distinct().ToList();
-        return R.Ziele.Where(z => z.Traum == 1).Select(z => new Zielwahl(gruppen.IndexOf(z.Gruppe) + 1, new Vorsatz(z.Nr, FesterBerg(wer, z, 0)), TraeumtDavon(wer, z, w, k))).ToArray();
+        return R.Ziele.Where(z => z.Traum == 1).Select(z => new Zielwahl(gruppen.IndexOf(z.Gruppe) + 1, new Vorsatz(z.Nr, FesterBerg(wer, z, 0)), TraeumtDavon(wer, z, w, k))).Select(x => x.Geht ? x : x with { Grund = "karriere_vorhaben.traum_" + Traumgrund(wer, R.Ziel(x.Ziel.Nr), w, k) }).ToArray();
     }
 
     public Tourauskunft? Auskunft(int wer, string ziel, string route, DateOnly ab, int leute = 2, int bergtage = 0)
