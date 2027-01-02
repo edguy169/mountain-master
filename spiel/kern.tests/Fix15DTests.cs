@@ -351,7 +351,24 @@ public static class Fix15DTests
         plane.Invoke(x, null);
         var f = x.Gipfelfrage!; Ist.Wahr(f is not null && f.Reicht == false, "mit 6 von 100 an Kraft sieht er, dass es nicht reicht");
         x.AntworteGipfel(4); Ist.Wahr(x.Gipfelfrage!.Trotzdem, "er darf es übergehen");
+        double um = x.Gipfelfrage!.Umkehr; x.AntworteGipfel(6); x.AntworteGipfel(6); Ist.Gleich(um + 1, x.Gipfelfrage!.Umkehr, "die Umkehrzeit geht um höchstens eine Stunde später");
         Setze(x, "Leiter", team.First(l => !l.M.Spieler).Nummer); plane.Invoke(x, null); var m = x.Gipfelfrage; Ist.Wahr(m is { Leitet: false, Reicht: false }, "auch wer nur mitgeht, sieht die Einschätzung");
+        void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
+    }
+
+    /// <summary>Rest aus Teil B: Ein gescheiterter Gipfelversuch auf der Expedition kostet Verfassung wie auf der Bergtour (P54, P225).</summary>
+    [Pruefung("gegend")]
+    public static void Rest_Gescheiterter_Gipfelversuch_kostet_Verfassung()
+    {
+        const System.Reflection.BindingFlags Alles = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+        using var t = Fix13BKnoepfeTests.Everest(3); var x = Ex(t);
+        var team = x.Da.Where(l => !l.Hochtraeger && l.M.Lebt).Take(3).ToList();
+        foreach (var l in x.Lager) Setze(l, "Steht", true); foreach (var l in team) { Setze(l, "Wo", x.Letztes); Setze(l.M.Koerper, "Energie", 2.0); }
+        var vorher = team.Select(l => (double)l.M.Koerper.Verfassung).ToArray();
+        Setze(x, "Angriff", new MountainMaster.Kern.Leiten.Gipfelangriff { Leute = team.Select(l => l.Nummer).ToArray(), Helfer = System.Array.Empty<int>(), Weg = System.Array.Empty<int>() });
+        typeof(MountainMaster.Kern.Leiten.Expedition).GetMethod("Gipfelgang", Alles)!.Invoke(x, new object[] { team });
+        var an = x.Angriff!;
+        Ist.Wahr(an.Zurueck && !an.Geschafft, "mit 2 von 100 an Kraft brechen sie ab"); Ist.Wahr(team.Where((l, i) => l.M.Lebt && (double)l.M.Koerper.Verfassung < vorher[i]).Any(), "wer abbrechen muss, verliert Verfassung");
         void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
     }
 }

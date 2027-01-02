@@ -58,8 +58,9 @@ Auftrag `AUFTRAG_WM_FUNDE.md`, Zeile 3. Feste Prüfungen `Funde3Tests` (19), dur
 
 - Beim Planen schlug das Spiel Nepal zu früh vor, weil die Frist für die Genehmigung im Jahr davor eine andere war.
 - In drei Antworten fehlte der Name („Only if {wer} tells you something“).
-- Fünf rote Prüfungen passten nicht mehr zum Spiel und sind angepasst.
+- Kostet die Heimfahrt nichts, steht das jetzt da statt „0 M“.
+- Acht rote Prüfungen passten nicht mehr zum Spiel und sind angepasst.
 
 ## Offen für andere
 
-- **5A, 5H:** Eine Prüfung der Texte ist rot, weil sie vier neue Sätze zur Arbeitsstelle (`karriere_geld.stelle_*`) im Programm nicht erkennt. Benutzt werden sie.
+- **WM-LEUTE:** Sieben Prüfungen der Bergtexte sind seit der neuen Frage zum Zusammentun rot, sie steht in der Ereignisliste unter dem falschen Anfang. Steht in der Brücke.

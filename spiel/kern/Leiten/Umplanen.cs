@@ -4,7 +4,7 @@ using MountainMaster.Kern.Entscheiden;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Was an einem Plan geändert wird, der so nicht geht, in dieser Reihenfolge (P183).</summary>
-public enum Planaenderung : byte { FrueherLos, MehrReserve, MehrOderStaerkereLeute, AndereRoute, AndererGipfel, Verschieben }
+public enum Planaenderung : byte { FrueherLos, MehrReserve, MehrOderStaerkereLeute, AndereRoute, AndererGipfel, Verschieben, ErstErkunden }
 
 /// <summary>Wie nah ein neues Ziel am alten ist (P286).</summary>
 public enum Zielschritt : byte { DasselbeAnders = 1, EigenesInDerNaehe = 2, FreundOderSpass = 3 }

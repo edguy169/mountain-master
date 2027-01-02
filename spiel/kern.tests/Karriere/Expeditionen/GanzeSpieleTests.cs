@@ -68,7 +68,7 @@ public static class GanzeSpieleTests
     {
         bool strafe = false, erzaehlt = false; for (long s = 3; s < 40 && !(strafe && erzaehlt); s++)
         {
-            var (k, ich, _, fr) = Lage(300000, 2, s); foreach (int w in fr) { Zuege(k, w, "Verantwortungslos", "Waghalsig", "Unabhängig"); k.Verteiler.Schritt(() => k.Planung.SetzeTraum(w, new Vorsatz(4, Pumori))); } var f = Plane(k, ich, fr.Append(ich).ToArray(), Pumori, Expeditionsart.Alpinstil, 3); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.GehHeimlich(f.Nr)); if (f.Stand != Fahrtstand.Geplant) continue; var l = Durch(k, ich, f, "strafe_zahlen", "erzaehlen"); if (f.Stand != Fahrtstand.Vorbei) continue; strafe |= l.Contains("strafe"); erzaehlt |= l.Contains("erzaehlen"); Console.WriteLine($"  Welt {s}: {string.Join(", ", l)}");
+            var (k, ich, _, fr) = Lage(300000, 2, s); foreach (int w in fr) { Zuege(k, w, "Verantwortungslos", "Waghalsig", "Unabhängig"); k.Verteiler.Schritt(() => k.Planung.SetzeTraum(w, new Vorsatz(4, Pumori))); } Fahrt f; try { f = Plane(k, ich, fr.Append(ich).ToArray(), Pumori, Expeditionsart.Alpinstil, 3); } catch (PruefungFehlt) { continue; /* in dieser Welt hat ein Freund schon etwas vor */ } Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.GehHeimlich(f.Nr)); if (f.Stand != Fahrtstand.Geplant) continue; var l = Durch(k, ich, f, "strafe_zahlen", "erzaehlen"); if (f.Stand != Fahrtstand.Vorbei) continue; strafe |= l.Contains("strafe"); erzaehlt |= l.Contains("erzaehlen"); Console.WriteLine($"  Welt {s}: {string.Join(", ", l)}");
         }
         Ist.Wahr(strafe, "einmal erwischt, bestraft und heim"); Ist.Wahr(erzaehlt, "einmal oben, heim und erzählt");
     }

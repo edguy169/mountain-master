@@ -34,15 +34,21 @@ public sealed partial class Expedition
     /// <summary>Darf er nach den Regeln dieser Expedition noch hinauf, und will er? Ob er sich den Weg heute zutraut, steht in <see cref="TrautSich"/>.</summary>
     private bool DarfHinauf(Expeditionsteilnehmer x)
     {
+        // FIX-17: Nach dem Gipfel geht nur noch, was geplant war: die zweite Gipfelgruppe, und wem ein Platz versprochen ist
         if (x.HatGenug) return false; if (Gipfel.Count == 0 || _weiterNachGipfel) return true;
         return Gehoert switch
         {
             // Wem ein Platz versprochen ist, der bekommt ihn einmal. Wer schon oben steht, geht im selben guten Wetter, siehe Nachruecken
             Traegerschaft.Auftraggeber => (x.Versprochen || x.Erlaubt) && x.Angriffe == 0,
             Traegerschaft.Firma => x.Erlaubt || IstGast(x) && x.Angriffe == 0,
-            _ => true,
+            _ => Versuche < Math.Max(1, Plan.Gipfelgruppen) || (x.Versprochen || x.Erlaubt) && x.Angriffe == 0,
         };
     }
+    /// <summary>
+    /// FIX-17: Auf eine weitere Gruppe wird nur gewartet, wenn das Wetter bald passt. Bald heißt: die Ruhetage und so weit, wie die Vorhersage reicht, gezählt seit dem letzten Gipfel.
+    /// </summary>
+    private bool WartetZuLange() => Gipfel.Count > 0 && !_weiterNachGipfel && Heute.DayNumber - Gipfel.Max(g => g.Tag).DayNumber > (int)L.Ruhetage + VorhersageTage;
+    private const int VorhersageTage = 8;
     /// <summary>Vier Ruhetage nach einem Versuch, für jeden, der oben war (P177).</summary>
     private bool RuhtNachVersuch(Expeditionsteilnehmer x) => TagNr < x.LetzterAngriff + (int)L.Ruhetage;
     /// <summary>Er hat mehr als die Hälfte des Wegs hinter sich, wenn er auf dieser Etappe ist. Das zählt für Sture.</summary>

@@ -125,6 +125,8 @@ public sealed class Zustand
     public Entscheiden.Flaschenplan Flaschenplan { get; set; } = Entscheiden.Flaschenplan.AmGipfeltag;
     /// <summary>Um diese Stunde gehen sie los, null wann die Figur es für richtig hält.</summary>
     public int? Losgehzeit { get; set; }
+    /// <summary>Nach einer gescheiterten Tour gewählt: vor dem Losgehen erst die Route ansehen.</summary>
+    public bool ErstErkunden { get; set; }
     /// <summary>Wann spätestens umgekehrt wird, null heißt wie bisher (FIX-15, F16).</summary>
     public int? Umkehrstunde { get; set; }
     /// <summary>So viele Nächte rechnet der Planer.</summary>
