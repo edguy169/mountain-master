@@ -113,4 +113,13 @@ def fahrt(was,name):
         s=await unterwegs(w,name+'_zurueck','karriere_zuhause');await w.fragen();await w.bild(name+'_daheim');ok(await w.seite() in('karriere_zuhause','karriere_ende'),'wieder zuhause, oder die Karriere ist zu Ende, weil er am Berg starb, es steht '+str(await w.seite()));await w.g.close()
     return lauf
 
-KARRIERE=[('karriere_heim',heim),('karriere_tour',fahrt('tour','tour')),('karriere_expedition',fahrt('expedition','expedition')),('karriere_fuehrung',fahrt('fuehrer','fuehrung')),('karriere_firma',fahrt('firma','firma'))]
+async def nachschub(neu,ok,ordner):
+    """Was Nachschub auf einem Abenteuer kostet, beim Planen, auf der Seite der Fahrt und beim Packen."""
+    w=await welt(neu,ok,'nachschub','heim');await w.fragen();await w.klick('navkarriere_vorhaben')
+    if await w.da('ktraum0'):await w.klick('ktraum0')
+    await w.klick('kneu');await w.g.locator('[data-merk=suche]').fill('Grönland längs' if DEUTSCH else 'Greenland, end to end');await w.g.wait_for_timeout(500);await w.warte();await knoepfe(w)
+    await w.klick('kberg0');await w.bild('nachschub_planen');await w.klick('kplanen');await w.bild('nachschub_fahrt');await w.klick('knachschub');await w.bild('nachschub_fahrt_ohne');await w.g.close()
+    for ort in('groenland_laengs','amazonas_fuss'):
+        w=await welt(neu,ok,ort,'abenteuer '+ort);s=await unterwegs(w,'nachschub_'+ort,'proviant');ok(s=='proviant','am Start wird gepackt, es steht '+str(s));await w.bild('nachschub_packen_'+ort);await w.g.close()
+
+KARRIERE=[('karriere_nachschub',nachschub),('karriere_heim',heim),('karriere_tour',fahrt('tour','tour')),('karriere_expedition',fahrt('expedition','expedition')),('karriere_fuehrung',fahrt('fuehrer','fuehrung')),('karriere_firma',fahrt('firma','firma'))]

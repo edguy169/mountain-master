@@ -210,8 +210,8 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | 5A, WM-LÜCKEN A | Haus nach der Trennung | Was der zahlt, der behält | ANNAHME: Die Hälfte von dem, was ein Verkauf bringen würde | So lassen |
 | 02.01.2027 | 5A, WM-LÜCKEN A | Fester Partner | Ab wann er Ja sagt und wie oft im Tagebuch steht, dass er fehlt | ANNAHME: Ab Sympathie 40, derselbe Grund höchstens alle 28 Tage | So lassen |
 | 02.01.2027 | 5A, WM-LÜCKEN A | Fragen zu Krankenhaus, Umzug, Kredit, Haus und Alpenverein | Wie lange man mit der Antwort Zeit hat | ANNAHME: Krankenhaus 3 Tage, Umzug und Kredit 14 Tage, Haus und Alpenverein 30 Tage | So lassen |
-| 02.01.2027 | S4c, WM-LÜCKEN D | Nachschub im Abenteuer | Essen und Gas unterwegs bestellen kostet in der Karriere nichts | Je Ort ein Flug mit dem Kleinflugzeug, der Preis ist schon da. Noch nicht eingebaut |
-| 02.01.2027 | S4c, WM-LÜCKEN D | Reise zum Nordpol | Sie kostet nur rund 700 M, im Konzept steht kein Preis | Eigenen Preis festlegen. Noch nicht geändert |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Nachschub im Abenteuer | Essen und Gas unterwegs bestellen kostet jetzt je Ort einen Flug | **Eingebaut (02.01.2027, NACHSCHUB)** mit dem Preis aus dem Konzept |
+| 02.01.2027 | S4c, WM-LÜCKEN D | Reise zum Nordpol | Sie kostet nur rund 700 M, im Konzept steht kein Preis. Zum Vergleich: Der Flug in die Antarktis kostet 1963 25.000 M | Eigenen Preis festlegen. Noch nicht geändert, kommt mit den offenen Zahlen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Dauer eines Abenteuers | Wie viele Tage man einplant | ANNAHME: So lange, wie Leute mit dem Können der Stufe brauchen, dazu die übliche Reserve. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Teamgröße beim Abenteuer | Mit wie vielen andere losgehen | ANNAHME: Zu zweit. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Gefahr beim Abenteuer | Wem es zu gefährlich ist | ANNAHME: Aus Ausdauer, Überleben, Orientierung und Nerven, mit denselben Punkten wie bei jeder Tour. So lassen |
@@ -240,3 +240,8 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S6, WM-FUNDE 3 | Niemand kann vorsteigen | Ab wann beim Planen gewarnt wird | ANNAHME: Expedition ein Punkt besser als die Stelle, Tour höchstens zwei Punkte zu schwer, beides wie am Berg | So lassen |
 | 02.01.2027 | S6, WM-FUNDE 3 | Alaska | Wo es beginnt und wie man hinkommt | ANNAHME: Westlich von 141 Grad und der Küstenstreifen bis 134 Grad, Fähre oder Flug | So lassen |
 | 02.01.2027 | 5G, FIX-15 D (V10) | Ausrüstung beim Sturz | Wie oft Helm und Sicherungsmaterial bei einem Sturz leiden | ANNAHME: Helm des Gestürzten und die haltende Sicherung je eine Stufe, mit derselben Chance wie das Seil | So lassen |
+| 02.01.2027 | S4c, NACHSCHUB | Wo geflogen wird | Auf dem Eis kommt Nachschub mit dem Kleinflugzeug, in Wüste, Dschungel und Schlucht kauft man unterwegs ein | ANNAHME. So lassen |
+| 02.01.2027 | S4c, NACHSCHUB | Wer Nachschub bestellt | Nur wer dadurch früher ankommt, sonst passt alles auf den Schlitten. In Alaska etwa niemand | ANNAHME. So lassen |
+| 02.01.2027 | S4c, NACHSCHUB | Essen in den Dörfern | Abgerechnet wird nach der Tour mit 2 M je Person und Tag. Für nicht gekaufte Tage gibt es Geld zurück, auf dem Eis nicht | ANNAHME. So lassen |
+| 02.01.2027 | S4c, NACHSCHUB | Absage nach dem Zahltag | Das Geld für die Flüge ist weg, wie bei Fracht und Genehmigung | ANNAHME. So lassen |
+| 02.01.2027 | S4c, NACHSCHUB | Hitze im Dschungel | Sie gehen um 6 Uhr los, sobald es hell ist, nicht mehr nachts um 3 | ANNAHME. So lassen |
