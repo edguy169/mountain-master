@@ -54,13 +54,14 @@ public sealed partial class Ruhmthema
         bool gipfel = e.Oben.Count > 0; var tag = e.Gipfeltag ?? K.Heute; var bergstand = AmBerg(f.Ziel);
         // Kommt keiner von ihnen lebend herunter, erfährt es niemand (P308)
         bool verschwunden = durch.Length > 0 && durch.All(w => !K.Bestand.Lebt(w)); int[] geheim = verschwunden ? durch : Array.Empty<int>(); if (verschwunden) (durch, gipfel) = (Array.Empty<int>(), false);
-        bool winter = W.IstWinter(tag, berg.Breite), neueRoute = route.Length > 0 && !RouteBekannt(f.Ziel, route) && (eroeffnet is null || eroeffnet.Leute.Any(f.Leute.Contains)), unbestiegen = R.Unbestiegen(f.Ziel) && (_chronikAm.GetValueOrDefault(f.Ziel) ?? Keine).All(i => _chronik[i].Art != Chronikart.Erstbesteigung);
+        bool abenteuer = Karriereregeln.IstAbenteuer(f.Ziel); int tage = Math.Max(1, tag.DayNumber - f.BergAb.DayNumber + 1);      // im Winter war ein Abenteuer nur, wenn auch der Anfang im Winter lag
+        bool winter = W.IstWinter(tag, berg.Breite) && (!abenteuer || W.IstWinter(f.BergAb, berg.Breite)), neueRoute = route.Length > 0 && !RouteBekannt(f.Ziel, route) && (eroeffnet is null || eroeffnet.Leute.Any(f.Leute.Contains)), unbestiegen = R.Unbestiegen(f.Ziel) && (_chronikAm.GetValueOrDefault(f.Ziel) ?? Keine).All(i => _chronik[i].Art != Chronikart.Erstbesteigung);
         // War ein anderes Team vor ihnen oben und ist nur noch nicht zurück, sind sie nicht die Ersten
         bool zuSpaet = gipfel && unbestiegen && _neu.Values.Any(x => x.Ziel == f.Ziel && x.Am < tag && !x.Leute.Any(f.Leute.Contains) && !EndetInDerWand(x.Ziel, x.Route));
         // Beide Teams hielten sich für die Ersten, das bleibt umstritten (P51, P130)
         if (zuSpaet) foreach (int w in durch) foreach (int x in _neu.Values.Where(x => x.Ziel == f.Ziel && x.Am < tag).SelectMany(x => x.Leute).Where(K.Bestand.Lebt).Distinct().Order().ToArray()) if (K.Bestand.Lebt(w) && w != x && K.Beziehungen.Kennt(w, x)) K.Beziehungen.VerliertGegen(w, x, Verlorenart.Umstritten);
         int rang = Rang(f, e, fern), stelle = K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == route)?.Fels ?? 0; bool frei = wertung ? e.Wertung!.Beste?.Gipfel.All(g => g.Frei) ?? true : fern?.Stil is { } st ? st.Frei : durch.Length > 0 && durch.Max(w => K.Leute.Koennen(w, Faehigkeit.Fels, stelle)) >= stelle;
-        var angaben = new Tourangaben(f.Ziel, route, gipfel, neueRoute && durch.Length > 0, tag, winter, !e.EinerOhne, rang, frei, fern?.Stunden ?? 0, fern?.Stil); double hoechster = Math.Max(fern?.Hoechster ?? 0, gipfel ? berg.Hoehe : 0);
+        var angaben = new Tourangaben(f.Ziel, route, gipfel, neueRoute && durch.Length > 0, tag, winter, !e.EinerOhne, rang, frei, abenteuer ? tage * 24 : fern?.Stunden ?? 0, fern?.Stil); double hoechster = Math.Max(fern?.Hoechster ?? 0, gipfel ? berg.Hoehe : 0);
         if (geheim.Length > 0) hoechster = Math.Min(hoechster, berg.Hoehe * .9);       // gesehen hat sie nur jemand weiter unten
 
         int vorher = bergstand.Begangen; if (gipfel && unbestiegen) bergstand.Begangen = zuSpaet ? Math.Max(1, vorher) : 0;
@@ -79,6 +80,7 @@ public sealed partial class Ruhmthema
         bergstand.Begangen = vorher; var beleg = ergebnis.Select(x => x.Beste).OfType<Leistung>().OrderByDescending(l => l.Wert(W)).FirstOrDefault();
         foreach (var (w, l, ansehen, basis, hoch, ohne) in ergebnis) Bekommt(f, w, l, route, ansehen, basis, hoch, ohne, winter, !e.OhneFlasche(w), rang, tag);
         TrageEin(f, route, tag, durch, geheim, tote, rang, winter, !e.EinerOhne, frei, drama, hoechster, fern?.Stunden ?? beleg?.Stunden ?? 0, beleg, gipfel, eroeffnet, ergebnis, fern?.Stil, hilfe, durch.Where(e.OhneFlasche).ToArray());
+        if (abenteuer && gipfel && K.Kern.Abenteuerregeln.Gibt(f.Ziel)) K.Kern.Abenteuerbuch.Trage(f.Ziel, f.Leute.Count == 1, winter, tage);
         if (eroeffnet is not null && eroeffnet.Leute.Any(f.Leute.Contains)) { _neu.Remove(route); _neuAm.Remove(route); }
         if (route.Length > 0) Suchen(f, route);
     }

@@ -13,7 +13,7 @@ internal sealed class Tournamen
     private readonly Karrierewelt _k;
     public Tournamen(Karrierewelt k) => _k = k;
     private Texte T => _k.Kern.Texte;
-    private string Berg(string ziel) => _k.Regeln.Berge.Finde(ziel)?.Name ?? "";
+    private string Berg(string ziel) => _k.Kern.Texte.Name(_k.Regeln.Berge.Finde(ziel)?.Name ?? "");
 
     /// <summary>Eine Tour aus daten/startansehen_1963.json. Dort stehen deutsche und englische Namen gemischt, hier kommt der in der Sprache des Spielers.</summary>
     public string Alt(string tour) => Alte.Value.TryGetValue(tour, out var n) ? n[T.Sprache == "de" ? 1 : 0] : tour;

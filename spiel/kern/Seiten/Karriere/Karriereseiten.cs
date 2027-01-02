@@ -87,7 +87,7 @@ public abstract class Karriereseite : WerteSeite
     }
 
     protected string T(string schluessel, params (string, object)[] werte) => Kern.Texte.Hole(schluessel, werte);
-    protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : b.Name : ziel;
+    protected string Bergname(string ziel) => K.Regeln.Berge.Finde(ziel) is { } b ? Karriereregeln.IstAbenteuer(ziel) ? Kern.Texte.Name(b.Name) : K.Zeit.KarteVon(ziel) is { Length: > 0 } karte ? Kern.Bergnamen.Ort(karte, b.Name, Kern.Texte.Sprache == MountainMaster.Kern.Texte.Grundsprache) : b.Name : ziel;
     /// <summary>Wo er gerade steckt: zuhause, unterwegs, am Berg oder dort geblieben.</summary>
     private string Wo(Mensch ich) => !ich.Lebt ? "" : K.Fahrten.Laufende(ich.Nummer) is { } f ? T("karriere_reise.ort_" + f.Stand.ToString().ToLowerInvariant(), ("berg", Bergname(f.Ziel))) : K.Zeit.WohntBei(ich.Nummer) is { Length: > 0 } dort ? T("karriere_reise.ort_dort", ("berg", Bergname(dort))) : Ort(ich.Kletterer.Heimat);
 
@@ -140,7 +140,7 @@ public abstract class Karriereseite : WerteSeite
     /// <summary>Eine Fahrt, wie sie auf mehreren Seiten steht.</summary>
     protected JsonObject FahrtWerte(Fahrt f) => new()
     {
-        ["nr"] = f.Nr, ["ziel"] = K.Regeln.Berge[f.Ziel].Name, ["art"] = f.Art.ToString().ToLowerInvariant(), ["stand"] = f.Stand.ToString().ToLowerInvariant(), ["von"] = F.TagMonat(f.Abreise), ["bis"] = F.TagMonat(f.Rueckkehr),
+        ["nr"] = f.Nr, ["ziel"] = Kern.Texte.Name(K.Regeln.Berge[f.Ziel].Name), ["art"] = f.Art.ToString().ToLowerInvariant(), ["stand"] = f.Stand.ToString().ToLowerInvariant(), ["von"] = F.TagMonat(f.Abreise), ["bis"] = F.TagMonat(f.Rueckkehr),
         // Für den Zeitstrahl: Tage ab heute
         ["ab_tag"] = f.Abreise.DayNumber - K.Heute.DayNumber, ["bis_tag"] = f.Rueckkehr.DayNumber - K.Heute.DayNumber, ["leiter"] = NameVon(f.Leiter), ["leute"] = Texte(f.Leute.Where(w => w != K.Spieler).Select(NameVon)), ["darf_los"] = K.Expeditionen.DarfLos(f.Nr),
     };

@@ -123,7 +123,7 @@ public sealed partial class Spielwerte : ISeitenwerte
             if (_z.Kindheit.Length > 0 && Kind is null && _z.Neu is { } wird && _z.Teams.All(x => x.Leute.Count == 0)) { _kern.Ansicht.Vergiss(); _neu = Entwurf(wird); Heimat(); Aussehen(); Talent(); Charakter(); return; }
             if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0 || _z.Teams.SelectMany(x => x.Leute).Any(i => _kern.Kartei.Finde(i) is null)) throw new FormatException("teams");
             if (_z.Gebiet.Length == 0 && InKindheit) { _kern.Ansicht.Vergiss(); if (_z.Neu is { } j) _neu = Entwurf(j); Kindheitsseite(); return; }
-            _ = Berg; if (IstAbenteuer) { _ = Ziel1; StelleFrageWieder(); if (_t.Laeuft && _kern.Abenteuer is null) throw new FormatException("abenteuer"); } if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();
+            if (!(InKarriere && IstAbenteuer)) _ = Berg; if (IstAbenteuer) { _ = Ziel1; StelleFrageWieder(); if (_t.Laeuft && _kern.Abenteuer is null) throw new FormatException("abenteuer"); } if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();
             ZeigeAlles();
         }
         catch { (_z, _t, _neu) = (z, t, n); throw; }
@@ -132,7 +132,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Rechnet alle Seiten einmal durch. Passt etwas im Spielstand nicht, fällt es hier beim Laden auf und nicht erst beim Klicken.</summary>
     private void ZeigeAlles()
     {
-        if (!_z.Kindertour) { Ziel(); Team(); } Profil(); if (_neu is not null) { Heimat(); Aussehen(); Talent(); Charakter(); }
+        if (!_z.Kindertour && !(InKarriere && IstAbenteuer)) { Ziel(); Team(); } Profil(); if (_neu is not null) { Heimat(); Aussehen(); Talent(); Charakter(); }
         if (_t.Bericht is not null) Bericht(); if (_t.Abenteuer is not null) { if (_t.Laeuft) Abenteuerseite(); return; } if (IstAbenteuer && !_t.Laeuft) Proviant(); if (!_t.Laeuft) return;
         Expedition(); Planung(); Packliste(); if (_t.Unterwegs) AmBerg();
     }

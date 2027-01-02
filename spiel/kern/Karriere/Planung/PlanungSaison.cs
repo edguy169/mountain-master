@@ -76,12 +76,12 @@ public sealed partial class Planungsthema
     }
     public int Zurueckgelegt(int wer) => Zurueckgelegt(wer, 0);
     /// <summary>Was er für anderes braucht, das vorher bezahlt werden muss. Ist der Stichtag vorbei, ist es schon vom Konto weg.</summary>
-    private int Zurueckgelegt(int wer, long ausser) { int m = 0; if (_kopf.TryGetValue(wer, out var k)) foreach (var p in k.Plaene) if (p.Nr != ausser && (p.Fahrt == 0 || p.Ab - (R.Finde(p.Ziel) is { Expedition: true } ? R.FristExpedition : R.FristTour) >= HeuteNr)) m += p.Kosten; return m; }
+    private int Zurueckgelegt(int wer, long ausser) { int m = 0; if (_kopf.TryGetValue(wer, out var k)) foreach (var p in k.Plaene) if (p.Nr != ausser && (p.Fahrt == 0 || p.Ab - (R.Finde(p.Ziel) is { } z && (z.Expedition || z.Abenteuer) ? R.FristExpedition : R.FristTour) >= HeuteNr)) m += p.Kosten; return m; }
 
     /// <summary>Was er bis zum Stichtag aufbringt: Erspartes, was bis dahin dazukommt, und für ein großes Ziel der Kredit, den er sich traut (P220).</summary>
     private int Aufbringen(int wer, Fahrtart art, DateOnly ab, bool traum, long ausser = 0)
     {
-        double monate = Math.Max(0, Tag(ab) - (art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour) - HeuteNr) / 30.4; int mehr = K.Geld.Ueberschuss(wer); double da = Eigenes(wer, art, traum) + mehr * monate * (mehr > 0 ? R.SparenMal : 1) - Zurueckgelegt(wer, ausser); if ((art == Fahrtart.Expedition || traum) && K.Beziehungen.GeldGrenze(wer, traum) >= (int)Geldstufe.Kredit) da += K.Geld.TrautSichKredit(wer, traum); return (int)da;
+        double monate = Math.Max(0, Tag(ab) - (art is Fahrtart.Expedition or Fahrtart.Abenteuer ? R.FristExpedition : R.FristTour) - HeuteNr) / 30.4; int mehr = K.Geld.Ueberschuss(wer); double da = Eigenes(wer, art, traum) + mehr * monate * (mehr > 0 ? R.SparenMal : 1) - Zurueckgelegt(wer, ausser); if ((art == Fahrtart.Expedition || traum) && K.Beziehungen.GeldGrenze(wer, traum) >= (int)Geldstufe.Kredit) da += K.Geld.TrautSichKredit(wer, traum); return (int)da;
     }
     /// <summary>Bei gemeinsamem Geld redet der Partner mit (P259): Für eine Expedition gibt es dann vielleicht nur die Hälfte vom Ersparten oder gar nichts.</summary>
     private double Eigenes(int wer, Fahrtart art, bool traum) { double konto = K.Geld.Konto(wer); if (konto <= 0 || art != Fahrtart.Expedition && !traum) return konto; int bis = K.Beziehungen.GeldGrenze(wer, traum); return bis >= (int)Geldstufe.GanzesErspartes ? konto : bis >= (int)Geldstufe.HalbesErspartes ? konto / 2 : 0; }
@@ -107,7 +107,7 @@ public sealed partial class Planungsthema
         for (int d = fruehestens; d <= spaetestens && versuche < 8; d += 15)
         {
             // Geplant wird vom Gipfel zurück: Der Gipfeltag muss in die gute Zeit fallen (P244)
-            var ab = Datum(HeuteNr + d); var gipfel = ab.AddDays((int)(tage * (art == Fahrtart.Expedition ? .7 : .3))); if (x.Winter ? !Winter(b, gipfel) : !gut.Contains(gipfel.Month)) continue; if (Tag(ab) <= schreibt) { grund |= Fehlt.Zeit; continue; } versuche++; if (weg is null || wegJahr != ab.Year) (weg, wegJahr) = (K.Zeit.Reise(wer, b.Id, ab), ab.Year); var r = weg; var bis = ab.AddDays(r.TageHin + tage + r.TageZurueck);
+            var ab = Datum(HeuteNr + d); if (b.Abenteuer) { ab = Abenteuerstart(wer, b, ab); d = Tag(ab) - HeuteNr; if (d > spaetestens) break; } var gipfel = ab.AddDays((int)(tage * (art == Fahrtart.Expedition ? .7 : .3))); if (b.Abenteuer ? false : x.Winter ? !Winter(b, gipfel) : !gut.Contains(gipfel.Month)) continue; if (Tag(ab) <= schreibt) { grund |= Fehlt.Zeit; continue; } versuche++; if (weg is null || wegJahr != ab.Year) (weg, wegJahr) = (K.Zeit.Reise(wer, b.Id, ab), ab.Year); var r = weg; var bis = ab.AddDays(r.TageHin + tage + r.TageZurueck);
             if (!heimlich && !Darf(wer, b, ab) || !K.Expeditionen.PassKlappt(wer, wer, b.Id, ab) || K.Expeditionen.BebenSperre(b.Id, ab)) { grund |= Fehlt.Genehmigung; d += 60; continue; } var g = heimlich ? new Genehmigungsauskunft(Genehmigungsstand.Unnoetig) : K.Expeditionen.Genehmigung(wer, b.Id, ab, leute); if (g.Stand is Genehmigungsstand.Vergeben or Genehmigungsstand.Gesperrt) { grund |= Fehlt.Genehmigung; d += 45; continue; } if (g.Stand == Genehmigungsstand.Noetig && ab.AddMonths(-g.VorlaufMonate) < K.Heute) { grund |= Fehlt.Genehmigung; d = Math.Max(d, Tag(K.Heute.AddMonths(g.VorlaufMonate)) - HeuteNr - 15); continue; } if (K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) { grund |= Fehlt.Sicherheit; d += 90; continue; }
             if (!Kalenderfrei(wer, k, ab, bis, ausser)) { grund |= Fehlt.Zeit; continue; } if (!DarfFehlen(wer, ab, bis.AddDays(-1), gewicht)) { grund |= Fehlt.Zeit; continue; } var m = Geld(wer, b.Id, art, leute, ab, tage, traum, ausser, weg, plan); if (m.Ja) { fehlt = Fehlt.Nichts; return (ab, m.Braucht); }
             // Fehlt nur das Geld, zählt der Termin nicht zu den acht, denn gespart wird bis zu drei Jahre (P217). Er springt gleich so weit nach vorn, wie er mindestens noch sparen muss
@@ -126,7 +126,7 @@ public sealed partial class Planungsthema
         {
             foreach (var x in Traumrouten(wer, k, t, z, w).Take(4))
             {
-                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; Suche(wer, k, x.Berg.Id); continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum, out bool erkundet)) { if (erkundet) return; continue; } if (Nimm(wer, k, x, Vorhabenart.Traum, out var f)) return; fehlt |= f;
+                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; Suche(wer, k, x.Berg.Id); continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum, out bool erkundet)) { if (erkundet) return; continue; } if (Nimm(wer, k, x, TraumOderVorher(z, x.Berg), out var f)) return; fehlt |= f;
             }
             // Das Können passt, das Geld oder die Zeit nicht: Wem es wichtig genug ist, der sucht sich einen anderen Beruf (P228)
             if ((fehlt & (Fehlt.Geld | Fehlt.Zeit)) != 0 && HeuteNr - k.GefragtAm > 365) { k.GefragtAm = HeuteNr; K.Geld.BerufVerbautTour(wer, (fehlt & Fehlt.Geld) == 0); }
@@ -153,12 +153,12 @@ public sealed partial class Planungsthema
     /// <summary>Normal, wenn noch höchstens zwei Schritte fehlen. Bei den Abenteuern dürfen ihm in Ausdauer, Überleben, Orientierung und Nerven höchstens zwei Punkte fehlen.</summary>
     private bool TrautSichDran(int wer, Denkstand k, Vorsatzstand t, Zielangabe z, UInt128 w)
     {
-        if (z.Suche.Abenteuer.Length > 0) { int stufe = 8; return new[] { Faehigkeit.Ausdauer, Faehigkeit.Ueberleben, Faehigkeit.Orientierung, Faehigkeit.Nerven }.All(f => stufe - K.Leute.Koennen(wer, f) <= R.FesteSchritteFehlen); } return SchritteZu(wer, k, z, t.EigeneArt == 3 ? 1 : 0) <= R.TrautSich(w) && (!z.Unmoeglich || Moeglich(wer, z));
+        if (z.Suche.Abenteuer.Length > 0) return Abenteuerziele(wer, k, t, z, w).Any(); return SchritteZu(wer, k, z, t.EigeneArt == 3 ? 1 : 0) <= R.TrautSich(w) && (!z.Unmoeglich || Moeglich(wer, z));
     }
 
     private IEnumerable<Routenwahl> Traumrouten(int wer, Denkstand k, Vorsatzstand t, Zielangabe z, UInt128 w)
     {
-        if (z.Suche.Abenteuer.Length > 0) return Array.Empty<Routenwahl>(); IEnumerable<Bergblick> wo = t.Berg.Length > 0 ? new[] { R.Berg(t.Berg) } : Erreichbar(wer, z).Where(b => !t.Geschafft.Any(g => g.Was == b.Id)); return wo.Take(40).Select(b => BesteRoute(wer, b.Id, Zielgewicht.Traum, z, t.EigeneArt, true)).OfType<Routenwahl>().OrderByDescending(x => x.Gefallen * (x.Berg.Wert / 50.0)).ThenBy(x => x.Berg.Nr);
+        if (z.Suche.Abenteuer.Length > 0) return Abenteuerziele(wer, k, t, z, w); IEnumerable<Bergblick> wo = t.Berg.Length > 0 ? new[] { R.Berg(t.Berg) } : Erreichbar(wer, z).Where(b => !t.Geschafft.Any(g => g.Was == b.Id)); return wo.Take(40).Select(b => BesteRoute(wer, b.Id, Zielgewicht.Traum, z, t.EigeneArt, true)).OfType<Routenwahl>().OrderByDescending(x => x.Gefallen * (x.Berg.Wert / 50.0)).ThenBy(x => x.Berg.Nr);
     }
 
     /// <summary>
@@ -201,7 +201,7 @@ public sealed partial class Planungsthema
     /// <summary>Nimmt es sich vor, wenn in den nächsten drei Jahren alles zusammenpasst. Wer gefragt werden muss, erfährt es ein halbes Jahr vorher (P84).</summary>
     private bool Nimm(int wer, Denkstand k, Routenwahl x, Vorhabenart art, out Fehlt fehlt)
     {
-        int tage = Bergtage(x.Berg.Id, x.Route), vorher = x.Berg.Expedition ? R.FragtExpedition : R.FragtTour; var gewicht = art == Vorhabenart.Traum ? Zielgewicht.Traum : art == Vorhabenart.Erkundung ? Zielgewicht.Gross : Zielgewicht.Gross; Aufstellung? plan = null;
+        int tage = Bergtage(x.Berg.Id, x.Route), vorher = x.Berg.Expedition || x.Berg.Abenteuer ? R.FragtExpedition : R.FragtTour; var gewicht = art == Vorhabenart.Traum ? Zielgewicht.Traum : art == Vorhabenart.Erkundung ? Zielgewicht.Gross : Zielgewicht.Gross; Aufstellung? plan = null;
         // Zuerst der Stil, dann der Bedarf, dann der Termin (P243). Passt keine Art, bringt er sich in Position
         if (x.Berg.Expedition && !x.Allein && !ImKader(wer) && K.Expeditionen.WieGehtEr(wer, x.Berg.Id, K.Heute.AddYears(1), tage, MehrGehtNicht(wer, x.Berg.Id, art == Vorhabenart.Traum)) is var plan0) { if (plan0 is null) { fehlt = Fehlt.Geld; return false; } plan = plan0; }
         // Wo man eine Genehmigung braucht, wird sie mit dem Vorlauf des Landes beantragt, spätestens einen Monat vor dem Fragen (P92)
@@ -217,7 +217,7 @@ public sealed partial class Planungsthema
     /// <summary>So viele Tage vor der Abreise muss der Antrag gestellt sein, mit einem Monat Luft.</summary>
     private int Vorlauf(int wer, string ziel) { var g = K.Expeditionen.Genehmigung(wer, ziel, K.Heute.AddYears(1), 1); return g.Stand is Genehmigungsstand.Noetig or Genehmigungsstand.Vergeben && g.VorlaufMonate > 0 ? (g.VorlaufMonate + 1) * 31 : 0; }
     /// <summary>So viele Tage vorher wird es bei diesem Vorhaben ernst.</summary>
-    private int Vorher(int wer, Planstand p) => Math.Max(R.Berg(p.Ziel).Expedition ? R.FragtExpedition : R.FragtTour, p.Heimlich ? 0 : Vorlauf(wer, p.Ziel));
+    private int Vorher(int wer, Planstand p) => Math.Max(R.Berg(p.Ziel) is { } z && (z.Expedition || z.Abenteuer) ? R.FragtExpedition : R.FragtTour, p.Heimlich ? 0 : Vorlauf(wer, p.Ziel));
     /// <summary>So viel bringt er für die Kasse in drei Jahren höchstens auf (P241), ohne Reise und eigene Ausrüstung. Ein Teil darf wie sonst auch von einer Stiftung oder einem Verlag kommen.</summary>
     private double MehrGehtNicht(int wer, string ziel, bool traum) { var ab = K.Heute.AddYears(R.VorausJahre); var r = K.Zeit.Reise(wer, ziel, ab); return Aufbringen(wer, Fahrtart.Expedition, ab, traum) / R.MitHoffnungAb - r.Kosten - K.Geld.FehlendeAusruestung(wer, ziel, Fahrtart.Expedition); }
     /// <summary>Wie diese geplante Tour aufgestellt sein soll, nichts, wenn es keine Expedition ist.</summary>

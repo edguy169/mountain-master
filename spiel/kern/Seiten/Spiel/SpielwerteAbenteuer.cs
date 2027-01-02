@@ -63,7 +63,7 @@ public sealed partial class Spielwerte
     private Abenteuerangabe Angabe => _kern.Abenteuerregeln.Angabe(Wahl.Ziel);
     private string Kartenname(Abenteuerkarte k, string name) => _kern.Bergnamen.Ort(k.Ordner, name, Englisch);
     private string Abenteuertitel => Kartenname(Karte, Karte.Name);
-    private DateOnly Abenteuerbeginn => _z.Monat == Angabe.LosMonat ? Abenteuerregeln.Los(Angabe, _z.Jahr) : new(_z.Jahr, _z.Monat, 1);
+    private DateOnly Abenteuerbeginn => InKarriere ? Kw!.Heute : _z.Monat == Angabe.LosMonat ? Abenteuerregeln.Los(Angabe, _z.Jahr) : new(_z.Jahr, _z.Monat, 1);
     private static readonly CultureInfo Fest = CultureInfo.InvariantCulture;
 
     // ---- Wählen ----------------------------------------------------------------------------------------------------------------------------------
@@ -185,8 +185,8 @@ public sealed partial class Spielwerte
 
     private string StarteAbenteuer()
     {
-        int ich = _z.Teams[0].Leute[0]; double? essen = null; if (Wahl.Essen is not null) essen = Vorschlag().G.Rationen; _kern.VergissKoerper(); _t = new Tourstand { Laeuft = true, Unterwegs = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Abenteuerbeginn, Abenteuer = new() };
-        _kern.BeginneAbenteuer(Wahl.Ziel, Abenteuerbeginn, _t.Leute.Select(n => _kern.AbenteuerMitglied(n, n == ich)).ToArray(), null, Bestellt, Wahl.Kamele, essen, Wahl.Funk, null, Wahl.Schlitten, Wahl.Wasser); Erzaehle(0); return Seitennamen.Abenteuer;
+        int ich = _z.Teams[0].Leute[0]; double? essen = null; if (Wahl.Essen is not null) essen = Vorschlag().G.Rationen; if (!InKarriere) _kern.VergissKoerper(); _t = new Tourstand { Laeuft = true, Unterwegs = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Abenteuerbeginn, Abenteuer = new() };
+        _kern.BeginneAbenteuer(Wahl.Ziel, Abenteuerbeginn, _t.Leute.Select(n => InKarriere ? _kern.AbenteuerMitglied(n, n == ich, Kern.Karriere.Zeit.Zielwert.Von(Kw!, n, Wahl.Ziel, "")) : _kern.AbenteuerMitglied(n, n == ich)).ToArray(), _t.Leute.Contains(_z.Leitet) ? _z.Leitet : null, Bestellt, Wahl.Kamele, essen, Wahl.Funk, InKarriere ? Kw!.Saat : null, Wahl.Schlitten, Wahl.Wasser); Erzaehle(0); return Seitennamen.Abenteuer;
     }
 
     /// <summary>Macht aus dem, was passiert ist, Sätze. Von Gruppen, die woanders sind, weiß man nichts.</summary>
@@ -328,16 +328,21 @@ public sealed partial class Spielwerte
             foreach (var r in w.Leistungen.SelectMany(l => l.Gipfel).SelectMany(x => x.Rekorde).Where(r => r.Zaehlt)) b.Neu.Add((r.Art, r.Stufe) switch { (Rekordart.Berg, Rekordstufe.Erster) => "seite.bericht_erster", (Rekordart.Berg, _) => "seite.bericht_zweiter", (Rekordart.Winter, _) => "seite.bericht_winter", (Rekordart.Zeit, _) => "seite.bericht_schnellster", _ => "seite.bericht_allein" });
             (b.Ansehen, b.Ruhm) = (w.Ansehen, w.Ruhm);
         }
+        if (InKarriere) _z.Ergebnis = new Zwischenergebnis { Oben = t.AmZiel.Keys.Order().ToList(), Gipfeltag = t.AmZiel.Count > 0 ? t.AmZiel.Values.Min() : null };
         As.Bericht = b; As.Gefragt = false; _t.Bericht = new Tourbericht { Tag = tag }; _t.Laeuft = _t.Unterwegs = false; _t.Frage = ""; return Seitennamen.Bericht;
     }
 
     private JsonObject Abenteuerberichtseite()
     {
-        var b = As.Bericht!; var k = Karte; string Wer(int n) => n == _t.Ich ? T("szene.du") : (Rufname(n) is { Length: > 0 } wie ? wie : "?"); string Leid(Leidender l) => T("szene.wer_was", ("wer", Wer(l.Wer)), ("was", string.Join(", ", l.Was.Select(x => T(x)))));
+        var k = Karte; return new JsonObject { ["titel"] = Abenteuertitel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = false, ["geschichte"] = false, ["taufe"] = new JsonObject(), ["nochmal"] = new JsonArray(), ["danach"] = new JsonObject(), ["abenteuer"] = true, ["relief"] = Relief(k, 716, 640, _z.Jahr, null, As.Bericht!.Km, null, false), ["zeilen"] = Liste(Abenteuerzeilen(k)) };
+    }
+    private List<JsonNode?> Abenteuerzeilen(Abenteuerkarte k)
+    {
+        var b = As.Bericht!; string Wer(int n) => n == _t.Ich ? T("szene.du") : (Rufname(n) is { Length: > 0 } wie ? wie : "?"); string Leid(Leidender l) => T("szene.wer_was", ("wer", Wer(l.Wer)), ("was", string.Join(", ", l.Was.Select(x => T(x)))));
         var z = new List<JsonNode?> { Paar(T("szene.bericht_ausgang"), T(b.Ausgang), b.Ausgang == "szene.ausgang_tot" ? "achtung" : b.Ausgang.StartsWith("seite.bericht_am_ziel", StringComparison.Ordinal) ? "ok" : ""), Paar(T("seite.bericht_strecke"), T("seite.bericht_strecke_von", ("km", Fmt.Zahl(Fmt.Km(b.Km))), ("ganz", Fmt.Strecke(b.Ganz)))), Paar(T("szene.bericht_dauer"), Tage(b.Tage)) };
         if (b.Gerettet.Count > 0) z.Add(Paar(T("seite.bericht_gerettet"), string.Join(", ", b.Gerettet.Select(Wer)))); z.Add(Paar(T("szene.bericht_verletzt"), b.Verletzt.Count == 0 ? T("szene.niemand") : string.Join("; ", b.Verletzt.Select(Leid)))); foreach (var x in b.Tot) z.Add(Paar(T("szene.bericht_tot"), x.Tag is { } am ? T("szene.wer_was", ("wer", Wer(x.Wer)), ("was", T("seite.bericht_tod_abenteuer", ("was", string.Join(", ", x.Was.Select(w => T(w)))), ("tag", Fmt.TagMonat(Formate.Gerundet(am, x.Uhr).Tag)), ("uhr", Fmt.Uhr(Formate.Gerundet(am, x.Uhr).Stunde)), ("strecke", Fmt.Strecke(x.Km))))) : Leid(x), "achtung")); foreach (string n in b.Neu) z.Add(Paar(T("wert.neues"), T(n), "ok"));
         if (b.Ansehen is { } a) z.Add(Paar(T("wert.ansehen"), Fmt.Zahl(a))); if (b.Ruhm is { } r) z.Add(Paar(T("wert.ruhm"), Fmt.Zahl(r)));
-        return new JsonObject { ["titel"] = Abenteuertitel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = false, ["geschichte"] = false, ["taufe"] = new JsonObject(), ["nochmal"] = new JsonArray(), ["danach"] = new JsonObject(), ["abenteuer"] = true, ["relief"] = Relief(k, 716, 640, _z.Jahr, null, b.Km, null, false), ["zeilen"] = Liste(z) };
+        return z;
     }
     private JsonObject Abenteuertagebuch() { var k = Karte; return new JsonObject { ["titel"] = Abenteuertitel, ["art"] = "tagebuch", ["teile"] = Liste(As.Tagebuch.GroupBy(s => s.Tag).Select(g => new JsonObject { ["titel"] = Fmt.Tag(g.Key), ["zeilen"] = Liste(g.Select(s => new JsonObject { ["links"] = Fmt.Uhr((int)s.Uhr % 24), ["rechts"] = Abenteuererzaehler.Lies(_kern, k, s) })) })) }; }
 

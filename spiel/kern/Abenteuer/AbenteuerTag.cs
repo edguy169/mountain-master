@@ -75,7 +75,7 @@ public sealed partial class Abenteuer
     }
     private void Schluss(Abenteuergruppe g, Dictionary<int, double> liegen)
     {
-        Tage.Add(new(Heute, g.Nr, g.Heute, g.VonKm, g.Km, g.HeuteStunden)); if (Tage.Count > 14 * Gruppen.Count) Tage.RemoveAt(0); if (g.Stand is Abenteuerstand.AmZiel or Abenteuerstand.Aufgegeben) return; Abend(g, liegen);
+        Tage.Add(new(Heute, g.Nr, g.Heute, g.VonKm, g.Km, g.HeuteStunden)); TagGelebt?.Invoke(g); if (Tage.Count > 14 * Gruppen.Count) Tage.RemoveAt(0); if (g.Stand is Abenteuerstand.AmZiel or Abenteuerstand.Aufgegeben) return; Abend(g, liegen);
         if (!g.Lebende.Any()) g.Stand = Abenteuerstand.Tot;
     }
 

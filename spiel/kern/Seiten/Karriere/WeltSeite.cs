@@ -101,7 +101,7 @@ public sealed class BergSeite : Lebensseite
     /// <summary>Oben auf Papier, wer zuerst oben war, und daneben das Foto mit der gewählten Linie.</summary>
     private Block Erste(Berginfo b, IReadOnlyList<Chronikeintrag> chronik, string route)
     {
-        var e = chronik.FirstOrDefault(c => c.Art == Chronikart.Erstbesteigung) ?? (K.Ruhm.SchonGeschafft(Ziel) ? chronik.FirstOrDefault() : null); int tote = K.Ruhm.ToteAm(Ziel); var text = new List<string>(); if (e is not null) { text.Add(T("karriere_berg.zuerst", ("wann", Wann(e)))); text.Add(Leute(e)); } else text.Add(T("karriere_berg.noch_niemand")); if (tote > 0) text.Add(T(tote == 1 ? "karriere_berg.ein_toter" : "karriere_berg.tote", ("zahl", tote)));
+        var e = chronik.FirstOrDefault(c => c.Art == Chronikart.Erstbesteigung) ?? (K.Ruhm.SchonGeschafft(Ziel) ? chronik.FirstOrDefault() : null); int tote = K.Ruhm.ToteAm(Ziel); var text = new List<string>(); if (e is not null) { text.Add(T("karriere_berg.zuerst", ("wann", Wann(e)))); text.Add(Leute(e)); } else text.Add(T(!Karriereregeln.IstAbenteuer(Ziel) ? "karriere_berg.noch_niemand" : K.Ruhm.SchonGeschafft(Ziel) ? "karriere_berg.schon_lange" : "karriere_berg.noch_niemand_durch")); if (tote > 0) text.Add(T(tote == 1 ? "karriere_berg.ein_toter" : "karriere_berg.tote", ("zahl", tote)));
         return new Block("erste", e is { Route.Length: > 0 } ? RouteIn(e.Route) : Bergname(Ziel), "links", true, Array.Empty<Blattzeile>()) { Text = text, Foto = Foto(Ziel, route), Neben = T("karriere_genehmigung.wo", ("hoehe", F.Meter(b.Hoehe)), ("land", string.Join(", ", b.Laender.Select(Landname)))) };
     }
 

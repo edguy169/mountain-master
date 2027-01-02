@@ -186,7 +186,7 @@ public abstract class Blattseite : Karriereseite
         return new(T("karriere_tour.ausruestung"), T("karriere_tour.fehlt", ("was", Namen(fehlt))), "achtung", knopf is null ? Array.Empty<Knopf>() : new[] { knopf }) { Unten = unten };
     }
     /// <summary>Warum man sich diesen Berg gerade nicht in 3D ansehen kann, leer, wenn es geht. Am Berg ist schon eine andere Karte aufgeschlagen.</summary>
-    protected string Ohne3D(string ziel) => K.SpielerAmBerg is not null ? T("karriere_fahrt.schon_los") : K.Zeit.HatKarte(ziel) ? "" : T("karriere_tour.keine_karte");
+    protected string Ohne3D(string ziel) => K.SpielerAmBerg is not null ? T("karriere_fahrt.schon_los") : Karriereregeln.IstAbenteuer(ziel) ? T("karriere_tour.kein_3d") : K.Zeit.HatKarte(ziel) ? "" : T("karriere_tour.keine_karte");
     protected string Linienname(Planlinie l) => l.Name.Length > 0 ? l.Name : T("karriere_tour.linie_eigen", ("hoehe", F.Meter(l.Hoehenmeter)));
 }
 

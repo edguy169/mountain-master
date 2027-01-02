@@ -18,7 +18,7 @@ public sealed class ProviantSeite : WerteSeite
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.ProviantAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
         Auswahl("nachschub", "Hierhin bestellen oder nicht (Antwort werte)", d => { W.NachschubUmschalten(Zahl(d, "nr")); return null; }, new Angabe("nr", Typ.Zahl, "nr des Orts"));
         Auswahl("neu_packen", "Pack again, die Figur packt selbst (Antwort werte)", _ => { W.ProviantNeu(); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : Seitennamen.Team);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.KarriereSeite(Seitennamen.Proviant, false) ?? Seitennamen.Team);
         Entscheidung("los", "Losgehen (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.IstAbenteuer ? kern.GeheLos() : Seitennamen.Ziel);
     }
     protected override JsonObject Werte() => W.Proviant();

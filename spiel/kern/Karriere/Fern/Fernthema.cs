@@ -66,6 +66,7 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
 
     private void Rechne(Fahrt f, DateOnly? schluss)
     {
+        if (Karriereregeln.IstAbenteuer(f.Ziel)) { RechneAbenteuer(f, schluss); return; }
         if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { if (schluss is null) base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage) + (K.Expeditionen.Anmarsch(f.Nr)?.Ruhetage ?? 0) /* Ruhetage auf dem Hinweg gelten für alle */, zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
         var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
@@ -143,7 +144,7 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
     /// <summary>Was bis heute geschah, kommt in die Welt.</summary>
     private void Erfahre(Fernfahrt x, Fernausgang a)
     {
-        if (a.Geschafft && a.Gipfeltag is { } g && g <= K.Heute) Eroeffne(x, a, g);
+        if (!x.Abenteuer && a.Geschafft && a.Gipfeltag is { } g && g <= K.Heute) Eroeffne(x, a, g);
         while (x.Bekannt < a.Ereignisse.Count && a.Ereignisse[x.Bekannt] is var e && e.Tag <= K.Heute)
         {
             x.Bekannt++; if (e.Art != Fernart.Verletzt) { K.Leute.Stirbt(e.Wer, e.Art == Fernart.Tot || AndereDort(x, e.Tag) ? Todesart.AmBerg : Todesart.Verschollen, x.Ziel, (Todesursache)e.Zahl, e.Tag); continue; } if (!K.Bestand.Lebt(e.Wer)) continue;
@@ -156,15 +157,15 @@ public sealed partial class Fernthema : FernPlatzhalter, IFern
 
     private void KommHeim(Fernfahrt x, Fernausgang a, Fahrt f)
     {
-        if (x.Dach > 0 && a.Wort > 0) K.Expeditionen.MitlaufErgebnis(f.Nr, a.Wort == 1, a.Wort == 2, false);
+        if (x.Abenteuer) K.Kern.KameleVerkaufen(a.Kamele, x.Leute); if (x.Dach > 0 && a.Wort > 0) K.Expeditionen.MitlaufErgebnis(f.Nr, a.Wort == 1, a.Wort == 2, false);
         if (a.Lager is not null) { var z = Gegend(x.Karte).Zustand; z.Lager = Bergzustand.LagerPlus(z.Lager, a.Lager, Wetter.TagNr(K.Heute) - R.SeileTage); }
         if (a.Haken is not null || a.Seile is not null) { var g = Gegend(x.Karte); g.Sichere(); g.Zustand.Haken = Bergzustand.HakenPlus(g.Zustand.Haken, a.Haken); g.Zustand.Seile = Bergzustand.SeilePlus(g.Zustand.Seile, a.Seile, Wetter.TagNr(K.Heute) - R.SeileTage); g.Neu(); }
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was));
         foreach (var (wer, zu, v, s) in a.Folgen) if (K.Bestand.Lebt(wer) && K.Bestand.Lebt(zu)) K.Beziehungen.Aendere(wer, zu, v, s);
         if (!a.Geschafft && a.Grund != 0) K.Beziehungen.Gescheitert(f, a.Grund);
         foreach (var (kosten, fuer) in a.Rettung) K.Zeit.Gerettet(f, fuer, kosten); K.Zeit.Anlaesse(f, a.Anlaesse); K.Zeit.Lawinen(f, a.Lawinen);
-        foreach (int w in a.SahAlles) if (K.Bestand.Lebt(w)) Sah(w, x.Route); Melde(new FerneTourVorbei(f, a.Hoechster, a.Stunden, a.Versuche, x.Expedition, a.Hochtraegertote, a.Stil));
-        bool neu = a.Geschafft && Begangen(x.Karte, x.Route) is { } e && e.Tag == a.Gipfeltag && e.Leute.Any(a.Durch.Contains); K.Zeit.BeendeBerg(f, new Bergergebnis(a.Oben.Where(f.Leute.Contains).ToArray(), a.Oben.Length > 0 || a.Geschafft ? a.Gipfeltag : null, x.Route, neu, a.Flaschen) { Ohne = a.Ohne });
+        if (!x.Abenteuer) foreach (int w in a.SahAlles) if (K.Bestand.Lebt(w)) Sah(w, x.Route); Melde(new FerneTourVorbei(f, a.Hoechster, a.Stunden, a.Versuche, x.Expedition, a.Hochtraegertote, a.Stil));
+        bool neu = !x.Abenteuer && a.Geschafft && Begangen(x.Karte, x.Route) is { } e && e.Tag == a.Gipfeltag && e.Leute.Any(a.Durch.Contains); K.Zeit.BeendeBerg(f, new Bergergebnis(a.Oben.Where(f.Leute.Contains).ToArray(), a.Oben.Length > 0 || a.Geschafft ? a.Gipfeltag : null, x.Route, neu, a.Flaschen) { Ohne = a.Ohne });
     }
 
     // ---- Neue Routen (P222, P345) --------------------------------------------------------------------------------------------------------------------

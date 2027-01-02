@@ -6,7 +6,7 @@ namespace MountainMaster.Kern.Karriere.Zeit;
 public sealed partial class Zeitthema
 {
     public string KarteVon(string ziel) => Regal.KarteVon(ziel) ?? "";
-    public bool HatKarte(string ziel) => K.Fern.InDerWelt(ziel) && Regal.KarteVon(ziel) is { } karte && Karten.GibtEs(karte);
+    public bool HatKarte(string ziel) => Karriereregeln.IstAbenteuer(ziel) ? K.Kern.Abenteuerliste.Any(x => x.Ziel == ziel) : K.Fern.InDerWelt(ziel) && Regal.KarteVon(ziel) is { } karte && Karten.GibtEs(karte);
     public bool ZeigeBerg(string ziel)
     {
         if (_hier.Length > 0 || K.SpielerAmBerg is not null || Regal.KarteVon(ziel) is not { } karte || !Karten.GibtEs(karte)) return false; var geladen = Karten.Hole(karte); if (geladen.Gelaende is not { } g) return false;

@@ -42,7 +42,7 @@ public sealed class ZeitungSeite : Lebensseite
     /// <summary>Zerlegt einen Satz an den Namen und Bergen, die darin vorkommen.</summary>
     private JsonArray Teile(Zeitungsmeldung m)
     {
-        string satz = Satz(m.Text); var ziele = (m.Ziele.Count > 0 ? m.Ziele : new[] { m.Ziel }).Where(z => z.Length > 0); var worte = new List<(string Wort, int Wer, string Ziel)>(); foreach (int w in m.Wer) if (K.Bestand.Finde(w)?.Kletterer is { } k) { worte.Add((k.Name, w, "")); if (k.Nachname.Length > 0) worte.Add((k.Nachname, w, "")); } foreach (string z in ziele) { worte.Add((Bergname(z), 0, z)); worte.Add((K.Regeln.Berge[z].Name, 0, z)); }
+        string satz = Satz(m.Text); var ziele = (m.Ziele.Count > 0 ? m.Ziele : new[] { m.Ziel }).Where(z => z.Length > 0); var worte = new List<(string Wort, int Wer, string Ziel)>(); foreach (int w in m.Wer) if (K.Bestand.Finde(w)?.Kletterer is { } k) { worte.Add((k.Name, w, "")); if (k.Nachname.Length > 0) worte.Add((k.Nachname, w, "")); } foreach (string z in ziele) { worte.Add((Bergname(z), 0, z)); worte.Add((Kern.Texte.Name(K.Regeln.Berge[z].Name), 0, z)); }
         var aus = new JsonArray(); int ab = 0; void Rein(string t, int wer, string ziel) { if (t.Length > 0) aus.Add(new JsonObject { ["text"] = t, ["wer"] = wer, ["ziel"] = ziel, ["ich"] = wer == Ich && wer > 0 }); }
         while (ab < satz.Length)
         {
