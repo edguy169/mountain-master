@@ -25,8 +25,11 @@ Das gilt auch hier für alle gleich. Abenteuer laufen über dieselbe Kasse wie j
 - Probelauf mit 400 Leuten von 1963 bis 1990: 68 Abenteuer geplant, 19 davon abgesagt, meist weil zu wenige mitkamen.
 - Mitten im Abenteuer gespeichert und geladen geht es genauso weiter.
 - Betroffene Prüfungen laufen, darunter Geld, gleiche Welt für alle, Seiten der Karriere, Haushalt, Reisen, Chronik, Vereine, Andrang am Berg und alte Spielstände. Alle in Ordnung bis auf die zwei unten.
-- **Rot und nicht aus diesem Auftrag:** `EverestTeamsTests.Ab_1995_richten_Firmen_den_Weg_her` (2005 haben nur 32 von 39 Kletterstellen am Everest ein Seil der Firmen, das war vor meinen Änderungen genauso, bei S4e gemeldet) und `SpielstandSeitenTests.Jede_beschaedigte_Datei` (ein Satz wurde umgeschrieben, bei 5H gemeldet).
-- Nebenbei gerichtet: Die Prüfung zum Zelt suchte noch den alten Namen der Cassin Ridge.
+- Neu geprüft: Gehen andere zum Südpol, zum Nordpol oder durch die Antarktis, steht es danach beim Spieler in der Zeitung.
+- **Rot und nicht aus diesem Auftrag:**
+  - `EverestTeamsTests.Ab_1995_richten_Firmen_den_Weg_her`: 2005 haben nur 32 von 39 Kletterstellen am Everest ein Seil der Firmen. Das war vor meinen Änderungen genauso, bei S4e gemeldet.
+  - Drei aus `SpielstandSeitenTests`: Zwei erkennen umgeschriebene Sätze nicht, eine beschwert sich über langsames Laden, während zwei große Läufe gleichzeitig liefen. Bei 5H gemeldet.
+- Nebenbei gerichtet: Die Prüfung zum Zelt suchte noch den alten Namen der Cassin Ridge. Die Prüfungen für eine Firmenfahrt und für ein eigenes Team bei einer großen Expedition blieben auf der Seite hängen, auf der man morgens die Aufgaben verteilt, wenn eine Aufgabe gesperrt ist. Beide laufen wieder durch.
 
 ## Fragen, jeweils mit Vorschlag
 

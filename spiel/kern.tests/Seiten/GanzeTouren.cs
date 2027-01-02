@@ -172,7 +172,7 @@ public sealed class GanzeTour : IDisposable
     public int Routenseiten { get; private set; } public int Linienseiten { get; private set; }
     private void TeileEin()
     {
-        var leute = L("leute"); if (leute.Count > 1 && Zufall(2) == 0) Klick("person", ("id", leute[Zufall(leute.Count)]!["id"]!.DeepClone())); var auf = L("am_berg").Concat(L("im_lager")).ToList(); if (auf.Count > 0) Klick("aufgabe", ("id", auf[Zufall(auf.Count)]!["id"]!.DeepClone())); if (Zufall(4) == 0) Klick("ruhig"); Klick(Zufall(5) == 0 ? "schliessen" : "fertig");
+        var leute = L("leute"); if (leute.Count > 1 && Zufall(2) == 0) Klick("person", ("id", leute[Zufall(leute.Count)]!["id"]!.DeepClone())); var auf = L("am_berg").Concat(L("im_lager")).ToList(); if (auf.Count > 0) Klick("aufgabe", ("id", auf[Zufall(auf.Count)]!["id"]!.DeepClone())); if (Zufall(4) == 0) Klick("ruhig"); Klick(Zufall(5) == 0 ? "schliessen" : "fertig"); if (Drueber == Seitennamen.Morgen) Klick("schliessen");      // OK geht nicht, solange die Aufgabe gesperrt ist (FIX-15)
     }
     /// <summary>Alles, was man nur ansieht. Danach steht man wieder da, wo man war.</summary>
     private void Blaettere()
