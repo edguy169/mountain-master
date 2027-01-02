@@ -83,6 +83,7 @@ public sealed class GanzeTour : IDisposable
                     var j = L("jetzt").SelectMany(x => Enumerable.Range(0, x!["knoepfe"]!.AsArray().Count).Select(k => (Nr: x["nr"]!.GetValue<int>(), k))).ToList(); int wurf = Zufall(20);
                     if (wurf < 10 && j.Count > 0) { var (nr, k) = j[ruhig++ > 4 ? 0 : Zufall(j.Count)]; Klick("jetzt", ("nr", nr), ("knopf", k)); } else if (wurf < 12 && L("gruppen").Count > 0) { Klick("aendern", ("gruppe", Zufall(L("gruppen").Count))); if (Drueber == Seitennamen.Morgen) TeileEin(); } else if (wurf == 12) Blaettere(); else if (Werte["kann_vorspulen"]!.GetValue<bool>()) Klick("vorspulen", ("wie", new[] { "tag", "woche", "ereignis", "ereignis" }[Zufall(4)])); else Klick("seite", ("id", Seitennamen.AmBerg)); break;
                 case Seitennamen.Frage: Klick("antwort", ("nr", Zufall(Math.Max(1, L("antworten").Count)))); break;
+                case Seitennamen.Morgen: TeileEin(); break;                    // nach einem Nein zur Nachfrage steht die Einteilung noch da
                 case Seitennamen.Route or Seitennamen.Linie: AmPlan(); break;
                 case Seitennamen.Packliste: Klick(Zufall(5) == 0 ? "zurueck" : "los"); break;     // unten für eine andere Linie gepackt
                 case Seitennamen.Team when !Kern.Werte.TourLaeuft: return false;      // zurück zum Team, um neu zu planen

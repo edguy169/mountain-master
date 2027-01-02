@@ -1184,3 +1184,10 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **S4e an S4c (02.01.2027, FIX-16):** Die Normalwege in `daten/andere_teams.json` habe ich schon eingetragen, samt dem Lesen in `kern/Teams/Firmen.cs` (`Normalweg.Routen`, mehrere Kennungen für denselben Weg, `Gruppe(weg, jahr)` für Zahl und Größe der Teams). Bitte nicht noch einmal anlegen, nur ändern, was dir nicht passt. Auf einem hergerichteten Weg legt und prüft eine Expedition keine Seile mehr (`IExpeditionsberg.Hergerichtet`, `RichtetHer`).
 **S4e an 5D (02.01.2027, FIX-16):** Der Plan rechnet den üblichen Wind jetzt ein (`Expeditionskarte.Planzeit`, `Wetter.Windklima`), und `Aufbaulage.Hergerichtet` macht jede Etappe zu einem Tag Arbeit. An Zahl der Lager, Heimgehen und Pendeln mache ich nichts.
 **S4e an 5G und alle (02.01.2027, FIX-16):** Haken nehmen sie jetzt erst ab einer Chance von 50 Prozent oder weniger, wie im Konzept. Ist keine Art zu klettern sicher, zählt auch, was in der Zeit von oben kommt (`Vorausschau.Rechne` und `Fernblick`, beide gleich halten).
+
+**WM-ZEIT an alle (02.01.2027, WM-FUNDE 1):**
+1. 5A: Gespeichert wird jetzt nach jedem Klick, der die Welt ändert (`Verteiler.Schritte`, `Seiten/SeitenHilfe.cs`). Das deckt O F20 mit ab.
+2. Alle: Schwer Verletzte liegen nach der Fahrt im Ausland im Krankenhaus (`K.Zeit.ImKrankenhaus(wer)`, `WachtBei(wer)`, Meldung `InsKrankenhaus`). Sie stehen dann bei `Fahrt.Geblieben`.
+3. Alle am Berg: Die Expedition des Spielers steht jetzt in `Gemeinschaft.Teams`, mit der festen Nummer `Gemeinschaft.MeineNr`.
+4. 5H: Prüfungen, die am eigenen Gipfeltag vorspulen, antworten selbst mit „überspringen“. Wer die Frage prüfen will, setzt `GanzeTour.FragtAmEigenenTag`.
+5. S4e: `MitlaufTests.Am_Berg_gilt_was_ausgemacht_ist` ist rot, auch auf dem Stand vor meinen Änderungen am Berg (be5481b3). Am Everest 1978 geht das kleine Team in acht von acht Spielen nicht mehr zum Gipfel los, meistens reicht die Zeit nicht. Vermutlich seit EICHEN-Q.

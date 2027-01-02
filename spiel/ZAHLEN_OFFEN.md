@@ -220,3 +220,9 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4c, WM-LÜCKEN D | Kamele | Kauf und Verkauf | ANNAHME: Die Kasse zahlt die geplanten, alle teilen sich, was übrig ist. Wer geholt wird, lässt sie zurück. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Firmen an weiteren Bergen | Wie viele Teams vor 2020, wie groß, welche Saison | ANNAHME: Zahl von 2020 ab dem ersten Jahr, Größe wie am Everest, K2 und Broad Peak im Sommer, übrige in Nepal im Frühjahr. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Angebot einer Firma im Herbst | Von welchem Berg es kommt | ANNAHME: Wo mehr Teams sind, öfter. So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Todesort beim Abstieg einer Expedition | Wo genau jemand zwischen zwei Lagern stirbt | ANNAHME: In der Mitte der Etappe | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Verletzt auf Tour | Wann das Spiel fragt, ob man trotzdem geht | ANNAHME: Am Tag vor der Abreise | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Leeres Basislager | Wann ohne Essen Schluss ist | ANNAHME: Sobald niemand mehr zum Gipfel unterwegs ist | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Krankenhaus im Ausland | Wer beim Verletzten bleibt | ANNAHME: Wer ihm am meisten vertraut, der Spieler nur, wenn sonst niemand da ist | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Krankenhaus in den USA | Was feste Arbeit ist | ANNAHME: Keine Teilzeit, keine Saisonarbeit, kein Studium | So lassen |
+| 02.01.2027 | WM-ZEIT, WM-FUNDE 1 | Doppelter Lohn für Hochträger | Wer zahlt und wie viel | ANNAHME: Der Leiter, einen Tageslohn mehr je Hochträger | So lassen |
