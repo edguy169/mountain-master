@@ -193,7 +193,7 @@ public sealed partial class Spielwerte
     /// <param name="ab">Ab diesem Eintrag im Tagebuch beginnt die Szene. Sind es mehrere Tage, zählt nur der letzte, an dem etwas war.</param>
     private void Erzaehle(int ab)
     {
-        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; foreach (var x in t.Ereignisse.OrderBy(x => x.Tag).ThenBy(x => x.Uhr).ToArray()) if (x.Gruppe == meine && e.Waehle(x) is { } s) { As.Tagebuch.Add(s); if (e.Verlust(s) is { } weg && x.Beteiligte.Count > 0) t.Verliert(x.Gruppe, x.Beteiligte[0], weg); } t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
+        var t = _kern.Abenteuer!; var e = Erzaehler(t); int meine = Meine(t).Nr; /* Trifft am selben Tag mehrere dasselbe, steht es einmal da, und zwar über den Spieler, wenn er dabei ist. Notfälle stehen immer alle da (TEXTE 2) */ var einmal = t.Ereignisse.Where(x => x.Gruppe == meine && !_kern.Szenenregeln.IstNotfall(x.Kennung)).GroupBy(x => (x.Kennung, x.Tag)).SelectMany(g => g.OrderBy(x => x.Beteiligte.Contains(_t.Ich) ? 0 : 1).ThenBy(x => x.Uhr).Skip(1)).ToHashSet(); foreach (var x in t.Ereignisse.Where(x => !einmal.Contains(x)).OrderBy(x => x.Tag).ThenBy(x => x.Uhr).ToArray()) if (x.Gruppe == meine && e.Waehle(x) is { } s) { As.Tagebuch.Add(s); if (e.Verlust(s) is { } weg && x.Beteiligte.Count > 0) t.Verliert(x.Gruppe, x.Beteiligte[0], weg); } t.Ereignisse.Clear(); As.Weitester = Math.Max(As.Weitester, Meine(t).Km);
         As.Szene = ab; if (As.Tagebuch.Count <= ab) return; var letzter = (As.Tagebuch.Skip(ab).LastOrDefault(s => !Kern.Abenteuer.Abenteuer.IstRuhig(s.Kennung)) ?? As.Tagebuch[^1]).Tag; As.Szene = As.Tagebuch.FindIndex(ab, s => s.Tag == letzter);
     }
 

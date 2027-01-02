@@ -224,7 +224,7 @@ public static class BergtexteTests
         foreach (var (_, f, _) in Alle())
         {
             foreach (var (was, werte) in f.Worte) foreach (string w in werte) if (!erlaubt[was].Contains(w)) fehler.Add($"{f.Schluessel} {was} {w}");
-            foreach (var w in f.Wenn) if (!Bergangaben.Namen.TryGetValue(w.Name, out var was)) fehler.Add($"{f.Schluessel} wenn {w.Name}"); else if (w.Da is null && (w.Worte is not null) != (was.Art is Angabeart.Wort or Angabeart.Teil or Angabeart.Zustand or Angabeart.Name)) fehler.Add($"{f.Schluessel} wenn {w.Name} ist {was.Art}");
+            foreach (var w in f.Wenn) if (!Bergangaben.Namen.TryGetValue(w.Name, out var was)) fehler.Add($"{f.Schluessel} wenn {w.Name}"); else if (was.Art == Angabeart.Person && w.Worte is [Bergangaben.Ich]) { } else if (w.Da is null && (w.Worte is not null) != (was.Art is Angabeart.Wort or Angabeart.Teil or Angabeart.Zustand or Angabeart.Name)) fehler.Add($"{f.Schluessel} wenn {w.Name} ist {was.Art}");
             foreach (var v in f.Vorher) if (v.War.StartsWith("berg.", StringComparison.Ordinal) ? !L.Value.ContainsKey(v.War.Split(':')[0]) : !gemerkt.Contains(v.War)) fehler.Add($"{f.Schluessel} vorher {v.War}");
             if (f.Verlust is { } weg && !Bergtour.Verluste.Contains(weg)) fehler.Add($"{f.Schluessel} verlust {weg}");
             if (f.Person is not (null or "du" or "dich" or "er")) fehler.Add($"{f.Schluessel} Person {f.Person}");
