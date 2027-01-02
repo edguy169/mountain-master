@@ -129,3 +129,19 @@ Dazu "Alois says: That's too dangerous for me." ohne Angabe, was (Art 21).
 ## F-AN (C, Art 29/20): Tag mit der Tochter gesperrt, Begründung "still too young to climb"
 - k9, Hanna 2 Jahre: Knopf "Spend 23 January together" grau, daneben "still too young to climb". Der Knopf sagt nichts von Klettern. Darüber "Old enough for easy walks at 7."
 - Vorschlag: Knopf "Take Hanna climbing on 23 January", oder Zeit zusammen auch ohne Klettern erlauben.
+
+## Nachtrag Schalter und Bilder (2.1.2027 früh)
+- F-AO (B, Art 6/8): Wohnungsseite "Buy" nimmt still den größten Kredit. Max, 118.125 M auf dem Konto, Haus 72.000 M: "Really?" -> Loan +30.790 M (180 M im Monat). WohnungSeite.cs kauf_*.
+- F-AP (C, Art 29): "Anna Meyer would like to buy a place of your own" steht auch nach dem Kauf (1968 gekauft, 1985 noch da, auch nach Hauskauf). Privatleben.cs:411 prueft Eigen nicht.
+- F-AQ (C, Art 8): "You would get 32,832 M" Sell -> Konto +20.945, Kredit 11.887 still getilgt.
+- F-AR (C, Art 29): Profil "Normal talent, strongest in all-rounder." PersonSeite unter_talent.
+- F-AS (B, Art 29): "You have climbed the mountain" obwohl Max (Leiter) nicht oben war (Yala Peak 3.4.1986, oben = nur die fuenf anderen). en.json:1554, SpielwerteExpedition.cs:229.
+- F-AT (B, Art 20/12): Plan "Weather report: Yes" und "Radios: Yes", Lagerseite zeigt weiter "Weather from the sky". SpielwerteExpedition.cs:297 nimmt fest NurHimmel.
+- F-AU (C, Art 12): Anmarsch Ende "Height 4,400 m", Lager dann "Base camp 3,853 m"; Lager "about 5 hours to the top", Kletterseite "about 8 hours", "7,530 m to go" (Berg 5.500 m, gemeint ist Wegstrecke).
+- Schalter ok: Funk, Reserve (3 Stufen), Wetterbericht schalten um; Your climber assigns/You assign; Split the day/One thing all day; Nobody/Women/Men/Both; You can load an older save (gespeichert, Wochen gespielt, geladen: Stand zurueck).
+
+## Nachtrag Gipfeltag und Hunger (im Bericht F36 bis F46)
+- F36 A: Gipfeltag, 1 day / 1 week / Until something happens -> Tod. Go (3 Arten) -> lebt. Stand max_gipfeltag.json.
+- F40 B: Hunger zweiter Lauf aus k5_haengt.json: Food 0 days Basis, mild -> severe, überlebt, Expedition endet 29.8.
+- F41 C: Random talent, Saat 5, erster Versuch nachgestellt.
+- F42 C: Todestagebuch Datum/Reihenfolge, Todesort 3,853 m.

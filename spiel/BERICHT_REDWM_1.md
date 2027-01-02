@@ -2,13 +2,14 @@
 
 ## In einfachen Worten
 
-Ich habe viele Leben gespielt, zusammen von 1963 bis 2001: ab der Kindheit, ab 18, arm, als Mitfahrer, als Profi, als Leiter, verheiratet mit Kind und bis Alter 46. Drei Dinge sind schlimm.
+Ich habe viele Leben gespielt, zusammen von 1963 bis 2001: ab der Kindheit, ab 18, arm, als Mitfahrer, als Profi, als Leiter, verheiratet mit Kind und bis Alter 46. Vier Dinge sind schlimm.
 
-1. Stirbt die Figur am Berg und das Spiel endet danach hart (Absturz, Strom weg), lebt sie beim nächsten Start wieder. Beim normalen Beenden passiert das nicht.
-2. Geht man auf einer großen Bergfahrt freiwillig heim, hängt das Spiel im Schlussbericht fest. Erst ein Neustart hilft.
-3. Der Kaufknopf für Ausrüstung nennt weniger Geld, als er nimmt, auch "0 M".
+1. Am Gipfeltag nur auf "1 Tag", "1 Woche" oder "Bis etwas passiert" gedrückt, und die Figur geht ohne mich los, stürzt und ist tot. Aus demselben Stand mit "Go" kam sie jedes Mal lebend zurück.
+2. Stirbt die Figur am Berg und das Spiel endet danach hart (Absturz, Strom weg), lebt sie beim nächsten Start wieder.
+3. Geht man auf einer großen Bergfahrt freiwillig heim, hängt das Spiel im Schlussbericht fest. Erst ein Neustart hilft.
+4. Der Kaufknopf für Ausrüstung nennt weniger Geld, als er nimmt, auch "0 M".
 
-Dazu entscheidet das Spiel an einigen Stellen für die Figur oder sagt ihr nichts: Bergsteiger aus der Sowjetunion haben am zweiten Tag eine gebuchte Fahrt, ein "gemeinsam eine Tour planen" legt Berg und Termin selbst fest, ein Ja zum Wiedersehen tut nichts, und manche Knöpfe im Familienleben bleiben stumm. Eine Figur ist im Basislager verhungert, während weiter oben Essen lag, ohne dass gefragt wurde (einmal gesehen, nicht nachgestellt).
+Dazu entscheidet das Spiel an einigen Stellen für die Figur oder sagt ihr nichts: Bergsteiger aus der Sowjetunion haben am zweiten Tag eine gebuchte Fahrt, ein "gemeinsam eine Tour planen" legt Berg und Termin selbst fest, ein Ja zum Wiedersehen tut nichts, beim Wohnungskauf wird still ein Kredit aufgenommen, und manche Knöpfe im Familienleben bleiben stumm. Im Basislager wird gehungert, während weiter oben Essen liegt, ohne dass gefragt wird. Funk und Wetterbericht lassen sich bestellen, angezeigt wird trotzdem nur das Wetter vom Himmel.
 
 Am Spiel habe ich nichts geändert. Gespielt ohne 3D Bild (keine Grafikkarte hier) und nicht im Windows Fenster.
 
@@ -24,10 +25,19 @@ Am Spiel habe ich nichts geändert. Gespielt ohne 3D Bild (keine Grafikkarte hie
 | Dinesh Yadav | arm, Arbeiter, Indien | 1999 bis 2001 | lebt |
 | Luciano Pace | Mitfahrer | 1963 bis 1967 | tot, Denali |
 | Marat Kadyrov, Merab Tsereteli | aus der Sowjetunion | 1963 bis 1969 | leben |
-| Max Brunner | nur Alltag, Ehe, bis 45 | 1963 bis 1985 | lebt, 46 |
+| Max Brunner | Alltag, Ehe, bis 46, Leiter einer großen Expedition (Yala Peak) | 1963 bis 1986 | lebt (am Gipfeltag in Probeläufen gestorben, F36) |
 | Hermann Gisler | Ehe mit Kind, Leiter am Eiger | 1963 bis 1971 | lebt, eine Tochter |
 
 ## Funde Schwere A
+
+### F36 Am Gipfeltag töten die Zeitknöpfe die Figur, ohne zu fragen (Art 6, 12)
+- **Erlebt:** Expedition, "Your job today: Go for the summit". Ein Druck auf "1 day": Schlussbericht "You did not come back", Time 1 day, "fall, 31 March, 9 am". Kein Klettern, keine Frage.
+- **Nachstellen:** `redwm/b1/stand_gipfeltag_ein_tag.json.gz` entpacken, als "Max Brunner, 1986-03-31 (1).json" in den Spielstandordner legen, laden, "1 day".
+- **Erwartet:** Ein Tag mit eigenem Aufstieg wird nicht übersprungen, oder das Spiel fragt.
+- **Bekommen:** "1 day" (zweimal), "1 week" und "Until something happens" (je einmal) enden gleich tödlich. Aus demselben Stand mit "Go": "Play it all" (5 Fragen), "Only danger" (4 Fragen) und "Skip to the end" (keine Frage), alle lebend zurück.
+- **Ursache:** Vorspulen ist nur gesperrt, solange die eigene Seilschaft schon am Berg ist (SpielwerteExpedition.cs:290, AufTour.cs:27, gelesen). Vor dem "Go" ist sie es noch nicht. Warum der Ausgang anders ist als mit "Go": offen.
+- **Wo noch:** alle drei Zeitknöpfe (gemessen). Tage mit anderem eigenen Auftrag (Eingewöhnen, Lager füllen): nicht geprüft.
+- **Vorschlag:** Hat die eigene Figur heute etwas am Berg zu tun, die Zeitknöpfe sperren oder vorher fragen "Selbst gehen?".
 
 ### F1 Nach dem Tod am Berg lebt die Figur wieder (Art 12, Spielstand)
 - **Erlebt:** Endbild "You died on Meru Peak". Spiel hart beendet, neu geöffnet: Startseite, "At Meru Peak, rested". "Pack" und "Start climb" gehen, ein Tag später kommt die zweite Todesmeldung.
@@ -76,6 +86,11 @@ Am Spiel habe ich nichts geändert. Gespielt ohne 3D Bild (keine Grafikkarte hie
 | F18 | Rettung kostet 10.000 M ohne Meldung, dazu "Wages −4,846 M" ohne Erklärung. Einmal gesehen. Art 7, 21 | Satz mit Betrag und Grund | offen, Lohnabzug GeldUrlaub.cs:310 | nicht gesucht | Meldung |
 | F19 | Eine Route hat zwei Namen: Trugberg "East Flank" und "South Ridge / Normal Route", Mont Blanc "Innominata Face" und "Ridge". Art 12, 29 | ein Name | zwei Namensquellen, Stelle offen | Routen mit beiden Quellen | nur eine Quelle |
 
+| F37 | Wohnung "Buy": bei 118.125 M auf dem Konto ein Haus für 72.000 M gekauft, nur "Really?", danach Kredit von 30.790 M mit 180 M im Monat. Auch die Partnerfrage "Buy it" nennt keinen Kredit. Art 6, 8 | Kredit vor dem Ja nennen, bei genug Geld keinen nehmen oder fragen | WohnungSeite.cs, kauf: nimmt den größten möglichen Kredit (gelesen) | Haus, Klein, Groß | Kredit wählbar, Betrag im Knopf |
+| F38 | Plan "Weather report: Yes" und "Radios: Yes", auf der Expeditionsseite steht "Weather · from the sky". Art 12, 20 | Wetterbericht und Quelle angezeigt | SpielwerteExpedition.cs:291 und 297 setzen fest "nur Himmel" (gelesen). Die Mannschaft nutzt den Funk (BergtourTempo.cs:69) | jede Expedition | Anzeige aus dem Plan nehmen |
+| F39 | Yala Peak 1986: "You have climbed the mountain. If you carry on, everyone who has not been up..." obwohl die Figur (Leiter) nicht oben war. Davor "Do you go on alone?", "I go on alone" führte gleich zu "Back in base camp". Art 29 | eigener Satz, wenn nur andere oben waren | SpielwerteExpedition.cs:229 prüft, ob irgendwer oben war (gelesen, im Stand: Figur fehlt in der Gipfelliste) | jeder Leiter, der selbst nicht oben war | "Your team has climbed the mountain" |
+| F40 | Denali 1967, Gipfel am 8. Juli, im August immer noch dort: Basislager "Food 0 days", Lager 1 "Food for 16 days", Lager 2 10 Tage. "hunger" mild, dann severe. Keine Frage, kein Rat, nur die Zeile "Luciano is ill: hunger". In einem von zwei Läufen starb er daran am 27.8. Nachstellen: `redwm/b1/stand_hunger_davor.json.gz` laden und jeden Tag "Go" oder "Until something happens". Art 6, 12 | bei leerem Essen anhalten und fragen: absteigen, Essen holen, heim | offen (gemessen nur die Vorräte) | jede lange Expedition. Ob "Change" am Plan Essen holt: nicht geprüft | Frage bei 0 Tagen Essen |
+
 ## Funde Schwere C
 
 | Nr | Erlebt (Nachstellen) | Ursache, Wo noch | Vorschlag (erwartet) |
@@ -94,19 +109,23 @@ Am Spiel habe ich nichts geändert. Gespielt ohne 3D Bild (keine Grafikkarte hie
 | F31 | Endbild "1964 to 1985" (Karrierebeginn), Profil "1943 to 1985", Tote "in the best years" | offen | eine Zählung, Vergangenheit |
 | F32 | Figur erstellen: "Talent", "Focus", "Skill points 40 oder 50" ohne ein Wort Erklärung | Erstellung Schritt 3 | je eine Zeile |
 | F33 | Verheiratet, im Wochenplan steht sonntags "Meeting someone" (2 Figuren) | das Feld der früheren Verabredung | "Time with Anna" |
-| F34 | "Your diary: Back from the Matterhorn. We were on top." ohne Namen, bei Figuren, die nie am Berg waren (2 Figuren) | Familienseite | Name davor |
+| F34 | Kasten "Your diary" auf der Familienseite: "Back from the Matterhorn. We were on top." ohne Namen, bei Figuren, die nie am Berg waren (2 Figuren). Auf der Tagebuchseite steht der Name dabei | Familienseite | Name davor |
 | F35 | Tochter 2 Jahre: "Spend 23 January together" grau, "still too young to climb" (Hermann Gisler, 1971) | Knopf sagt nichts von Klettern | Knopf beim Namen nennen oder Zeit ohne Klettern erlauben |
+
+| F41 | "Random talent" macht den Charakter ungültig: "Done" grau, Grund "Rock purist needs the talent focus rock and big wall" steht ganz unten. Neu, erwachsen, Saat 5, "Random talent", "Next": sofort nachgestellt | Würfel ändert den Schwerpunkt, nicht den Charakter (NeuerKletterer.cs:239 bis 245) | unpassende Eigenschaft mitwürfeln oder Grund neben "Done" |
+| F42 | Zu F36: Tagebuch zum Tod datiert "1 April, 9 am" (Bericht "31 March"), nach "It ends here." folgen noch "You are in..." und "You fix the hour for turning back. 1 pm." Todesort "at 3,853 m" ist das Basislager, höchster Punkt 5.463 m | offen | Reihenfolge und ein Datum |
+| F43 | Anmarsch endet "4,400 m · Base camp", Expedition nennt "Base camp 3,853 m". Lagerseite "about 5 hours to the top", Kletterseite "About 8 hours". "7,530 m to go" an einem 5.500 m Berg (gemeint ist Strecke) | offen, Yala Peak | eine Höhe, eine Dauer, "Weg" dazuschreiben |
+| F44 | "Anna would like to buy a place of your own" steht noch nach dem Hauskauf, 17 Jahre lang | Privatleben.cs:411 prüft nicht, ob schon eine eigene da ist | Wunsch beim Kauf löschen |
+| F45 | Wohnung "You would get 32,832 M", aufs Konto kommen 20.945 M, der Kredit wird still abgezogen | Wohnungsseite | "davon Kredit ..." dazu |
+| F46 | Profil: "Normal talent, strongest in all-rounder." | PersonSeite, ein Satz für alle Schwerpunkte | eigener Satz für Allrounder |
 
 ## Verdacht, nicht nachgestellt
 
-| Nr | Was | Vorschlag |
+| Nr | Was | Warum nicht nachgestellt, Vorschlag |
 |---|---|---|
-| V1 | Wäre A. Denali 1967: "Food 0 days" im Basislager, Lager 1 "Food for 24 days", "hunger" mild, moderate, severe, Tod. Keine Frage, kein Rat. Mein Selbstspieler drückte nur "Until something happens" | Bei Hunger anhalten und fragen: absteigen, Essen holen, heim |
-| V2 | "Turn back. The others wanted it that way.", ohne dass gefragt wurde. Bei "Only danger" rechnet das Spiel den eigenen Wunsch selbst (Szenenfolge.cs:157, 426, 446) | Umkehren immer fragen |
-| V3 | Rosengartenspitze 1992: "rescued" nach 20 Tagen, höchster Punkt ist der Start, keine Verletzung | Lauf gezielt nachspielen |
-| V4 | "We said we'd turn back if it got like this", ohne dass etwas ausgemacht war | nur mit Umkehrzeit zeigen |
-| V5 | "Random talent" macht den Charakter ungültig, "Done" grau, Grund steht ganz unten (einmal) | Grund neben "Done" |
-| V6 | "Buy" bei der Wohnung rechnet still einen Kredit ein (WohnungSeite.cs:34) | Kredit nennen |
+| V2 | "Turn back. The others wanted it that way.", ohne dass gefragt wurde (Ama Dablam 1989). Bei "Only danger" rechnet das Spiel den eigenen Wunsch selbst (Szenenfolge.cs:157, 426, 446) | kein Spielstand davor, vom Selbstspieler erlebt. Vorschlag: Umkehren immer fragen |
+| V3 | Rosengartenspitze 1992: "rescued" nach 20 Tagen, höchster Punkt ist der Start, keine Verletzung | kein Spielstand davor, der Selbstspieler hatte vermutlich immer "Warten" gedrückt |
+| V4 | "We said we'd turn back if it got like this", ohne dass etwas ausgemacht war | vermutlich kein Textfehler: das Spiel legt selbst eine Uhrzeit fest ("You fix the hour for turning back. 1 pm."). Dann wäre nur offen, dass man nicht gefragt wird |
 
 ## Art 6: Wer entschied
 
@@ -116,11 +135,11 @@ Die Wunschliste entstand vor dem Spielen (`redwm/b1/selbst_bestimmen.md`).
 |---|---|
 | Anfang (S1, S2) | gefragt. Still: Beruf nach der Kindheit (F8), Mentorwechsel (F9), Beruf "Paid by the state" |
 | Alltag (S3, S4) | Krankheit am Berg wird gefragt. Still: Wochenplan (F8) |
-| Geld und Besitz (S5 bis S8) | still: Hilfsarbeiter (F10), Wohnung und Lebensart voreingestellt, Kauf größer als gezeigt (F3) |
+| Geld und Besitz (S5 bis S8) | still: Hilfsarbeiter (F10), Wohnung und Lebensart voreingestellt, Kauf größer als gezeigt (F3), Kredit beim Wohnungskauf (F37) |
 | Menschen (S9 bis S11) | Paar, Heirat, Kind gefragt. Still: Tour mit Bekannten (F5) |
 | Ziele und Planung (S12 bis S16) | Traum und eigene Planung gefragt. Reiseart automatisch (bekannt) |
 | Einladungen (S17) | gefragt. Nicht: Staatsfahrten (F4). Zweite Zusage streicht still die erste (bekannt Nr 21, selbst gesehen) |
-| Am Berg (S18, S19) | meist gefragt, Verdacht V1 und V2 |
+| Am Berg (S18, S19) | meist gefragt. Nicht: Gipfeltag mit Zeitknopf (F36), Hunger (F40), Umkehrzeit legt das Spiel fest, Verdacht V2 |
 | Nachher und Ende (S20, S21) | gefragt |
 
 Nicht geprüft: was geschieht, wenn man eine Frage mit "Answer by" verfallen lässt. Ämter im Verein, Schüler, Genehmigungen.
@@ -134,11 +153,11 @@ Nicht geprüft: was geschieht, wenn man eine Frage mit "Answer by" verfallen lä
 | 8 Folgen vorher unsichtbar | vor Kauf, Zusage, Wechsel gelesen und danach Konto und Plan verglichen | nicht jede Nachfrage |
 | 12 Läuft, ist Unsinn | Berichte, Profil, Rückblick, Tagebuch gelesen | lange Läufe nur in Stichproben gelesen |
 | 16 Prüfung nach der Zusage | Warnungen erst nach Zusage gesucht, einmal eine Warnung übergangen | Firmenfahrten |
-| 20 Beschriftung | Schalter benutzt: Mann und Frau, Tod endgültig, Partnersuche Frauen und Männer, Arbeit, "Only danger" | "You can load an older save", "Play it all", "Skip to the end", "Your climber assigns", Reserve, Funk, "Both", "Nobody", "Split the day" |
+| 20 Beschriftung | Schalter benutzt: Mann und Frau, Tod endgültig, "You can load an older save" (gespeichert, Monate gespielt, geladen: richtig), Partnersuche Nobody, Women, Men, Both, Arbeit, "Play it all", "Only danger", "Skip to the end", "Your climber assigns" und "You assign", Reserve, Funk, Wetterbericht (F38), "Split the day" | nicht jeder Schalter bis in die Wirkung verfolgt (Reserve nur Anzeige) |
 | 21 Ohne Zusammenhang | Meldungen und Fragen einzeln gelesen | Post nur selten |
 | 29 Text passt nicht | mitgeschriebene Bildschirme gelesen | nicht alle Sätze erreicht |
 
-Laden: Vorher und nachher verglichen (Alltag, Frage, Reise, Expedition, Berg, Endbild), dabei gleich, außer F1. Umkehren, Abbrechen und Routenwechsel kamen vor, aber nicht in jedem Leben. Als Leiter habe ich eigene kleine Touren geführt, keine große Expedition mit Material und Fristen.
+Laden: Vorher und nachher verglichen (Alltag, Frage, Reise, Expedition, Berg, Endbild), dabei gleich, außer F1. Umkehren, Abbrechen und Routenwechsel kamen vor, aber nicht in jedem Leben. Als Leiter eigene kleine Touren und eine große Expedition (Yala Peak). Hauptseiten und Unterseiten als Bild angesehen, nicht jeden einzelnen Bildschirm der langen Läufe.
 
 ## Nicht prüfbar, Nebenbeobachtungen
 
@@ -151,3 +170,4 @@ Laden: Vorher und nachher verglichen (Alltag, Frage, Reise, Expedition, Berg, En
 
 1. Sollen Staatsbergsteiger zu Fahrten gefragt werden? Vorschlag: ja, mit einem Satz vom Verband. Ablehnen darf etwas kosten.
 2. Darf eine verletzte Figur trotzdem los? Vorschlag: ja, mit Warnung beim Planen und am Start.
+3. Darf man einen Tag mit eigenem Aufstieg überspringen? Vorschlag: nein, das Spiel hält an und fragt.
