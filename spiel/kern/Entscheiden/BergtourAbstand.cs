@@ -27,6 +27,6 @@ public sealed partial class Bergtour
     public bool GehtMit(Abstand wie)
     {
         if (Hangwahl is not { } h) return false; var (g, _) = Spieler()!.Value; var wo = h.Hang.Select(st => (st.FeldVon, st.FeldBis)).ToHashSet(); foreach (var l in g.Lebende) l.Gang = (wo, wie); V.Vergiss();
-        if (Frage is { } f && f.Gruppe == g) { Frage = null; _offen = null; g.NeuEntscheiden = true; g.Anlass = f.Lage; g.GefragtAn = -1; } Speichert?.Invoke(); return true;
+        FrageZurueck(g); Speichert?.Invoke(); return true;
     }
 }
