@@ -131,8 +131,11 @@ public sealed partial class Beziehungsthema
         if (!WuerdeMentor(wen, ich)) { Schreibe(wen, TextRef.Von("karriere_beziehungen.mentor_nein_" + (Vorsprung(wen, ich) < D.Mentorpass.Besser ? "nicht_besser" : Wer(ich).Geburtstag.DayNumber - Wer(wen).Geburtstag.DayNumber < D.Mentorpass.Aelter * Jahr ? "zu_jung" : Schuetzlinge(wen).Count >= SchuelerHoechstens(wen) ? "voll" : "will_nicht"), ("wer", Name(wen)))); return Privatantwort.Nein; }
         return PlaneProbetour(wen) ? Privatantwort.Ja : Privatantwort.GehtNicht;
     }
+    /// <summary>Nach einer gemeinsamen Tour kann man es selbst anbieten (P273). Wer einen Mentor sucht, sagt ja.</summary>
+    public Privatantwort BietetMentor(int wen) { int ich = K.Spieler; if (!K.SpielerLebt || Hindernis(Bitte.Lehren, wen) is not null) return Privatantwort.GehtNicht; Nimm(ich, wen); return Privatantwort.Ja; }
+    public bool DarfFragen(int wer, int wen) => Erreicht(wer, wen) && (Kennt(wer, wen) || Wer(wer).Land == Wer(wen).Land || !Startregeln.Staatskader(Wer(wer).Land, K.Heute.Year) && !Startregeln.Staatskader(Wer(wen).Land, K.Heute.Year));
     /// <summary>Man kennt sich, oder ein Bekannter kennt ihn, dem man vertraut (P84).</summary>
-    private bool Erreicht(int wer, int wen) => Kennt(wer, wen) || HoertZu(wen, wer) || _kennt.Finde(wer) is { } b && b.Leute.Any(k => Lebt(k.Wer) && k.Vertrauen >= D.Berg.Grundwert && Kennt(k.Wer, wen));
+    private bool Erreicht(int wer, int wen) => Kennt(wer, wen) || HoertZu(wen, wer) || _kennt.Finde(wer) is { } b && b.Leute.Any(k => Lebt(k.Wer) && Kennt(k.Wer, wen) && Vertrauen(k.Wer, wer) >= D.Berg.Grundwert);
 
     /// <summary>Ab Ansehen 300 hören im eigenen Land auch Fremde zu, die selbst unter 1.000 haben, ab 1.000 alle dort und im Ausland alle unter 3.000, ab 3.000 jeder (P84).</summary>
     private bool HoertZu(int fremder, int wem)

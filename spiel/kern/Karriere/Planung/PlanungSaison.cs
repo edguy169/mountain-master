@@ -116,12 +116,18 @@ public sealed partial class Planungsthema
     /// <summary>Vom Großen zum Kleinen (P217): Kann er seinen Traum schon angehen? Sonst nimmt er sich vor, was ihn ihm am nächsten bringt. Höchstens ein großes Projekt auf einmal.</summary>
     private void PlaneGrosses(int wer, Denkstand k, UInt128 w)
     {
+        var verbaut = Fehlt.Nichts; PlaneGrosses(wer, k, w, ref verbaut);
+        // Wer fürs Klettern lebt, wechselt den Beruf, sobald der ihm eine Tour verbaut, die er will (P228). Wem es sehr wichtig ist, der tut es nur für sein großes Ziel
+        if (Bedeutung(wer) == Karriere.Bedeutung.Lebensinhalt && (verbaut & (Fehlt.Geld | Fehlt.Zeit)) != 0 && !k.Plaene.Any(p => p.Gewicht >= Zielgewicht.Gross) && HeuteNr - k.GefragtAm > 365) { k.GefragtAm = HeuteNr; K.Geld.BerufVerbautTour(wer, (verbaut & Fehlt.Geld) == 0); }
+    }
+    private void PlaneGrosses(int wer, Denkstand k, UInt128 w, ref Fehlt verbaut)
+    {
         if (k.Plaene.Any(p => p.Art is Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung) || K.Ruhm.Stand(wer) != Karrierestand.Aktiv && k.Traum is null) return; double fuehrung = K.Leute.Koennen(wer, Faehigkeit.Fuehrung); var fehlt = Fehlt.Nichts; Suche(wer, k, "");
         if (k.Traum is { } t && R.Ziel(t.Nr) is { Suche.AmBerg: true } z && TrautSichDran(wer, k, t, z, w))
         {
             foreach (var x in Traumrouten(wer, k, t, z, w).Take(4))
             {
-                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; Suche(wer, k, x.Berg.Id); continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum, out bool erkundet)) { if (erkundet) return; continue; } if (Nimm(wer, k, x, Vorhabenart.Traum, out var f)) return; fehlt |= f;
+                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; Suche(wer, k, x.Berg.Id); continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum, out bool erkundet)) { if (erkundet) return; continue; } if (Nimm(wer, k, x, Vorhabenart.Traum, out var f)) return; fehlt |= f; if (x.Berg.Expedition && (f & Fehlt.Geld) != 0) Suche(wer, k, x.Berg.Id);      // selbst kann er es nicht bezahlen, also fragt er, wer dort schon hindarf (P235)
             }
             // Das Können passt, das Geld oder die Zeit nicht: Wem es wichtig genug ist, der sucht sich einen anderen Beruf (P228)
             if ((fehlt & (Fehlt.Geld | Fehlt.Zeit)) != 0 && HeuteNr - k.GefragtAm > 365) { k.GefragtAm = HeuteNr; K.Geld.BerufVerbautTour(wer, (fehlt & Fehlt.Geld) == 0); }
@@ -130,7 +136,7 @@ public sealed partial class Planungsthema
         {
             if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { if (k.Sucht.Length == 0) Suche(wer, k, x.Berg.Id); continue; }
             if (!TrautSichHin(wer, k, w, x, out bool erkundet)) { if (erkundet || ++mal >= 6) return; continue; }
-            if (Nimm(wer, k, x, Vorhabenart.Projekt, out _) || ++mal >= 6) return;
+            if (Nimm(wer, k, x, Vorhabenart.Projekt, out var g)) return; verbaut |= g; if (x.Berg.Expedition && (g & Fehlt.Geld) != 0 && k.Sucht.Length == 0) Suche(wer, k, x.Berg.Id); if (++mal >= 6) return;
         }
     }
 
@@ -162,7 +168,14 @@ public sealed partial class Planungsthema
     private bool Vorbereitet(int wer, Denkstand k, UInt128 w, Routenwahl x, Zielgewicht gewicht, out bool erkundet)
     {
         erkundet = false; if (x.Unbekannt <= R.Grau(w)) return true; var bekannt = PlanB(wer, x.Berg.Id, w); int leute = Soll(x.Berg), tage = Bergtage(x.Berg.Id, x.Route); var ab = K.Heute.AddMonths(6); double kosten = Braucht(wer, x.Berg.Id, Art(x.Berg), leute, ab, tage);
-        if (bekannt is not null && R.Budget(kosten, Braucht(wer, x.Berg.Id, Art(x.Berg), leute, ab, Bergtage(x.Berg.Id, bekannt.Route)), false).Erkunden && Nimm(wer, k, bekannt, Vorhabenart.Erkundung, out _)) { erkundet = true; return false; } return R.FaehrtHin(kosten, Math.Max(0, K.Geld.Konto(wer)), gewicht, w, bekannt is not null, K.Zeit.IstHausberg(wer, x.Berg.Id));
+        if (bekannt is not null && R.Budget(kosten, Braucht(wer, x.Berg.Id, Art(x.Berg), leute, ab, Bergtage(x.Berg.Id, bekannt.Route)), false).Erkunden && Nimm(wer, k, bekannt, Vorhabenart.Erkundung, out _)) { erkundet = true; return false; }
+        // Gibt es dort noch keine bekannte Route, geht er an der Linie selbst nachsehen, so weit es geht, und dreht um (P225, P231). Auch das lohnt sich nur, wenn es höchstens halb so viel kostet. ANNAHME: Er geht klein hin und schaut 14 Tage zu, so lange, bis man nichts Neues mehr sieht (P221)
+        if (bekannt is null && !K.Zeit.IstHausberg(wer, x.Berg.Id) && Nachsehen(wer, x, ab) is var (kurz, kostet) && kurz < tage && R.Budget(kosten, kostet, false).Erkunden && Nimm(wer, k, x, Vorhabenart.Erkundung, out _, kurz)) { erkundet = true; return false; } return R.FaehrtHin(kosten, Math.Max(0, K.Geld.Konto(wer)), gewicht, w, bekannt is not null, K.Zeit.IstHausberg(wer, x.Berg.Id));
+    }
+    private (int Tage, double Kostet) Nachsehen(int wer, Routenwahl x, DateOnly ab)
+    {
+        double weg = Z.Anmarsch(x.Berg.Id, K.Heute.Year, false, K.Kern.Marschregeln).Weg.Gehtage; int tage = (int)Math.Ceiling(weg) + (int)Math.Ceiling(weg * FernR.RueckmarschMal) + Wissen.ZuschauenBis; var klein = x.Berg.Expedition ? K.Expeditionen.Stelle(Expeditionsart.Alpinstil, wer, x.Berg.Id, ab) : null;
+        return (tage, Braucht(wer, x.Berg.Id, Art(x.Berg), klein?.Kletterer ?? Soll(x.Berg), ab, tage, null, klein));
     }
     private int Soll(Bergblick b) => b.Expedition ? R.ExpeditionLeute : R.TourLeute;
 
@@ -194,9 +207,9 @@ public sealed partial class Planungsthema
     }
 
     /// <summary>Nimmt es sich vor, wenn in den nächsten drei Jahren alles zusammenpasst. Wer gefragt werden muss, erfährt es ein halbes Jahr vorher (P84).</summary>
-    private bool Nimm(int wer, Denkstand k, Routenwahl x, Vorhabenart art, out Fehlt fehlt)
+    private bool Nimm(int wer, Denkstand k, Routenwahl x, Vorhabenart art, out Fehlt fehlt, int nurTage = 0)
     {
-        int tage = Bergtage(x.Berg.Id, x.Route), vorher = x.Berg.Expedition ? R.FragtExpedition : R.FragtTour; var gewicht = art == Vorhabenart.Traum ? Zielgewicht.Traum : art == Vorhabenart.Erkundung ? Zielgewicht.Gross : Zielgewicht.Gross; Aufstellung? plan = null;
+        int tage = nurTage > 0 ? nurTage : Bergtage(x.Berg.Id, x.Route), vorher = x.Berg.Expedition ? R.FragtExpedition : R.FragtTour; var gewicht = art == Vorhabenart.Traum ? Zielgewicht.Traum : art == Vorhabenart.Erkundung ? Zielgewicht.Gross : Zielgewicht.Gross; Aufstellung? plan = null;
         // Zuerst der Stil, dann der Bedarf, dann der Termin (P243). Passt keine Art, bringt er sich in Position
         if (x.Berg.Expedition && !x.Allein && !ImKader(wer) && K.Expeditionen.WieGehtEr(wer, x.Berg.Id, K.Heute.AddYears(1), tage, MehrGehtNicht(wer, x.Berg.Id, art == Vorhabenart.Traum)) is var plan0) { if (plan0 is null) { fehlt = Fehlt.Geld; return false; } plan = plan0; }
         // Wo man eine Genehmigung braucht, wird sie mit dem Vorlauf des Landes beantragt, spätestens einen Monat vor dem Fragen (P92)

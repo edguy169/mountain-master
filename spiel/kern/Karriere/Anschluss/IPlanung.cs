@@ -124,7 +124,7 @@ public interface IPlanung
     /// <summary>Nimmt dieser Leiter jemanden mit einem eigenen Team auf seine Genehmigung (P235)?</summary>
     Mitlaufnutzen WasBringtEigenesTeam(int fahrtNr, int fragt, IReadOnlyList<int> leute) => new(false, false, false);
     /// <summary>Ein besseres Angebot, obwohl schon etwas geplant ist (P227).</summary>
-    Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten) => Angebotsantwort.BleibtNichtGroesser;
+    Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten, DateOnly? bisNeu = null) => Angebotsantwort.BleibtNichtGroesser;
     /// <summary>Noch ein Versuch, wenn es heute nicht geklappt hat (P225)?</summary>
     Versuchsantwort NochEinVersuch(int wer, string ziel, string route, int tageUebrig, int tageVersuch, int tageHeim) => Versuchsantwort.Ja;
     /// <summary>Wohin er gern ziehen würde (P268), nichts, wenn es so passt.</summary>
@@ -135,6 +135,8 @@ public interface IPlanung
     // ---- Bitten ----
     /// <summary>Der Spieler sucht sich seinen Lebenstraum aus oder spielt ohne (P216). Einen kleineren zu nehmen heißt den alten aufgeben.</summary>
     void SetzeTraum(int wer, Vorsatz? traum) { }
+    /// <summary>Der Spieler fragt, ob er auf eine Tour mitkann, von der er gehört hat (P194).</summary>
+    bool FragtObErMitkann(int fahrtNr) => false;
     /// <summary>Eine Linie kommt auf die Merkliste oder wird gestrichen, höchstens zehn (P219).</summary>
     void MerkeLinie(int wer, string ziel, string route, bool streichen = false) { }
     /// <summary>Plant eine Tour so wie vorgeschlagen und fragt die Leute. Der Spieler darf alles planen, auch wovon seine Figur abrät. Gibt die Fahrt oder nichts, wenn schon er selbst nicht kann.</summary>

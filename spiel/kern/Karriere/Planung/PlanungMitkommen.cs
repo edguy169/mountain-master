@@ -50,7 +50,7 @@ public sealed partial class Planungsthema
     private Mitkommer TrotzPlan(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, Fahrtart art, int leute, List<(int Wer, Fahrt Alt)>? spaeter = null)
     {
         var nein = new Mitkommer(wer, false, Neingrund.AnderePlaene, Jagrund.Keiner); if (ImWeg(wer, von, bis) is not { Length: 1 } alt || WasSagtEr(wer, fragt, ziel, route, von, bis, art, leute, false) is not { Ja: true } ja) return nein;
-        var a = BesseresAngebot(wer, alt[0], ziel, route, Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von)))); if (SelbstDran(wer)) return a == Angebotsantwort.Wechselt ? ja : nein;
+        var a = BesseresAngebot(wer, alt[0], ziel, route, Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von))), bis); if (SelbstDran(wer)) return a is Angebotsantwort.Wechselt or Angebotsantwort.Beides ? ja : nein; if (a == Angebotsantwort.Beides && GehtBeides(wer, alt[0], bis) is { } neu) { _rueckt[(wer, alt[0].Nr)] = neu; if (spaeter is null) SpringtAb(wer, alt[0]); else spaeter.Add((wer, alt[0])); return ja; }
         if (a == Angebotsantwort.Wechselt) { if (spaeter is null) SpringtAb(wer, alt[0]); else spaeter.Add((wer, alt[0])); return ja; } if (a == Angebotsantwort.BleibtWortGegeben) K.Beziehungen.HaeltWort(wer, alt[0].Leiter, true, alt[0].Nr); return nein;
     }
     public bool HaetteZeit(int wer, DateOnly von, DateOnly bis) => DarfFehlen(wer, von, bis.AddDays(-1), Zielgewicht.Gross);      // was ihm an Lohn entgeht, ist im Preis drin
@@ -62,7 +62,8 @@ public sealed partial class Planungsthema
     private void Antworte(int wer, int fragt, string ziel, string antwort, long zahl, Zusage z) { K.Vormerkliste.Merke(K.Heute, antwort, wer, zahl, z.Ja ? "ja" : "nein"); if (antwort == "expeditionen/antwort") SagtObErMitkommt(fragt, wer, ziel, new Mitkommer(wer, z.Ja, z.Grund, Jagrund.Keiner)); Melde(z.Ja ? new Zugesagt(wer, fragt, ziel) : new Abgesagt(wer, fragt, ziel, z.Grund)); }
 
     /// <summary>Wer ohne guten Grund abspringt, bricht sein Wort, mehr als drei Monate vorher nur halb (P84). Was das für die Beziehung heißt, trägt das Thema Beziehungen ein.</summary>
-    private void SpringtAb(int wer, Fahrt f) { int leiter = f.Leiter; double mal = R.WortMal(Tag(f.Abreise) - HeuteNr); if (leiter != wer) Melde(new WortGebrochen(wer, leiter, f.Nr, mal)); K.Fahrten.Heraus(f, wer, Ausfallgrund.Abgesagt); }
+    private readonly Dictionary<(int Wer, int Fahrt), DateOnly> _rueckt = new();      // gilt nur bis zur Entscheidung im selben Schritt und wird deshalb nie gespeichert
+    private void SpringtAb(int wer, Fahrt f) { if (_rueckt.Remove((wer, f.Nr), out var spaeter) && spaeter > f.Abreise && K.Fahrten.Verschiebe(f, spaeter).Count == 0) return; int leiter = f.Leiter; double mal = R.WortMal(Tag(f.Abreise) - HeuteNr); if (leiter != wer) Melde(new WortGebrochen(wer, leiter, f.Nr, mal)); K.Fahrten.Heraus(f, wer, Ausfallgrund.Abgesagt); }
 
     // ---- Die Leute zusammenbekommen (P84, P149, P243, P274) --------------------------------------------------------------------------------------------
 
@@ -159,6 +160,13 @@ public sealed partial class Planungsthema
         bool bezahlt = Tag(f.Abreise) - HeuteNr <= R.FristExpedition; double weg = !bezahlt ? 0 : K.Geld.Kosten(leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, Tag(f.BergBis) - Tag(f.BergAb) + 1).Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung).Sum(p => p.Betrag) / (double)f.Leute.Count; return R.FaehrtTrotzdem(weg, K.Geld.Lohn(leiter), Wesen(leiter), Lebenstraum(leiter)?.Berg == f.Ziel) ? leiter : null;
     }
 
+    /// <summary>Der Spieler hört von einer Tour und fragt, ob er mitkann (P194). Der Leiter entscheidet wie bei allen: Es muss Platz sein, er muss gut genug sein, und er muss ihn mögen.</summary>
+    public bool FragtObErMitkann(int fahrtNr)
+    {
+        int ich = K.Spieler; if (!K.SpielerLebt || K.Fahrten.Finde(fahrtNr) is not { Stand: Fahrtstand.Geplant, Art: Fahrtart.Tour } f || f.Leute.Contains(ich) || !K.Beziehungen.DarfFragen(ich, f.Leiter) || !K.Fahrten.Frei(ich, f.Abreise, f.Rueckkehr)) return false;
+        bool ja = f.Leute.Count < 4 && GutGenug(f.Leiter, ich, R.Berg(f.Ziel), Route(f.Ziel, f.Route)) && K.Beziehungen.Vertrauen(f.Leiter, ich) >= R.VertrauenAb && K.Beziehungen.Sympathie(f.Leiter, ich) >= 50 && K.Leute.NimmtFrauMit(f.Leiter, ich, false, false) != Frauenantwort.Nein && K.Fahrten.Dazu(f, ich); if (ja) Teilnehmer(f); return ja;
+    }
+
     // ---- Pro und eigenes Team (P233, P235) ------------------------------------------------------------------------------------------------------------------
 
     public int? VerlangtAlsPro(int wer, string ziel, string route, DateOnly von, DateOnly bis) => AlsPro(wer, ziel, route, von, bis, false);
@@ -177,5 +185,15 @@ public sealed partial class Planungsthema
         return new(!Geld(f.Leiter, f.Ziel, f.Art, f.Leute.Count, f.Abreise, Tag(f.BergBis) - Tag(f.BergAb) + 1, false, eigen).Ja, r is not null && da.Length > 0 && f.Leute.Max(x => Luft(Kraefte(x), r.Route)) < 0 && da.Max(x => Luft(Kraefte(x), r.Route)) >= 0, K.Beziehungen.Kennt(f.Leiter, fragt) && K.Beziehungen.Sympathie(f.Leiter, fragt) >= R.EigenesTeamSympathie);          // wen er nicht kennt, den kann er nicht mögen, auch wenn Fremde bei 50 anfangen
     }
 
-    public IReadOnlyList<Mitkommer> WerKaemeMit(int wer, string ziel, string route, DateOnly von, DateOnly bis) => !K.Bestand.Lebt(wer) || R.Finde(ziel) is not { } b ? Array.Empty<Mitkommer>() : K.Beziehungen.Bekannte(wer).Select(x => WasSagtEr(x, wer, ziel, route, von, bis, Art(b), Soll(b), true)).OrderByDescending(m => m.Ja).ThenByDescending(m => K.Beziehungen.Sympathie(m.Wer, wer)).ThenBy(m => m.Wer).ToArray();
+    /// <summary>Wen er fragen kann (P84), für die Seiten und ohne zu würfeln: wen er kennt, Freunde von Freunden, die ihm trauen, und mit genug Ansehen auch Fremde, jeden Monat andere. Die Fremden müssen für die Tour gut genug sein.</summary>
+    private IEnumerable<int> Erreichbare(int wer, Bergblick b, string ziel, string route)
+    {
+        var l = K.Beziehungen.Bekannte(wer); var schon = new HashSet<int>(l) { wer }; foreach (int x in l) yield return x; var r = Route(ziel, route) ?? LeichtesteRoute(ziel);
+        foreach (int x in l.Where(x => K.Bestand.Lebt(x) && K.Beziehungen.Vertrauen(x, wer) >= 50).OrderByDescending(x => K.Beziehungen.Sympathie(wer, x)).ThenBy(x => x).Take(5)) foreach (int y in K.Beziehungen.Bekannte(x).OrderByDescending(y => K.Beziehungen.Sympathie(x, y)).ThenBy(y => y).Take(5)) if (Passt(y)) yield return y;
+        double gehoer = K.Ruhm.Gehoer(wer); if (gehoer < 300) yield break; string land = Wer(wer).Land; var nah = _landsleute.GetValueOrDefault(land) ?? new List<int>(); foreach (int y in Jeden(nah, 1)) if (HoertZu(y, gehoer, true) && Passt(y)) yield return y;
+        if (gehoer < 1000) yield break; foreach (int y in Jeden(_landsleute.Where(x => x.Key != land).OrderBy(x => x.Key, StringComparer.Ordinal).SelectMany(x => x.Value).ToList(), 2)) if (HoertZu(y, gehoer, false) && Passt(y)) yield return y;
+        bool Passt(int y) => K.Bestand.Lebt(y) && !schon.Contains(y) && ErreichbarTrotzMauer(wer, y) && GutGenug(wer, y, b, r) && schon.Add(y);
+        IEnumerable<int> Jeden(List<int> alle, int reihe) { if (alle.Count == 0) yield break; int von = (int)((K.Heute.Year * 12L + K.Heute.Month) * 7919 * reihe % alle.Count); for (int i = 0; i < 4; i++) yield return alle[(int)((von + (long)i * 104729) % alle.Count)]; }
+    }
+    public IReadOnlyList<Mitkommer> WerKaemeMit(int wer, string ziel, string route, DateOnly von, DateOnly bis) => !K.Bestand.Lebt(wer) || R.Finde(ziel) is not { } b ? Array.Empty<Mitkommer>() : Erreichbare(wer, R.Finde(ziel)!, ziel, route).Select(x => WasSagtEr(x, wer, ziel, route, von, bis, Art(b), Soll(b), true)).OrderByDescending(m => m.Ja).ThenByDescending(m => K.Beziehungen.Sympathie(m.Wer, wer)).ThenBy(m => m.Wer).ToArray();
 }

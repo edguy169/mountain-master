@@ -22,7 +22,7 @@ public sealed partial class Beziehungsthema
         Auf<AmBergGelernt>(m => { Frisch(); _gelernt[m.Wer] = m.Was; });
         Auf<VomBergZurueck>(m => { Frisch(); Zurueck(m.Fahrt, m.Ergebnis); });
         Auf<AnlaesseAmBerg>(m => VomBerg(m.Fahrt, m.Alle)); Auf<FahrtVorbei>(m => { _folgen.RemoveAll(x => x.Fahrt == m.Fahrt.Nr); _liessZurueck.RemoveWhere(x => x.Fahrt == m.Fahrt.Nr); });       // was danach noch auf der Heimreise geschah
-        Auf<Geburtstag>(m => { if (!IstSpieler(m.Wer) && Lebt(m.Wer)) { ImKlettergarten(m.Wer, GartentageImJahr(m.Wer)); JahrPrivat(m.Wer); } });
+        Auf<Geburtstag>(m => { if (Lebt(m.Wer)) HoertEsAnders(m.Wer); if (!IstSpieler(m.Wer) && Lebt(m.Wer)) { ImKlettergarten(m.Wer, GartentageImJahr(m.Wer)); JahrPrivat(m.Wer); } });
         Faellig("beziehungen/tag", _ => { MerkeSpielertag(); TagDesSpielers(); });
         Auf<WeltSteht>(_ => { if (K.SpielerLebt) MerkeSpielertag(); foreach (var p in K.Bestand.Lebende) if (K.Geld.Haushalt(p.Nummer).Wohnung == Wohnung.Camping) _camper.Add(p.Nummer); });
         Auf<WohnungGewechselt>(m => { if (m.Neu == Wohnung.Camping) _camper.Add(m.Wer); else _camper.Remove(m.Wer); });
@@ -58,7 +58,7 @@ public sealed partial class Beziehungsthema
     {
         var da = f.Leute.Where(Lebt).ToArray();
         for (int i = 0; i < da.Length; i++)
-            for (int j = i + 1; j < da.Length; j++) WarenZusammen(da[i], da[j], f);
+            for (int j = i + 1; j < da.Length; j++) { WarenZusammen(da[i], da[j], f); Bemerkt(da[i], da[j], f, e); }
         BekannteTat(f, e, da);
         RufNachTour(f, da); NachLawinen(f, da);
         // Gerechnet wird erst alles Eigene, dann hören es die Freunde
@@ -92,6 +92,8 @@ public sealed partial class Beziehungsthema
 
     private Rufstand RufVon(int wer) => _ruf.Finde(wer) ?? (_ruf[wer] = new Rufstand());
 
+    /// <summary>Hält er ihn für schuldig? Er erkennt es so gut, wie er Gefahren erkennt: mit 3 in der Hälfte der Fälle, mit 5 in zwei Dritteln, ab 10 immer. Sonst hält er ihn ab Vertrauen 50 für unschuldig.</summary>
+    private bool Haelt(int wer, int ueber, Fahrt f) => _folgen.Any(x => x.Fahrt == f.Nr && x.Wer == wer && x.Zu == ueber && x.V < 0 && x.S < 0) || Fest("erkennt", wer * 9973 + ueber, f.BergAb) < Erkennt(wer) || Vertrauen(wer, ueber) < D.Berg.UnschuldigAb;
     /// <summary>Ein Anlass zählt, wenn mindestens die Hälfte derer, die dabei waren und leben, ihn so sieht.</summary>
     private void RufNachTour(Fahrt f, int[] da)
     {
@@ -100,9 +102,11 @@ public sealed partial class Beziehungsthema
         {
             var andere = _folgen.Where(x => x.Fahrt == f.Nr && x.Zu == w).ToArray();
             bool Sehen(Func<(int Fahrt, int Wer, int Zu, double V, double S), bool> so) => andere.Count(so) >= Math.Max(1, D.Ruf.Anteil * (da.Length - 1));
+            // Wer dabei war und lebt, muss es selbst so sehen. Erkennt er es nicht, entscheidet sein Vertrauen (P130). Weiß es keiner, redet auch keiner
+            bool WeissDavon(int von) => da.Count(x => x != von && Haelt(x, von, f)) >= Math.Max(1, D.Ruf.Anteil * (da.Length - 1));
             var r = RufVon(w); bool schlecht = false;
             // ANNAHME: Der Berg meldet je Paar nur die Summe. Beim Leiter ist ein großer Verlust an Vertrauen schlechte Führung, bei allen anderen Eigennutz
-            if (_liessZurueck.Remove((f.Nr, w)) || Sehen(x => x.V <= D.Rufanlass.ZurueckV && x.S <= D.Rufanlass.ZurueckS && w != f.Leiter)) { r.Zurueckgelassen++; schlecht = true; }
+            if (_liessZurueck.Remove((f.Nr, w)) && WeissDavon(w) || Sehen(x => x.V <= D.Rufanlass.ZurueckV && x.S <= D.Rufanlass.ZurueckS && w != f.Leiter)) { r.Zurueckgelassen++; schlecht = true; }
             else if (w == f.Leiter && Sehen(x => x.V <= D.Rufanlass.Ruecksicht * D.Berg.DabeiMal)) { r.Ruecksichtslos.Add(Tag); schlecht = true; }
             else if (Sehen(x => x.V <= D.Rufanlass.Egoistisch * D.Berg.DabeiMal && x.S <= D.Rufanlass.Egoistisch * D.Berg.DabeiMal)) { r.Egoistisch.Add(Tag); schlecht = true; }
             // Zu zweit führt man niemanden. Für den Ruf zählt es erst ab zwei anderen (FIX-11), schlechte Führung aber immer
@@ -154,11 +158,20 @@ public sealed partial class Beziehungsthema
         {
             if (x == zu || f.Leute.Contains(x) || !Lebt(x) || !Nahe(wer, x) || !Kennt(x, zu)) continue;
             if (s < 0 && Vertrauen(x, zu) > Vertrauen(x, wer)) continue;
-            Wirkt(x, zu, v * D.Berg.GehoertMal, s * D.Berg.GehoertMal);
+            // Hört er zwei Fassungen, glaubt er dem, dem er mehr vertraut, auch wenn die zweite erst später kommt
+            int[] anders = s < 0 ? f.Leute.Where(w => w != wer && w != zu && Lebt(w) && !_folgen.Any(y => y.Fahrt == f.Nr && y.Wer == w && y.Zu == zu && y.S < 0)).ToArray() : Array.Empty<int>(); int alt = _gehoert.FindIndex(y => y.Fahrt == f.Nr && y.Wer == x && y.Zu == zu);
+            if (alt >= 0) { if (Vertrauen(x, wer) <= Vertrauen(x, _gehoert[alt].Von)) continue; NimmtZurueck(alt); } if (anders.Any(w => Nahe(w, x) && Vertrauen(x, w) > Vertrauen(x, wer))) continue;
+            double dv = v * D.Berg.GehoertMal, ds = s * D.Berg.GehoertMal; if (_gehoert.Count >= 500) _gehoert.RemoveAt(0); _gehoert.Add(new Gehoert(f.Nr, x, zu, wer, dv, ds, Tag, anders)); Wirkt(x, zu, dv, ds);
             if (IstSpieler(x)) SchreibeGehoert(wer, zu, s > 0);
             Pruefe(x, zu);
         }
     }
+
+    /// <summary>Was jemand nur vom Hörensagen weiß, von wem er es hat, und wer dabei war und es anders sieht.</summary>
+    private readonly List<Gehoert> _gehoert = new();
+    private void NimmtZurueck(int i) { var g = _gehoert[i]; _gehoert.RemoveAt(i); if (!Lebt(g.Zu) || !Lebt(g.Wer)) return; Wirkt(g.Wer, g.Zu, -g.V, -g.S); if (IstSpieler(g.Wer) && g.S < 0) Schreibe(g.Zu, TextRef.Von("karriere_beziehungen.gehoert_anders", ("ueber", Name(g.Zu)))); }
+    /// <summary>Inzwischen vertraut er einem, der dabei war und es anders erzählt, mehr als dem, von dem er es hat. Nachgesehen wird an seinem Geburtstag. Nach zehn Jahren ist es kein Thema mehr, wie beim Ruf.</summary>
+    private void HoertEsAnders(int wer) { for (int i = _gehoert.Count - 1; i >= 0; i--) { var g = _gehoert[i]; if (g.Wer != wer) continue; if (Tag - g.Am > D.Ruf.Jahre * 365 || !Lebt(g.Zu)) { _gehoert.RemoveAt(i); continue; } if (g.Anders.FirstOrDefault(w => Lebt(w) && Nahe(w, wer) && Vertrauen(wer, w) > (Lebt(g.Von) ? Vertrauen(wer, g.Von) : D.Berg.Grundwert)) != 0) NimmtZurueck(i); } }
 
     // ---- Wen man dort trifft (P87) ------------------------------------------------------------------------------------------------------------------------
 

@@ -140,7 +140,7 @@ public sealed class PlanenSeite : Blattseite
     {
         var l = P.WerKaemeMit(K); var z = new List<Blattzeile>(); foreach (var m in l.Where(m => P.Mit.Contains(m.Wer)).Concat(l.Where(m => !P.Mit.Contains(m.Wer))).Take(Math.Max(Leute, P.Mit.Count)))
         {
-            int wer = m.Wer; bool mit = P.Mit.Contains(wer); z.Add(new Blattzeile(NameVon(wer), Kern.Texte.Hole(m.Ja ? Planungstexte.Ja(m.Grund) : Planungstexte.Nein(m.Nein)), !m.Ja ? "achtung" : mit ? "ok" : "", new Knopf("mit" + wer, T(mit ? "karriere_tour.doch_nicht" : "karriere_tour.fragen"), () => { if (!P.Mit.Remove(wer)) P.Mit.Add(wer); else if (P.Gast == wer) P.Gast = 0; if (P.Mit.Count > 0 && P.Stil == Kletterstil.OhneSeil) P.Stil = Kletterstil.Ueblich; return null; }, mit || m.Ja ? "" : T("karriere_tour.sagt_nein"))) { Gesicht = wer });
+            int wer = m.Wer; bool mit = P.Mit.Contains(wer); z.Add(new Blattzeile(NameVon(wer), Kern.Texte.Hole(Planungstexte.Sagt(K, m)), !m.Ja ? "achtung" : mit ? "ok" : "", new Knopf("mit" + wer, T(mit ? "karriere_tour.doch_nicht" : "karriere_tour.fragen"), () => { if (!P.Mit.Remove(wer)) P.Mit.Add(wer); else if (P.Gast == wer) P.Gast = 0; if (P.Mit.Count > 0 && P.Stil == Kletterstil.OhneSeil) P.Stil = Kletterstil.Ueblich; return null; }, mit || m.Ja ? "" : T("karriere_tour.sagt_nein"))) { Gesicht = wer });
         }
         return new Block("wer", T(P.Mit.Count == 0 ? "karriere_tour.allein" : P.Mit.Count == 1 ? "karriere_tour.zu_zweit" : "karriere_tour.zu_mehreren", ("zahl", P.Mit.Count + 1)), "rechts", false, z.Count > 0 ? z : new List<Blattzeile> { new(T("karriere_tour.niemand"), "") });
     }

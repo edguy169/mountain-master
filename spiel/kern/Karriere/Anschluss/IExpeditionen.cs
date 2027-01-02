@@ -103,6 +103,8 @@ public interface IExpeditionen
     Genehmigungsauskunft Genehmigung(int wer, string ziel, DateOnly tag, int leute, int hochtraeger = 0) => Genehmigung(ziel, tag, leute);
     /// <summary>Ginge er dorthin auch ohne Genehmigung (P281)?</summary>
     bool WuerdeHeimlich(int wer, string ziel, DateOnly tag) => false;
+    /// <summary>War oder ist das eine Tour ohne Genehmigung, von der noch keiner weiß?</summary>
+    bool IstHeimlich(int fahrtNr) => false;
     /// <summary>Wie er von dieser Fahrt aus gleich an diesen Berg darf.</summary>
     Weiterweg VonHierAus(int fahrtNr, int wer, string ziel, DateOnly ab) => Weiterweg.Frei;
     /// <summary>Lässt sich die Genehmigung vor Ort umschreiben, wie lange dauert es und was kostet es mehr (P185)?</summary>

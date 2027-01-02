@@ -10,7 +10,7 @@ public sealed partial class Planungsthema
 
     private void VerbindeZiele()
     {
-        Auf<FerneTourVorbei>(m => _stil[m.Fahrt.Nr] = m.Stil); Auf<RekordGeschafft>(m => Bestzeit(m.Eintrag)); Auf<FahrtVorbei>(m => _stil.Remove(m.Fahrt.Nr));
+        Auf<FerneTourVorbei>(m => _stil[m.Fahrt.Nr] = m.Stil); Auf<RekordGeschafft>(m => { Bestzeit(m.Eintrag); if (m.Eintrag.Art == Chronikart.NeueRoute && K.SpielerLebt && m.Eintrag.Wer.Contains(K.Spieler)) MagNeueRouten(K.Spieler); }); Auf<FahrtVorbei>(m => _stil.Remove(m.Fahrt.Nr));
         Auf<VomBergZurueck>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) WarAmBerg(w, m.Fahrt, m.Ergebnis); if (K.Expeditionen.Organisator(m.Fahrt.Nr) is > 0 and var chef && !m.Fahrt.Leute.Contains(chef) && K.Bestand.Lebt(chef)) WarAmBerg(chef, m.Fahrt, m.Ergebnis); });
         Auf<RouteEroeffnet>(m => { _routen.Remove(m.Ziel); _bekannte.Remove(m.Ziel); VergissOrte(m.Ziel); if (_gemerkt.Remove(m.Route, out var l)) foreach (int w in l) if (_kopf.TryGetValue(w, out var k)) k.Merkliste.RemoveAll(x => x.Route == m.Route); });
         Auf<Gipfel>(m => { if (_alsErster.TryGetValue(m.Fahrt.Ziel, out var l)) foreach (int w in l.ToArray()) if (!m.Oben.Contains(w)) AndererWarSchneller(w, m.Fahrt.Ziel); });
@@ -21,6 +21,9 @@ public sealed partial class Planungsthema
         Auf<Gestorben>(m => { foreach (int w in K.Fahrten.Laufende(m.Wer)?.Leute ?? Array.Empty<int>()) if (w != m.Wer && K.Bestand.Lebt(w) && _kopf.TryGetValue(w, out var k)) NachUnglueck(w, k, m.Ziel); });
         Auf<KarriereGeaendert>(m => { if (_kopf.TryGetValue(m.Wer, out var k) && !SelbstDran(m.Wer) && m.Neu != Karrierestand.Rente) { if (m.Neu == Karrierestand.Halbrente) { NimmTraum(m.Wer, k, null); k.Kleine.Clear(); } NeuerTraum(m.Wer, k); } else if (m.Neu == Karrierestand.Rente && _kopf.TryGetValue(m.Wer, out var r)) { NimmTraum(m.Wer, r, null); r.Kleine.Clear(); } });
     }
+
+    /// <summary>Was der Spieler mag, zeigt er durch seine Touren. Nach seiner ersten neuen Route achtet seine Figur mehr auf neue Linien (P219).</summary>
+    private void MagNeueRouten(int wer) { if (K.Kern.Eigenschaften.Finde("NEW_ROUTES") is not { } e || Wer(wer).Hat(e)) return; Wer(wer).Eigenschaften.Add(e.Nr); K.Beziehungen.Notiere(0, TextRef.Von("karriere_planung.mag_neue_routen")); }
 
     // ---- Was ihm das Klettern bedeutet (P267) -------------------------------------------------------------------------------------------
 
@@ -225,7 +228,7 @@ public sealed partial class Planungsthema
 
     private Vorsatzstand Fasse(int wer, Denkstand k, Zielangabe z, string berg)
     {
-        var s = z.Suche; int zahl = s.Alle ? Math.Max(1, s.Berge.Length > 0 ? s.Berge.Length : Erreichbar(wer, z, new DateOnly(2000, 6, 1)).Count()) : s.Zahl; foreach (int kleiner in s.Kleiner) if (k.Stufe < 7 + s.Kleiner.Length - Array.IndexOf(s.Kleiner, kleiner)) zahl = kleiner;
+        var s = z.Suche; int zahl = s.Alle ? Math.Max(1, s.Berge.Length > 0 ? s.Berge.Length : Erreichbar(wer, z, new DateOnly(2000, 6, 1)).Count()) : s.Zahl; int neue = s.Kleiner.Length == 0 ? 0 : K.Ruhm.ChronikVon(wer).Count(e => e.Art == Chronikart.NeueRoute); foreach (int kleiner in s.Kleiner) if (neue < kleiner / 2) zahl = kleiner;      // wer noch kaum neue Routen hat, nimmt sich weniger vor (P216). ANNAHME: kaum heißt weniger als die Hälfte
         var v = new Vorsatzstand { Nr = z.Nr, Berg = berg, Schritte = SchritteZu(wer, k, z), Seit = HeuteNr, Zahl = zahl, Route = Zielroute(z, berg) };
         // Bei Sammlungen zählt, was er schon hat
         if (s.Wie == Zielart.Egal && s.Fenster == 0 && s.Wand.Length == 0 && s.Zaehlt.Length == 0 && s.StufeAb == 0 && zahl > 1) foreach (string id in k.Oben) if (R.Finde(id) is { } b && PasstBerg(wer, s, b) && v.Geschafft.Count < zahl - 1) v.Geschafft.Add((id, HeuteNr)); return v;

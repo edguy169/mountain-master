@@ -86,7 +86,7 @@ public sealed class FahrtSeite : Blattseite
     private Block Wer(Fahrt f, string nurLeiter)
     {
         var z = f.Leute.Select(w => new Blattzeile(w == K.Spieler ? T("karriere_fahrt.du") : NameVon(w), w == f.Leiter ? T("karriere_fahrt.leitet") : "") { Gesicht = w }).ToList();
-        if (nurLeiter.Length == 0) foreach (var m in K.Planung.WerKaemeMit(K.Spieler, f.Ziel, f.Route, f.Abreise, f.Rueckkehr).Where(m => m.Ja && !f.Leute.Contains(m.Wer) && K.Bestand.Lebt(m.Wer)).Take(Zahl5)) { int wer = m.Wer; bool gefragt = A.Eingeladen.Contains((f.Nr, wer)); z.Add(new Blattzeile(NameVon(wer), Kern.Texte.Hole(Planungstexte.Ja(m.Grund)), "", new Knopf("lade" + wer, T("karriere_fahrt.einladen"), () => { A.Eingeladen.Add((f.Nr, wer)); K.Verteiler.Schritt(() => K.Expeditionen.LadeEin(f.Nr, wer)); return null; }, gefragt ? T("karriere_fahrt.gefragt") : "")) { Gesicht = wer }); }
+        if (nurLeiter.Length == 0) foreach (var m in K.Planung.WerKaemeMit(K.Spieler, f.Ziel, f.Route, f.Abreise, f.Rueckkehr).Where(m => m.Ja && !f.Leute.Contains(m.Wer) && K.Bestand.Lebt(m.Wer)).Take(Zahl5)) { int wer = m.Wer; bool gefragt = A.Eingeladen.Contains((f.Nr, wer)); z.Add(new Blattzeile(NameVon(wer), Kern.Texte.Hole(Planungstexte.Sagt(K, m)), "", new Knopf("lade" + wer, T("karriere_fahrt.einladen"), () => { A.Eingeladen.Add((f.Nr, wer)); K.Verteiler.Schritt(() => K.Expeditionen.LadeEin(f.Nr, wer)); return null; }, gefragt ? T("karriere_fahrt.gefragt") : "")) { Gesicht = wer }); }
         return new Block("wer", T("karriere_fahrt.wer"), "rechts", false, z);
     }
 

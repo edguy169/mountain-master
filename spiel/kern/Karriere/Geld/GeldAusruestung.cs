@@ -319,7 +319,7 @@ public sealed partial class Geldthema
 
     public Bildantwort BitteUmBild(int wer, int gefragt, string ziel, string seite)
     {
-        var a = FragtNachBild(wer, gefragt, ziel, seite);
+        K.Beziehungen.VerraetPlan(gefragt, wer, ziel); var a = FragtNachBild(wer, gefragt, ziel, seite);
         if (a == Bildantwort.Ja && !HatBild(wer, ziel, seite)) Merke(K.Heute.AddDays(Bild.Tage), "geld/post", wer, gefragt, ziel + "|" + seite);
         return a;
     }

@@ -9,11 +9,11 @@ internal sealed class Taten
     public int Ueberall, Gegend;
     public int UeberallAm, GegendAm;
     /// <summary>Wie oft er Winter, allein, große Höhe und Neues gemacht hat, je zwei Bit.</summary>
-    public int Arten;
+    public int Arten, ArtenGegend;
     public static int Zahl(int x, int i) => x >> 2 * i & 3;
     public static int Mehr(int x, int i) { int n = Math.Min(3, Zahl(x, i) + 1); return x & ~(3 << 2 * i) | n << 2 * i; }
-    public JsonNode Schreibe() => new JsonArray(Ueberall, Gegend, UeberallAm, GegendAm, Arten);
-    public static Taten Lies(JsonNode n) => new() { Ueberall = n[0]!.GetValue<int>(), Gegend = n[1]!.GetValue<int>(), UeberallAm = n[2]!.GetValue<int>(), GegendAm = n[3]!.GetValue<int>(), Arten = n[4]!.GetValue<int>() };
+    public JsonNode Schreibe() => new JsonArray(Ueberall, Gegend, UeberallAm, GegendAm, Arten, ArtenGegend);
+    public static Taten Lies(JsonNode n) => new() { Ueberall = n[0]!.GetValue<int>(), Gegend = n[1]!.GetValue<int>(), UeberallAm = n[2]!.GetValue<int>(), GegendAm = n[3]!.GetValue<int>(), Arten = n[4]!.GetValue<int>(), ArtenGegend = n.AsArray().Count > 5 ? n[5]!.GetValue<int>() : 0 };
 }
 
 // Was man voneinander weiß (P305) und wen jemand mitbringt (P87)
@@ -60,11 +60,12 @@ public sealed partial class Beziehungsthema
                 if (schwere < Wer(w)[x.Faehigkeit] - 1 && schwere < D.HoechsteSchwere[i]) continue;
                 if (ueberall) (t.Ueberall, t.UeberallAm) = (Taten.Mehr(t.Ueberall, i), Tag); else (t.Gegend, t.GegendAm) = (Taten.Mehr(t.Gegend, i), Tag);
             }
-            if (!ueberall) continue;
-            if (K.Regeln.Jahreszeiten.Winterbegehung(berg.Breite, e.Gipfeltag ?? K.Heute)) t.Arten = Taten.Mehr(t.Arten, 0);
-            if (f.Leute.Count == 1) t.Arten = Taten.Mehr(t.Arten, 1);
-            if (berg.Hoehe >= GrosseHoehe) t.Arten = Taten.Mehr(t.Arten, 2);
-            if (e.NeueRoute) t.Arten = Taten.Mehr(t.Arten, 3);
+            // Leichteres kennt man nur in der eigenen Gegend, auch drei leichte Alleingänge verraten dort eine Vorliebe
+            ref int arten = ref (ueberall ? ref t.Arten : ref t.ArtenGegend);
+            if (K.Regeln.Jahreszeiten.Winterbegehung(berg.Breite, e.Gipfeltag ?? K.Heute)) arten = Taten.Mehr(arten, 0);
+            if (f.Leute.Count == 1) arten = Taten.Mehr(arten, 1);
+            if (berg.Hoehe >= GrosseHoehe) arten = Taten.Mehr(arten, 2);
+            if (e.NeueRoute) arten = Taten.Mehr(arten, 3);
         }
     }
 
@@ -97,18 +98,32 @@ public sealed partial class Beziehungsthema
         return new(von, von + breit);
     }
 
+    /// <summary>Was sich auf dieser Tour gezeigt hat (P305), höchstens zwei je Tour. ANNAHME, woran man es merkt: am Ziel und am Wetter, am Streit, am Umkehren, am Führen und daran, wer wem geholfen oder geschadet hat.</summary>
+    private void Bemerkt(int a, int b, Fahrt f, Bergergebnis e)
+    {
+        var p = NimmPaar(a, b); if (p.Touren > D.Einschaetzen.AlleAb) return; Merkt(Math.Min(a, b), Math.Max(a, b), p.MerktA); Merkt(Math.Max(a, b), Math.Min(a, b), p.MerktB);
+        void Merkt(int wer, int wen, List<byte> liste)
+        {
+            var berg = K.Regeln.Berge[f.Ziel]; var k = Wer(wen); var von = _folgen.Where(x => x.Fahrt == f.Nr && x.Zu == wen).ToArray(); var codes = new List<string>(); bool kamHoch = e.Oben.Count > 0;
+            if (von.Any(x => x.S <= D.Entschuldigung.Streit)) codes.AddRange(new[] { "SELFISH", "IRRESPONSIBLE", "CALLOUS", "CONFRONTATIONAL", "STUBBORN", "IMPATIENT", "RECKLESS", "CONTROLLING" }); if (von.Any(x => x.S > 0 && x.V > 0)) codes.AddRange(new[] { "SELF_SACRIFICING", "EMPATHETIC", "TEAM_PLAYER", "RESPONSIBLE", "LOYAL", "PATIENT" });
+            if (wen == f.Leiter) codes.AddRange(new[] { "NATURAL_LEADER", "CONTROLLING", "DECISIVE", "INDECISIVE" }); if (!kamHoch) codes.AddRange(new[] { "CAUTIOUS", "NERVOUS", "DEMORALIZED_EASILY", "PESSIMISTIC", "STUBBORN" }); else codes.AddRange(new[] { "RECKLESS", "FEARLESS", "AMBITIOUS", "DECISIVE" });
+            if (K.Regeln.Jahreszeiten.Winterbegehung(berg.Breite, e.Gipfeltag ?? K.Heute)) codes.AddRange(new[] { "WINTER", "COLD_SENSITIVE", "COLD_RESISTANT" }); if (berg.Hoehe >= GrosseHoehe) codes.AddRange(new[] { "HIGH_ALTITUDE", "LOW_APPETITE_AT_ALTITUDE", "ALTITUDE_APPETITE" }); if (e.NeueRoute) codes.AddRange(new[] { "NEW_ROUTES", "ADVENTUROUS" });
+            int n = 0; foreach (string c in codes) { if (n >= D.Einschaetzen.JeTour) break; if (K.Kern.Eigenschaften.Finde(c) is { } z && k.Eigenschaften.Contains(z.Nr) && !liste.Contains(z.Nr)) { liste.Add(z.Nr); n++; } }
+        }
+    }
+
     public IReadOnlyList<string> KenntZuege(int wer, int wen)
     {
         var alle = Wer(wen).Eigenschaften; var e = K.Kern.Eigenschaften;
         if (wer == wen || FindePaar(wer, wen) is { } p && p.Touren >= D.Einschaetzen.AlleAb || IstMentor(wen, wer) || IstMentor(wer, wen) || Liiert(wer, wen)) return alle.Select(x => e[x].Code).ToArray();
         var l = new List<byte>();
-        // Auf jeder Tour merkt man zwei, immer in derselben Reihenfolge
-        int touren = FindePaar(wer, wen)?.Touren ?? 0;
-        if (touren > 0) l.AddRange(alle.OrderBy(x => Fest("zug", wer * 9973 + wen, DateOnly.FromDayNumber(x + 1))).Take(touren * D.Einschaetzen.JeTour));
+        // Auf jeder Tour merkt man zwei, zuerst die, die sich dort gezeigt haben. Zeigte sich nichts, immer in derselben Reihenfolge
+        var paar = FindePaar(wer, wen); int touren = paar?.Touren ?? 0; var gemerkt = paar is null ? new List<byte>() : wer < wen ? paar.MerktA : paar.MerktB;
+        if (touren > 0) l.AddRange(gemerkt.Where(alle.Contains).Concat(alle.Where(x => !gemerkt.Contains(x)).OrderBy(x => Fest("zug", wer * 9973 + wen, DateOnly.FromDayNumber(x + 1)))).Take(touren * D.Einschaetzen.JeTour));
         // Aus Interviews und Büchern kennen alle dieselben zwei
         if (K.Ruhm.Ruhm(wen) >= D.Ruf.Ansehen) l.AddRange(alle.Where(x => e[x].Art == EigenschaftArt.Charakter).OrderBy(x => Fest("auffaellig", wen, DateOnly.FromDayNumber(x + 1))).Take(D.Taten.Auffaellig));
         var codes = l.Distinct().Select(x => e[x].Code).ToList();
-        if (_taten.Finde(wen) is { } t) for (int i = 0; i < Artencode.Length; i++) if (Taten.Zahl(t.Arten, i) >= D.Taten.Vorliebe && alle.Any(x => e[x].Code == Artencode[i]) && !codes.Contains(Artencode[i])) codes.Add(Artencode[i]);
+        if (_taten.Finde(wen) is { } t) for (int i = 0; i < Artencode.Length; i++) if (Taten.Zahl(t.Arten, i) + (Taten.Zahl(t.ArtenGegend, i) is var nah and > 0 && K.Zeit.WohnenNah(wer, wen) ? nah : 0) >= D.Taten.Vorliebe && alle.Any(x => e[x].Code == Artencode[i]) && !codes.Contains(Artencode[i])) codes.Add(Artencode[i]);
         return codes;
     }
 

@@ -12,6 +12,8 @@ public static class Planungstexte
     public static TextRef Nein(Neingrund g) => TextRef.Von("karriere_planung.nein_" + Klein(g));
     /// <summary>Warum jemand mitkommt.</summary>
     public static TextRef Ja(Jagrund g) => TextRef.Von("karriere_planung.ja_" + Klein(g));
+    /// <summary>Was er dem Spieler antwortet. Warum er absagt, nennt er. Warum er mitkommt, erzählt er dem Leiter erst ab Sympathie 68 (P232).</summary>
+    public static TextRef Sagt(Karrierewelt k, Mitkommer m) => !m.Ja ? Nein(m.Nein) : k.Beziehungen.Sympathie(m.Wer, k.Spieler) >= Expeditionen.Expeditionsregeln.Von(k.Regeln).GrundAbSympathie ? Ja(m.Grund) : TextRef.Von("karriere_planung.ja_ohne_grund");
     public static TextRef Von(Zielgroesse g) => TextRef.Von("karriere_planung.groesse_" + Klein(g));
     public static TextRef Von(Bedeutung b) => TextRef.Von("karriere_planung.bedeutung_" + Klein(b));
     public static TextRef Von(Vorhabenart a) => TextRef.Von("karriere_planung.vorhaben_" + Klein(a));

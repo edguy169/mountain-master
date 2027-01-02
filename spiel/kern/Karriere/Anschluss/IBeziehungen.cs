@@ -35,7 +35,7 @@ public enum Offen : byte { Niemand, Frauen, Maenner, Beide }
 public enum Privatfrage : byte { Zusammenziehen, Heiraten, WirWollenEinKind, DochKeinKind, MutterArbeitetWieder, VaterBleibtZuhause, MutterBleibtZuhause, Trennen }
 
 /// <summary>Was der Spieler von jemandem will, für die Frage, ob es gerade geht.</summary>
-public enum Bitte : byte { Reden, Mentor, Treffen, Entschuldigen }
+public enum Bitte : byte { Reden, Mentor, Treffen, Entschuldigen, Lehren }
 
 /// <summary>Was dabei herauskam. Nein heißt, der andere will nicht, GehtNicht, dass es gerade gar nicht in Frage kommt.</summary>
 public enum Privatantwort : byte { Ja, Nein, GehtNicht }
@@ -203,6 +203,18 @@ public interface IBeziehungen
     bool NimmtGemeinsamesGeld(int wer, Geldstufe stufe, bool lebenstraum, bool heimlich = false) => true;
     /// <summary>Der Spieler fragt jemanden, ob er sein Mentor wird (P273). Bei Ja planen sie gleich eine Probetour, und wenn sie klappt, ist er es.</summary>
     Privatantwort FragtMentor(int wen) => Privatantwort.GehtNicht;
+    /// <summary>Der Spieler bietet jemandem an, sein Mentor zu werden. Das geht nach einer gemeinsamen Tour (P273).</summary>
+    Privatantwort BietetMentor(int wen) => Privatantwort.GehtNicht;
+    /// <summary>Darf er ihn fragen (P84)? Man kennt sich, ein gemeinsamer Bekannter vertraut ihm, oder sein Ansehen reicht.</summary>
+    bool DarfFragen(int wer, int wen) => Kennt(wer, wen);
+    /// <summary>Wer jemanden nach einem Berg oder einem Bild fragt, verrät, dass er dort etwas vorhat (P223).</summary>
+    void VerraetPlan(int wer, int wessen, string ziel) { }
+    /// <summary>Die eigene Figur würde so etwas nie tun (P240). Tut der Spieler es trotzdem, kostet es sie Verfassung.</summary>
+    bool NieMeineArt(Trick was, int gegen, string ziel = "") => false;
+    /// <summary>Er redet sofort, wenn er von etwas Unfairem oder Verbotenem weiß (P239).</summary>
+    bool RedetSofort(int wer) => false;
+    /// <summary>Er hat am Berg gegen die Absprache gehandelt (P239). Der andere war dabei und weiß es: Er stellt ihn zur Rede.</summary>
+    void BrichtAbsprache(int wer, int gegen, int fahrtNr, double mal = 1) => HaeltWort(wer, gegen, false, fahrtNr, mal);
     /// <summary>Er legt beim Leiter dieser Fahrt ein Wort für seinen Schützling ein. Gibt ja, wenn der ihn mitnimmt.</summary>
     bool LegtWortEin(int mentor, int schueler, int fahrtNr) => false;
     /// <summary>Er hört auf, jemandes Mentor oder Schützling zu sein.</summary>

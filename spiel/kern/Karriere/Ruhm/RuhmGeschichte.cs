@@ -119,6 +119,8 @@ public sealed partial class Ruhmthema
         _vermisst.Add(new(wer, name, ziel, route, seit, begraben ? seit.AddYears((int)Wuerfel.RandInt(g[0].GetInt32(), g[1].GetInt32())) : seit, Wuerfel.Random() < auf, tour, oben));
     }
 
+    public (DateOnly Tag, string Ziel, string Route, double Hoehe)? ZuletztGesehen(int wer) => wer > 0 && _vermisst.FirstOrDefault(v => v.Wer == wer) is { } v ? (v.Seit, v.Ziel, v.Route, v.Tour >= 0 && v.Tour < _touren.Count && _touren[v.Tour] is { Ausgang: not Tourausgang.Oben } t ? t.Hoechster : 0) : null;
+
     /// <summary>Nach der Tour: Wen niemand gefunden hat, der liegt ab jetzt irgendwo dort.</summary>
     private void Verschwinden(Fahrt f, string route, DateOnly tag, int[] geheim, int[] tote)
     {

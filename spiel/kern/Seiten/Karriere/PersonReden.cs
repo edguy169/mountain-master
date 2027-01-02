@@ -36,8 +36,8 @@ public sealed partial class PersonSeite
         int w = p.Nummer; var l = new List<JsonObject>(); if (Ich(w)) { l.AddRange(Liebe()); l.Add(Aufhoeren()); return Liste(l); } var v = K.Beziehungen.WieStehen(K.Spieler, w); var b = K.Beziehungen; string? fremd = Grund(b.Hindernis(Bitte.Reden, w));
         if (v.Paar) l.AddRange(Liebe());
         if (p.Art == Personenart.Angehoeriger) { if (!v.Paar) l.Add(Gruppe(T(P + "gruppe_ihr"), Array.Empty<string>(), new[] { Knopf("entschuldigen", Grund(b.Hindernis(Bitte.Entschuldigen, w))) })); return Liste(l); }
-        var ihr = new List<JsonObject> { Knopf("einladen", fremd ?? (K.Leute.KannKlettern(w) ? null : T(P + "klettert_gerade_nicht", ("wer", p.Name)))), Knopf("entschuldigen", Grund(b.Hindernis(Bitte.Entschuldigen, w))) };
-        if (v.Mentor) ihr.Add(Knopf("mentor_ende", null, fragt: true)); else if (v.Schuetzling) ihr.Add(Knopf("schueler_ende", null, fragt: true)); else ihr.Add(Knopf("mentor", Grund(b.Hindernis(Bitte.Mentor, w))));
+        var ihr = new List<JsonObject> { Knopf("einladen", (b.DarfFragen(K.Spieler, w) ? null : fremd) ?? (K.Leute.KannKlettern(w) ? null : T(P + "klettert_gerade_nicht", ("wer", p.Name)))), Knopf("entschuldigen", Grund(b.Hindernis(Bitte.Entschuldigen, w))) };
+        if (v.Mentor) ihr.Add(Knopf("mentor_ende", null, fragt: true)); else if (v.Schuetzling) ihr.Add(Knopf("schueler_ende", null, fragt: true)); else { ihr.Add(Knopf("mentor", Grund(b.Hindernis(Bitte.Mentor, w)))); if (b.Hindernis(Bitte.Lehren, w) is null) ihr.Add(Knopf("lehren", null)); }
         if (v.Schuetzling) { var f = Plaetze(w); if (f.Length > 0) { if (f.All(x => Nr(x.Nr) != _wort)) _wort = Nr(f[0].Nr); ihr.Add(Pfeile("wort", Berg(f.First(x => Nr(x.Nr) == _wort).Ziel), f.Select(x => Berg(x.Ziel)).ToArray(), Array.FindIndex(f, x => Nr(x.Nr) == _wort))); } ihr.Add(Knopf("wort_einlegen", f.Length == 0 ? T(P + "kein_platz") : null)); }
         if (!v.Paar) ihr.Add(Knopf("treffen", Grund(b.Hindernis(Bitte.Treffen, w)))); l.Add(Gruppe(T(P + "gruppe_ihr"), Array.Empty<string>(), ihr));
 
@@ -54,7 +54,7 @@ public sealed partial class PersonSeite
         {
             if (!dritte.Contains(_ueber)) _ueber = dritte[0]; l.Add(Gruppe(T(P + "gruppe_ueber"), Array.Empty<string>(), new[]
             {
-                Pfeile("ueber", NameVon(_ueber), dritte.Select(NameVon).ToArray(), Array.IndexOf(dritte, _ueber)), Knopf("wahr", fremd), Knopf("gelogen", fremd ?? (v.Paar ? T(P + "nicht_beim_partner") : null), T(P + "hilfe_gelogen"), true),
+                Pfeile("ueber", NameVon(_ueber), dritte.Select(NameVon).ToArray(), Array.IndexOf(dritte, _ueber)), Knopf("wahr", fremd), Knopf("gelogen", fremd ?? (v.Paar ? T(P + "nicht_beim_partner") : null), T(P + "hilfe_gelogen") + (b.NieMeineArt(Trick.OpferBeschuldigen, _ueber) ? " " + T(P + "nie_deine_art") : ""), true),
             }));
         }
         return Liste(l);
@@ -105,6 +105,7 @@ public sealed partial class PersonSeite
             {
                 case "entschuldigen": if (!b.Entschuldige(ich, w)) Sagt("will_nichts_hoeren"); break;
                 case "mentor": if (b.FragtMentor(w) == Privatantwort.GehtNicht) Sagt("keine_probetour"); break;
+                case "lehren": b.BietetMentor(w); break;
                 case "mentor_ende": b.BeendeMentor(w, ich); break; case "schueler_ende": b.BeendeMentor(ich, w); break;
                 case "wort_einlegen": if (!b.LegtWortEin(ich, w, int.Parse(_wort, System.Globalization.CultureInfo.InvariantCulture))) Sagt("nimmt_ihn_nicht_mit"); else Sagt("nimmt_ihn_mit"); break;
                 case "treffen": Sagt("treffen_" + (b.FragtNachTreffen(w) == Privatantwort.Ja ? "ja" : "nein")); break;

@@ -215,7 +215,7 @@ public sealed partial class Expeditionsthema
         {
             if (w == f.Leiter || a.Hoehe != Hoehengrenze.Gipfelteam || !K.Bestand.Lebt(w) || !K.Bestand.Lebt(f.Leiter)) continue; if (e.Oben.Contains(w)) { K.Beziehungen.HaeltWort(f.Leiter, w, true, f.Nr); continue; }
             // Andere waren oben, er nicht. Ein guter Grund ist nur, dass er krank, verletzt oder zu schwach war. ANNAHME: War er gesund, hielt ihn der Leiter für zu schwach
-            double mal = SiehtEsEin(w, f, x.Verletzt.GetValueOrDefault(w, -1)) ? 0 : x.Abgemacht.Count(y => y.Value.Hoehe == Hoehengrenze.Gipfelteam) > Gipfelplaetze(x) ? 1 : R.VersprechenHalb; if (mal > 0) K.Beziehungen.HaeltWort(f.Leiter, w, false, f.Nr, mal);
+            double mal = SiehtEsEin(w, f, x.Verletzt.GetValueOrDefault(w, -1)) ? 0 : x.Abgemacht.Count(y => y.Value.Hoehe == Hoehengrenze.Gipfelteam) > Gipfelplaetze(x) ? 1 : R.VersprechenHalb; if (mal > 0) K.Beziehungen.BrichtAbsprache(f.Leiter, w, f.Nr, mal);
             if (w == K.Spieler) Sage(Text(mal > 0 ? "platz_verloren" : "platz_verloren_grund", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel)), ("oben", string.Join(", ", e.Oben.Take(3).Select(Name))), ("leute", Math.Min(3, e.Oben.Count()))), f.Leiter); K.Beziehungen.VerliertGegen(w, e.Oben[0], mal > 0 ? Verlorenart.Unfair : Verlorenart.Fair);
         }
     }

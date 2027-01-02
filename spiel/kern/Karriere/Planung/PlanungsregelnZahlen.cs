@@ -59,7 +59,7 @@ public sealed partial class Planungsregeln
     /// <param name="luft">Können minus schwerste Stelle.</param>
     /// <summary>So hoch geht man mit Flaschen, außer man nimmt sich ausdrücklich etwas anderes vor. Mit Flasche wiegt alles, was die Höhe ausmacht, nur halb, und das Können entscheidet kaum (Konzept, In der Höhe, Probe am Everest).</summary>
     public bool MitFlasche(double hoehe) => hoehe >= _flaschenAb;
-    public double Gefahr(double luft, double hoehe, double koennenHoehe, bool neu, int stufeGefahr, bool winter, bool allein, bool krieg, bool ohneFlasche = false)
+    public double Gefahr(double luft, double hoehe, double koennenHoehe, bool neu, double stufeGefahr, bool winter, bool allein, bool krieg, bool ohneFlasche = false)
     {
         double g = _grund + _jeKnapp * Math.Clamp(_knappUnter - luft, 0, _knappUnter) + _jeZuSchwer * Math.Max(0, -luft); double h = hoehe < _hoeheDazu[0].Item1 ? 0 : Ab(_hoeheDazu, hoehe); if (MitFlasche(hoehe) && !ohneFlasche) h /= 2;      // mit Flasche trifft einen die Höhe nur halb
         if (h > 0) g += Math.Max(h / 3, h - _jeHoeheUeber5 * (koennenHoehe - 5)); return Math.Min(100, g + (neu ? _neu : 0) + _jeStufeGefahr * stufeGefahr + (winter ? _winterDazu : 0) + (allein ? _alleinDazu : 0) + (krieg ? _krieg : 0));
