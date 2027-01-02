@@ -6,7 +6,8 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 
 - Alle 43 alten Funde sind nachgesehen. Nicht behoben ist nur F22, der letzte Knopf am Berg ist noch abgeschnitten.
 - Beim Beheben sind neue Fehler entstanden. Am auffälligsten steht auf der Arbeitsseite „M M“ statt „M“.
-- Noch offen sind die Seitenansicht in beiden Sprachen und die neuen Teile (Abenteuer, Krankenhaus, eigenes Team, alle Ziele).
+- Das Wichtigste Neue: wer mit eigenem Team auf eine fremde Genehmigung geht, verliert die Reise, obwohl die Zusage da ist (N25).
+- Die Seiten sind in beiden Sprachen angesehen. Noch offen sind Abenteuer, Krankenhaus und alle Ziele.
 
 ## Alte Funde
 
@@ -72,7 +73,7 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N8 | C | Kurzfristige Fahrt sagt „Pay by Sunday, 26 May 1985“, heute ist der 1. Juni | wie N6 |
 | N9 | C | „Your week“: der Knopf „Split the day“ hängt unten aus seinem Kasten ([Bild](nachkontrolle_wm_5i/N_woche_abgeschnitten.jpg)) | `!karriere leben 2005`, Your week, 1600x900 |
 | N10 | C | China: „Permit, Not needed“ neben „You won't get a permit in time.“ und „You have for it 0 M“ bei 1,558 M auf dem Konto | neue Figur aus China, Matterhorn |
-| N11 | C | Start: im Kasten „Work and money“ ist „Left over each month“ blass und der Resturlaub erst nach Scrollen zu sehen ([Bild](nachkontrolle_wm_5i/F24_zwoelf.jpg)) | `!karriere leben 2005`, Home, 1600x900 |
+| N11 | C | Start: im Kasten „Work and money“ ist „Left over each month“ blass und der Resturlaub erst nach Scrollen zu sehen. Auf Deutsch schlimmer, dort sind alle drei unteren Kästen abgeschnitten ([Bild](nachkontrolle_wm_5i/F24_zwoelf.jpg)) | `!karriere leben 2005`, Home, 1600x900 |
 | N12 | C | „Toni packed this for Vaudrin-Route.“, es fehlt „the“ (Deutsch „die“) | `!karriere leben 2005`, Packliste |
 | N13 | C | Fehlender Punkt in „4 Nächte bis oben Gepackt ist für 3 Nächte.“ (auch Englisch) | am Eiger „Set out“ |
 | N14 | C | Alte Spielstände zeigen „{tag}“ im Verlauf | Spielstand von vor dem Umbau, eigener Verlauf |
@@ -85,7 +86,15 @@ Geprüfter Stand. Spiel `e462675f`, Karten `8b56c7a2`. Am Spiel ist nichts geän
 | N21 | C | Nach dem Aufhören gibt es noch Knöpfe wie „Switch“, „Quit“, „Sell“, „Buy“, „Rent“, „Do it anyway“. Beim Druck verschwinden sie nur. „Your week“ sagt „Press Keep this week“, den Knopf gibt es dann nicht | `!karriere leben 1985`, „Give up climbing for good“, dann Arbeit, Wohnung, Bücher, Woche |
 | N22 | B | Auf der Kindheitstour kann das elfjährige Kind Schmerzmittel und Aufputschmittel nehmen, nach zweimal Drücken „pill poisoning“ ([Bild](nachkontrolle_wm_5i/N_kind_tabletten.jpg)) | neue Karriere, Start as a child, bis zur Watzmann Tour, zweimal auf die Tabletten drücken |
 | N23 | C | Die Kindheitstour nennt das Ziel erst „Hocheck“, darüber steht „High Corner“ | wie N22 |
+| N24 | C | Deutsch: auf „Welt“ verdeckt die Legende der Karte den unteren Teil der Knöpfe „Gerade gut“ und „Bekannte“ | Deutsch, Seite „Welt“ |
+| N25 | A | Eigenes Team geht kaputt. Roman sagt zu ([Bild](nachkontrolle_wm_5i/N25_zusage.jpg)), man plant die Reise, und trotzdem kommt das Fenster „Another team already has the permit“ ([Bild](nachkontrolle_wm_5i/N25_fenster.jpg)). Lässt man es liegen, wird die Reise nach 14 Tagen abgesagt, „because there's no permit“ ([Bild](nachkontrolle_wm_5i/N25_abgesagt.jpg)). Keine der Antworten behält die zugesagte Reise: sie verschiebt sie, macht sie heimlich oder sagt sie ab. „Ask Roman“ verschwindet beim Drücken ohne Meldung. Auf Deutsch genauso | Neue Figur mit Fremden, die eine Genehmigung haben, „Permits“, Pumori, „Ask for my own team“, „Send it like this“, drei Wochen warten, „Plan it“, „Plan this trip“ |
+| N26 | B | Vor dem Planen steht trotz Zusage „Permit: Another team already has it“ und „Cost 7,294 M“ ([Bild](nachkontrolle_wm_5i/N26_plan.jpg)). Nach dem Planen steht „You have it“ und „For you 5,694 M“, weil nur der Anteil von 400 M statt 2,000 M zählt ([Bild](nachkontrolle_wm_5i/N26_fahrt.jpg)) | wie N25, Planungsseite vor und nach „Plan this trip“ |
+| N27 | C | Nach „Send it like this“ steht nirgends, dass die Anfrage läuft, „Ask for my own team“ bleibt drückbar ([Bild](nachkontrolle_wm_5i/N27_nach_senden.jpg)). Man kann zweimal schicken und bekommt zweimal „says yes“ ([Bild](nachkontrolle_wm_5i/N27_zwei_antworten.jpg)) | wie N25, vor dem Warten noch einmal fragen |
+| N28 | C | „1 yak, 1 porters“ statt „1 porter“ | Reiseseite der Fahrt aus N25, Englisch |
+| N29 | C | Englisch: in der Bergsuche stehen deutsche Gegendnamen, „Khumbu mit Everest“, „Walliser Alpen“ ([Bild](nachkontrolle_wm_5i/N29_gegend.jpg)) | Englisch, „World“ oder „Permits“, Pumori oder Matterhorn suchen |
 
 ## Noch offen
 
-Seiten in beiden Sprachen fertig ansehen. Abenteuer, Krankenhaus, eigenes Team, alle Ziele. Graue Knöpfe und Preise auf den neuen Seiten. Fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
+Abenteuer, Krankenhaus, alle Ziele, die Anfrage eines anderen Teams bei dir. Graue Knöpfe und Preise auf diesen Seiten. Fehlende Bilder zu den Punkten, die bisher nur im Spielkern nachgestellt sind.
+
+Beim eigenen Team lässt sich das Abbuchen der 400 M nicht prüfen, weil die Reise wegen N25 vor dem Zahltag abgesagt oder verändert wird.
