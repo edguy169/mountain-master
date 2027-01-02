@@ -12,10 +12,10 @@ public sealed partial class Gemeinschaft
     private readonly Dictionary<int, int> _seile = new(); private readonly Dictionary<(int Von, int Wer), bool> _erlaubt = new();
 
     /// <summary>Neue Fixseile gehören dem, der sie gerade gelegt hat.</summary>
-    internal void MerkeSeile(Team? t) { int nr = t?.Nr ?? Firma; foreach (int f in _u.Fixseile.Felder) _seile.TryAdd(f, nr); foreach (int f in _seile.Keys.Where(f => !_u.Fixseile.Felder.Contains(f)).ToArray()) _seile.Remove(f); V.Vergiss(); }
+    internal void MerkeSeile(Team? t) { int nr = t == Spieler && t is not null && _meine is not null ? MeineNr : t?.Nr ?? Firma; foreach (int f in _u.Fixseile.Felder) _seile.TryAdd(f, nr); foreach (int f in _seile.Keys.Where(f => !_u.Fixseile.Felder.Contains(f)).ToArray()) _seile.Remove(f); V.Vergiss(); }
     public int? SeilBesitzer(int feld) => _seile.TryGetValue(feld, out int t) ? t : null;
 
-    private Fixseilherkunft SeilHerkunft(Team t, Stelle st) => _seile.TryGetValue(st.FeldVon, out int von) && von == t.Nr ? Fixseilherkunft.Eigenes : Fixseilherkunft.Fremdes;
+    private Fixseilherkunft SeilHerkunft(Team t, Stelle st) => _seile.TryGetValue(st.FeldVon, out int von) && (von == t.Nr || von == MeineNr && t == Spieler) ? Fixseilherkunft.Eigenes : Fixseilherkunft.Fremdes;
 
     private bool DarfAnsSeil(IReadOnlyList<Mitglied> seil, Stelle st)
     {
@@ -31,14 +31,14 @@ public sealed partial class Gemeinschaft
     {
         if (leute.Count == 0 || !_teamVon.TryGetValue(leute[0].Nummer, out var t)) return false;
         foreach (var b in Teams)
-            if (b.Expedition is { } x && b != t) for (int i = 0; i < x.Lager.Count; i++) if (x.Lager[i].Feld == feld && x.Lager[i].Steht && x.Schlafplaetze(i) - x.Da.Count(l => l.Wo == i) >= leute.Count && (!b.AmBerg || InNot(leute) || Darf(b, t))) return true;          // ist die Expedition zu Ende, darf sich jeder bedienen (P118)
+            if (b.Expedition is { } x && b != t && !Zusammen_(b, t)) for (int i = 0; i < x.Lager.Count; i++) if (x.Lager[i].Feld == feld && x.Lager[i].Steht && x.Schlafplaetze(i) - x.Da.Count(l => l.Wo == i) >= leute.Count && (!b.AmBerg || InNot(leute) || Darf(b, t))) return true;          // ist die Expedition zu Ende, darf sich jeder bedienen (P118)
         return false;
     }
 
     /// <summary>Sie kommen an ein Lager, dessen Leute längst fort sind. Gemeldet wird jedes nur einmal.</summary>
     private void AltesLager(Team t, Berggruppe g)
     {
-        if (g.Stand != Gruppenstand.Unterwegs) return; foreach (var b in Teams) if (b != t && b.Expedition is { } x && !b.AmBerg) for (int i = 1; i < x.Lager.Count; i++) if (x.Lager[i].Steht && x.Lager[i].Feld == g.Feld && _gesehen.Add((-1000 - b.Nr * 100 - i, int.MaxValue))) t.Tour!.Melde(g, "berg.lager_verlassen");
+        if (g.Stand != Gruppenstand.Unterwegs) return; foreach (var b in Teams) if (b != t && !Zusammen_(b, t) && b.Expedition is { } x && !b.AmBerg) for (int i = 1; i < x.Lager.Count; i++) if (x.Lager[i].Steht && x.Lager[i].Feld == g.Feld && _gesehen.Add((-1000 - b.Nr * 100 - i, int.MaxValue))) t.Tour!.Melde(g, "berg.lager_verlassen");
     }
 
     /// <summary>Wie viele Plätze eine Hütte im Winter hat, weiß nur, wer weiß, wann Winter ist.</summary>
@@ -61,6 +61,7 @@ public sealed partial class Gemeinschaft
     /// <summary>Dürfen sie? Gefragt wird einmal, zuerst ohne Gegenleistung, dann erzählt man, was man über den Berg weiß.</summary>
     private bool Darf(Team von, Team wer)
     {
+        if (Zusammen_(von, wer)) return true;
         if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja; ja = FragNach(von, wer, Angebot.Nichts) || FragNach(von, wer, Angebot.Wissen); if (Eigenes(von)) _leihfrage ??= (von.Nr, wer.Nr); return ja;
     }
 

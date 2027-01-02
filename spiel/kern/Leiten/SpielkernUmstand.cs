@@ -49,9 +49,10 @@ public sealed partial class Spielkern
     /// <summary>ANNAHME: Steht nirgends, was das eigene Team will, will es bei einem Rekord als Erstes hinauf und sonst nur hinauf.</summary>
     private IEnumerable<Team> RivalenVon(Expedition x)
     {
-        if (LinieVon(x) is not { } linie) return Array.Empty<Team>(); var ich = TeamVon(x); string ziel = ich?.Ziel ?? linie.Route?.Ziel ?? (GipfelAuf(linie) is >= 0 and var ort && Tourwertung.Buch.Gipfel(ort) is var berg ? berg.Id.Length > 0 ? berg.Id : berg.Name : ""); var will = ich?.Will ?? (x.Rekord ? Zielart.AlsErster : Zielart.Hinauf);
+        if (LinieVon(x) is not { } linie) return Array.Empty<Team>(); var ich = ReferenceEquals(x, Expedition) ? null : TeamVon(x); string ziel = ich?.Ziel ?? ZielVon(linie); var will = ich?.Will ?? (x.Rekord ? Zielart.AlsErster : Zielart.Hinauf);
         return AndereAmBerg(x).Where(t => t.Ziel == ziel && Konkurrenz.Konkurrenten(will, t.Will, x.Chef.M.Wer.Land == t.Sprecher().Wer.Land));
     }
+    private string ZielVon(Linie linie) => linie.Route?.Ziel ?? (GipfelAuf(linie) is >= 0 and var ort && Tourwertung.Buch.Gipfel(ort) is var berg ? berg.Id.Length > 0 ? berg.Id : berg.Name : "");
     private static IEnumerable<int> Felder(Team t) => t.Expedition is { } e ? e.Da.Select(l => e.Lager[Math.Min(l.Wo, e.Letztes)].Feld).Distinct() : t.Tour!.Gruppen.Where(g => g.Stand is Gruppenstand.Unterwegs or Gruppenstand.BeiAnderen && g.Lebende.Any()).Select(g => g.Feld);
     private bool RivaleIstVorne(Expedition x) { double hoch = x.Lager[^1].Hoehe; return RivalenVon(x).Any(t => Felder(t).Any(f => Gelaende!.Z[f] > hoch + 1)); }
     /// <summary>ANNAHME: Gerechnet wird in ganzen Etappen, also zählt, wen man vom Lager unten oder oben sieht. In Rufweite zählt er auch bei Nebel.</summary>
