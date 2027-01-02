@@ -149,4 +149,28 @@ public static class Fix15DTests
         var neu = Kern.Welt.EigeneKarte.Laden(ich.Speichern(), w.Gelaende.Berg, new Kern.Welt.Szenewissen(w.Gelaende.Berg));
         Ist.Wahr(felder.Select((f, i) => Spanne(neu, f) == nachher[i]).All(x => x), "nach dem Laden gleich");
     }
+
+    /// <summary>F27: Schneegefahr kennt man nur bis zum nächsten Schnee oder Sturm, Seracs und Rinnen dauerhaft (P104, P168).</summary>
+    [Pruefung("gegend")]
+    public static void F27_Schneegefahr_kennt_man_nur_bis_zum_naechsten_Wetter()
+    {
+        var w = new Kern.Welt.WeltAmBerg(Welt.JahrTests.Daten, Welt.Probenhilfe.Gelaende(Ort.Everest), 1970, 5);
+        var g = w.Gelaende; var k = w.Karte(1);
+        var schnee = Enumerable.Range(0, g.N).Where(f => g.StufeLawine[f] > 0 && g.StufeStein[f] == 0 && g.StufeSerac[f] == 0 && k.Grau(f)).Take(200).ToArray();
+        var serac = Enumerable.Range(0, g.N).Where(f => g.StufeSerac[f] > 0 && k.Grau(f)).Take(200).ToArray();
+        Ist.Wahr(schnee.Length > 50 && serac.Length > 50, "beides gibt es");
+        int januar = Kern.Welt.Wetter.TagNr(new DateOnly(1970, 1, 10)), maerz = Kern.Welt.Wetter.TagNr(new DateOnly(1970, 3, 10));
+        var s = new double[g.N]; var h = new double[g.N];
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, januar, s, h);
+        k.Lerne(schnee.Concat(serac), 2);
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, januar, s, h);
+        Ist.Wahr(schnee.Any(f => Math.Abs(h[f] - w.Regeln.AnnahmeGefahr) > .01), "gesehen, also eigene Zahl");
+        var neu = Kern.Welt.EigeneKarte.Laden(k.Speichern(), g.Berg, k.Szene);
+        k.Schaetze(new Kern.Welt.Blick(), w.Regeln, maerz, s, h);
+        Ist.Wahr(w.GeschneitOderGestuermt(januar, maerz), "in zwei Monaten gab es Wetter");
+        Ist.Wahr(schnee.All(f => k.Gefahr(f) == Kern.Welt.Wissensstufe.Grau && Math.Abs(h[f] - w.Regeln.AnnahmeGefahr) < .01), "Schnee: wieder unbekannt");
+        Ist.Wahr(serac.All(f => k.Gefahr(f) != Kern.Welt.Wissensstufe.Grau), "Seracs: gemerkt");
+        Ist.Wahr(schnee.All(f => k.Schwierigkeit(f) != Kern.Welt.Wissensstufe.Grau), "wie schwer es ist, weiß er noch");
+        Ist.Gleich(januar, neu.Speichern()["wetter_tag"]!.GetValue<int>(), "der Tag steht im Spielstand");
+    }
 }

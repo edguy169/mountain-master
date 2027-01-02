@@ -220,3 +220,5 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S4c, WM-LÜCKEN D | Kamele | Kauf und Verkauf | ANNAHME: Die Kasse zahlt die geplanten, alle teilen sich, was übrig ist. Wer geholt wird, lässt sie zurück. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Firmen an weiteren Bergen | Wie viele Teams vor 2020, wie groß, welche Saison | ANNAHME: Zahl von 2020 ab dem ersten Jahr, Größe wie am Everest, K2 und Broad Peak im Sommer, übrige in Nepal im Frühjahr. So lassen |
 | 02.01.2027 | S4c, WM-LÜCKEN D | Angebot einer Firma im Herbst | Von welchem Berg es kommt | ANNAHME: Wo mehr Teams sind, öfter. So lassen |
+| 02.01.2027 | 5G, FIX-15 D (F24) | Rekordbuch: fremde Expeditionen | Mit welchem Rang sie im Buch stehen | ANNAHME: mit dem niedrigsten Rang und nicht als frei geklettert | So lassen |
+| 02.01.2027 | 5G, FIX-15 D (F27) | Schneegefahr vergessen | Wo gemessen wird, ob es seit dem Hinschauen Wetter gab | ANNAHME: am höchsten Punkt der Gegend, jeder Neuschnee oder Sturm | So lassen |

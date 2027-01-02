@@ -57,6 +57,7 @@ public sealed class Lernen
     /// </summary>
     public void Vorbeigehen(EigeneKarte k, Blick wer, int hier, string tour, int tag, bool freieSicht, bool fernglas = false)
     {
+        k.Altere(tag);
         var w = new Blickwurf(_g, k.Kennung, $"{hier}|{tag}");
         var schwer = new FesterWurf($"nebenbei|{k.Kennung}|{tour}");
         double erkennt = _r.Erkennt(wer.Risiko), nah = _r.GefahrNah * erkennt * (freieSicht ? 1 : .5), fern = freieSicht ? _r.GefahrOhneFernglas * erkennt : 0;
@@ -89,6 +90,7 @@ public sealed class Lernen
     /// </summary>
     public int Fernglas(EigeneKarte k, Blick wer, int hier, int tag, bool freieSicht)
     {
+        k.Altere(tag);
         if (!freieSicht) return 0;
         var w = new Blickwurf(_g, k.Kennung, $"{hier}|{tag}");
         double erkennt = _r.Erkennt(wer.Risiko);

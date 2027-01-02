@@ -211,6 +211,28 @@ public sealed class EigeneKarte
     private Dictionary<int, double>? _breite;       // beim letzten Schätzen: so breit ist die Spanne, wo zwei Auskünfte zusammenkamen
     private const double _glaubtAb = 50;
 
+    /// <summary>Hat es zwischen den beiden Tagen am Berg geschneit oder gestürmt? Setzt die Welt.</summary>
+    internal Func<int, int, bool>? Wetterwechsel { get; set; }
+    private int _wetterTag;
+    /// <summary>
+    /// P104: Wie oft eine Lawine kommt, weiß man nur bis zum nächsten Schnee oder Sturm. Seracs, Rinnen und Fels bleiben gemerkt.
+    /// </summary>
+    internal void Altere(int tag)
+    {
+        if (tag <= _wetterTag) return;
+        int von = _wetterTag; _wetterTag = tag;
+        if (von == 0 || _eigen is null || Wetterwechsel?.Invoke(von, tag) != true) return;
+        var g = Schneefelder; if (g is null) return;
+        for (int f = 0; f < _eigen.Length; f++)
+        {
+            byte w = _eigen[f];
+            if (w == 0 || Wissen.Gefahr(w) == 0 || !g(f)) continue;
+            _eigen[f] = Wissen.Packe(Wissen.Schwer(w), 0, Wissen.Griffe(w), Wissen.Uebersehen(w)); _veraltet = true; Fassung++;
+        }
+    }
+    /// <summary>Felder, deren Gefahr nur vom Schnee kommt. Setzt die Welt.</summary>
+    internal Func<int, bool>? Schneefelder { get; set; }
+
     /// <summary>Tage, die er von diesem Platz aus schon zugeschaut hat, was abgeht.</summary>
     public int Zugeschaut(int platz) => _zugeschaut.GetValueOrDefault(platz);
     internal int SchautZu(int platz, int tage) => _zugeschaut[platz] = Zugeschaut(platz) + tage;
@@ -241,6 +263,7 @@ public sealed class EigeneKarte
     /// <param name="gelaende">Mit Gelände schätzt er Schweres ohne sichtbaren Riss nach Steilheit und Form (P224) und lässt übersehene Gefahren weg (P221).</param>
     public void Schaetze(Blick wer, Wissensregeln regeln, int tag, double[] schwer, double[] gefahr, Feldschaetzung? gelaende = null, bool[]? nur = null)
     {
+        Altere(tag);
         Auffrischen();
         Array.Fill(schwer, regeln.AnnahmeSchwer, 0, Berg.N);
         Array.Fill(gefahr, regeln.AnnahmeGefahr, 0, Berg.N);
@@ -343,6 +366,7 @@ public sealed class EigeneKarte
         if (_warnung.Count > 0) o["warnung"] = new JsonArray(Warnungen.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.Zuschlag, p.Value.Bis)).ToArray());
         if (_abgesucht.Count > 0) o["abgesucht"] = new JsonArray(_abgesucht.OrderBy(f => f).Select(f => (JsonNode?)f).ToArray());
         if (_gehoert is not null) o["gehoert"] = Packen(_gehoert);
+        if (_wetterTag != 0) o["wetter_tag"] = _wetterTag;
         if (_zugeschaut.Count > 0) o["zugeschaut"] = new JsonArray(_zugeschaut.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray());
         return o;
     }
@@ -354,6 +378,7 @@ public sealed class EigeneKarte
         if (o["stand"] is JsonObject st) foreach (var (d, a) in st) k._stand[d] = new Stand(a![0]!.GetValue<string>(), a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]!.GetValue<int>());
         if (o["warnung"] is JsonArray wa) foreach (var a in wa) k.Warne(a![0]!.GetValue<int>(), a[1]!.GetValue<double>(), a[2]!.GetValue<int>());
         if (o["abgesucht"] is JsonArray ab) foreach (var a in ab) k._abgesucht.Add(a!.GetValue<int>());
+        if (o["wetter_tag"] is JsonValue wt) k._wetterTag = wt.GetValue<int>();
         if (o["gehoert"] is JsonValue ge) k._gehoert = Auspacken(ge.GetValue<string>(), 4 * berg.N);
         if (o["zugeschaut"] is JsonArray zu) foreach (var a in zu) k._zugeschaut[a![0]!.GetValue<int>()] = a[1]!.GetValue<int>();
         return k;
