@@ -140,7 +140,7 @@
  "karriere_expeditionen.firma_oben": "You got the clients to the top of {ziel!the}. The company pays you {m} M.",
  "karriere_expeditionen.firma_umgekehrt": "You had to turn back with the clients on {ziel!the}. The company still pays you {m} M.",
  "karriere_expeditionen.staat_schickt": "The state is sending you to {ziel!the} in {monat} {jahr}, with {leute} {leute?climber|climbers}.",
- "karriere_expeditionen.staat_lager": "You're going to the summer camp. From {tag} {monat} you'll be climbing {ziel!the} in a group of {leute}.",
+ "karriere_expeditionen.staat_lager": "The state has put you down for the summer camp. From {tag} {monat} they'll be climbing {ziel!the} in a group of {leute}.",
  "karriere_expeditionen.staat_meisterschaft": "You've been chosen for the championship. From {tag} {monat} you'll be on {ziel!the} with {leute} {leute?climber|climbers}, and you have to climb something new there.",
  "karriere_expeditionen.staat_besuch": "You've been chosen for the group that's going to {ziel!the}. You leave on {tag} {monat}, and there are {leute} of you.",
  "karriere_expeditionen.staat_plant": "The state decides where you go. On your own you can only go to the mountains near your home.",
@@ -279,5 +279,6 @@
  "karriere_expeditionen.staat_nein_grund": "I can't go right now. You have a good reason, so it costs you nothing",
  "karriere_expeditionen.staat_nein_raus": "I'm not going. It's the second time this year, so you'll be thrown off the squad and your career will be over",
  "karriere_expeditionen.staat_gestrichen": "You refused to go. The state is keeping a month's pay, {m} M, and sending someone else. If you refuse again this year, you'll be thrown off the squad.",
- "karriere_expeditionen.staat_raus": "You refused for the second time this year, and they've thrown you off the squad."
+ "karriere_expeditionen.staat_raus": "You refused for the second time this year, and they've thrown you off the squad.",
+ "karriere_expeditionen.staat_raus_unterwegs": "You've been thrown off the squad. Your career will be over as soon as you're back home."
 }

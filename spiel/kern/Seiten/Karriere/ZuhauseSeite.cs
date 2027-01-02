@@ -13,7 +13,7 @@ public sealed class ZuhauseSeite : Blattseite
         new Angabe("angebot", Typ.Liste, "Kennungen, die man in den Wochenplan legen kann"),
         new Angabe("halte", Typ.Liste, "Bei was das Spiel anhält, je grund, name, an und fest (ja, wenn es sich nicht abschalten lässt)"), new Angabe("halte_titel", Typ.Text, "Überschrift über den Häkchen"))
     {
-        Entscheidung("antworten", "Eine Frage beantworten (Antwort werte)", d => { K.Fragen.Beantworte(Zahl(d, "nr"), Zahl(d, "wahl")); return null; }, new Angabe("nr", Typ.Zahl, "Nummer der Frage"), new Angabe("wahl", Typ.Zahl, "Stelle der Antwort ab 0"));
+        Entscheidung("antworten", "Eine Frage beantworten (Antwort werte)", d => { K.Fragen.Beantworte(Zahl(d, "nr"), Zahl(d, "wahl")); return Vorbei ? Karriereseitennamen.Ende : null; }, new Angabe("nr", Typ.Zahl, "Nummer der Frage"), new Angabe("wahl", Typ.Zahl, "Stelle der Antwort ab 0"));
         var tag = new[] { new Angabe("tag", Typ.Zahl, "Abstand in Tagen ab heute"), new Angabe("erste", Typ.Text, "Kennung"), new Angabe("erste_angabe", Typ.Text, "etwa die Fähigkeit, sonst leer"), new Angabe("zweite", Typ.Text, "Kennung, leer für einen ganzen Tag"), new Angabe("zweite_angabe", Typ.Text, "wie bei der ersten") };
         Entscheidung("tag_setzen", "Nur diesen Tag anders belegen (Antwort werte)", d => { if (!Vorbei) K.Kalender.SetzeTag(Datum(d), Plan(d)); return null; }, tag);
         Entscheidung("wochentag_setzen", "Diesen Wochentag von jetzt an so belegen (Antwort werte)", d => { if (!Vorbei) K.Kalender.SetzeWochentag(Datum(d).DayOfWeek, Plan(d)); return null; }, tag);
@@ -56,6 +56,7 @@ public sealed class ZuhauseSeite : Blattseite
     /// <summary>Höchstens drei Dinge (P304): was zu entscheiden ist, die früheste Frist, was für den nächsten Termin fehlt, was nachlässt. Sonst steht da, was man tun könnte.</summary>
     private Block Jetzt(int ich)
     {
+        if (Vorbei) return new Block("jetzt", T("karriere_zuhause.ende"), "breit", true, new[] { new Blattzeile(Schlusssatz, "", "", Zu("rueckblick_ende", T("seite.alle_wm_rueckblick"), Karriereseitennamen.Ende) with { Haupt = true }) });
         var l = new List<Blattzeile>(); foreach (var q in K.Fragen.Offen.OrderBy(q => q.Bis)) l.Add(new Blattzeile(Kern.Texte.Hole(q.Text), T("karriere_zuhause.antworte_bis", ("tag", F.TagMonat(q.Bis))), "", new Knopf("frage" + q.Nr, T("karriere_zuhause.antworten"), () => { A.Frage = q.Nr; return Karriereseitennamen.Frage; }, "", true)) { Gesicht = q.Von != 0 && K.Bestand.Finde(q.Von) is not null ? q.Von : 0 });
         if (K.Zeit.ImKrankenhaus(ich) is { } entlassen) l.Insert(0, new Blattzeile(T("karriere_zuhause.krankenhaus"), T("karriere_zuhause.krankenhaus_bis", ("tag", F.TagMonat(entlassen)))));
         else if (K.Zeit.HeimAm(ich) is { } daheim) l.Insert(0, new Blattzeile(T("karriere_zuhause.faehrt_heim", ("berg", Bergname(K.Zeit.WohntBei(ich)))), T("karriere_zuhause.faehrt_heim_bis", ("tag", F.TagMonat(daheim)))));
@@ -144,7 +145,7 @@ public sealed class FragenSeite : Karriereseite
     private string? Antworte(int nr)
     {
         if (Th?.Vorfall is not null) return (Kern.Werte as Spiel.Spielwerte)?.KarriereVorfallVorbei() ?? Darunter(); if (Jetzt is not { } q || nr < 0 || nr >= q.Antworten.Count) return null; bool selbst = q.Art == "planung/tour" && q.Antworten[nr].Schluessel == "karriere_planung.selbst_planen";
-        K.Fragen.Beantworte(q.Nr, nr); A.Frage = 0; if (selbst && K.Lage == Lebenslage.Zuhause) { A.Plan = new Tourplan(); return Karriereseitennamen.Tour; } return Neue(0).Any() ? null : Darunter();
+        K.Fragen.Beantworte(q.Nr, nr); A.Frage = 0; if (Vorbei) return Karriereseitennamen.Ende; if (selbst && K.Lage == Lebenslage.Zuhause) { A.Plan = new Tourplan(); return Karriereseitennamen.Tour; } return Neue(0).Any() ? null : Darunter();
     }
     private string? Spaeter()
     {

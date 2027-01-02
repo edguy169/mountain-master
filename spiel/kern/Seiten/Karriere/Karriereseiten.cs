@@ -47,6 +47,8 @@ public abstract class Karriereseite : WerteSeite
 
     /// <summary>Tot oder aufgehört. Dann vergeht keine Zeit mehr, bis jemand anderes weiterspielt.</summary>
     protected bool Vorbei => !K.SpielerLebt || K.Ruhm.Stand(K.Spieler) == Karrierestand.Rente;
+    /// <summary>Wie es zu Ende ging, wenn er noch lebt: selbst aufgehört oder aus dem Kader geflogen (WM-NACHFIX 3, 5B N7).</summary>
+    protected string Schlusssatz => T(K.Expeditionen.StaatPlant(K.Spieler) && K.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_expeditionen.staat_raus") ? "karriere_ende.rausgeworfen" : "karriere_ende.aufgehoert", ("alter", K.Bestand.Alter(K.Spieler)));
     private static string Iso(DateOnly t) => t.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
     private string? Vor(int tage) { if (Kern.Ablauf.Offen == Karriereseitennamen.Frage) return null; /* darunter läuft keine Zeit, auch nicht nach einem schnellen zweiten Druck */ if (Vorbei) return Karriereseitennamen.Ende; string? hin = Zeitlauf.Weiter(this, _ablauf, K, tage); return Vorbei ? Karriereseitennamen.Ende : hin; }
     /// <summary>Welcher Punkt im Menü leuchtet.</summary>

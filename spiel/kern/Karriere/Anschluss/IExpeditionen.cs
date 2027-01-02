@@ -229,6 +229,8 @@ public interface IExpeditionen
     Welt.Wetterquelle Wettervorschlag(int leiter, int leute, Expeditionsart art) => Welt.Wetterquelle.NurHimmel;
     double Wetterkosten(Welt.Wetterquelle quelle, int jahr) => 0;
     bool StaatPlant(int wer) => false;
+    /// <summary>Alle Themen sind geladen. Offene Fragen bekommen den Stand von heute.</summary>
+    void NachDemLaden() { }
     /// <summary>Warum er diese Fahrt nicht selbst planen darf, null, wenn er darf. Im Staatskader setzt der Staat alles an, was kein Hausberg ist (P83, P187). Mitkommen, wenn man eingeladen ist, geht trotzdem.</summary>
     TextRef? DarfSelbstPlanen(int wer, string ziel) => null;
 

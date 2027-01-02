@@ -140,7 +140,7 @@
  "karriere_expeditionen.firma_oben": "Du hast die Kunden auf {ziel!den} gebracht. Die Firma zahlt dir {m} M.",
  "karriere_expeditionen.firma_umgekehrt": "Du musstest mit den Kunden {ziel!an} umkehren. Die Firma zahlt dir trotzdem {m} M.",
  "karriere_expeditionen.staat_schickt": "Der Staat schickt dich im {monat} {jahr} {ziel!zu}, ihr seid {leute} Kletterer.",
- "karriere_expeditionen.staat_lager": "Du fährst ins Sommerlager. Ab dem {tag}. {monat} geht es {ziel!zu}, in einer Gruppe von {leute} {leute?Person|Leuten}.",
+ "karriere_expeditionen.staat_lager": "Der Staat hat dich für das Sommerlager eingeteilt. Ab dem {tag}. {monat} geht es {ziel!zu}, in einer Gruppe von {leute} {leute?Person|Leuten}.",
  "karriere_expeditionen.staat_meisterschaft": "Du bist für die Meisterschaft ausgewählt worden. Ab dem {tag}. {monat} geht es {ziel!zu}, mit {leute} {leute?Person|Leuten}, und ihr müsst dort etwas Neues klettern.",
  "karriere_expeditionen.staat_besuch": "Du bist für die Gruppe ausgewählt worden, die {ziel!zu} fährt. Los geht es am {tag}. {monat}, und ihr seid {leute} {leute?Person|Leute}.",
  "karriere_expeditionen.staat_plant": "Wohin du fährst, entscheidet der Staat. Allein darfst du nur in die Berge in deiner Nähe.",
@@ -279,5 +279,6 @@
  "karriere_expeditionen.staat_nein_grund": "Ich kann gerade nicht. Du hast einen guten Grund, deshalb kostet es dich nichts",
  "karriere_expeditionen.staat_nein_raus": "Ich fahre nicht mit. Es ist das zweite Mal in diesem Jahr, deshalb fliegst du aus dem Kader, und deine Karriere ist vorbei",
  "karriere_expeditionen.staat_gestrichen": "Du hast dich geweigert. Der Staat streicht dir einen Monatslohn, {m} M, und schickt jemand anderen. Weigerst du dich dieses Jahr noch einmal, fliegst du aus dem Kader.",
- "karriere_expeditionen.staat_raus": "Du hast dich dieses Jahr zum zweiten Mal geweigert und bist aus dem Kader geflogen."
+ "karriere_expeditionen.staat_raus": "Du hast dich dieses Jahr zum zweiten Mal geweigert und bist aus dem Kader geflogen.",
+ "karriere_expeditionen.staat_raus_unterwegs": "Du bist aus dem Kader geflogen. Sobald du wieder zuhause bist, ist deine Karriere vorbei."
 }

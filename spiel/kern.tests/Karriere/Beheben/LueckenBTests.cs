@@ -21,7 +21,7 @@ public static class LueckenBTests
     // ---- Die Seiten, über die echten Knöpfe ----------------------------------------------------------------------------------------------------
 
     internal static GanzeTour Auf(Func<Spielkern, Karrierewelt> welt) => new(7, x => welt(x));
-    private static void Weg(GanzeTour t) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); }
+    internal static void Weg(GanzeTour t) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); }
     internal static IEnumerable<JsonObject> Knoepfe(JsonNode? n) { if (n is JsonObject o) { if (o.ContainsKey("grund") && o.ContainsKey("id")) yield return o; foreach (var x in o) foreach (var y in Knoepfe(x.Value)) yield return y; } else if (n is JsonArray a) foreach (var x in a) foreach (var y in Knoepfe(x)) yield return y; }
     internal static JsonObject Knopf(GanzeTour t, string id) { Weg(t); return Knoepfe(t.Werte).FirstOrDefault(k => k["id"]!.GetValue<string>() == id) ?? throw new PruefungFehlt($"{t.Seite}: kein Knopf {id}, nur " + string.Join(", ", Knoepfe(t.Werte).Select(k => k["id"]))); }
     internal static string Grund(GanzeTour t, string id) => Knopf(t, id)["grund"]!.GetValue<string>();

@@ -10,7 +10,7 @@ public sealed partial class Expeditionsthema
     private readonly SortedSet<int> _pass = new();
     private static readonly string[] Union = { "Sowjetunion" };
 
-    private void VerbindeStaat() { Faellig("expeditionen/staat_raus", _ => StaatWirftRaus()); Faellig("expeditionen/staat_fragt", v => StaatFragtJeden((int)v.Zahl)); K.Fragen.BeiAntwort("expeditionen/staat", (q, wahl) => { if (wahl == 1 && Geplant((int)q.Zahl) is { } f && f.Leute.Contains(K.Spieler)) Weigert(f, K.Spieler); }); Auf<VomBergZurueck>(m => BleibenSie(m.Fahrt)); K.Fragen.BeiAntwort("expeditionen/westen", (q, wahl) => { if (wahl == 0 && K.SpielerLebt) BleibtImWesten(K.Spieler, q.Angabe); }); }
+    private void VerbindeStaat() { Faellig("expeditionen/staat_raus", _ => StaatWirftRaus(true)); Faellig("expeditionen/staat_neu", _ => StaatsfragenNeu(true)); Faellig("expeditionen/staat_fragt", v => StaatFragtJeden((int)v.Zahl)); K.Fragen.BeiAntwort("expeditionen/staat", (q, wahl) => { if (wahl == 1 && Geplant((int)q.Zahl) is { } f && f.Leute.Contains(K.Spieler)) Weigert(f, K.Spieler); }); Auf<VomBergZurueck>(m => BleibenSie(m.Fahrt)); Auf<Verletzt>(m => { if (m.Wer == K.Spieler) StaatsfragenNeu(); }); K.Fragen.BeiAntwort("expeditionen/westen", (q, wahl) => { if (wahl == 0 && K.SpielerLebt) BleibtImWesten(K.Spieler, q.Angabe); }); }
 
     // ---- Gefragt wird jeder, auch im Kader (WM-FUNDE, S F4) -------------------------------------------------------------------------------------------------
 
@@ -26,12 +26,23 @@ public sealed partial class Expeditionsthema
             if (!K.Bestand.Lebt(w) || !StaatPlant(w)) continue;
             if (SelbstDran(w))
             {
-                bool grund = GuterGrund(w), schon = Geweigert(w); var bis = K.Heute.AddDays(14); K.Fragen.Stelle("expeditionen/staat", Text("frage_staat", ("ziel", Berg(f.Ziel)), ("tag", f.Abreise.Day), ("monat", Monat(f.Abreise)), ("leute", f.Leute.Count)), new[] { Text("staat_ja"), grund ? Text("staat_nein_grund") : schon ? Text("staat_nein_raus") : Text("staat_nein", ("m", K.Geld.Lohn(w))) }, grund ? 1 : 0, 0, bis < f.Abreise ? bis : f.Abreise.AddDays(-1) is var z && z < K.Heute ? K.Heute : z, 0, f.Nr, "", Anhaltegrund.Einladung); continue;
+                if (FliegtRaus) continue; var bis = K.Heute.AddDays(14); var (wahl, vorschlag) = Staatsantworten(w); K.Fragen.Stelle("expeditionen/staat", Text("frage_staat", ("ziel", Berg(f.Ziel)), ("tag", f.Abreise.Day), ("monat", Monat(f.Abreise)), ("leute", f.Leute.Count)), wahl, vorschlag, 0, bis < f.Abreise ? bis : f.Abreise.AddDays(-1) is var z && z < K.Heute ? K.Heute : z, 0, f.Nr, "", Anhaltegrund.Einladung); if (!K.Vormerkliste.Steht("expeditionen/staat_neu", 0)) Merke(K.Heute.AddDays(1), "expeditionen/staat_neu", 0, 0); continue;
             }
             // Die anderen weigern sich nach derselben Regel: wenn es ihnen zu gefährlich ist, aber nie ein zweites Mal im selben Jahr
             if (!Geweigert(w) && K.Planung.WasSagtEr(w, f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr, 0).Nein == Neingrund.ZuGefaehrlich) Weigert(f, w);
         }
     }
+    /// <summary>Was auf den Knöpfen steht, gilt für den Tag, an dem man drückt, nicht für den, an dem gefragt wurde (WM-NACHFIX 3, 5B N6).</summary>
+    private (TextRef[] Wahl, int Vorschlag) Staatsantworten(int w) { bool grund = GuterGrund(w), schon = Geweigert(w); return (new[] { Text("staat_ja"), grund ? Text("staat_nein_grund") : schon ? Text("staat_nein_raus") : Text("staat_nein", ("m", K.Geld.Lohn(w))) }, grund ? 1 : 0); }
+    /// <summary>Jede noch offene Frage bekommt die Antworten, die heute gelten: nach einer Weigerung, einer Verletzung oder zu Neujahr. Eine Frage, um die es nicht mehr geht, verschwindet.</summary>
+    private void StaatsfragenNeu(bool morgenWieder = false)
+    {
+        var offen = K.Fragen.Offen.Where(q => q.Art == "expeditionen/staat").ToArray(); foreach (var q in offen) if (FliegtRaus || Geplant((int)q.Zahl) is not { } f || !f.Leute.Contains(K.Spieler)) K.Fragen.NimmZurueck(q.Nr); else { var (wahl, vorschlag) = Staatsantworten(K.Spieler); K.Fragen.Aendere(q.Nr, wahl, vorschlag); }
+        if (morgenWieder && K.Fragen.Offen.Any(q => q.Art == "expeditionen/staat")) Merke(K.Heute.AddDays(1), "expeditionen/staat_neu", 0, 0);
+    }
+    public void NachDemLaden() { StaatsfragenNeu(); if (K.Fragen.Offen.Any(q => q.Art == "expeditionen/staat") && !K.Vormerkliste.Steht("expeditionen/staat_neu", 0)) Merke(K.Heute.AddDays(1), "expeditionen/staat_neu", 0, 0); }
+    /// <summary>Der Rauswurf steht fest, der Spieler ist nur noch nicht wieder zuhause.</summary>
+    private bool FliegtRaus => K.Vormerkliste.Steht("expeditionen/staat_raus", 0);
     private bool Geweigert(int wer) => _weigert.TryGetValue(wer, out int j) && j == K.Heute.Year;
     /// <summary>
     /// Er fährt nicht. Mit gutem Grund kostet es nichts (P84, P247). Ohne streicht ihm der Staat einen Monatslohn, und der Nächste aus dem Kader fährt. Beim zweiten Mal im selben Jahr fliegt er aus dem Kader, und das ist das Karriereende (P187, P247).
@@ -41,11 +52,15 @@ public sealed partial class Expeditionsthema
     {
         bool grund = GuterGrund(wer), raus = !grund && Geweigert(wer); K.Fahrten.Heraus(f, wer, grund ? Ausfallgrund.Verletzt : Ausfallgrund.Abgesagt);
         if (f.Stand == Fahrtstand.Geplant) foreach (int w in Beste(Herkunft(wer))) if (w != wer && !f.Leute.Contains(w) && !SelbstDran(w) && K.Fahrten.Frei(w, f.Abreise, f.Rueckkehr) && K.Fahrten.Dazu(f, w)) break;
-        if (grund) return; _weigert[wer] = K.Heute.Year; if (raus) { if (SelbstDran(wer)) { Sage(Text("staat_raus"), 0); StaatWirftRaus(); } return; } int m = K.Geld.Lohn(wer); if (m > 0) K.Geld.Muss(wer, m, Zahlgrund.Sonstiges); if (SelbstDran(wer)) Sage(Text("staat_gestrichen", ("m", m)), 0);
+        if (grund) return; _weigert[wer] = K.Heute.Year; if (raus) { if (SelbstDran(wer)) { Sage(Text("staat_raus"), 0); StaatWirftRaus(false); if (FliegtRaus) K.Halte(Anhaltegrund.Termin, 0, Text("staat_raus_unterwegs")); StaatsfragenNeu(); } return; } int m = K.Geld.Lohn(wer); if (m > 0) K.Geld.Muss(wer, m, Zahlgrund.Sonstiges); if (SelbstDran(wer)) { Sage(Text("staat_gestrichen", ("m", m)), 0); StaatsfragenNeu(); }
     }
 
     /// <summary>Ist er gerade noch unterwegs, gilt es, sobald er zurück ist.</summary>
-    private void StaatWirftRaus() { if (!K.Ruhm.HoereAuf() && K.SpielerLebt && K.Fahrten.Laufende(K.Spieler) is not null) Merke(K.Heute.AddDays(1), "expeditionen/staat_raus", 0, 0); }
+    private void StaatWirftRaus(bool spaeter)
+    {
+        if (!K.SpielerLebt || !StaatPlant(K.Spieler)) return;      // wer inzwischen im Westen geblieben ist, gehört zu keinem Kader mehr
+        if (K.Ruhm.HoereAuf()) { if (spaeter) K.Halte(Anhaltegrund.Termin, 0, Text("staat_raus")); } else if (K.Fahrten.Laufende(K.Spieler) is not null) Merke(K.Heute.AddDays(1), "expeditionen/staat_raus", 0, 0);
+    }
 
     public bool StaatPlant(int wer) => K.Bestand.Finde(wer) is { } p && Startregeln.Staatskader(p.Kletterer.Land, K.Heute.Year);      // auch wenn der Kader gerade niemanden an der Spitze hat oder ruht (F21)
     public TextRef? DarfSelbstPlanen(int wer, string ziel) => StaatPlant(wer) && !K.Zeit.IstHausberg(wer, ziel) ? TextRef.Von("karriere_expeditionen.staat_plant") : null;

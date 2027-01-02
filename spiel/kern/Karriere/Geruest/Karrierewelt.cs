@@ -229,7 +229,10 @@ public sealed class Karrierewelt
         k.Verteiler.Schritt(() =>
         {
             foreach (var x in k.Themen.OrderBy(x => teile[x.Kennung] is JsonObject t && (t["v"]!.GetValue<int>() > 0 || x.Version == 0) ? 0 : 1)) x.Laden(teile[x.Kennung] as JsonObject);
+            if (k.SpielerHoertAuf) k.Fragen.SpielerIstTot(); else if (k.SpielerLebt) k.Expeditionen.NachDemLaden();
         });
         return k;
     }
+    /// <summary>Der Spieler lebt, klettert aber nicht mehr. Für ihn vergeht keine Zeit mehr, bis jemand anderes weiterspielt.</summary>
+    internal bool SpielerHoertAuf => SpielerLebt && Ruhm.Stand(Spieler) == Karrierestand.Rente;
 }

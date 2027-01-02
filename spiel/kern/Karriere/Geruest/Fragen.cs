@@ -43,6 +43,7 @@ public sealed class Fragen
         var f = new Karrierefrage(_naechste++, art, von, text, antworten, vorschlag, ohneAntwort, bis, zahl, angabe);
         _offen[f.Nr] = f;
         if (!_k.Seiten.FragtSpieler) { Beantworte(f.Nr, vorschlag); return f; }
+        if (_k.SpielerHoertAuf) { Beantworte(f.Nr, ohneAntwort); return f; }       // wer aufgehört hat, wird nichts mehr gefragt (WM-NACHFIX 3, 5B N7)
         if (bis > _k.Heute) _k.Vormerkliste.Merke(bis, LetzterTagArt, 0, f.Nr);
         _k.Vormerkliste.Merke(bis.AddDays(1), FristVorbeiArt, 0, f.Nr);
         _k.HalteNur(bis == _k.Heute ? Anhaltegrund.Frage : grund, von, text);
@@ -72,11 +73,13 @@ public sealed class Fragen
     /// <summary>Er ist tot oder klettert nicht mehr. Was er gefragt hat, hat sich erledigt (REDWM 35).</summary>
     internal void FragtNichtMehr(int wer, bool nurFahrten = false) { if (wer != 0 && wer != _k.Spieler) foreach (var f in _offen.Values.Where(f => f.Von == wer && (!nurFahrten || UeberFahrten(f.Art))).ToArray()) _offen.Remove(f.Nr); }
     /// <summary>Der Spieler hört auf. Alles, was noch zu Fahrten offen war, gilt als nicht beantwortet, so wie nach Ablauf der Frist (REDWM 34).</summary>
-    internal void KlettertNichtMehr() { foreach (var f in _offen.Values.Where(f => UeberFahrten(f.Art)).ToArray()) Beantworte(f.Nr, f.OhneAntwort); }
+    internal void KlettertNichtMehr() { foreach (var f in _offen.Values.Where(f => UeberFahrten(f.Art)).ToArray()) Beantworte(f.Nr, f.OhneAntwort); _offen.Clear(); /* für ihn vergeht keine Zeit mehr, auch der Rest ist erledigt (WM-NACHFIX 3, 5B N7) */ }
+    /// <summary>Dieselbe Frage, aber andere Folgen: Die Antworten werden ausgetauscht, Nummer und Frist bleiben.</summary>
+    public void Aendere(long nr, IReadOnlyList<TextRef> antworten, int vorschlag) { if (_offen.TryGetValue(nr, out var f) && antworten.Count == f.Antworten.Count) _offen[nr] = f with { Antworten = antworten, Vorschlag = vorschlag }; }
 
     /// <summary>Eine geplante Fahrt ist weg, oder der Spieler fährt nicht mehr mit. Was dazu noch offen war, hat sich erledigt.</summary>
     internal void FahrtWeg(int nr) { foreach (var f in _offen.Values.Where(f => f.Zahl == nr && ZurFahrt.Contains(f.Art)).ToArray()) _offen.Remove(f.Nr); }
-    private static readonly HashSet<string> ZurFahrt = new(StringComparer.Ordinal) { "expeditionen/antrag", "expeditionen/leer", "expeditionen/fehlt", "expeditionen/material", "expeditionen/art", "expeditionen/wen", "expeditionen/einladung", "expeditionen/gegenangebot", "expeditionen/anschreiben", "expeditionen/beben", "beziehungen/mitgenommen", "beziehungen/wen_mitbringen" };
+    private static readonly HashSet<string> ZurFahrt = new(StringComparer.Ordinal) { "expeditionen/staat", "expeditionen/antrag", "expeditionen/leer", "expeditionen/fehlt", "expeditionen/material", "expeditionen/art", "expeditionen/wen", "expeditionen/einladung", "expeditionen/gegenangebot", "expeditionen/anschreiben", "expeditionen/beben", "beziehungen/mitgenommen", "beziehungen/wen_mitbringen" };
 
     internal JsonObject Speichern() => new()
     {
