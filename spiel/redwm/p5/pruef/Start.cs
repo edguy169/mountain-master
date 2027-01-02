@@ -12,7 +12,7 @@ public static class Start
         A = args; CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
         switch (args.Length > 0 ? args[0] : "")
         {
-            case "leben": Leben.Lauf(); break; case "wetter": Wetterp.Lauf(); break; case "abstieg": Abstieg.Lauf(); break; case "jahre": Jahre.Lauf(); break;
+            case "leben": Leben.Lauf(); break; case "reise": Reisep.Lauf(); break; case "wetter": Wetterp.Lauf(); break; case "abstieg": Abstieg.Lauf(); break; case "jahre": Jahre.Lauf(); break;
             default: Console.WriteLine("leben"); return 2;
         }
         return 0;

@@ -147,6 +147,7 @@ public static class Leben
         wahl.AddRange(alle.Where(m => m.Art == Personenart.Kletterer).OrderBy(m => wer[m.Nummer].MinKonto).Take(2).Select(m => ("arm", m.Nummer)));
         wahl.AddRange(alle.Where(m => m.Art == Personenart.Kletterer).OrderByDescending(m => wer[m.Nummer].MaxKonto).Take(2).Select(m => ("reich", m.Nummer)));
         wahl.AddRange(alle.Where(m => m.Todestag is { } && m.Art == Personenart.Kletterer).OrderBy(m => m.Kletterer.Alter(m.Todestag.Value)).Take(2).Select(m => ("kurz", m.Nummer)));
+        foreach (var sp in spur) if (wer.ContainsKey(sp)) wahl.Add(("verfolgt", sp));
         var zr = new Random((int)saat * 7);
         wahl.AddRange(alle.Where(m => m.Art == Personenart.Kletterer).OrderBy(_ => zr.Next()).Take(5).Select(m => ("zufällig", m.Nummer)));
         using (var w = new StreamWriter(Path.Combine(aus, $"leben_{saat}{(affe ? "a" : "")}.txt")))
