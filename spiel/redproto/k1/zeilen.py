@@ -183,9 +183,9 @@ def finde(n):
     for a,b,wie,t in S:
         if a <= n <= b: return wie,t
     return N,""
-FUND = {40:"V1",60:"F01",61:"F01",67:"F03",75:"F10",222:"F10",221:"F10",77:"F10",245:"F14",293:"F15",91:"F16",135:"F16",131:"F16",406:"F17",458:"F13",472:"F12",88:"F12",492:"F11",170:"F02",184:"F02"}
+FUND = {40:"F31",60:"F01",61:"F01",67:"F03",75:"F10",222:"F10",221:"F10",77:"F10",245:"F14",293:"F15",91:"F16",135:"F16",131:"F16",406:"F17",458:"F13",472:"F12",88:"F12",492:"F11",170:"F02",184:"F02"}
 FUND.pop(170)
-FUND.update({92:"F18",403:"F19",113:"V2",16:FUND.get(16)}); FUND.pop(16)
+FUND.update({92:"F18",403:"F19"})
 BEKANNT = {168:"Frage in BERICHT_FIX12",491:"Liste: vergessen",335:"steht fuer S4e"}
 # selbst nachgerechnet oder Werte verglichen
 SELBST_NEU = {62:"koerper.json, Hoechstwerte und Erholung je Alter",63:None,69:"Wuerfeln nach Anteil, Aufnahme je Jahr (NeuerKletterer)",71:"daten/orte.json",92:"Gruppenplan.cs, Ergebnis ohne Leser",113:"UnterwegsWurf.cs",150:"nebengipfel.py 30/100 m",325:"Unterwegs.cs, Leiter und Haken noetig",360:"verwiesen auf K862-865, laut Liste behoben",373:"Welt/Schnee.cs, Wind verfrachtet",398:"bau.py Gratfelder aus dem Raster",403:"kein Satz in texte/",407:"Geraetezustand je Teil",421:"Geher.cs bestes Modell",427:"keine Schuhe oder Kleidung in der Packliste",467:"verwiesen auf K753, laut Liste stimmt",469:"verwiesen auf K932-934, laut Liste behoben",508:"verwiesen auf K911/914, laut Liste behoben",524:"Unterkunftsarten (Vorausschau.cs)"}
@@ -195,6 +195,7 @@ SELBST = {14:"Daten durchfall 0,75/1,3",51:"koerper.json",52:"koerper.json",59:"
  2:"Speichern",7:"Grenzen beim Anlegen",8:"Grenzen beim Anlegen",64:"SpielwerteNeu",65:"SpielwerteNeu",66:"SpielwerteNeu",79:"Was.Haken",152:"Abstiegszeile",183:"Umschalter",245:"SeilKlemmt",293:"GrabenHoehle",392:"AusDerSpalte",395:"AusDerSpalte",396:"AusDerSpalte"}
 
 SELBST.update({k:v for k,v in SELBST_NEU.items() if v})
+SELBST.update({40:"BergtourGehen.cs, Satz nach wahrer Schwere",113:"UnterwegsWurf.cs:301, nur gelesen"})
 for k in (63,108,160,174,461): SELBST.pop(k,None)
 PROBE_NEU={95,121,127,196,198}
 KARRIERE_NEU={63,108,160,174,461,386}
@@ -222,7 +223,7 @@ with open("redproto/k1/zeilen.tsv", "w", newline="", encoding="utf-8") as o:
         if n in (69,71): wie, text = E, "Land, Ort und Wuerfeln beim Anlegen"
         if n == 92: wie, text = E, "Fund F18, Anfuehrer und Aufgaben erfaehrt man nicht"
         if n == 403: wie, text = E, "Fund F19, der Satz fehlt"
-        if n == 113: wie, text = E, "Satz zum Seilriss; Seil bleibt vielleicht ganz (V2)"
+        if n == 113: wie, text = E, "Satz zum Seilriss; das kaputte Fixseil wird nach einem Sturz entfernt"
         ez = EINZELN.get(n)
         if ez: wie, text = E, ez[1]
         if ez: rechnet = "selbst nachgesehen: " + ez[0]; zahl["selbst"] = zahl.get("selbst",0)+1

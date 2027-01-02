@@ -51,8 +51,12 @@ async def tour(neu,ok,ordner):
         w=[x.split(' (')[0].lower() for x in await s.g.locator('.antworten .moeglich:not([disabled]) .was').all_inner_texts()]
         if not w:await lies(s,f'ohne Antwort {i}',True);break
         gut=[j for j,x in enumerate(w) if not any(b in x for b in ('turn back','wait','rest here','bivouac','descend','climb down','go down'))]
+        print('  WAHL',i,w,'->',w[gut[0] if gut else 0],'|',(await s.g.evaluate("(document.querySelector('.jetzt, .szene, .papier')||{innerText:''}).innerText")).replace(chr(10),' ')[:300])
         await s.irgendwohin(css=f'.antworten .moeglich:not([disabled]) >> nth={gut[0] if gut else 0}')
     await lies(s,'Ende',True)
+    if await s.g.locator('.fuss .gross').count():
+        await s.klick(css='.fuss .gross >> nth=0',nach='blatt')
+        print('TAGEBUCH: '+await s.g.evaluate("document.getElementById('ueber').innerText.replace(/\\n+/g,' | ')"))
 
 async def belagerung(neu,ok,ordner):
     s=await neu(1600,900,0)
@@ -98,7 +102,7 @@ async def kind(neu,ok,ordner):
             if plan:
                 for k in range(19):await s.klick(merk=('fels','ausdauer','kraft','fels','eis')[k%5]+'1')
                 await s.irgendwohin(merk='antwort0');continue
-            await s.irgendwohin(merk='antwort0')
+            await s.irgendwohin(merk='antwort1' if tour and alter>7 else 'antwort0')
         elif x=='berg':
             await lies(s,f'Alter {alter} am Berg {i}')
             if await g.locator('.moeglich:not([disabled])').count()==0:

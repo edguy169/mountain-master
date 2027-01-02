@@ -100,7 +100,7 @@
 156	EigeneKarte.cs:29 bis 42 und 134 bis 176 (bekannte Route ziemlich sicher, selbst geklettert bekannt, erzaehlt eine Stufe weniger), Bild Stufe 1, Fernglas 2	Fernglas als Knopf, Bilder kommen von selbst	stimmt
 157	EigeneKarte Schwierigkeit und Gefahr getrennt (EigeneKarte.cs:103 bis 104)	Keine Wahl in der Regel	stimmt
 158	EigeneKarte.cs:141 und 152: Durchsteigen gibt Gefahr nur Stufe 2, zuschauen_tage	Zuschauen als Knopf	stimmt
-159	Schnee steht nicht auf der eigenen Karte, ob alter Schnee irgendwo als bekannt gilt nicht geprueft	Keine Wahl in der Regel	offen
+159	Gefahrenlage.Gesehen, Werkzeug schneewissen	Gesehene Schneegefahr bleibt dauerhaft bekannt	Fund F27
 161	EigeneKarte.cs:33 (Wanderwege), Weltjahr.cs:108 bis 113 (leichtester Weg sobald bestiegen)	Keine Wahl in der Regel	stimmt
 162	grau_hoechstens 0,05 0,15 0,3	Keine Wahl nach dem Anlegen	stimmt
 163	wissen_lernen.json nah_bis_300_m, direkt_neben_der_route Stufe 3	Keine Wahl in der Regel	stimmt
@@ -110,11 +110,11 @@
 169	wissen_und_wege.json bild_irrtum 1,7 bis 1,1 und 2,5 bis 1; Stellen erkannt wie K167	Keine Wahl	stimmt
 170	wissen_lernen.json spanne_schwierigkeit 0,5, spanne_gefahr halb	Keine Wahl	stimmt
 171	EigeneKarte.Lerne nimmt das Bessere, mehrfaches Lernen zaehlt nicht dazu	Keine Wahl	stimmt
-166	ExpeditionLager.cs:155 Fernglas nur bei gutem Wetter	Aus der Ferne sieht man bei Nacht und Sturm nichts Neues, eigene Regel dafür nicht gefunden	offen
+166	Lernen.cs:90 bis 100, ohne freie Sicht sieht man nichts; nur gelesen	Fernglas bringt bei schlechter Sicht nichts, gespäht wird tagsüber	stimmt
 172	EigeneKarte.cs:211 pessimistisch +0,5 optimistisch -0,5	keine Wahl, folgt aus dem Charakter	stimmt
 173	wissen_lernen.json griffe; EigeneKarte.cs:134	Griffe sieht man nur, wo sie sichtbar sind	stimmt
 175	werte_nach_jahr.json bilder_* ; Weltjahr.cs:156	Bilderanteil 1963 80/40/20 Prozent	stimmt
-176	Erzaehlen.cs:33-60, EigeneKarte.cs:160	Wer wie viel sagt stimmt, die engere Schätzung fehlt (F26)	Fund
+176	Erzaehlen.cs:33-60, EigeneKarte.cs:160	Wer wie viel sagt stimmt, die engere Schätzung fehlt (F26)	Fund F26
 179	wissen_und_wege.json nach_abgang; EigeneKarte.cs:150; BergtourGehen.cs:170; Begegnung.cs:63	Warnzuschläge wie im Konzept, nur wer davon weiß	stimmt
 180	Notfallregeln Findet; NotfallregelnTests Vermisste_finden_wie_in_P179	84, 80, 3 Prozent geprüft, 34 und 4 hängen an der Felderzahl der Karte	stimmt
 182	Formate.cs:121 volle Stunden; SpielwerteZeit.cs:83 laufende Zeit	Uhr in vollen Stunden, bei Tour gegen die Uhr sichtbar	stimmt
@@ -375,3 +375,4 @@
 521	Jahr wirkt nur auf die Zeit (Stellenrechnung.cs:203-283), nicht auf die Schwierigkeit	keine Wahl	stimmt
 522	Welt/Gelaende.cs: Höhe, Steilheit, Richtung, Gletscher, Griffe, Festigkeit, Boden, Eisanteil, Gefahren	keine Wahl	stimmt
 523	linien.json neu_ab_anteil 0.3, Tourwertung.cs:260-285; Rekordbuch wird nie gefüllt	keine Wahl	Fund F24
+119	Werkzeug allein; Seilschaften.DarfLos ohne Aufrufer	Beim Einteilen allein über Spalten wird nichts abgelehnt	Fund F23
