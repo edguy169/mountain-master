@@ -242,6 +242,18 @@ public static class WetterTests
         var e = Neu(); int gut = 0, trocken = 0; for (var t = new DateOnly(1966, 7, 1); t.Month < 9; t = t.AddDays(1)) if (Enumerable.Range(0, 3).All(s => e.PhaseAn(Everest, t, s).Art == Phase.Gut)) { gut++; if (e.Schritt(Everest, 6500, t, 0).SchneeCm == 0) trocken++; } Ist.Wahr(gut > 5 && gut == trocken, "in guten Phasen ist die Nacht bis 8 Uhr trocken");
     }
 
+    /// <summary>WETTER Punkt 2: Im Monsun regnet es aus warmer Luft. Auf 4.435 m an der Annapurna fällt wie gemessen mehr Regen als Schnee (Putkonen 2004: 1.408 mm Schnee, 2.089 mm Regen), über 5.880 m nur Schnee, und außerhalb des Monsuns ändert sich nichts.</summary>
+    [Pruefung]
+    public static void Im_Himalaya_regnet_es_unten_und_schneit_oben()
+    {
+        var w = new Wetter(JahrTests.Daten["wetter"], 3); (double Schnee, double Regen) Jahr(string zone, double h) { double s = 0, r = 0; for (int d = 0; d < 365 * 8; d++) foreach (var x in w.Tag(zone, h, Wetter.Weltbeginn.AddDays(d))) { s += x.SchneeCm / 8.0; r += x.RegenMm / 8.0; } return (s, r); }
+        var unten = Jahr("ANNAPURNA_HIMAL", 4435); var oben = Jahr("ANNAPURNA_HIMAL", 6070); double anteil = unten.Schnee / (unten.Schnee + unten.Regen); Console.WriteLine($"       Annapurna auf 4.435 m im Jahr {unten.Schnee:0} mm als Schnee und {unten.Regen:0} mm Regen");
+        Ist.Wahr(anteil is > .28 and < .52, $"Schneeanteil auf 4.435 m {anteil:P0}, gemessen 40 %"); Ist.Gleich(0.0, oben.Regen, "über 5.880 m plus minus 190 m fällt nur Schnee"); Ist.Wahr(oben.Schnee > 1000, "und davon viel");
+        var vorher = System.Text.Json.Nodes.JsonNode.Parse(JahrTests.Daten["wetter"].GetRawText())!; var l = vorher["temperatur"]!["luftwechsel"]!; l["monsun"] = 1; l["tropen"] = 1; var alt = new Wetter(System.Text.Json.JsonSerializer.SerializeToElement(vorher), 3);
+        foreach (var (zone, h, von, bis) in new[] { ("ANNAPURNA_HIMAL", 4435.0, 1, 5), (Everest, 8000.0, 1, 5), ("BALTORO_MUZTAGH", 6500.0, 1, 12), ("BERNESE_ALPS", 2500.0, 1, 12) })
+            for (var t = new DateOnly(1965, von, 1); t.Year == 1965 && t.Month <= bis; t = t.AddDays(1)) for (int s = 0; s < 3; s++) Ist.Gleich(alt.Schritt(zone, h, t, s), w.Schritt(zone, h, t, s), $"{zone} am {t:dd.MM.} wie vorher");
+    }
+
     /// <summary>Im Sommer dauert ein Teil des Regens nur zwei bis drei Stunden. Davor und danach ist es trocken, die Menge und die Regentage bleiben (B5).</summary>
     [Pruefung]
     public static void Kurze_Schauer_im_Sommer()

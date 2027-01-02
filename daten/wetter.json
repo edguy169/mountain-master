@@ -33,6 +33,10 @@
   "gute_phase": 2,
   "schlechte_phase": -4,
   "zufall_je_phase": 4,
+  "luftwechsel": {
+   "_": "WETTER Punkt 2. Wie weit ein Umschwung andere Luft bringt, 1 bis 0, mal gute_phase, schlechte_phase und zufall_je_phase. In den mittleren Breiten bringt schlechtes Wetter Kaltluft. Im Monsun und in den Tropen regnet es aus derselben warmen Luft. ANNAHME, geprüft an Rambrong (4.435 m: 1.408 mm als Schnee, 2.089 mm Regen, Putkonen 2004)",
+   "monsun": 0, "voller_monsun_ab_chance": 0.68, "tropen": 0
+  },
   "tag_nacht": {
    "bis_2000_m": 6,
    "ab_4000_m": 3,

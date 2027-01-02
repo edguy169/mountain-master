@@ -11,6 +11,8 @@ public readonly record struct Wetterlage(double Grad, Windstufe Wind, bool Gewit
 {
     /// <summary>Grau in grau, ohne dass etwas fällt (LAWINEN L2). Die Sonne kommt kaum durch.</summary>
     public bool Bewoelkt { get; init; }
+    /// <summary>Der Wind, der beim Kletterer ankommt: weniger auf der geschützten Seite (WETTER Punkt 1). Danach richtet sich, wie schwer es ist und wie schnell er geht.</summary>
+    public Windstufe AmMann { get; init; } = Wind;
     public bool Sturm => Wind >= Windstufe.Sturm;
     /// <summary>Sturm oder Gewitter, beides kostet beim Klettern gleich viel.</summary>
     public bool Schlimm => Sturm || Gewitter;
@@ -160,15 +162,15 @@ public sealed class Verhaeltnisse
     }
 
     /// <summary>Wetter und Licht an diesem Feld. Die Uhrzeit darf über 24 hinausgehen.</summary>
-    public Wetterlage Um(int feld, DateOnly tag, double uhr) { lock (_schloss) { Frisch(); return AufHoehe(Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]), tag, uhr, Welt.Talwind.Mal(Welt.Gelaende, feld)); } }
+    public Wetterlage Um(int feld, DateOnly tag, double uhr) { lock (_schloss) { Frisch(); return AufHoehe(Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]), tag, uhr, Welt.Talwind.Mal(Welt.Gelaende, feld), Welt.Talwind.AmKletterer(Welt.Gelaende, feld)); } }
 
-    private Wetterlage AufHoehe(int stufe, DateOnly tag, double uhr, double wind)
+    private Wetterlage AufHoehe(int stufe, DateOnly tag, double uhr, double wind, double amMann)
     {
         (tag, uhr) = Zeit(tag, uhr);
         var a = An(stufe, Wetter.TagNr(tag) * 3 + (uhr < 8 ? 0 : uhr < 16 ? 1 : 2)); var w = a.W; double nass = a.Rest / a.Ganz; bool vereist = a.Vereist;
         if (w.Kurz && w.RegenMm > 0) { int h = (int)uhr % 8; /* auf ganze Stunden, so rechnet auch der Fernblick */ if (h < w.NassVon) (nass, vereist) = (a.DavorNass, a.DavorVereist); else nass = h < w.NassBis ? 1 : Math.Max(0, a.Rest - (h + 1 - w.NassBis) / (w.Phase == Phase.Gut ? 1 : _nass.WolkenMal)) / a.Ganz; }
         w = w.Zur(uhr); if (Welt.Wetter.Regie is not null) { w = Welt.Wetter.Erzaehlt(tag, uhr, Welt.Schnee.Mitte(stufe), w); if (w.RegenMm > 0) nass = 1; }
-        return new Wetterlage(w.Grad, Welt.Wetter.Weniger(w, wind).Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist) { Bewoelkt = w.Bewoelkt };
+        return new Wetterlage(w.Grad, Welt.Wetter.Weniger(w, wind).Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist) { Bewoelkt = w.Bewoelkt, AmMann = Welt.Wetter.Weniger(w, amMann).Wind };
     }
 
     /// <summary>Der Schnee zu dieser Stunde, auf ganze Stunden genau. Dieselbe Stunde wird nur einmal gerechnet. Nur Lawinen zählen auf die Minute: Ein Hang ist leer, sobald er abgegangen ist.</summary>

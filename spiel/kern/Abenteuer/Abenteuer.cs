@@ -81,9 +81,9 @@ public sealed partial class Abenteuer
     private (int Male, double Anteil) Gaenge(double anteil) { int n = anteil <= U.Bw.LastHoechstens + 1e-9 ? 1 : (int)Math.Ceiling(anteil / U.Bw.LastHoechstens - 1e-9); return (n, anteil / n); }
 
     /// <summary>So lange braucht die Gruppe für einen Kilometer, der Langsamste bestimmt das Tempo.</summary>
-    private double StundenJeKm(Abenteuergruppe g, Abschnitt a, double hoehe, int richtung, double anteil, Mitglied[]? nur = null)
+    private double StundenJeKm(Abenteuergruppe g, Abschnitt a, double hoehe, int richtung, double anteil, Mitglied[]? nur = null, double wind = 1)
     {
-        double t = 0; foreach (var m in nur ?? Geher(g)) t = Math.Max(t, StundenJeKm(m, a, hoehe, richtung)); var (n, last) = Gaenge(anteil); return t * (n * U.Bw.LastZeit(last) + n - 1) * (g.Mitgenommen.Count > AufKamelen(g) ? 2 : 1);       // mit einem, der getragen oder gestützt wird, dauert es doppelt so lang (P184, P322)
+        double t = 0; foreach (var m in nur ?? Geher(g)) t = Math.Max(t, StundenJeKm(m, a, hoehe, richtung)); var (n, last) = Gaenge(anteil); return t * wind * (n * U.Bw.LastZeit(last) + n - 1) * (g.Mitgenommen.Count > AufKamelen(g) ? 2 : 1);       // mit einem, der getragen oder gestützt wird, dauert es doppelt so lang (P184, P322)
     }
 
     /// <summary>Eine Stunde hier für den Körper. Im Schnee wechseln sie sich beim Spuren ab.</summary>
@@ -118,10 +118,11 @@ public sealed partial class Abenteuer
         int r = nach >= g.Km ? 1 : -1; double km = g.Km, tage = 0, kg = LastKg(g); int esser = g.Lebende.Count(); double jeTag = g.Kamele > 0 ? 0 : esser * U.Lager.RationKg; if (!Geher(g).Any()) return 999;
         // Wer nur ein paar Tage krank ist, hält sie nur so lange auf
         double krank = 0; foreach (var m in Geher(g)) if (Wieder(m) is <= 7 and > 0 and var d) krank = Math.Max(krank, d); Mitglied[]? gesund = krank > 0 ? Geher(g).Where(m => Wieder(m) is 0 or > 7).ToArray() : null; if (gesund is { Length: 0 }) gesund = null;
+        double Wind(int nachTagen) => _boden[Karte.AbschnittBei(Math.Clamp(km, 0, Karte.LaengeKm - 1e-6)).Nr].Boden == Untergrund.Dschungel ? 1 : U.WindMal(Wetter.Zone, Karte.Hoehe(km), Heute.AddDays(Math.Min(3000, nachTagen)).Month);
         while ((nach - km) * r > 1e-6)
         {
             var a = Karte.AbschnittBei(r > 0 ? km : Math.Max(0, km - 1e-6)); double ende = r > 0 ? Math.Min(nach, Math.Min(a.Bis, km + 100)) : Math.Max(nach, Math.Max(a.Von, km - 100)); if (Math.Abs(ende - km) < 1e-6) ende = r > 0 ? Math.Min(nach, km + 1) : Math.Max(nach, km - 1);
-            double hoehe = Karte.Hoehe((km + ende) / 2), an = Anteil(g, a, hoehe, kg); var nur = tage >= krank ? gesund : null; if (gesund is not null && nur is null) ende = km + r * Math.Min(Math.Abs(ende - km), Math.Max(1, (krank - tage) * 8 / Math.Max(.01, StundenJeKm(g, a, hoehe, r, an)))); double h = Math.Abs(ende - km) * StundenJeKm(g, a, hoehe, r, an, nur), t = h / StundenAmTag(g, a, hoehe, an, nur) / (1 - Math.Max(1.0 / U.R.PauseAlle, _boden[a.Nr].Boden == Untergrund.Dschungel ? 0 : U.Sturmanteil(Wetter.Zone, Heute.AddDays((int)Math.Min(3000, tage)).Month))); tage += t; kg = Math.Max(GepaeckKg(g), kg - t * jeTag); km = ende;
+            double hoehe = Karte.Hoehe((km + ende) / 2), an = Anteil(g, a, hoehe, kg); var nur = tage >= krank ? gesund : null; if (gesund is not null && nur is null) ende = km + r * Math.Min(Math.Abs(ende - km), Math.Max(1, (krank - tage) * 8 / Math.Max(.01, StundenJeKm(g, a, hoehe, r, an, null, Wind((int)tage))))); double h = Math.Abs(ende - km) * StundenJeKm(g, a, hoehe, r, an, nur, Wind((int)tage)), t = h / StundenAmTag(g, a, hoehe, an, nur) / (1 - Math.Max(1.0 / U.R.PauseAlle, _boden[a.Nr].Boden == Untergrund.Dschungel ? 0 : U.Sturmanteil(Wetter.Zone, Heute.AddDays((int)Math.Min(3000, tage)).Month))); tage += t; kg = Math.Max(GepaeckKg(g), kg - t * jeTag); km = ende;
         }
         return tage;
     }
@@ -201,7 +202,7 @@ public sealed partial class Abenteuer
     {
         if (!Geher(g).Any()) return g.Km; double ziel = g.WasserBis ?? g.AufgebenBis ?? (g.Richtung > 0 ? Karte.LaengeKm : 0), km = g.Km, tag = 1; for (int i = 0; i < 50 && tag > 1e-6 && (ziel - km) * g.Richtung > 1e-6; i++)
         {
-            var a = Karte.AbschnittBei(g.Richtung > 0 ? km : Math.Max(0, km - 1e-6)); double hoehe = Karte.Hoehe(km), an = Anteil(g, a, hoehe), jeTag = StundenAmTag(g, a, hoehe, an) / StundenJeKm(g, a, hoehe, g.Richtung, an), ende = g.Richtung > 0 ? Math.Min(ziel, a.Bis) : Math.Max(ziel, a.Von), weit = Math.Min(Math.Abs(ende - km), jeTag * tag); if (weit < 1e-6) weit = Math.Min(jeTag * tag, .01); km += g.Richtung * weit; tag -= weit / jeTag;
+            var a = Karte.AbschnittBei(g.Richtung > 0 ? km : Math.Max(0, km - 1e-6)); double hoehe = Karte.Hoehe(km), an = Anteil(g, a, hoehe), jeTag = StundenAmTag(g, a, hoehe, an) / StundenJeKm(g, a, hoehe, g.Richtung, an, null, Heutiges(g) is { NurRegen: false } w ? U.Bw.WindGehen(w.Tags.Wind) : 1), ende = g.Richtung > 0 ? Math.Min(ziel, a.Bis) : Math.Max(ziel, a.Von), weit = Math.Min(Math.Abs(ende - km), jeTag * tag); if (weit < 1e-6) weit = Math.Min(jeTag * tag, .01); km += g.Richtung * weit; tag -= weit / jeTag;
         }
         return Math.Clamp(km, 0, Karte.LaengeKm);
     }

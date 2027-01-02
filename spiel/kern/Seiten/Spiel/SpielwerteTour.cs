@@ -100,6 +100,13 @@ public sealed partial class Spielwerte
         return (Wetterzeichen[x.SchneeCm > 0 || x.RegenMm > 0 || x.Gewitter ? 2 : x.Phase == Phase.Gut && !x.Nebel ? 0 : 1], T("seite.spiel_grad_wetter", ("grad", Fmt.Temperatur(x.Grad)), ("wetter", T(wort))));
     }
 
+    /// <summary>Bremst sie der Wind, steht bei der Zeit bis zum Ziel, warum es länger dauert (WETTER Punkt 1). Es zählt der Wind, der dort ankommt, wo sie sind.</summary>
+    private string? Windgrund(Entscheiden.Berggruppe g)
+    {
+        string? s = _kern.Unterwegs.Rechnung.V.Um(g.Feld, DateOnly.FromDateTime(g.Jetzt), g.Jetzt.TimeOfDay.TotalHours).AmMann switch { Windstufe.Kraeftig => "seite.wind_kraeftig", Windstufe.Sturm => "seite.wind_sturm", Windstufe.Orkan => "seite.wind_orkan", _ => null };
+        return s is null ? null : T(_kern.Texte.Fuer(s, g.Lebende.Count() == 1));
+    }
+
     public JsonObject Leiste(string seite)
     {
         var s = Szene; int feld = s?.Feld ?? (Ex is { } x && x.Leute.FirstOrDefault(l => l.Nummer == _t.Ich) is { } e ? x.Lager[Math.Clamp(e.Wo, 0, x.Letztes)].Feld : Gruppe?.Feld ?? -1); double uhr = s?.Uhr ?? (Lektion is not null && Gruppe is { } lg ? lg.Jetzt.TimeOfDay.TotalHours : 8); var (zeichen, wetter) = Himmel(feld, Tourtag, uhr);
@@ -131,7 +138,7 @@ public sealed partial class Spielwerte
             ["abstand"] = offen ? Abstandwahl(s) : new JsonArray(),
             ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = f.Knopfname(w), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }).Concat(LastVon(s) is { } schwach ? new[] { new JsonObject { ["nr"] = s.Wahlen.Count, ["name"] = T("seite.berg_last_nehmen", ("name", Rufname(schwach.Nummer))), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } } : Array.Empty<JsonObject>()))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
-            ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
+            ["leute"] = Liste(g.Leute.Select(l => { var m = Mensch(l.Wer, l.Koerper); if (g.Unglueck is { } u && u.Wen.Contains(l.Nummer)) (m["text"], m["art"]) = (T(Notfall.Notfalltexte.Kurz(u.Art)), "achtung"); return m; })), ["bis_ziel"] = offen && s.BisZiel is { } bz ? Gross(_kern.Texte.Hole(bz)) + (Windgrund(g) is { } wind ? " " + wind : "") : "", ["essen"] = essen < .75 ? _t.Expedition ? "" : T("seite.spiel_kein_essen") : Tage((int)Math.Round(essen)),
             ["heute"] = Liste(f.Heute().Select(h => new JsonObject { ["uhr"] = h.Uhr, ["text"] = h.Satz })), ["leiste"] = Leiste(Seitennamen.AmBerg),
         };
     }
