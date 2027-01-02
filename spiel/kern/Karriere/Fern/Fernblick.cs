@@ -149,7 +149,7 @@ public sealed partial class Fernblick
     /// <summary>Wer am Seil ist, einmal gelesen, und daraus der Anfang der Kennung, unter der sich ein Stück eine Aussicht merkt.</summary>
     private (Kopf[] Koepfe, long Kennung) Seil(IReadOnlyList<Mitglied> seil, Technik technik, bool abwaerts, bool nachziehen, bool neuland)
     {
-        int n = seil.Count; var k = n < _seile.Length ? _seile[n] : new Kopf[n]; long h = 1469598103934665603L; h = Mal(h, (int)technik * 8 + (abwaerts ? 1 : 0) + (nachziehen ? 2 : 0) + (neuland ? 4 : 0)); foreach (var x in seil) if (x.Geher.NurFrei) { h = Mal(h, 991); break; } if (seil[0].Geher.NurOhneSeil) h = Mal(h, 997); for (int i = 0; i < n; i++) { k[i] = Lies(seil[i]); h = Mal(h, k[i].Stempel); }
+        int n = seil.Count; var k = n < _seile.Length ? _seile[n] : new Kopf[n]; long h = 1469598103934665603L; h = Mal(h, (int)technik * 8 + (abwaerts ? 1 : 0) + (nachziehen ? 2 : 0) + (neuland ? 4 : 0)); foreach (var x in seil) if (x.Geher.NurFrei) { h = Mal(h, 991); break; } if (seil[0].Geher.NurOhneSeil) h = Mal(h, 997); if (seil[0].Geher.NieFreiAllein) h = Mal(h, 1009); for (int i = 0; i < n; i++) { k[i] = Lies(seil[i]); h = Mal(h, k[i].Stempel); }
         return (k, Mal(Mal(h, _hakenstand), _welt.Schnee.Aenderung));
     }
 
@@ -264,7 +264,8 @@ public sealed partial class Fernblick
                 if (!e.Geht) return; double r = Schlimmster(e, n); bool gut = r < spuertAb, bisher = wa is not null && stz < spuertAb;
                 if (wa is null || gut && (!bisher || e.Stunden < zt) || !gut && !bisher && r < stz) (wa, be, zt, stz) = (Wie(art, abwaerts, gang, nachziehen), e, e.Stunden, r);
             }
-            if (technik != Technik.Gesichert || n < 2) { var e = Leer(); Frei(e, Seilart.OhneSeil, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.OhneSeil, ref wahl, ref beste, ref zeit, ref sturz); }
+            bool scheut = n == 1 && k[0].G.NieFreiAllein && !k[0].G.NurOhneSeil;
+            if ((technik != Technik.Gesichert || n < 2) && !scheut) { var e = Leer(); Frei(e, Seilart.OhneSeil, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.OhneSeil, ref wahl, ref beste, ref zeit, ref sturz); }
             if (n > 1 && technik != Technik.Gesichert && !(wahl is not null && sturz < spuertAb)) { var e = Leer(); Frei(e, Seilart.Gleichzeitig, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.Gleichzeitig, ref wahl, ref beste, ref zeit, ref sturz); }
             if ((n > 1 || !k[0].G.NurOhneSeil) && !(wahl is not null && sturz < spuertAb)) { var e = Leer(); Frei(e, Seilart.Gesichert, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.Gesichert, ref wahl, ref beste, ref zeit, ref sturz); }
             if (wahl is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && beste!.AmEnde < 1 - 1e-9)
@@ -272,6 +273,7 @@ public sealed partial class Fernblick
                 var e = Leer(); Frei(e, Seilart.Gesichert, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, true, sg, fs, eg);
                 if (e.Geht && e.Stunden * beste.AmEnde < beste.Stunden * e.AmEnde) (wahl, beste) = (wahl with { Ziehen = true }, e);
             }
+            if (scheut && abwaerts && wahl is null && !(sg is not null && k.All(x => x.KannAbseilen))) { var e = Leer(); Frei(e, Seilart.OhneSeil, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.OhneSeil, ref wahl, ref beste, ref zeit, ref sturz); }
             if (auchHaken)
             {
                 var e = Leer(); MitHaken(e, k, m, l, tag, uhr, dunkel, last, lauf, v, schon, nach, neuland, sg!, fs, eg);

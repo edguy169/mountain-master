@@ -28,6 +28,12 @@ public sealed record Bisher
     };
 }
 
+/// <summary>Ein Gipfel oder ein Wandende, so wie es ins Rekordbuch kam. Ort ist die Nummer in den Orten der Gegend, -1 ohne Gipfel.</summary>
+public sealed record Buchgipfel(int Ort, string Weg, bool NeueRoute, bool Frei, int Stelle, int[] Felder);
+
+/// <summary>Ein Eintrag ins Rekordbuch (F24). Steht im Spielstand, damit er nach dem Laden noch gilt.</summary>
+public sealed record Buchung(Buchgipfel[] Gipfel, int Rang, double Stunden, bool Ueberschreitung, string[] Preise, bool Winter, bool OhneFlasche, int Menschen, int[]? Gerade = null, string Gegend = "", string Schluessel = "");
+
 /// <summary>
 /// Alles, was vor dieser Tour schon gemacht war, in der Gegend und bei den großen Preisen (S4.5). Bis Ende 1962 kommt es aus Karte und Berghistorie, danach aus dem Jahr der ersten Begehung
 /// und der geschätzten Zahl der Seilschaften. Gefragt wird je Berg oder Route, gesucht wird nie. <see cref="Merke"/> trägt eine Tour nach, dann zählt die nächste als Wiederholung.
@@ -221,28 +227,40 @@ public sealed class Rekordbuch
 
     /// <summary>Trägt eine fertige Tour ein. Die nächste Tour ist dann eine Wiederholung.</summary>
     /// <param name="menschen">Wie viele verschiedene Leute dabei oben standen.</param>
-    public void Merke(Leistung l, bool winter, bool ohneFlasche, int menschen)
+    public void Merke(Leistung l, bool winter, bool ohneFlasche, int menschen, (int Wand, int Gipfel)? gerade = null, string schluessel = "") =>
+        Trage(new Buchung(l.Gipfel.Select(g => new Buchgipfel(g.Ort, g.Weg, g.NeueRoute, g.Frei, g.Rechnung.Stelle, g.NeueRoute ? g.Felder.ToArray() : Array.Empty<int>())).ToArray(), l.Rang, l.Stunden,
+            l.UeberschreitungStufe is not null, l.Preise.Select(p => p.Name).ToArray(), winter, ohneFlasche, menschen, gerade is var (w, o) ? new[] { w, o } : null, _g.Ordner, schluessel));
+
+    /// <summary>Bekommt jeden neuen Eintrag, damit er in den Spielstand kommt.</summary>
+    public Action<Buchung>? Gebucht { get; set; }
+
+    /// <summary>Trägt einen Eintrag ein. Er muss zu diesem Gebiet gehören.</summary>
+    public void Trage(Buchung l)
     {
-        for (int i = 0; i < l.Gipfel.Count; i++)
+        for (int i = 0; i < l.Gipfel.Length; i++)
         {
             var g = l.Gipfel[i];
-            bool warNurHaken = g.Frei && !g.NeueRoute && AnRoute(g.Weg).Frei == 0 && g.Rechnung.Stelle >= 7;
-            _route[g.Weg] = AnRoute(g.Weg).Dazu(g.Frei, winter, ohneFlasche, l.Rang, l.Stunden);
+            bool warNurHaken = g.Frei && !g.NeueRoute && AnRoute(g.Weg).Frei == 0 && g.Stelle >= 7;
+            _route[g.Weg] = AnRoute(g.Weg).Dazu(g.Frei, l.Winter, l.OhneFlasche, l.Rang, l.Stunden);
             if (warNurHaken) FreieWeltweit++;
-            if (g.NeueRoute && i == 0 && g.Felder.Count > 1 && _g.Route(g.Weg) is null && _eigene.All(x => x.Id != g.Weg)) { _eigene.Add((g.Weg, g.Felder.ToArray())); _eigeneFelder.UnionWith(g.Felder); }
+            if (g.NeueRoute && i == 0 && g.Felder.Length > 1 && _g.Route(g.Weg) is null && _eigene.All(x => x.Id != g.Weg)) { _eigene.Add((g.Weg, g.Felder)); _eigeneFelder.UnionWith(g.Felder); }
             if (g.Ort < 0) continue;
-            _berg[Kennung(g.Berg)] = AmBerg(g.Berg).Dazu(g.Frei, winter, ohneFlasche, l.Rang, 0);
-            _menschen[Kennung(g.Berg)] = _menschen.GetValueOrDefault(Kennung(g.Berg)) + menschen;
-            if (i > 0 && l.UeberschreitungStufe is not null) _kante[Kante(l.Gipfel[i - 1].Ort, g.Ort)] = Verbindung(l.Gipfel[i - 1].Ort, g.Ort, g.Rechnung.Stelle) + 1;
-            if (l.Gipfel.Count == 1 && l.UeberschreitungStufe is not null) _kante[(Kennung(g.Berg), "")] = Ueberschritten(g.Ort) + 1;
+            var berg = Gipfel(g.Ort); string kennung = Kennung(berg);
+            _berg[kennung] = AmBerg(berg).Dazu(g.Frei, l.Winter, l.OhneFlasche, l.Rang, 0);
+            _menschen[kennung] = _menschen.GetValueOrDefault(kennung) + l.Menschen;
+            if (i > 0 && l.Ueberschreitung && l.Gipfel[i - 1].Ort >= 0) _kante[Kante(l.Gipfel[i - 1].Ort, g.Ort)] = Verbindung(l.Gipfel[i - 1].Ort, g.Ort, g.Stelle) + 1;
+            if (l.Gipfel.Length == 1 && l.Ueberschreitung) _kante[(kennung, "")] = Ueberschritten(g.Ort) + 1;
         }
-        foreach (var p in l.Preise)
+        var berge = l.Gipfel.Where(g => g.Ort >= 0).Select(g => Gipfel(g.Ort)).ToArray();
+        foreach (var name in l.Preise)
         {
-            _weg.Add(p.Name);
+            _weg.Add(name);
             // Manche Preise nehmen einen anderen mit: Ist der erste von beiden Bergen ohne Flasche gefallen, gibt es dort keinen zweiten, und die erste große Wand ohne Seil gibt es weltweit einmal
-            if (p.Name == "erster_achttausender_ohne_flasche_everest_k2") foreach (var g in l.Gipfel) if (g.Berg.Name is "Mount Everest" or "K2") _weg.Add(g.Berg.Name == "K2" ? "k2_ohne_flasche" : "everest_ohne_flasche");
-            if (p.Name.StartsWith("wand_ohne_seil|", StringComparison.Ordinal) && l.Gipfel.Any(g => g.Berg.Ruhm >= 100)) _weg.Add("wand_ohne_seil_erste");
+            if (name == "erster_achttausender_ohne_flasche_everest_k2") foreach (var b in berge) if (b.Name is "Mount Everest" or "K2") _weg.Add(b.Name == "K2" ? "k2_ohne_flasche" : "everest_ohne_flasche");
+            if (name.StartsWith("wand_ohne_seil|", StringComparison.Ordinal) && berge.Any(b => b.Ruhm >= 100)) _weg.Add("wand_ohne_seil_erste");
         }
+        if (l.Gerade is { Length: 2 } d) MerkeGerade(d[0], d[1]);
+        Gebucht?.Invoke(l);
     }
     /// <summary>Durch diese Wand geht jetzt eine Direttissima.</summary>
     public void MerkeGerade(int wand, int gipfel) => _gerade[(wand, gipfel)] = true;
