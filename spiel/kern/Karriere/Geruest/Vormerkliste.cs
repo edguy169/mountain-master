@@ -71,6 +71,9 @@ public sealed class Vormerkliste
 
     /// <summary>Kommt das heute noch dran?</summary>
     internal bool KommtHeute(string art) => _tage.TryGetValue(_k.Heute.DayNumber, out var l) && l.Any(v => v.Art == art && _nachNr.ContainsKey(v.Nr));
+    /// <summary>Ist für diese Person schon etwas dieser Art vorgemerkt.</summary>
+    internal bool Steht(string art, int wer) => _nachNr.Values.Any(v => v.Wer == wer && v.Art == art);
+
     public Vormerkung? Finde(long nr) => _nachNr.GetValueOrDefault(nr);
 
     /// <summary>Alles für eine Person, das Nächste zuerst. Sucht durch die ganze Liste, deshalb nur für Seiten und Prüfungen.</summary>
