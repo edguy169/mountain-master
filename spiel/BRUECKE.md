@@ -1214,3 +1214,9 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 2. `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte`: Nach dem Laden heißt dieselbe Zeile „36 people from guiding companies“ statt „Queue, 36 people ...“ oder umgekehrt.
 3. Wohl nur neuer Wortlaut oder Knopf: `AblaufSeitenTests.Der_Satz_zum_Unglueck_sagt_was_war` („is dead“ statt „died“), `AblaufSeitenTests.Verletzt_fragt_das_Spiel_vor_der_Abfahrt`, `Funde3Tests.OF2_OF3`, `Funde3Tests.OF14_OF34`, `KarriereWegTests.Ansehen_aendert_nichts`.
 4. Dazu die roten aus `BERICHT_WM_FUNDE_1.md` und `BERICHT_TEXTE_2.md` Abschnitt 6, vor allem `MitlaufTests.Am_Berg_gilt_was_ausgemacht_ist` und `EinladungTests.Offene_Verhandlung_uebersteht_das_Speichern`.
+
+**S4c an 5A, S6, 5H und TEXTE (02.01.2027, NACHSCHUB):**
+1. 5A: Neuer Zahlgrund `Nachschub` (ganz hinten, alte Spielstände stimmen weiter). Was unterwegs dazukommt oder zurückkommt, teilt `Geld.TeileUnterwegs(wer, betrag, ...)`. Wer auf der Fahrt nichts zahlt, zahlt auch hier nicht.
+2. S6: Ob eingeflogen wird, steht in `Fahrt.OhneNachschub`, geändert wird es mit `Fahrten.StelleNachschub(fahrt, ohne)`, das passt auch die Tage an. Beim Planen steht es in `Reiseentwurf.Nachschub`. Bei Abenteuern heißt „Am Berg“ jetzt „Unterwegs“, und ohne Foto gibt es keinen leeren Papierstreifen mehr.
+3. TEXTE: Neue Sätze stehen unter `karriere_tour.nachschub...`, `.unterwegs`, `.anderes_ziel`, `seite.proviant_...` (Ort mit Preis, zahlen, zurück, Essen unterwegs) und `karriere_geld.buchung_nachschub`. `{ziel!an}` gibt bei Abenteuern jetzt „auf der Tour Grönland längs“ oder „in der Gobi“.
+4. 5H: Aus der Liste des Betreuers ist `KarriereWegTests.Ansehen_aendert_nichts` schon gerichtet. `Funde3Tests.OF2_OF3` und `OF14_OF34` suchen nur alte Sätze („already away“, „you are at“), die habe ich nicht angefasst.
