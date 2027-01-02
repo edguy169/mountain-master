@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind dreiunddreißig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind fünfunddreißig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -285,6 +285,20 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Erwartet:** wie auf Home "The end" und der Satz dazu, oder den Knopf links nicht mehr anbieten. **Bekommen:** leere Seite.
 - **Ursache:** `Seiten/Karriere/VorhabenSeite.cs:28` bricht ohne Ersatztext ab.
 - **Wo noch:** nur Planning gesehen; 12 andere Seiten haben den Endetext. **Vorschlag:** denselben Endetext zeigen.
+
+### F34, Art 9 (Einheitlich), Schwere C: Oben steht "Schneibstein, 1,770 m", auf der Karte "Schneibstein 2,276 m"
+![](redwm9/bilder/F34_zwei_hoehen.jpg)
+- **Was der Spieler erlebt:** Oben neben dem Bergnamen steht die Höhe, auf der er gerade ist. Es liest sich wie die Höhe des Bergs, und die ist auf demselben Bild eine andere.
+- **Nachstellen:** New career, Start as a child, bis zur ersten Tour, Berg drehen. Skript `redwm9/proben/b34.py`.
+- **Erwartet:** wie im Entwurf der Ort mit seiner Höhe ("Base camp, 4,550 m") oder ein Wort wie "now at". **Bekommen:** Bergname mit Standorthöhe.
+- **Wo noch:** jede Tour (auch "Matterhorn, 3,257 m", der Berg hat 4,478 m). **Vorschlag:** "You are at 1,770 m".
+
+### F35, Art 9, Schwere C: "the the Schneibstein"
+![](redwm9/bilder/F35_the_the.jpg)
+- **Was der Spieler erlebt:** In der ersten Kindheitstour steht "for the first time, the the Schneibstein".
+- **Nachstellen:** New career, Start as a child, Go on, Go on. **Bekommen:** doppeltes "the" (1 von 1 Lauf, Heimat Berchtesgaden).
+- **Ursache:** offen. Der Text (`texte/karriere_kindheit.en.json`, `t7_vor`) hat selbst kein "the", es kommt zweimal beim Einsetzen dazu.
+- **Wo noch:** andere Kindheitstouren und andere Heimatorte nicht durchprobiert. **Vorschlag:** den Artikel nur an einer Stelle anhängen.
 
 ## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
 Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
