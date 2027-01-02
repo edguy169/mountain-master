@@ -182,7 +182,7 @@ public sealed partial class Zeitthema
     /// <summary>Was auf der Karte des Spielers zwischen den Leuten dieser Fahrt geschah.</summary>
     private Notfall.Berganlass[] VomKern(Fahrt f) { var l = K.Kern.Berganlaesse; var aus = l.Where(a => f.Leute.Contains(a.Wem) || f.Leute.Contains(a.Von)).ToArray(); l.RemoveAll(aus.Contains); return aus; }
     /// <summary>Welche Lawinen jemanden dieser Fahrt erfasst haben, von der Karte und aus der Ferne (Anfrage 80). Nummer 0 heißt niemand.</summary>
-    private void Lawinen(Fahrt f, IReadOnlyList<Tourlawine> fern) { foreach (var x in Lawinen(f, K.Kern.Berglawinen, fern)) Melde(x); }
+    public void Lawinen(Fahrt f, IReadOnlyList<Tourlawine> fern) { foreach (var x in Lawinen(f, K.Kern.Berglawinen, fern)) Melde(x); }
     /// <param name="l">Was auf der Karte geschah. Was zu dieser Fahrt gehört, wird herausgenommen.</param>
     private static LawineAmBerg[] Lawinen(Fahrt f, List<Tourlawine> l, IReadOnlyList<Tourlawine> fern)
     {

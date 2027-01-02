@@ -11,7 +11,7 @@ public sealed class Blattregal
     private readonly Dictionary<string, byte[]> _roh = new(StringComparer.Ordinal); private readonly Dictionary<string, Blattdatei.Kopf> _kopf = new(StringComparer.Ordinal); private readonly Dictionary<string, string> _karteVon = new(StringComparer.Ordinal);
     private readonly Dictionary<string, (Etappenblatt Blatt, long Zuletzt)> _offen = new(StringComparer.Ordinal); private readonly object _schloss = new(); private long _uhr;
 
-    /// <summary>Blätter, die sich nicht lesen ließen, mit dem Grund. Die Ziele darauf rechnet die einfache Rechnung ohne Blatt.</summary>
+    /// <summary>Blätter, die sich nicht lesen ließen. Beim Start steht es in den Meldungen. Die Ziele darauf rechnet die einfache Rechnung ohne Blatt.</summary>
     public List<string> Kaputt { get; } = new();
     public IReadOnlyCollection<Blattdatei.Kopf> Karten => _kopf.Values;
     public long Bytes { get; }
@@ -27,7 +27,7 @@ public sealed class Blattregal
                 byte[] b = Dateizugriff.LiesAlles(f); var k = Blattdatei.LiesKopf(b); _roh[k.Ordner] = b; _kopf[k.Ordner] = k; Bytes += b.Length;
                 foreach (string z in k.Ziele) _karteVon.TryAdd(z, k.Ordner);
             }
-            catch (Exception e) when (e is InvalidDataException or IOException) { Kaputt.Add(Path.GetFileName(f) + ": " + e.Message); }
+            catch (Exception e) when (e is InvalidDataException or IOException) { Kaputt.Add(Path.GetFileName(f)); }
         Ladezeit = uhr.Elapsed.TotalMilliseconds;
     }
 

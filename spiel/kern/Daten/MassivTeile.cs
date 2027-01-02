@@ -73,7 +73,7 @@ public sealed class Route
     /// <summary>In dieser Welt war jemand früher da als in der Geschichte.</summary>
     /// <param name="name">So heißt sie hier. Ohne Angabe bleibt der Name der Karte.</param>
     internal Route Begangen(int jahr, string wer, string? name = null) => Mit(jahr, wer, name);
-    /// <summary>In dieser Welt noch nicht geklettert.</summary>
+    /// <summary>In dieser Welt noch nicht geklettert. Ein Versuch bleibt ein Versuch, er endet unter dem Gipfel und wird nie eine Route (REDWM 1).</summary>
     internal Route NochOffen() => Mit(null, null, null);
     /// <summary>Sie gibt es auf keiner Karte, nur in dieser Welt, oder sie ist hier zum ersten Mal geklettert worden. Dann gilt ihr Name von hier und nicht der aus den Büchern (FIX-9).</summary>
     public bool NurHier { get; internal init; }
@@ -81,7 +81,7 @@ public sealed class Route
     public bool NieBegangen { get; internal init; }
     private Route Mit(int? jahr, string? wer, string? name) => new()
     {
-        NurHier = name is not null, NieBegangen = jahr is null, Nr = Nr, Id = Id, Ziel = Ziel, Name = name ?? Name, Jahr = jahr, Vor1963 = false, Erstbegeher = wer, Versuch = false, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
+        NurHier = name is not null, NieBegangen = jahr is null, Nr = Nr, Id = Id, Ziel = Ziel, Name = name ?? Name, Jahr = jahr, Vor1963 = false, Erstbegeher = wer, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
         WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = Felder, Abschnitte = Abschnitte, Pendel = Pendel, Linie = Linie,
     };
 

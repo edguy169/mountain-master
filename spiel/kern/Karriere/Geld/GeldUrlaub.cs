@@ -8,7 +8,7 @@ public sealed partial class Geldthema
         // ANNAHME: Wer auf eine geplante Fahrt gesetzt wird, hat dafür freigenommen. Bezahlt wird es erst, wenn er wirklich fährt
         Auf<FahrtGeplant>(m => { foreach (int w in m.Fahrt.Leute.ToArray()) if (_geld.Finde(w) is { } g) FreiFuer(w, g, m.Fahrt); });
         // Verschieben sich die Tage, verschiebt sich der Urlaub mit
-        Auf<ReisetageAnders>(m => { if (m.Fahrt.Stand == Fahrtstand.Geplant) foreach (int w in m.Fahrt.Leute.ToArray()) if (_geld.Finde(w) is { } g) { FreiFuer(w, g, m.Fahrt); if (!IstSpieler(w)) Rechne(w, g); } });
+        Auf<ReisetageAnders>(m => UrlaubNeu(m.Fahrt)); Auf<FahrtVerschoben>(m => UrlaubNeu(m.Fahrt)); Auf<KommtDazu>(m => UrlaubNeu(m.Fahrt));
         Auf<FahrtGeplatzt>(m => { foreach (int w in m.Fahrt.Leute) NichtMehrFrei(w, m.Fahrt.Nr); });
         Auf<NichtDabei>(m => NichtMehrFrei(m.Wer, m.Fahrt.Nr));
         Auf<FahrtBeginnt>(m =>
@@ -24,6 +24,8 @@ public sealed partial class Geldthema
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g) KommtZurueck(w, g, m.Fahrt); });
         Auf<Verletzt>(m => { if (_geld.Finde(m.Wer) is { } g) LiegtKrank(m.Wer, g, m.Bis); });
     }
+
+    private void UrlaubNeu(Fahrt f) { if (f.Stand == Fahrtstand.Geplant) foreach (int w in f.Leute.ToArray()) if (_geld.Finde(w) is { } g) { FreiFuer(w, g, f); if (!IstSpieler(w)) Rechne(w, g); } }
 
     // ---- Wann gearbeitet wird -------------------------------------------------------------------------------------------------------
 

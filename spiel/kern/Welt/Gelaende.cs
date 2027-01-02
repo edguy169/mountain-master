@@ -31,7 +31,7 @@ public sealed class Gelaende
     public Gelaende Grund { get; private set; }
     /// <summary>Was nur an den Feldern hängt, wird hier einmal gerechnet und gilt für alle, die sich diese Felder teilen.</summary>
     internal Gelaende Feldgrund { get; private set; }
-    public IReadOnlyList<Bergort> Orte { get; }
+    public IReadOnlyList<Bergort> Orte { get; private set; }
     public IReadOnlyList<Wandnetz> Wandnetze { get; }
     public Hoehengitter? Hoehen { get; }
     /// <summary>Wie geschützt jedes Feld liegt, wenn das Gelände aus einem Etappenblatt kommt und keine Höhen hat (WM-E), sonst null.</summary>
@@ -166,8 +166,14 @@ public sealed class Gelaende
         var g = (Gelaende)Grund.MemberwiseClone(); g.Geschichte = geschichte; g._pendel = new(Grund._pendel); var routen = geschichte.Anwenden(Grund.Routen);
         // Eine Route, die keine Karte kennt, bekommt ihre Werte von den Feldern
         for (int i = Grund.Routen.Count; i < routen.Length; i++) { var f = routen[i].Felder; double lang = 0, hoch = 0; foreach (var x in Bewegung.Weg.Glieder(g, f, 1)) { lang += x.LaengeM; hoch += Math.Max(0, x.Hoehenmeter); } routen[i] = routen[i].MitWerten(f.Max(x => (int)Fels[x]), f.Max(x => (int)Eis[x]), lang, hoch); }
-        g.Routen = routen; g._festeSeile = null; g.SchlageRoutenNach(); return g;
+        g.Routen = routen; g._festeSeile = null; g.SchlageRoutenNach(); g.Umbenannt(geschichte.Stellen); return g;
     }
+    /// <summary>Diese Orte heißen hier anders als auf der Karte (Merkliste 54), alle übrigen wie dort. Plätze und Nummern bleiben.</summary>
+    internal void Umbenannt(IReadOnlyDictionary<int, Ortsname> namen)
+    {
+        if (namen.Count == 0) { if ((_echteOrte ?? Grund._echteOrte) is { } echt) Orte = echt; return; } var l = (Grund == this ? _echteOrte ??= Orte : Grund._echteOrte ?? Grund.Orte).ToArray(); foreach (var (nr, n) in namen) if (nr < l.Length) l[nr] = l[nr] with { Name = n.De, Lage = n.Wo ?? l[nr].Lage, LageEnglisch = n.WoEn ?? l[nr].LageEnglisch }; Orte = l;
+    }
+    private IReadOnlyList<Bergort>? _echteOrte;
 
     /// <summary>Dieselben Felder mit anderen Routen, für ein Etappenblatt. Geteilt wird alles, was sich nie ändert.</summary>
     internal Gelaende MitRouten(IReadOnlyList<Route> routen) { var g = (Gelaende)MemberwiseClone(); g.Grund = g; g.Feldgrund = Feldgrund; g._pendel = new(); g.Routen = routen; g._festeSeile = null; g.SchlageRoutenNach(); return g; }

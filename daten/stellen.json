@@ -1,0 +1,2708 @@
+{
+ "stand": "aus den Karten, verfahren/stellen_fuer_spiel.py",
+ "regel": "ort und feld sind die Nummern auf der Karte. ab: seit wann die Stelle so heißt. lage: wie sie vorher heißt. de und en: das Muster für einen Namen. routen: die Routen der Karte, die hindurchgehen. an: sie gehört zu dieser Stelle und wechselt den Namen mit.",
+ "karten": {
+  "massiv_01_everest": [
+   {
+    "ort": 40,
+    "name": "Fuß der Südwand, Beginn der Besteigung Česens",
+    "feld": 64919,
+    "ab": 1990,
+    "lage": "Fuß der Südwand",
+    "lage_en": "Foot of the south face"
+   },
+   {
+    "ort": 75,
+    "name": "Hillary Step",
+    "feld": 19975,
+    "ab": 1953,
+    "de": "{Name} Step",
+    "en": "{Name} Step",
+    "routen": [
+     "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL",
+     "ROUTE_MOUNT_EVEREST_SOUTHWEST_FACE",
+     "ROUTE_MOUNT_EVEREST_SOUTH_PILLAR_POLISH_SOUTH_PILLAR",
+     "ROUTE_MOUNT_EVEREST_KANGSHUNG_FACE_AMERICAN_BUTTRESS"
+    ]
+   },
+   {
+    "ort": 91,
+    "name": "Nortons Umkehrpunkt 1924 im Großen Couloir",
+    "feld": 17193,
+    "ab": 1924
+   },
+   {
+    "ort": 103,
+    "name": "Einstieg Hornbein-Couloir (8000)",
+    "feld": 15280,
+    "ab": 1963,
+    "lage": "Einstieg ins steile Couloir der Nordwand",
+    "lage_en": "Entrance to the steep couloir in the north face",
+    "an": 639,
+    "text": "Einstieg {Stelle} (8000)"
+   },
+   {
+    "ort": 104,
+    "name": "Im Hornbein-Couloir",
+    "feld": 17017,
+    "ab": 1963,
+    "lage": "Im steilen Couloir der Nordwand",
+    "lage_en": "In the steep couloir of the north face",
+    "an": 639,
+    "text": "Im {Stelle}",
+    "text_en": "In the {Stelle}",
+    "wo": "im {Stelle}",
+    "wo_en": "in the {Stelle}",
+    "wo_vorher": "im steilen Couloir der Nordwand",
+    "wo_vorher_en": "in the steep couloir of the north face"
+   },
+   {
+    "ort": 105,
+    "name": "Hornbein-Couloir, Ausstieg (8500)",
+    "feld": 18103,
+    "ab": 1963,
+    "lage": "Ausstieg aus dem steilen Couloir der Nordwand",
+    "lage_en": "Exit of the steep couloir in the north face",
+    "an": 639,
+    "text": "{Stelle}, Ausstieg (8500)"
+   },
+   {
+    "ort": 128,
+    "name": "Am Fuß des Hornbein-Couloirs",
+    "feld": 16247,
+    "ab": 1963,
+    "lage": "Am Fuß des steilen Couloirs der Nordwand",
+    "lage_en": "At the foot of the steep couloir in the north face",
+    "an": 639,
+    "text": "Am Fuß des {Stelle}s",
+    "text_en": "At the foot of the {Stelle}",
+    "wo": "am Fuß des {Stelle}s",
+    "wo_en": "at the foot of the {Stelle}",
+    "wo_vorher": "am Fuß des steilen Couloirs der Nordwand",
+    "wo_vorher_en": "at the foot of the steep couloir in the north face"
+   },
+   {
+    "ort": 136,
+    "name": "Höchster Punkt 1922, Finch und Bruce (27,300 ft)",
+    "feld": 14298,
+    "ab": 1922
+   },
+   {
+    "ort": 159,
+    "name": "Vereinigung mit der Route von 1961 (Bonington-Route)",
+    "feld": 36580,
+    "ab": 1961
+   },
+   {
+    "ort": 197,
+    "name": "Fuß der Felsplatten (höchster Punkt von Kaneko und Yoshioka am 12. Oktober 1976)",
+    "feld": 100637,
+    "ab": 1976,
+    "lage": "Fuß der Felsplatten",
+    "lage_en": "Foot of the rock slabs"
+   },
+   {
+    "ort": 273,
+    "name": "Felsinsel in den Gipfelhängen, wo Lowe 1979 den Normalweg erreichte",
+    "feld": 527079,
+    "ab": 1979,
+    "lage": "Felsinsel in den Gipfelhängen",
+    "lage_en": "Rock island in the summit slopes"
+   },
+   {
+    "ort": 289,
+    "name": "Eisturm, an dem Harris und Fraser 1959 zuletzt gesehen wurden",
+    "feld": 196580,
+    "ab": 1959
+   },
+   {
+    "ort": 638,
+    "name": "Norton-Couloir",
+    "feld": 17193,
+    "ab": 1924,
+    "de": "{Name}-Couloir",
+    "en": "{Name} Couloir",
+    "routen": [
+     "ROUTE_MOUNT_EVEREST_NORTH_FACE_GREAT_NORTON_COULOIR",
+     "ROUTE_MOUNT_EVEREST_GREAT_COULOIR_DIRECT"
+    ]
+   },
+   {
+    "ort": 639,
+    "name": "Hornbein-Couloir",
+    "feld": 18103,
+    "ab": 1963,
+    "lage": "Steiles Couloir in der Nordwand",
+    "lage_en": "Steep couloir in the north face",
+    "de": "{Name}-Couloir",
+    "en": "{Name} Couloir",
+    "routen": [
+     "ROUTE_MOUNT_EVEREST_WEST_RIDGE_HORNBEIN_COULOIR",
+     "ROUTE_MOUNT_EVEREST_CANADIAN_VARIATION_HORNBEIN"
+    ]
+   }
+  ],
+  "massiv_03_broad_peak": [
+   {
+    "ort": 89,
+    "name": "Absturzstelle Buhl 1957 (7193 m)",
+    "feld": 216327,
+    "ab": 1957
+   }
+  ],
+  "massiv_03_k2": [
+   {
+    "ort": 5,
+    "name": "Unter dem House-Kamin",
+    "feld": 19855,
+    "an": 11,
+    "text": "Unter dem {Stelle}",
+    "text_en": "Below {Stelle}",
+    "wo": "unter dem {Stelle}",
+    "wo_en": "below {Stelle}"
+   },
+   {
+    "ort": 6,
+    "name": "Über dem House-Kamin",
+    "feld": 19647,
+    "an": 11,
+    "text": "Über dem {Stelle}",
+    "text_en": "Above {Stelle}",
+    "wo": "über dem {Stelle}",
+    "wo_en": "above {Stelle}"
+   },
+   {
+    "ort": 11,
+    "name": "House-Kamin",
+    "feld": 19855,
+    "ab": 1938,
+    "de": "{Name}-Kamin",
+    "en": "{Name} Chimney",
+    "routen": [
+     "ROUTE_K2_ABRUZZI_SPUR",
+     "MM_NEU_K2_ABRUZZI_VERSUCH_1938",
+     "MM_NEU_K2_ABRUZZI_VERSUCH_1939",
+     "MM_NEU_K2_ABRUZZI_VERSUCH_1953"
+    ]
+   }
+  ],
+  "massiv_05_mont_blanc": [
+   {
+    "ort": 98,
+    "name": "Pointe de l'Androsace auf dem Kuffner-Grat, kurzer Riss 4c",
+    "feld": 49043
+   },
+   {
+    "ort": 102,
+    "name": "Schneeschulter",
+    "feld": 58437,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder"
+   },
+   {
+    "ort": 110,
+    "name": "Zacken am Beginn der Gratkletterei der Forbes-Kante",
+    "feld": 140588
+   },
+   {
+    "ort": 182,
+    "name": "Rébuffat-Riss im Walker-Sporn",
+    "feld": 533501
+   },
+   {
+    "ort": 183,
+    "name": "Dreieckiges Schneefeld im Walker-Sporn",
+    "feld": 538318
+   },
+   {
+    "ort": 184,
+    "name": "Roter Kamin im Walker-Sporn",
+    "feld": 539461
+   },
+   {
+    "ort": 434,
+    "name": "Rébuffat-Riss",
+    "feld": 531072,
+    "ab": 1945,
+    "de": "{Name}-Riss",
+    "en": "{Name} Crack",
+    "routen": [
+     "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+     "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_WALKER"
+    ]
+   },
+   {
+    "ort": 439,
+    "name": "Erstes Eisfeld am Crozpfeiler",
+    "feld": 542236
+   },
+   {
+    "ort": 440,
+    "name": "Whymper-Couloir",
+    "feld": 539676,
+    "ab": 1865,
+    "de": "{Name}-Couloir",
+    "en": "{Name} Couloir"
+   },
+   {
+    "ort": 441,
+    "name": "Bonattipfeiler",
+    "feld": 529113,
+    "ab": 1955,
+    "de": "{Name}-Pfeiler",
+    "en": "{Name} Pillar",
+    "routen": [
+     "ROUTE_AIGUILLE_DU_DRU_SOUTHWEST_PILLAR_BONATTI_ROUTE"
+    ]
+   },
+   {
+    "ort": 442,
+    "name": "Burgener-Platte",
+    "feld": 541774,
+    "ab": 1882,
+    "de": "{Name}-Platte",
+    "en": "{Name} Slab",
+    "routen": [
+     "ROUTE_DENT_DU_G_ANT_SOUTHWEST_FACE_BURGENER_ROUTE_NORMAL_ROUTE",
+     "ROUTE_DENT_DU_G_ANT_SOUTH_FACE",
+     "ROUTE_DENT_DU_G_ANT_ROCHEFORT_RIDGE_TRAVERSE_CONTINUATION"
+    ]
+   },
+   {
+    "ort": 444,
+    "name": "Fissure Lambert",
+    "feld": 522655,
+    "ab": 1940,
+    "de": "Fissure {Name}",
+    "en": "Fissure {Name}",
+    "routen": [
+     "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_ALLAIN_LEININGER",
+     "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_VOIE_DES_GUIDES"
+    ]
+   }
+  ],
+  "massiv_06_eiger_moench_jungfrau": [
+   {
+    "ort": 29,
+    "name": "Hinterstoisser-Quergang",
+    "feld": 620483,
+    "ab": 1936,
+    "de": "{Name}-Quergang",
+    "en": "{Name} Traverse",
+    "routen": [
+     "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+     "ROUTE_EIGER_NORTH_FACE_HARLIN_DIRECT",
+     "ROUTE_EIGER_NORTH_FACE_KNEZ_ROUTE"
+    ]
+   },
+   {
+    "ort": 55,
+    "name": "Unter der Lauper-Rippe",
+    "feld": 644578
+   },
+   {
+    "ort": 76,
+    "name": "Roter Turm am Westgrat",
+    "feld": 151407,
+    "de": "{Name}-Turm",
+    "en": "{Name} Tower",
+    "routen": [
+     "ROUTE_BIETSCHHORN_WEST_RIDGE_NORMAL_ROUTE",
+     "ROUTE_BIETSCHHORN_NORTH_RIDGE",
+     "ROUTE_BIETSCHHORN_NORTH_FACE"
+    ]
+   },
+   {
+    "ort": 98,
+    "name": "Kopf der Haslerrippe (Punkt 3718)",
+    "feld": 348836
+   },
+   {
+    "ort": 117,
+    "name": "Grauer Turm am Nordostsporn",
+    "feld": 708301,
+    "de": "{Name}-Turm",
+    "en": "{Name} Tower",
+    "routen": [
+     "ROUTE_FINSTERAARHORN_DIRECT_EAST_FACE_ABOVE_GREY_TOWER",
+     "MM_NEU_FINSTERAARHORN_NORDOSTSPORN_1904"
+    ]
+   },
+   {
+    "ort": 137,
+    "name": "Schulter am Südwestgrat",
+    "feld": 738756,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_LAUTERAARHORN_SOUTHWEST_RIDGE"
+    ]
+   },
+   {
+    "ort": 403,
+    "name": "Corti-Biwak",
+    "feld": 25687,
+    "ab": 1957,
+    "de": "{Name}-Biwak",
+    "en": "{Name} Bivouac",
+    "routen": [
+     "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+     "ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA",
+     "ROUTE_EIGER_NORTH_FACE_GHILINI_PIOLA_DIRETTISSIMA",
+     "ROUTE_EIGER_NORTH_FACE_IDEAL_DIRETTISSIMA",
+     "ROUTE_EIGER_NORTH_FACE_THE_YOUNG_SPIDER",
+     "ROUTE_EIGER_NORTH_FACE_RUSSIAN_DIRETTISSIMA",
+     "MM_NEU_EIGER_NORTH_FACE_RENAISSANCE"
+    ]
+   }
+  ],
+  "massiv_07_matterhorn": [
+   {
+    "ort": 403,
+    "name": "Untere Moseleyplatte",
+    "feld": 683432
+   },
+   {
+    "ort": 405,
+    "name": "Obere Moseleyplatte",
+    "feld": 683432
+   },
+   {
+    "ort": 413,
+    "name": "Biner-Platte",
+    "feld": 701997,
+    "ab": 1872,
+    "de": "{Name}-Platte",
+    "en": "{Name} Slab",
+    "routen": [
+     "ROUTE_ZINALROTHORN_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+     "ROUTE_ZINALROTHORN_ROTHORNGRAT"
+    ]
+   },
+   {
+    "ort": 414,
+    "name": "Marinelli-Couloir",
+    "feld": 32187,
+    "ab": 1872,
+    "de": "{Name}-Couloir",
+    "en": "{Name} Couloir",
+    "routen": [
+     "ROUTE_DUFOURSPITZE_MONTE_ROSA_MARINELLI_COULOIR"
+    ]
+   },
+   {
+    "ort": 415,
+    "name": "Echelle Jordan",
+    "feld": 683151,
+    "ab": 1867,
+    "de": "Echelle {Name}",
+    "en": "Echelle {Name}",
+    "routen": [
+     "ROUTE_MATTERHORN_LION_RIDGE"
+    ]
+   },
+   {
+    "ort": 416,
+    "name": "Lochmatter-Turm",
+    "feld": 488828,
+    "ab": 1900,
+    "de": "{Name}-Turm",
+    "en": "{Name} Tower",
+    "routen": [
+     "ROUTE_WEISSHORN_EAST_RIDGE_NORMAL_ROUTE"
+    ]
+   }
+  ],
+  "massiv_08_dolomiten_marmolada": [
+   {
+    "ort": 461,
+    "name": "Winklerriss",
+    "feld": 533034,
+    "ab": 1887,
+    "de": "{Name}-Riss",
+    "en": "{Name} Crack",
+    "routen": [
+     "ROUTE_VAJOLET_TOWERS_WINKLERTURM_SOUTHEAST_WALL_WINKLER_ROUTE"
+    ]
+   }
+  ],
+  "massiv_08_tre_cime": [
+   {
+    "ort": 47,
+    "name": "Beginn der Cengia di Ball",
+    "feld": 241434
+   },
+   {
+    "ort": 456,
+    "name": "Dachzone der Hasse-Brandler",
+    "feld": 566270,
+    "ab": 1958
+   },
+   {
+    "ort": 457,
+    "name": "Verschneidung der Philipp-Flamm",
+    "feld": 483532,
+    "ab": 1957
+   }
+  ],
+  "massiv_09_yosemite": [
+   {
+    "ort": 2,
+    "name": "Dolt Tower",
+    "feld": 49165,
+    "ab": 1958,
+    "de": "{Name} Tower",
+    "en": "{Name} Tower",
+    "routen": [
+     "ROUTE_EL_CAPITAN_TRIBAL_RITE",
+     "MM_NEU_EL_CAPITAN_THE_NOSE_FREI",
+     "ROUTE_EL_CAPITAN_THE_NOSE"
+    ]
+   },
+   {
+    "ort": 15,
+    "name": "Salathé Roof",
+    "feld": 50003,
+    "ab": 1961,
+    "de": "{Name} Roof",
+    "en": "{Name} Roof",
+    "routen": [
+     "ROUTE_EL_CAPITAN_SALATH_WALL",
+     "ROUTE_EL_CAPITAN_FREERIDER"
+    ]
+   },
+   {
+    "ort": 61,
+    "name": "Salathé Headwall",
+    "feld": 50059,
+    "ab": 1961,
+    "de": "{Name} Headwall",
+    "en": "{Name} Headwall",
+    "routen": [
+     "ROUTE_EL_CAPITAN_SALATH_WALL"
+    ]
+   },
+   {
+    "ort": 73,
+    "name": "Robbins Traverse",
+    "feld": 51669,
+    "ab": 1957,
+    "de": "{Name} Traverse",
+    "en": "{Name} Traverse",
+    "routen": [
+     "ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE"
+    ]
+   },
+   {
+    "ort": 80,
+    "name": "Salathé Ledge",
+    "feld": 54554,
+    "ab": 1946,
+    "de": "{Name} Ledge",
+    "en": "{Name} Ledge",
+    "routen": [
+     "ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_SPIRE_TIP_DIRECT_TYROLEAN_ROUTE"
+    ]
+   },
+   {
+    "ort": 84,
+    "name": "Harding Slot",
+    "feld": 55774,
+    "ab": 1959,
+    "de": "{Name} Slot",
+    "en": "{Name} Slot",
+    "routen": [
+     "ROUTE_WASHINGTON_COLUMN_ASTROMAN"
+    ]
+   }
+  ],
+  "massiv_106_qionglai_mountains": [
+   {
+    "ort": 16,
+    "name": "Dreieckiges Schneefeld in der Südwand",
+    "feld": 12360,
+    "de": "{Name}-Schneefeld",
+    "en": "{Name} Snowfield"
+   }
+  ],
+  "massiv_107_shishapangma": [
+   {
+    "ort": 53,
+    "name": "Höhepunkt von Humar 2009",
+    "feld": 502846,
+    "ab": 2009,
+    "lage": "Oberer Teil der Südwand",
+    "lage_en": "Upper part of the south face"
+   },
+   {
+    "ort": 60,
+    "name": "Niedrige Schulter im Westgrat",
+    "feld": 512556,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_DORJE_LAKPA_WEST_RIDGE_NORMAL_ROUTE"
+    ]
+   },
+   {
+    "ort": 62,
+    "name": "Schulter mit Knick im Westgrat",
+    "feld": 354247,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder"
+   }
+  ],
+  "massiv_10_fitz_roy_cerro_torre": [
+   {
+    "ort": 11,
+    "name": "Große waagrechte Terrasse der Südwand",
+    "feld": 105490,
+    "de": "{Name}-Terrasse",
+    "en": "{Name} Terrace",
+    "routen": [
+     "ROUTE_AGUJA_DESMOCHADA_EAST_FACE_GOLDEN_EAGLE",
+     "MM_NEU_AGUJA_DESMOCHADA_THE_SOUND_AND_THE_FURY",
+     "MM_NEU_AGUJA_DESMOCHADA_DIETA_DEL_LAGARTO",
+     "MM_NEU_AGUJA_DESMOCHADA_EL_FACON",
+     "MM_NEU_AGUJA_DESMOCHADA_CIRCUS_PETS",
+     "MM_NEU_AGUJA_DESMOCHADA_CODA",
+     "MM_NEU_AGUJA_DESMOCHADA_BRASS_PARROT",
+     "ROUTE_AGUJA_DESMOCHADA_DESMOCHADAFITZ_ROY_LINKUP_LINE"
+    ]
+   },
+   {
+    "ort": 23,
+    "name": "Schulter über dem Col de los Austriacos",
+    "feld": 104252,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_AGUJA_DE_L_S_AUSTRIACA"
+    ]
+   },
+   {
+    "ort": 34,
+    "name": "Fuß des Nordgrates (Brenner-Moschioni)",
+    "feld": 8247,
+    "ab": 1981,
+    "lage": "Fuß des Nordgrates",
+    "lage_en": "Foot of the north ridge"
+   },
+   {
+    "ort": 47,
+    "name": "Bergschrund und Fuß der Ostwand (Whillans-Rampe)",
+    "feld": 100317
+   },
+   {
+    "ort": 48,
+    "name": "Mitte der Whillans-Rampe",
+    "feld": 14819
+   },
+   {
+    "ort": 50,
+    "name": "Schulter über den Mixedlängen",
+    "feld": 103279,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_AGUJA_POINCENOT_WHILLANS_COCHRANE",
+     "ROUTE_AGUJA_POINCENOT_PATAG_NICOS_DESESPERADOS",
+     "ROUTE_AGUJA_POINCENOT_POTTER_DAVIS",
+     "MM_NEU_AGUJA_POINCENOT_INVISIBLE_LINE"
+    ]
+   },
+   {
+    "ort": 53,
+    "name": "Große Höhle unter dem Dach (Potter-Davis)",
+    "feld": 103307,
+    "ab": 2001,
+    "lage": "Große Höhle unter dem Dach",
+    "lage_en": "Large cave under the roof"
+   },
+   {
+    "ort": 58,
+    "name": "Fuß der Westrampe (Carrington-Rouse)",
+    "feld": 105128,
+    "ab": 1977,
+    "lage": "Fuß der Westrampe",
+    "lage_en": "Foot of the west ramp"
+   },
+   {
+    "ort": 63,
+    "name": "Eckdieder auf halber Höhe der Fonrouge-Rosasco",
+    "feld": 101206,
+    "ab": 1968,
+    "lage": "Eckdieder auf halber Höhe der Südwestwand",
+    "lage_en": "Corner halfway up the southwest face"
+   },
+   {
+    "ort": 64,
+    "name": "Ende des Eckdieders (Crux der Fonrouge-Rosasco)",
+    "feld": 101267,
+    "ab": 1968,
+    "lage": "Ende des Eckdieders",
+    "lage_en": "Top of the corner"
+   },
+   {
+    "ort": 65,
+    "name": "Einmündung der Südwestwand-Routen in die Whillans-Cochrane",
+    "feld": 101389,
+    "ab": 1962
+   },
+   {
+    "ort": 70,
+    "name": "Einmündung der Südostwand-Routen in die Whillans-Cochrane",
+    "feld": 100435,
+    "ab": 1962
+   },
+   {
+    "ort": 79,
+    "name": "Fuß der Nordwestrampe der Kearney-Harrington",
+    "feld": 16844,
+    "ab": 1988,
+    "lage": "Fuß der Nordwestrampe",
+    "lage_en": "Foot of the northwest ramp"
+   },
+   {
+    "ort": 89,
+    "name": "Fuß des Goretta-Pfeilers am Glaciar Piedras Blancas Superior",
+    "feld": 10964,
+    "ab": 1979,
+    "lage": "Fuß des Nordpfeilers am Glaciar Piedras Blancas Superior",
+    "lage_en": "Foot of the north pillar on the Glaciar Piedras Blancas Superior"
+   },
+   {
+    "ort": 90,
+    "name": "Kopf des Goretta-Pfeilers",
+    "feld": 99145,
+    "ab": 1979,
+    "lage": "Kopf des Nordpfeilers",
+    "lage_en": "Top of the north pillar"
+   },
+   {
+    "ort": 93,
+    "name": "Fuß des Goretta-Pfeilers auf der Nordseite",
+    "feld": 10801,
+    "ab": 1979,
+    "lage": "Fuß des Nordpfeilers auf der Nordseite",
+    "lage_en": "Foot of the north pillar on the north side"
+   },
+   {
+    "ort": 94,
+    "name": "Sattel hinter dem Goretta-Pfeiler",
+    "feld": 99131,
+    "ab": 1979,
+    "lage": "Sattel hinter dem Nordpfeiler",
+    "lage_en": "Col behind the north pillar"
+   },
+   {
+    "ort": 141,
+    "name": "Umkehrpunkt Maestri (60 m unter dem Gipfel)",
+    "feld": 107129,
+    "ab": 1970,
+    "lage": "60 m unter dem Gipfel",
+    "lage_en": "60 m below the summit"
+   },
+   {
+    "ort": 149,
+    "name": "Dreieckiges Schneefeld",
+    "feld": 49481,
+    "de": "{Name}-Schneefeld",
+    "en": "{Name} Snowfield",
+    "routen": [
+     "ROUTE_TORRE_EGGER_VENAS_AZULES"
+    ]
+   },
+   {
+    "ort": 159,
+    "name": "Hängendes Eisfeld der Südwand",
+    "feld": 107885,
+    "de": "{Name}-Eisfeld",
+    "en": "{Name} Ice Field",
+    "routen": [
+     "ROUTE_CERRO_TORRE_SOUTH_FACE_INFINITO_SUD"
+    ]
+   },
+   {
+    "ort": 163,
+    "name": "Eisrampe rechts der hängenden Séracs",
+    "feld": 107271,
+    "de": "{Name}-Rampe",
+    "en": "{Name} Ramp",
+    "routen": [
+     "MM_NEU_CERRO_TORRE_LOS_TIEMPOS_PERDIDOS"
+    ]
+   },
+   {
+    "ort": 194,
+    "name": "Schneefeld der Titanic",
+    "feld": 109313,
+    "de": "{Name}-Schneefeld",
+    "en": "{Name} Snowfield",
+    "routen": [
+     "ROUTE_TORRE_EGGER_BADLANDS"
+    ]
+   },
+   {
+    "ort": 262,
+    "name": "Casarotto-Schulter",
+    "feld": 99111,
+    "ab": 1979,
+    "lage": "Schulter auf dem Nordpfeiler",
+    "lage_en": "Shoulder on the north pillar",
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_FITZ_ROY_EL_CORAZ_N",
+     "ROUTE_FITZ_ROY_L_NEA_DE_ELEGANZA"
+    ]
+   }
+  ],
+  "massiv_111_oregon_cascades_mount_hood": [
+   {
+    "ort": 5,
+    "name": "Tie-in Rock am Cooper Spur",
+    "feld": 14022
+   }
+  ],
+  "massiv_127_devils_tower": [
+   {
+    "ort": 3,
+    "name": "Durrance-Kamin",
+    "feld": 6056,
+    "ab": 1938,
+    "de": "{Name}-Kamin",
+    "en": "{Name} Chimney",
+    "routen": [
+     "ROUTE_DEVILS_TOWER_DURRANCE_ROUTE"
+    ]
+   }
+  ],
+  "massiv_130_damaraland_spitzkoppe": [
+   {
+    "ort": 3,
+    "name": "Gendarm",
+    "feld": 2815,
+    "de": "{Name}-Gendarm",
+    "en": "{Name} Gendarme",
+    "routen": [
+     "ROUTE_GREAT_SPITZKOPPE_REGULAR_ROUTE_NORTHEAST_SIDE",
+     "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5"
+    ]
+   }
+  ],
+  "massiv_13_nanga_parbat": [
+   {
+    "ort": 39,
+    "name": "Löw-Eisfeld",
+    "feld": 159330,
+    "ab": 1962,
+    "de": "{Name}-Eisfeld",
+    "en": "{Name} Icefield",
+    "routen": [
+     "MM_NEU_NANGA_PARBAT_SUEDOSTPFEILER_POLEN_MEXIKO_1985"
+    ]
+   },
+   {
+    "ort": 44,
+    "name": "Merkl-Rinne",
+    "feld": 153260,
+    "ab": 1938,
+    "de": "{Name}-Rinne",
+    "en": "{Name} Gully",
+    "routen": [
+     "ROUTE_NANGA_PARBAT_RUPAL_FACE_MESSNER_ROUTE"
+    ]
+   },
+   {
+    "ort": 45,
+    "name": "Welzenbach-Eisfeld",
+    "feld": 168977,
+    "ab": 1938,
+    "de": "{Name}-Eisfeld",
+    "en": "{Name} Icefield",
+    "routen": [
+     "ROUTE_NANGA_PARBAT_RUPAL_FACE_MESSNER_ROUTE"
+    ]
+   }
+  ],
+  "massiv_14_deborah": [
+   {
+    "ort": 3,
+    "name": "Levi's Bump auf dem Ostgrat (9.800 Fuß)",
+    "feld": 41528,
+    "ab": 1972,
+    "lage": "Schneebuckel auf dem Ostgrat (9.800 Fuß)",
+    "lage_en": "Snow bump on the east ridge (9,800 feet)"
+   },
+   {
+    "ort": 8,
+    "name": "Schulter auf 8.100 Fuß",
+    "feld": 72190,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+    ]
+   }
+  ],
+  "massiv_14_denali": [
+   {
+    "ort": 8,
+    "name": "Browne Tower",
+    "feld": 53899,
+    "ab": 1912,
+    "de": "{Name} Tower",
+    "en": "{Name} Tower",
+    "routen": [
+     "ROUTE_DENALI_MULDROW_GLACIER",
+     "ATTEMPT_DENALI_1912_003",
+     "ROUTE_DENALI_NORTH_PEAK_NORTH_BUTTRESS_HARPER_GLACIER"
+    ]
+   },
+   {
+    "ort": 9,
+    "name": "Cassin Ledge (13.000 Fuß)",
+    "feld": 103834,
+    "ab": 1961,
+    "de": "{Name} Ledge",
+    "en": "{Name} Ledge",
+    "routen": [
+     "ROUTE_DENALI_CASSIN_RIDGE"
+    ]
+   },
+   {
+    "ort": 12,
+    "name": "Cook-Schulter auf 11.000 Fuß",
+    "feld": 54661,
+    "ab": 1906,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_DENALI_NORTH_PEAK_NORTHWEST_BUTTRESS"
+    ]
+   },
+   {
+    "ort": 193,
+    "name": "Washburn's Thumb",
+    "feld": 74679,
+    "ab": 1951,
+    "de": "{Name}'s Thumb",
+    "en": "{Name}'s Thumb",
+    "routen": [
+     "ROUTE_DENALI_WEST_BUTTRESS",
+     "ROUTE_DENALI_NORTH_PEAK_DENALI_NORTH_PEAK_TRAVERSE_FROM_SOUTH_SUMMIT",
+     "MM_NEU_DENALI_NORTH_PEAK_LEICHTESTER_WEG"
+    ]
+   }
+  ],
+  "massiv_168_panmah_muztagh": [
+   {
+    "ort": 20,
+    "name": "Schulter am Südwestgrat",
+    "feld": 83609,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_LATOK_III_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+    ]
+   }
+  ],
+  "massiv_16_wetterstein_und_karwendel": [
+   {
+    "ort": 243,
+    "name": "Schmid-Krebs-Verschneidung",
+    "feld": 335220,
+    "ab": 1931,
+    "de": "{Name}-Verschneidung",
+    "en": "{Name} Dihedral",
+    "routen": [
+     "ROUTE_LALIDERER_SPITZE_NORDVERSCHNEIDUNG_REBITSCHLORENZ"
+    ]
+   }
+  ],
+  "massiv_177_lord_howe_island": [
+   {
+    "ort": 2,
+    "name": "Winklestein's Steeple",
+    "feld": 207,
+    "ab": 1964,
+    "lage": "Felsnadel im Südostgrat",
+    "lage_en": "Rock needle on the southeast ridge",
+    "de": "{Name}-Nadel",
+    "en": "{Name}'s Steeple",
+    "routen": [
+     "ROUTE_BALLS_PYRAMID_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+     "ATTEMPT_BALLS_PYRAMID_1964_015",
+     "MM_NEU_BALLS_PYRAMID_UEBERSCHREITUNG"
+    ]
+   }
+  ],
+  "massiv_179_high_hindu_kush_noshaq": [
+   {
+    "ort": 70,
+    "name": "Felsstufe im Ostgrat",
+    "feld": 80502,
+    "de": "{Name}-Stufe",
+    "en": "{Name} Step",
+    "routen": [
+     "ROUTE_MX_KOH_I_SPURDITSCH_RIDGE_FROM_WARG_FIRST_ASCENT_ROUTE"
+    ]
+   },
+   {
+    "ort": 229,
+    "name": "Steilstufe unter der Wechte",
+    "feld": 325792,
+    "de": "{Name}-Stufe",
+    "en": "{Name} Step",
+    "routen": [
+     "ROUTE_UDREN_ZOM_SOUTH_PEAK_ROUTE"
+    ]
+   },
+   {
+    "ort": 232,
+    "name": "Unterer Westsporn",
+    "feld": 311478,
+    "de": "{Name}-Sporn",
+    "en": "{Name} Spur",
+    "routen": [
+     "MM_NEU_UDREN_ZOM_WESTSEITE_1971"
+    ]
+   },
+   {
+    "ort": 233,
+    "name": "Oberer Westsporn",
+    "feld": 643139,
+    "de": "{Name}-Sporn",
+    "en": "{Name} Spur",
+    "routen": [
+     "MM_NEU_UDREN_ZOM_WESTSEITE_1971"
+    ]
+   },
+   {
+    "ort": 255,
+    "name": "Schulter im Nordgrat",
+    "feld": 649464,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_AKHER_CHIOH_NORDGRAT_1977"
+    ]
+   },
+   {
+    "ort": 260,
+    "name": "Unterer Pfeiler am Akher Chioh",
+    "feld": 387092,
+    "de": "{Name}-Pfeiler",
+    "en": "{Name} Pillar",
+    "routen": [
+     "MM_NEU_AKHER_CHIOH_WESTPFEILER_1977"
+    ]
+   },
+   {
+    "ort": 261,
+    "name": "Oberer Pfeiler am Akher Chioh",
+    "feld": 387588,
+    "de": "{Name}-Pfeiler",
+    "en": "{Name} Pillar",
+    "routen": [
+     "MM_NEU_AKHER_CHIOH_WESTPFEILER_1977"
+    ]
+   },
+   {
+    "ort": 299,
+    "name": "Südschulter des Kishmi Khan",
+    "feld": 433454,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_KOH_I_KISHMI_KHAN_UEBER_M2_1970"
+    ]
+   },
+   {
+    "ort": 368,
+    "name": "Unterer Pfeiler am Shakawr",
+    "feld": 516261,
+    "de": "{Name}-Pfeiler",
+    "en": "{Name} Pillar",
+    "routen": [
+     "MM_NEU_SHAKAWR_LINKER_NORDPFEILER_1977"
+    ]
+   },
+   {
+    "ort": 370,
+    "name": "Oberer Pfeiler am Shakawr",
+    "feld": 678201,
+    "de": "{Name}-Pfeiler",
+    "en": "{Name} Pillar",
+    "routen": [
+     "MM_NEU_SHAKAWR_LINKER_NORDPFEILER_1977"
+    ]
+   },
+   {
+    "ort": 374,
+    "name": "Schulter im Westgrat",
+    "feld": 520102,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_SHAKAWR_RECHTER_NORDPFEILER_1977"
+    ]
+   },
+   {
+    "ort": 393,
+    "name": "Westschulter",
+    "feld": 687264,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_MX_KOH_I_MANDARAS_FIRST_ASCENT_ROUTE"
+    ]
+   },
+   {
+    "ort": 399,
+    "name": "Unterer Pfeiler am Koh-i-Mandaras",
+    "feld": 683687,
+    "de": "{Name}-Pfeiler",
+    "en": "{Name} Pillar",
+    "routen": [
+     "MM_NEU_KOH_I_MANDARAS_NORDWAND_KING_ZAWADA_1977",
+     "MM_NEU_KOH_I_MANDARAS_NORDWAND_JASINSKI_1977"
+    ]
+   }
+  ],
+  "massiv_18_kaisergebirge": [
+   {
+    "ort": 7,
+    "name": "Einstiegsband der Dülferführe in der Steinernen Rinne",
+    "feld": 72588,
+    "ab": 1913
+   },
+   {
+    "ort": 9,
+    "name": "Oppelband",
+    "feld": 73124,
+    "ab": 1908,
+    "de": "{Name}-Band",
+    "en": "{Name} Ledge"
+   },
+   {
+    "ort": 63,
+    "name": "Dülfer-Quergang",
+    "feld": 72625,
+    "ab": 1912,
+    "de": "{Name}-Quergang",
+    "en": "{Name} Traverse",
+    "routen": [
+     "ROUTE_FLEISCHBANK_EAST_FACE_DUELFER_ROUTE",
+     "ROUTE_FLEISCHBANK_EAST_FACE_VERTICAL_TANGO",
+     "ROUTE_FLEISCHBANK_EAST_FACE_SCHOEN_WARS",
+     "ROUTE_FLEISCHBANK_EAST_FACE_DELIRIUM"
+    ]
+   },
+   {
+    "ort": 64,
+    "name": "Rossi-Überhang",
+    "feld": 73804,
+    "ab": 1925,
+    "de": "{Name}-Überhang",
+    "en": "{Name} Overhang",
+    "routen": [
+     "ROUTE_FLEISCHBANK_EAST_FACE_LONG_SHOAT",
+     "MM_NEU_FLEISCHBANK_WIESSNER_ROSSI",
+     "MM_NEU_FLEISCHBANK_SUEDOSTVERSCHNEIDUNG"
+    ]
+   },
+   {
+    "ort": 66,
+    "name": "Botzong-Kamin",
+    "feld": 73138,
+    "ab": 1895,
+    "de": "{Name}-Kamin",
+    "en": "{Name} Chimney",
+    "routen": [
+     "MM_NEU_PREDIGTSTUHL_ABSTIEG"
+    ]
+   }
+  ],
+  "massiv_197_academy_of_sciences_range": [
+   {
+    "ort": 6,
+    "name": "Südostschulter",
+    "feld": 46291,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_ISMOIL_SOMONI_GRUSINEN_1955",
+     "MM_NEU_ISMOIL_SOMONI_SUEDGRAT_TAMM_1961",
+     "MM_NEU_ISMOIL_SOMONI_RIPPE_PIK_RUSSLAND",
+     "MM_NEU_ISMOIL_SOMONI_ARMEE_1965",
+     "MM_NEU_ISMOIL_SOMONI_SUEDOSTGRAT_KUSTOWSKI_1967",
+     "MM_NEU_ISMOIL_SOMONI_TRAVERSE_GARMO_KUSMIN_1969",
+     "MM_NEU_ISMOIL_SOMONI_SUEDOSTSPORN_LUNJAKOW_1987"
+    ]
+   },
+   {
+    "ort": 13,
+    "name": "Buckel Kamel auf der Borodkin-Rippe",
+    "feld": 4250,
+    "ab": 1968,
+    "lage": "Buckel Kamel auf der Rippe zum Firnplateau",
+    "lage_en": "The Camel hump on the rib to the firn plateau"
+   },
+   {
+    "ort": 20,
+    "name": "Waliew: Ende der Felsrinne 5300",
+    "feld": 48105,
+    "ab": 1980,
+    "lage": "Ende der Felsrinne, 5.294 m",
+    "lage_en": "Top of the rock gully, 5,294 m"
+   },
+   {
+    "ort": 21,
+    "name": "Waliew: Platten 6000",
+    "feld": 43118,
+    "ab": 1980,
+    "lage": "Platten, 5.994 m",
+    "lage_en": "Slabs, 5,994 m"
+   },
+   {
+    "ort": 22,
+    "name": "Waliew: Quarzband",
+    "feld": 40036,
+    "ab": 1980,
+    "lage": "Quarzband, 6.693 m",
+    "lage_en": "Quartz band, 6,693 m"
+   },
+   {
+    "ort": 23,
+    "name": "Waliew: Kopf der Bastion",
+    "feld": 36461,
+    "ab": 1980,
+    "lage": "Kopf der Bastion, 7.097 m",
+    "lage_en": "Top of the bastion, 7,097 m"
+   },
+   {
+    "ort": 29,
+    "name": "Breite Rinne",
+    "feld": 55183,
+    "de": "{Name}-Rinne",
+    "en": "{Name} Gully",
+    "routen": [
+     "MM_NEU_ISMOIL_SOMONI_GRUSINEN_1955"
+    ]
+   },
+   {
+    "ort": 30,
+    "name": "Sporn zum Pik Kuibyschew",
+    "feld": 36874,
+    "de": "{Name}-Sporn",
+    "en": "{Name} Spur",
+    "routen": [
+     "MM_NEU_ISMOIL_SOMONI_KUIBYSCHEW_1957"
+    ]
+   },
+   {
+    "ort": 33,
+    "name": "Fuß des Kusmin-Sporns",
+    "feld": 52998
+   },
+   {
+    "ort": 34,
+    "name": "Kusmin-Sporn Mitte",
+    "feld": 39904
+   },
+   {
+    "ort": 35,
+    "name": "Kusmin-Sporn Kopf",
+    "feld": 30423
+   },
+   {
+    "ort": 38,
+    "name": "Myslowski: Wandfuß",
+    "feld": 45467,
+    "ab": 1968,
+    "lage": "Wandfuß, 4.993 m",
+    "lage_en": "Foot of the face, 4,993 m"
+   },
+   {
+    "ort": 39,
+    "name": "Myslowski: Wandmitte",
+    "feld": 37961,
+    "ab": 1968,
+    "lage": "Wandmitte, 5.893 m",
+    "lage_en": "Middle of the face, 5,893 m"
+   },
+   {
+    "ort": 40,
+    "name": "Myslowski: Ausstieg",
+    "feld": 31086,
+    "ab": 1968,
+    "lage": "Ausstieg, 6.645 m",
+    "lage_en": "Exit, 6,645 m"
+   },
+   {
+    "ort": 42,
+    "name": "Bessubkin-Sporn unten",
+    "feld": 6783,
+    "ab": 1971,
+    "lage": "Nordsporn unten",
+    "lage_en": "Lower north spur"
+   },
+   {
+    "ort": 43,
+    "name": "Bessubkin-Sporn oben",
+    "feld": 10230,
+    "ab": 1971,
+    "lage": "Nordsporn oben",
+    "lage_en": "Upper north spur"
+   },
+   {
+    "ort": 44,
+    "name": "Borissjonok: Einstieg",
+    "feld": 24836,
+    "ab": 1972,
+    "lage": "Einstieg, 5.104 m",
+    "lage_en": "Start, 5,104 m"
+   },
+   {
+    "ort": 50,
+    "name": "Kustowski: Dreieckspitze",
+    "feld": 42021,
+    "ab": 1967,
+    "lage": "Dreieckspitze, 6.092 m",
+    "lage_en": "Top of the triangle, 6,092 m"
+   },
+   {
+    "ort": 53,
+    "name": "Kustowski: Vorbau 7300",
+    "feld": 33926,
+    "ab": 1967,
+    "lage": "Vorbau, 7.293 m",
+    "lage_en": "Lower buttress, 7,293 m"
+   },
+   {
+    "ort": 57,
+    "name": "Nepomnjaschtschi: Dach",
+    "feld": 219243,
+    "ab": 1977,
+    "lage": "Dach, 6.995 m",
+    "lage_en": "Roof, 6,995 m"
+   },
+   {
+    "ort": 66,
+    "name": "Budanow: Sporn Fuß",
+    "feld": 46622,
+    "ab": 1966,
+    "lage": "Sporn Fuß, 4.996 m",
+    "lage_en": "Foot of the spur, 4,996 m"
+   },
+   {
+    "ort": 67,
+    "name": "Budanow: Sporn Kopf",
+    "feld": 43704,
+    "ab": 1966,
+    "lage": "Sporn Kopf, 5.592 m",
+    "lage_en": "Top of the spur, 5,592 m"
+   },
+   {
+    "ort": 68,
+    "name": "Onischtschenko: Sporn Fuß",
+    "feld": 45465,
+    "ab": 1970,
+    "lage": "Sporn Fuß, 4.993 m",
+    "lage_en": "Foot of the spur, 4,993 m"
+   },
+   {
+    "ort": 69,
+    "name": "Onischtschenko: Sporn Mitte",
+    "feld": 37870,
+    "ab": 1970,
+    "lage": "Sporn Mitte, 5.894 m",
+    "lage_en": "Middle of the spur, 5,894 m"
+   },
+   {
+    "ort": 70,
+    "name": "Onischtschenko: Sporn Kopf",
+    "feld": 30427,
+    "ab": 1970,
+    "lage": "Sporn Kopf, 6.596 m",
+    "lage_en": "Top of the spur, 6,596 m"
+   },
+   {
+    "ort": 71,
+    "name": "Woronin: Sporn Fuß",
+    "feld": 30478,
+    "ab": 1970,
+    "lage": "Sporn Fuß, 5.003 m",
+    "lage_en": "Foot of the spur, 5,003 m"
+   },
+   {
+    "ort": 72,
+    "name": "Woronin: Sporn Kopf",
+    "feld": 33787,
+    "ab": 1970,
+    "lage": "Sporn Kopf, 6.001 m",
+    "lage_en": "Top of the spur, 6,001 m"
+   },
+   {
+    "ort": 77,
+    "name": "Getman: Nordrippe",
+    "feld": 4242,
+    "ab": 1971,
+    "lage": "Nordrippe, 5.405 m",
+    "lage_en": "North rib, 5,405 m"
+   },
+   {
+    "ort": 86,
+    "name": "Tschorny: Sporn Fuß",
+    "feld": 4784,
+    "ab": 1976,
+    "lage": "Sporn Fuß, 4.892 m",
+    "lage_en": "Foot of the spur, 4,892 m"
+   },
+   {
+    "ort": 87,
+    "name": "Tschorny: Sporn Mitte",
+    "feld": 223304,
+    "ab": 1976,
+    "lage": "Sporn Mitte, 5.792 m",
+    "lage_en": "Middle of the spur, 5,792 m"
+   },
+   {
+    "ort": 88,
+    "name": "Pelechow: Einstieg",
+    "feld": 45872,
+    "ab": 1977,
+    "lage": "Einstieg, 4.994 m",
+    "lage_en": "Start, 4,994 m"
+   },
+   {
+    "ort": 89,
+    "name": "Pelechow: Wandmitte",
+    "feld": 40615,
+    "ab": 1977,
+    "lage": "Wandmitte, 5.896 m",
+    "lage_en": "Middle of the face, 5,896 m"
+   },
+   {
+    "ort": 90,
+    "name": "Pelechow: Umkehr 6900",
+    "feld": 219213,
+    "ab": 1977,
+    "lage": "Umkehr, 6.898 m",
+    "lage_en": "Turning point, 6,898 m"
+   },
+   {
+    "ort": 91,
+    "name": "Tschunowkin: Wandfuß",
+    "feld": 21445,
+    "ab": 1978,
+    "lage": "Wandfuß, 5.106 m",
+    "lage_en": "Foot of the face, 5,106 m"
+   },
+   {
+    "ort": 92,
+    "name": "Tschunowkin: Wandmitte",
+    "feld": 24453,
+    "ab": 1978,
+    "lage": "Wandmitte, 6.106 m",
+    "lage_en": "Middle of the face, 6,106 m"
+   },
+   {
+    "ort": 93,
+    "name": "Tschunowkin: Ausstieg",
+    "feld": 26416,
+    "ab": 1978,
+    "lage": "Ausstieg, 6.904 m",
+    "lage_en": "Exit, 6,904 m"
+   },
+   {
+    "ort": 94,
+    "name": "Putinzew: Wandfuß",
+    "feld": 18464,
+    "ab": 1978,
+    "lage": "Wandfuß, 5.106 m",
+    "lage_en": "Foot of the face, 5,106 m"
+   },
+   {
+    "ort": 95,
+    "name": "Putinzew: Wandmitte",
+    "feld": 20152,
+    "ab": 1978,
+    "lage": "Wandmitte, 6.194 m",
+    "lage_en": "Middle of the face, 6,194 m"
+   },
+   {
+    "ort": 96,
+    "name": "Putinzew: Ausstieg",
+    "feld": 23131,
+    "ab": 1978,
+    "lage": "Ausstieg, 7.005 m",
+    "lage_en": "Exit, 7,005 m"
+   },
+   {
+    "ort": 97,
+    "name": "Neworotin: Wandfuß",
+    "feld": 38751,
+    "ab": 1979,
+    "lage": "Wandfuß, 5.047 m",
+    "lage_en": "Foot of the face, 5,047 m"
+   },
+   {
+    "ort": 98,
+    "name": "Neworotin: Wandmitte",
+    "feld": 221236,
+    "ab": 1979,
+    "lage": "Wandmitte, 5.897 m",
+    "lage_en": "Middle of the face, 5,897 m"
+   },
+   {
+    "ort": 99,
+    "name": "Neworotin: Schulter",
+    "feld": 26835,
+    "ab": 1979,
+    "lage": "Schulter, 6.643 m",
+    "lage_en": "Shoulder, 6,643 m"
+   },
+   {
+    "ort": 100,
+    "name": "Solonnikow: Wandfuß",
+    "feld": 47287,
+    "ab": 1981,
+    "lage": "Wandfuß, 5.046 m",
+    "lage_en": "Foot of the face, 5,046 m"
+   },
+   {
+    "ort": 101,
+    "name": "Solonnikow: Dreieck",
+    "feld": 42730,
+    "ab": 1981,
+    "lage": "Dreieck, 5.893 m",
+    "lage_en": "Triangle, 5,893 m"
+   },
+   {
+    "ort": 102,
+    "name": "Solonnikow: Bastion",
+    "feld": 219165,
+    "ab": 1981,
+    "lage": "Bastion, 6.794 m",
+    "lage_en": "Bastion, 6,794 m"
+   },
+   {
+    "ort": 103,
+    "name": "Solonnikow: Kopf der Bastion",
+    "feld": 34222,
+    "ab": 1981,
+    "lage": "Kopf der Bastion, 7.197 m",
+    "lage_en": "Top of the bastion, 7,197 m"
+   },
+   {
+    "ort": 104,
+    "name": "Lunjakow: am Stalin-Gletscher",
+    "feld": 66199,
+    "ab": 1987,
+    "lage": "Am Stalin-Gletscher, 5.507 m",
+    "lage_en": "By the Stalin glacier, 5,507 m"
+   },
+   {
+    "ort": 105,
+    "name": "Lunjakow: Sporn",
+    "feld": 62335,
+    "ab": 1987,
+    "lage": "Sporn, 5.892 m",
+    "lage_en": "Spur, 5,892 m"
+   },
+   {
+    "ort": 106,
+    "name": "Tschotschia: Wandfuß",
+    "feld": 4584,
+    "ab": 1988,
+    "lage": "Wandfuß, 4.905 m",
+    "lage_en": "Foot of the face, 4,905 m"
+   },
+   {
+    "ort": 107,
+    "name": "Tschotschia: Wand",
+    "feld": 9289,
+    "ab": 1988,
+    "lage": "Wand, 5.858 m",
+    "lage_en": "Face, 5,858 m"
+   },
+   {
+    "ort": 108,
+    "name": "Tschotschia: Nordgrat",
+    "feld": 16093,
+    "ab": 1988,
+    "lage": "Nordgrat, 6.596 m",
+    "lage_en": "North ridge, 6,596 m"
+   },
+   {
+    "ort": 136,
+    "name": "Dobrowolski: Sporn Fuß",
+    "feld": 130033,
+    "ab": 1966,
+    "lage": "Sporn Fuß, 5.492 m",
+    "lage_en": "Foot of the spur, 5,492 m"
+   },
+   {
+    "ort": 137,
+    "name": "Dobrowolski: Sporn oben",
+    "feld": 229573,
+    "ab": 1966,
+    "lage": "Sporn oben, 6.196 m",
+    "lage_en": "Upper spur, 6,196 m"
+   },
+   {
+    "ort": 143,
+    "name": "Chazkewitsch: Wandfuß",
+    "feld": 120722,
+    "ab": 1974,
+    "lage": "Wandfuß, 5.645 m",
+    "lage_en": "Foot of the face, 5,645 m"
+   },
+   {
+    "ort": 144,
+    "name": "Chazkewitsch: Wandmitte",
+    "feld": 227607,
+    "ab": 1974,
+    "lage": "Wandmitte, 6.197 m",
+    "lage_en": "Middle of the face, 6,197 m"
+   },
+   {
+    "ort": 145,
+    "name": "Chazkewitsch: Wandende 6700",
+    "feld": 119739,
+    "ab": 1974,
+    "lage": "Wandende, 6.705 m",
+    "lage_en": "Top of the face, 6,705 m"
+   },
+   {
+    "ort": 146,
+    "name": "Putinzew: Pfeilerfuß",
+    "feld": 123165,
+    "ab": 1978,
+    "lage": "Pfeilerfuß, 5.543 m",
+    "lage_en": "Foot of the pillar, 5,543 m"
+   },
+   {
+    "ort": 147,
+    "name": "Putinzew: Pfeilermitte",
+    "feld": 123020,
+    "ab": 1978,
+    "lage": "Pfeilermitte, 6.092 m",
+    "lage_en": "Middle of the pillar, 6,092 m"
+   },
+   {
+    "ort": 148,
+    "name": "Putinzew: Pfeilerkopf",
+    "feld": 228022,
+    "ab": 1978,
+    "lage": "Pfeilerkopf, 6.694 m",
+    "lage_en": "Top of the pillar, 6,694 m"
+   },
+   {
+    "ort": 152,
+    "name": "Markelow: Gratfuß",
+    "feld": 141004,
+    "ab": 1984,
+    "lage": "Gratfuß, 4.507 m",
+    "lage_en": "Foot of the ridge, 4,507 m"
+   },
+   {
+    "ort": 154,
+    "name": "Markelow: Felsturm",
+    "feld": 135126,
+    "ab": 1984,
+    "lage": "Felsturm, 5.612 m",
+    "lage_en": "Rock tower, 5,612 m"
+   },
+   {
+    "ort": 160,
+    "name": "Tschotschia: Wandbeginn 6150",
+    "feld": 229526,
+    "ab": 1988,
+    "lage": "Wandbeginn, 6.142 m",
+    "lage_en": "Start of the face, 6,142 m"
+   },
+   {
+    "ort": 161,
+    "name": "Dangadse: Wandfuß",
+    "feld": 135541,
+    "ab": 1973,
+    "lage": "Wandfuß, 5.556 m",
+    "lage_en": "Foot of the face, 5,556 m"
+   },
+   {
+    "ort": 162,
+    "name": "Dangadse: Wandmitte",
+    "feld": 130802,
+    "ab": 1973,
+    "lage": "Wandmitte, 5.996 m",
+    "lage_en": "Middle of the face, 5,996 m"
+   },
+   {
+    "ort": 168,
+    "name": "Seliwanow: Hangfuß",
+    "feld": 136568,
+    "ab": 1988,
+    "lage": "Hangfuß, 5.445 m",
+    "lage_en": "Foot of the slope, 5,445 m"
+   },
+   {
+    "ort": 173,
+    "name": "Olcha: Lager 5400",
+    "feld": 135137,
+    "ab": 2018,
+    "lage": "Lager, 5.447 m",
+    "lage_en": "Camp, 5,447 m"
+   },
+   {
+    "ort": 182,
+    "name": "Popenko: Wandfuß",
+    "feld": 133858,
+    "ab": 1976,
+    "lage": "Wandfuß, 5.606 m",
+    "lage_en": "Foot of the face, 5,606 m"
+   },
+   {
+    "ort": 183,
+    "name": "Popenko: Wandmitte",
+    "feld": 130391,
+    "ab": 1976,
+    "lage": "Wandmitte, 6.106 m",
+    "lage_en": "Middle of the face, 6,106 m"
+   },
+   {
+    "ort": 184,
+    "name": "Popenko: Ausstieg",
+    "feld": 128284,
+    "ab": 1976,
+    "lage": "Ausstieg, 6.606 m",
+    "lage_en": "Exit, 6,606 m"
+   }
+  ],
+  "massiv_19_berchtesgadener_alpen": [
+   {
+    "ort": 195,
+    "name": "Schöllhornplatte",
+    "feld": 292192,
+    "ab": 1890,
+    "de": "{Name}-Platte",
+    "en": "{Name} Slab",
+    "routen": [
+     "MM_NEU_WATZMANN_KEDERBACHERWEG"
+    ]
+   }
+  ],
+  "massiv_201_kongur_shan_muztagh_ata": [
+   {
+    "ort": 25,
+    "name": "Umkehr Hedin um 6280",
+    "feld": 39323,
+    "ab": 1894
+   },
+   {
+    "ort": 26,
+    "name": "Nordschulter",
+    "feld": 42363,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_MUZTAGH_ATA_NORDGRAT_VERSUCHE"
+    ]
+   }
+  ],
+  "massiv_207_shakhdara_range": [
+   {
+    "ort": 10,
+    "name": "Wandstufe im Nordgrat",
+    "feld": 59116,
+    "de": "{Name}-Stufe",
+    "en": "{Name} Step",
+    "routen": [
+     "MM_NEU_ENGELS_PEAK_NORDGRAT_1964"
+    ]
+   },
+   {
+    "ort": 19,
+    "name": "Turm unter dem Ostgrat",
+    "feld": 59274,
+    "de": "{Name}-Turm",
+    "en": "{Name} Tower",
+    "routen": [
+     "MM_NEU_ENGELS_PEAK_OSTWAND_MALZEW_1972"
+    ]
+   },
+   {
+    "ort": 24,
+    "name": "Gaas: Wandfuß",
+    "feld": 8766,
+    "ab": 1974,
+    "lage": "Wandfuß, 5.300 m",
+    "lage_en": "Foot of the face, 5,300 m"
+   },
+   {
+    "ort": 25,
+    "name": "Gaas: Wandmitte",
+    "feld": 9495,
+    "ab": 1974,
+    "lage": "Wandmitte, 5.850 m",
+    "lage_en": "Middle of the face, 5,850 m"
+   },
+   {
+    "ort": 26,
+    "name": "Gaas: oberer Wandteil",
+    "feld": 9997,
+    "ab": 1974,
+    "lage": "Oberer Wandteil, 6.200 m",
+    "lage_en": "Upper face, 6,200 m"
+   },
+   {
+    "ort": 27,
+    "name": "Tschunowkin: Wandfuß",
+    "feld": 7981,
+    "ab": 1971,
+    "lage": "Wandfuß, 5.200 m",
+    "lage_en": "Foot of the face, 5,200 m"
+   },
+   {
+    "ort": 28,
+    "name": "Tschunowkin: Pfeilermitte",
+    "feld": 58985,
+    "ab": 1971,
+    "lage": "Pfeilermitte, 5.750 m",
+    "lage_en": "Middle of the pillar, 5,750 m"
+   },
+   {
+    "ort": 29,
+    "name": "Tschunowkin: Pfeilerkopf",
+    "feld": 59324,
+    "ab": 1971,
+    "lage": "Pfeilerkopf, 6.200 m",
+    "lage_en": "Top of the pillar, 6,200 m"
+   },
+   {
+    "ort": 30,
+    "name": "Jefimow: Wandfuß",
+    "feld": 7664,
+    "ab": 1982,
+    "lage": "Wandfuß, 5.200 m",
+    "lage_en": "Foot of the face, 5,200 m"
+   },
+   {
+    "ort": 31,
+    "name": "Jefimow: Wandmitte",
+    "feld": 8406,
+    "ab": 1982,
+    "lage": "Wandmitte, 5.750 m",
+    "lage_en": "Middle of the face, 5,750 m"
+   },
+   {
+    "ort": 32,
+    "name": "Jefimow: unter dem Grat",
+    "feld": 9449,
+    "ab": 1982,
+    "lage": "Unter dem Grat, 6.200 m",
+    "lage_en": "Below the ridge, 6,200 m"
+   },
+   {
+    "ort": 33,
+    "name": "Romanow: Bergschrund",
+    "feld": 63860,
+    "ab": 1968,
+    "lage": "Bergschrund, 5.300 m",
+    "lage_en": "Bergschrund, 5,300 m"
+   },
+   {
+    "ort": 34,
+    "name": "Romanow: Innenwinkel und Schneedach",
+    "feld": 58928,
+    "ab": 1968,
+    "lage": "Innenwinkel und Schneedach, 5.650 m",
+    "lage_en": "Corner and snow roof, 5,650 m"
+   },
+   {
+    "ort": 35,
+    "name": "Romanow: Marmorgürtel",
+    "feld": 59249,
+    "ab": 1968,
+    "lage": "Marmorgürtel, 6.050 m",
+    "lage_en": "Marble band, 6,050 m"
+   },
+   {
+    "ort": 36,
+    "name": "Romanow: Ausstieg auf den Hauptkamm",
+    "feld": 69309,
+    "ab": 1968,
+    "lage": "Ausstieg auf den Hauptkamm, 6.400 m",
+    "lage_en": "Exit onto the main crest, 6,400 m"
+   },
+   {
+    "ort": 38,
+    "name": "Kawunenko: Wandbiwaks",
+    "feld": 58940,
+    "ab": 1971,
+    "lage": "Wandbiwaks, 5.700 m",
+    "lage_en": "Bivouacs in the face, 5,700 m"
+   },
+   {
+    "ort": 39,
+    "name": "Kawunenko: Gürtel im oberen Wandteil",
+    "feld": 59279,
+    "ab": 1971,
+    "lage": "Gürtel im oberen Wandteil, 6.100 m",
+    "lage_en": "Band in the upper face, 6,100 m"
+   },
+   {
+    "ort": 42,
+    "name": "Nepomnjaschtschi: Wandfuß",
+    "feld": 7845,
+    "ab": 1973,
+    "lage": "Wandfuß, 5.200 m",
+    "lage_en": "Foot of the face, 5,200 m"
+   },
+   {
+    "ort": 43,
+    "name": "Nepomnjaschtschi: Wandmitte",
+    "feld": 59028,
+    "ab": 1973,
+    "lage": "Wandmitte, 5.800 m",
+    "lage_en": "Middle of the face, 5,800 m"
+   },
+   {
+    "ort": 44,
+    "name": "Nepomnjaschtschi: oben",
+    "feld": 67230,
+    "ab": 1973,
+    "lage": "Oben, 6.250 m",
+    "lage_en": "Upper part, 6,250 m"
+   },
+   {
+    "ort": 45,
+    "name": "Schacht: Wandfuß",
+    "feld": 66890,
+    "ab": 1972,
+    "lage": "Wandfuß, 5.450 m",
+    "lage_en": "Foot of the face, 5,450 m"
+   },
+   {
+    "ort": 46,
+    "name": "Schacht: Mitte",
+    "feld": 12838,
+    "ab": 1972,
+    "lage": "Mitte, 5.800 m",
+    "lage_en": "Middle, 5,800 m"
+   },
+   {
+    "ort": 47,
+    "name": "Schacht: oben",
+    "feld": 10449,
+    "ab": 1972,
+    "lage": "Oben, 6.250 m",
+    "lage_en": "Upper part, 6,250 m"
+   },
+   {
+    "ort": 50,
+    "name": "Westschulter",
+    "feld": 11485,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_ENGELS_PEAK_ZURGWAND"
+    ]
+   },
+   {
+    "ort": 66,
+    "name": "Schitenew: unterer Pfeiler",
+    "feld": 56504,
+    "ab": 1970,
+    "lage": "Unterer Pfeiler, 5.600 m",
+    "lage_en": "Lower pillar, 5,600 m"
+   },
+   {
+    "ort": 67,
+    "name": "Schitenew: Wandmitte",
+    "feld": 57205,
+    "ab": 1970,
+    "lage": "Wandmitte, 6.050 m",
+    "lage_en": "Middle of the face, 6,050 m"
+   },
+   {
+    "ort": 68,
+    "name": "Schitenew: Ausstieg",
+    "feld": 12829,
+    "ab": 1970,
+    "lage": "Ausstieg, 6.450 m",
+    "lage_en": "Exit, 6,450 m"
+   },
+   {
+    "ort": 69,
+    "name": "Schewtschenko: unter dem Band",
+    "feld": 56568,
+    "ab": 1976,
+    "lage": "Unter dem Band, 5.650 m",
+    "lage_en": "Below the band, 5,650 m"
+   },
+   {
+    "ort": 70,
+    "name": "Schewtschenko: Felsband Fernseher",
+    "feld": 57231,
+    "ab": 1976,
+    "lage": "Felsband Fernseher, 6.100 m",
+    "lage_en": "Rock band called the Television, 6,100 m"
+   },
+   {
+    "ort": 71,
+    "name": "Schewtschenko: weißes Quarzband",
+    "feld": 57488,
+    "ab": 1976,
+    "lage": "Weißes Quarzband, 6.450 m",
+    "lage_en": "White quartz band, 6,450 m"
+   },
+   {
+    "ort": 72,
+    "name": "Solonnikow: Kamineinstieg",
+    "feld": 56563,
+    "ab": 1982,
+    "lage": "Kamineinstieg, 5.650 m",
+    "lage_en": "Start of the chimney, 5,650 m"
+   },
+   {
+    "ort": 73,
+    "name": "Solonnikow: im Kamin",
+    "feld": 57240,
+    "ab": 1982,
+    "lage": "Im Kamin, 6.100 m",
+    "lage_en": "In the chimney, 6,100 m"
+   },
+   {
+    "ort": 74,
+    "name": "Solonnikow: Kaminausstieg",
+    "feld": 57490,
+    "ab": 1982,
+    "lage": "Kaminausstieg, 6.450 m",
+    "lage_en": "Top of the chimney, 6,450 m"
+   },
+   {
+    "ort": 75,
+    "name": "Boiko: Nase über dem Bergschrund",
+    "feld": 10886,
+    "ab": 1976,
+    "lage": "Nase über dem Bergschrund, 5.400 m",
+    "lage_en": "Nose above the bergschrund, 5,400 m"
+   },
+   {
+    "ort": 76,
+    "name": "Boiko: über den Steilstufen",
+    "feld": 56580,
+    "ab": 1976,
+    "lage": "Über den Steilstufen, 5.650 m",
+    "lage_en": "Above the steep steps, 5,650 m"
+   },
+   {
+    "ort": 77,
+    "name": "Boiko: auf dem Nordwestgrat",
+    "feld": 11893,
+    "ab": 1976,
+    "lage": "Auf dem Nordwestgrat, 5.950 m",
+    "lage_en": "On the northwest ridge, 5,950 m"
+   },
+   {
+    "ort": 78,
+    "name": "Boiko: Eisflanken",
+    "feld": 12712,
+    "ab": 1976,
+    "lage": "Eisflanken, 6.300 m",
+    "lage_en": "Ice flanks, 6,300 m"
+   },
+   {
+    "ort": 79,
+    "name": "Prudnikow: Fuß der Kante",
+    "feld": 63093,
+    "ab": 1961
+   },
+   {
+    "ort": 80,
+    "name": "Prudnikow: Kante Mitte",
+    "feld": 67775,
+    "ab": 1961
+   },
+   {
+    "ort": 81,
+    "name": "Prudnikow: Kante oben",
+    "feld": 12496,
+    "ab": 1961
+   },
+   {
+    "ort": 82,
+    "name": "Kawunenko: Wandfuß",
+    "feld": 19129,
+    "ab": 1971,
+    "lage": "Wandfuß, 5.500 m",
+    "lage_en": "Foot of the face, 5,500 m"
+   },
+   {
+    "ort": 83,
+    "name": "Kawunenko: Mitte",
+    "feld": 16025,
+    "ab": 1971,
+    "lage": "Mitte, 6.050 m",
+    "lage_en": "Middle, 6,050 m"
+   }
+  ],
+  "massiv_215_trans_alay_range": [
+   {
+    "ort": 12,
+    "name": "Lipkin-Felsen: Plateau 5200",
+    "feld": 16697
+   },
+   {
+    "ort": 13,
+    "name": "Firnabsatz über den Lipkin-Felsen",
+    "feld": 22947
+   },
+   {
+    "ort": 16,
+    "name": "Am Fuß der Lipkin-Felsen",
+    "feld": 9500
+   },
+   {
+    "ort": 22,
+    "name": "Arkin: Wandende 6900",
+    "feld": 41829,
+    "ab": 1960
+   },
+   {
+    "ort": 28,
+    "name": "Eisbruch westlich der Lipkin-Felsen",
+    "feld": 24566
+   },
+   {
+    "ort": 30,
+    "name": "Razek: Ostgrat erreicht",
+    "feld": 36260,
+    "ab": 1950
+   },
+   {
+    "ort": 39,
+    "name": "Oktjabrski: Südwestgrat",
+    "feld": 64903,
+    "ab": 1955
+   },
+   {
+    "ort": 60,
+    "name": "Gendarm der Südwestrippe",
+    "feld": 45373,
+    "de": "{Name}-Gendarm",
+    "en": "{Name} Gendarme",
+    "routen": [
+     "MM_NEU_LENIN_PEAK_SW_RIPPE_WESTGRAT_LEBEDEW_2012"
+    ]
+   },
+   {
+    "ort": 63,
+    "name": "Schukow: Südwestkante unten",
+    "feld": 73337,
+    "ab": 1967,
+    "lage": "Südwestkante unten, 5.508 m",
+    "lage_en": "Lower southwest arête, 5,508 m"
+   },
+   {
+    "ort": 64,
+    "name": "Schukow: Südwestkante oben",
+    "feld": 69746,
+    "ab": 1967,
+    "lage": "Südwestkante oben, 6.233 m",
+    "lage_en": "Upper southwest arête, 6,233 m"
+   }
+  ],
+  "massiv_217_yazgulem_range": [
+   {
+    "ort": 9,
+    "name": "Südostschulter",
+    "feld": 18472,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "MM_NEU_INDEPENDENCE_PEAK_SUEDOSTSCHULTER_1960",
+     "MM_NEU_INDEPENDENCE_PEAK_SO_WAND_SAIDLER_1979"
+    ]
+   },
+   {
+    "ort": 11,
+    "name": "Myschljajew: Wandfuß",
+    "feld": 8452,
+    "ab": 1962
+   },
+   {
+    "ort": 12,
+    "name": "Myschljajew: Felsgürtel",
+    "feld": 10727,
+    "ab": 1962
+   },
+   {
+    "ort": 13,
+    "name": "Myschljajew: Kante zur Nordostwand",
+    "feld": 12571,
+    "ab": 1962
+   },
+   {
+    "ort": 15,
+    "name": "Tschunowkin: Bergschrund",
+    "feld": 9375,
+    "ab": 1979,
+    "lage": "Bergschrund, 5.498 m",
+    "lage_en": "Bergschrund, 5,498 m"
+   },
+   {
+    "ort": 16,
+    "name": "Tschunowkin: Ende der Mittelwand",
+    "feld": 12040,
+    "ab": 1979,
+    "lage": "Ende der Mittelwand, 6.230 m",
+    "lage_en": "Top of the middle face, 6,230 m"
+   },
+   {
+    "ort": 17,
+    "name": "Tschunowkin: Ausstieg auf den Kamm",
+    "feld": 13726,
+    "ab": 1979,
+    "lage": "Ausstieg auf den Kamm, 6.680 m",
+    "lage_en": "Exit onto the crest, 6,680 m"
+   },
+   {
+    "ort": 19,
+    "name": "Putinzew: Wandfuß",
+    "feld": 9953,
+    "ab": 1979,
+    "lage": "Wandfuß, 5.485 m",
+    "lage_en": "Foot of the face, 5,485 m"
+   },
+   {
+    "ort": 20,
+    "name": "Putinzew: Wandmitte",
+    "feld": 12036,
+    "ab": 1979,
+    "lage": "Wandmitte, 6.004 m",
+    "lage_en": "Middle of the face, 6,004 m"
+   },
+   {
+    "ort": 21,
+    "name": "Putinzew: Pfeilerkopf",
+    "feld": 13539,
+    "ab": 1979,
+    "lage": "Pfeilerkopf, 6.518 m",
+    "lage_en": "Top of the pillar, 6,518 m"
+   },
+   {
+    "ort": 23,
+    "name": "Tscherewko: Wandfuß",
+    "feld": 11036,
+    "ab": 1988,
+    "lage": "Wandfuß, 5.524 m",
+    "lage_en": "Foot of the face, 5,524 m"
+   },
+   {
+    "ort": 24,
+    "name": "Tscherewko: Dreieck",
+    "feld": 12446,
+    "ab": 1988,
+    "lage": "Dreieck, 5.872 m",
+    "lage_en": "Triangle, 5,872 m"
+   },
+   {
+    "ort": 25,
+    "name": "Tscherewko: Kamin",
+    "feld": 13351,
+    "ab": 1988,
+    "lage": "Kamin, 6.199 m",
+    "lage_en": "Chimney, 6,199 m"
+   },
+   {
+    "ort": 26,
+    "name": "Tscherewko: Firngrat",
+    "feld": 14088,
+    "ab": 1988,
+    "lage": "Firngrat, 6.673 m",
+    "lage_en": "Firn ridge, 6,673 m"
+   },
+   {
+    "ort": 28,
+    "name": "Kondakow: Wandfuß",
+    "feld": 11276,
+    "ab": 1980,
+    "lage": "Wandfuß, 5.613 m",
+    "lage_en": "Foot of the face, 5,613 m"
+   },
+   {
+    "ort": 29,
+    "name": "Kondakow: Wandmitte",
+    "feld": 13340,
+    "ab": 1980,
+    "lage": "Wandmitte, 6.056 m",
+    "lage_en": "Middle of the face, 6,056 m"
+   },
+   {
+    "ort": 30,
+    "name": "Kondakow: oben",
+    "feld": 14557,
+    "ab": 1980,
+    "lage": "Oben, 6.266 m",
+    "lage_en": "Upper part, 6,266 m"
+   },
+   {
+    "ort": 44,
+    "name": "Nekrassow: erste schwarze Wand",
+    "feld": 23584,
+    "ab": 1968,
+    "lage": "Erste schwarze Wand, 5.219 m",
+    "lage_en": "First black wall, 5,219 m"
+   },
+   {
+    "ort": 45,
+    "name": "Nekrassow: zweite schwarze Wand",
+    "feld": 21672,
+    "ab": 1968,
+    "lage": "Zweite schwarze Wand, 5.873 m",
+    "lage_en": "Second black wall, 5,873 m"
+   },
+   {
+    "ort": 48,
+    "name": "Iwanowa: Eishang",
+    "feld": 26397,
+    "ab": 1979,
+    "lage": "Eishang, 5.671 m",
+    "lage_en": "Ice slope, 5,671 m"
+   },
+   {
+    "ort": 49,
+    "name": "Iwanowa: Pfeiler",
+    "feld": 24012,
+    "ab": 1979,
+    "lage": "Pfeiler, 6.034 m",
+    "lage_en": "Pillar, 6,034 m"
+   },
+   {
+    "ort": 52,
+    "name": "Saidler: Wandfuß",
+    "feld": 26925,
+    "ab": 1979,
+    "lage": "Wandfuß, 5.549 m",
+    "lage_en": "Foot of the face, 5,549 m"
+   },
+   {
+    "ort": 54,
+    "name": "Saidler: Schulter",
+    "feld": 18559,
+    "ab": 1979,
+    "lage": "Schulter, 6.598 m",
+    "lage_en": "Shoulder, 6,598 m"
+   },
+   {
+    "ort": 56,
+    "name": "Staroselz: Pfeilerfuß",
+    "feld": 26393,
+    "ab": 1969,
+    "lage": "Pfeilerfuß, 5.283 m",
+    "lage_en": "Foot of the pillar, 5,283 m"
+   },
+   {
+    "ort": 57,
+    "name": "Staroselz: Pfeilerkopf",
+    "feld": 25494,
+    "ab": 1969,
+    "lage": "Pfeilerkopf, 5.868 m",
+    "lage_en": "Top of the pillar, 5,868 m"
+   },
+   {
+    "ort": 58,
+    "name": "Staroselz: Südgrat",
+    "feld": 22196,
+    "ab": 1969,
+    "lage": "Südgrat, 6.485 m",
+    "lage_en": "South ridge, 6,485 m"
+   },
+   {
+    "ort": 60,
+    "name": "Studenin: Wandfuß",
+    "feld": 24668,
+    "ab": 1979,
+    "lage": "Wandfuß, 5.080 m",
+    "lage_en": "Foot of the face, 5,080 m"
+   },
+   {
+    "ort": 61,
+    "name": "Studenin: Wandmitte",
+    "feld": 22955,
+    "ab": 1979,
+    "lage": "Wandmitte, 5.831 m",
+    "lage_en": "Middle of the face, 5,831 m"
+   },
+   {
+    "ort": 62,
+    "name": "Studenin: oben",
+    "feld": 21265,
+    "ab": 1979,
+    "lage": "Oben, 6.495 m",
+    "lage_en": "Upper part, 6,495 m"
+   },
+   {
+    "ort": 64,
+    "name": "Chazkewitsch: Wandfuß",
+    "feld": 20047,
+    "ab": 1977,
+    "lage": "Wandfuß, 5.140 m",
+    "lage_en": "Foot of the face, 5,140 m"
+   },
+   {
+    "ort": 65,
+    "name": "Chazkewitsch: Wandmitte",
+    "feld": 54564,
+    "ab": 1977,
+    "lage": "Wandmitte, 5.943 m",
+    "lage_en": "Middle of the face, 5,943 m"
+   },
+   {
+    "ort": 66,
+    "name": "Chazkewitsch: oben",
+    "feld": 14931,
+    "ab": 1977,
+    "lage": "Oben, 6.571 m",
+    "lage_en": "Upper part, 6,571 m"
+   }
+  ],
+  "massiv_238_namcha_barwa_himal": [
+   {
+    "ort": 4,
+    "name": "Felsband",
+    "feld": 24827,
+    "de": "{Name}-Band",
+    "en": "{Name} Ledge",
+    "routen": [
+     "ROUTE_NAMCHA_BARWA_SOUTH_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+    ]
+   }
+  ],
+  "massiv_24_grossglockner_zillertal": [
+   {
+    "ort": 427,
+    "name": "Pallavicinirinne",
+    "feld": 346536,
+    "ab": 1876,
+    "de": "{Name}-Rinne",
+    "en": "{Name} Gully",
+    "routen": [
+     "ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR"
+    ]
+   },
+   {
+    "ort": 428,
+    "name": "Platte am Stüdlgrat",
+    "feld": 347380
+   }
+  ],
+  "massiv_27_ortler_adamello_brenta": [
+   {
+    "ort": 31,
+    "name": "Parete Pooli",
+    "feld": 443459,
+    "an": 289,
+    "text": "{Stelle}"
+   },
+   {
+    "ort": 35,
+    "name": "Canalone Neri",
+    "feld": 436832,
+    "ab": 1911,
+    "de": "Canalone {Name}",
+    "en": "Canalone {Name}"
+   },
+   {
+    "ort": 289,
+    "name": "Pooli-Wand",
+    "feld": 443462,
+    "ab": 1897,
+    "de": "{Name}-Wand",
+    "en": "{Name} Wall",
+    "routen": [
+     "ROUTE_CAMPANILE_BASSO_VIA_NORMALE_AMPFERER_ROUTE",
+     "MM_NEU_CAMPANILE_BASSO_ABSTIEG",
+     "ROUTE_CAMPANILE_BASSO_PREUSS_ROUTE_PREUSSWAND",
+     "ROUTE_CAMPANILE_BASSO_SPIGOLO_GRAFFER",
+     "ROUTE_CAMPANILE_BASSO_VIA_ARMANI_NORTH_WALL",
+     "ROUTE_CAMPANILE_BASSO_FEDRIZZI_ARMANI_SOUTH_WALL",
+     "ROUTE_CAMPANILE_BASSO_SPIGOLO_FOX"
+    ]
+   },
+   {
+    "ort": 290,
+    "name": "Ampferer-Wand",
+    "feld": 440673,
+    "ab": 1899,
+    "de": "{Name}-Wand",
+    "en": "{Name} Wall",
+    "routen": [
+     "ROUTE_CAMPANILE_BASSO_VIA_NORMALE_AMPFERER_ROUTE",
+     "MM_NEU_CAMPANILE_BASSO_ABSTIEG",
+     "ROUTE_CAMPANILE_BASSO_FEHRMANN_ROUTE_SUEDWESTVERSCHNEIDUNG",
+     "ROUTE_CAMPANILE_BASSO_PREUSS_ROUTE_PREUSSWAND",
+     "ROUTE_CAMPANILE_BASSO_SPIGOLO_GRAFFER",
+     "ROUTE_CAMPANILE_BASSO_VIA_GRAFFER_MIOTTO",
+     "ROUTE_CAMPANILE_BASSO_VIA_ARMANI_NORTH_WALL",
+     "ROUTE_CAMPANILE_BASSO_FEDRIZZI_ARMANI_SOUTH_WALL",
+     "ROUTE_CAMPANILE_BASSO_SPIGOLO_FOX",
+     "ROUTE_CAMPANILE_BASSO_VIA_CRISTINA_NORTHWEST_EDGE",
+     "ROUTE_CAMPANILE_BASSO_VIA_ROVERETO_WEST_FACE",
+     "ROUTE_CAMPANILE_BASSO_STENICO_NAVASA_SOUTH_WALL",
+     "ROUTE_CAMPANILE_BASSO_MAESTRI_CLAUS_NORTH_WALL",
+     "ROUTE_CAMPANILE_BASSO_SCHUBERT_WERNER_SOUTHWEST_EDGE",
+     "ROUTE_CAMPANILE_BASSO_MAESTRI_ALIMONTA"
+    ]
+   }
+  ],
+  "massiv_29_bernina_bergell": [
+   {
+    "ort": 278,
+    "name": "Cassin-Biwak",
+    "feld": 545199,
+    "ab": 1937,
+    "de": "{Name}-Biwak",
+    "en": "{Name} Bivouac",
+    "routen": [
+     "ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE",
+     "ROUTE_PIZ_BADILE_NORTH_FACE_MEMENTO_MORI",
+     "MM_NEU_PIZ_BADILE_VIA_DEI_FIORI"
+    ]
+   },
+   {
+    "ort": 279,
+    "name": "Rébuffat-Verschneidung",
+    "feld": 545032,
+    "ab": 1948,
+    "de": "{Name}-Verschneidung",
+    "en": "{Name} Dihedral",
+    "routen": [
+     "ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE",
+     "ROUTE_PIZ_BADILE_AMORE_DI_VETRO",
+     "ROUTE_PIZ_BADILE_NORTH_FACE_MEMENTO_MORI",
+     "ROUTE_PIZ_BADILE_NORTH_FACE_MOSCACIECA",
+     "ROUTE_PIZ_BADILE_NORTH_FACE_LA_STORIA_LUNGA",
+     "ROUTE_PIZ_BADILE_NORTH_FACE_PETER_PAN",
+     "ROUTE_PIZ_BADILE_NORTH_FACE_DIXAN",
+     "MM_NEU_PIZ_BADILE_LINEA_BIANCA",
+     "MM_NEU_PIZ_BADILE_VIA_DEI_FIORI",
+     "MM_NEU_PIZ_BADILE_NEVERLAND",
+     "MM_NEU_PIZ_BADILE_DIRITTO_D_AUTORE"
+    ]
+   }
+  ],
+  "massiv_39_tuolumne": [
+   {
+    "ort": 9,
+    "name": "Gedenktafel für Don Goodrich",
+    "feld": 328110,
+    "ab": 1959
+   }
+  ],
+  "massiv_64_lake_district": [
+   {
+    "ort": 8,
+    "name": "Robinson's Cairn",
+    "feld": 18738,
+    "ab": 1907,
+    "de": "{Name}'s Cairn",
+    "en": "{Name}'s Cairn",
+    "routen": [
+     "MM_NEU_OBJ_EUROPE_LAKE_DISTRICT_PILLAR_ROCK_LEICHTESTER_WEG"
+    ]
+   }
+  ],
+  "massiv_69_julische_alpen": [
+   {
+    "ort": 141,
+    "name": "Zimmers Fenster",
+    "feld": 120952,
+    "ab": 1906
+   }
+  ],
+  "massiv_73_picos_de_europa": [
+   {
+    "ort": 3,
+    "name": "Loch der Cepeda",
+    "feld": 15796,
+    "ab": 1955
+   }
+  ],
+  "massiv_75_north_cascades_mount_baker": [
+   {
+    "ort": 2,
+    "name": "Winnies Slide",
+    "feld": 16254,
+    "ab": 1950,
+    "de": "{Name}s Slide",
+    "en": "{Name}s Slide"
+   }
+  ],
+  "massiv_76_front_range": [
+   {
+    "ort": 12,
+    "name": "Lamb's Slide",
+    "feld": 61501,
+    "ab": 1871,
+    "de": "{Name}'s Slide",
+    "en": "{Name}'s Slide",
+    "routen": [
+     "ROUTE_LONGS_PEAK_KIENER_S_ROUTE"
+    ]
+   }
+  ],
+  "massiv_77_teton_range": [
+   {
+    "ort": 5,
+    "name": "Koven Couloir",
+    "feld": 52024,
+    "ab": 1931,
+    "de": "{Name}-Couloir",
+    "en": "{Name} Couloir"
+   }
+  ],
+  "massiv_78_kanadische_rockies_mount_robson": [
+   {
+    "ort": 5,
+    "name": "Schwartz Bänder",
+    "feld": 12851,
+    "ab": 1924,
+    "de": "{Name}-Bänder",
+    "en": "{Name} Ledges",
+    "routen": [
+     "MM_NEU_MOUNT_ROBSON_SOUTH_FACE"
+    ]
+   }
+  ],
+  "massiv_78_kanadische_rockies_mount_temple": [
+   {
+    "ort": 25,
+    "name": "Schulter mit Biwakplatz",
+    "feld": 63939,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder",
+    "routen": [
+     "ROUTE_MOUNT_STEPHEN_SOUTHWEST_SLOPES_NORMAL_ROUTE"
+    ]
+   }
+  ],
+  "massiv_83_jotunheimen": [
+   {
+    "ort": 8,
+    "name": "Halls hammer",
+    "feld": 132221,
+    "ab": 1882
+   }
+  ],
+  "massiv_88_cordillera_blanca_huascaran_sur": [
+   {
+    "ort": 110,
+    "name": "Randkluft und Ferrari-Rinne",
+    "feld": 434836,
+    "ab": 1975,
+    "lage": "Randkluft und steile Rinne der Südwestwand",
+    "lage_en": "Bergschrund and steep gully of the southwest face"
+   }
+  ],
+  "massiv_89_mount_kenya": [
+   {
+    "ort": 16,
+    "name": "Mackinder's Chimney",
+    "feld": 9383,
+    "ab": 1899,
+    "de": "{Name}'s Chimney",
+    "en": "{Name}'s Chimney",
+    "routen": [
+     "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE",
+     "MM_NEU_BATIAN_MACKINDERS",
+     "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE",
+     "MM_NEU_NELION_BROCHEREL_COULOIR"
+    ]
+   }
+  ],
+  "massiv_95_kangchenjunga": [
+   {
+    "ort": 21,
+    "name": "Große Terrasse am Nordgrat",
+    "feld": 12689,
+    "de": "{Name}-Terrasse",
+    "en": "{Name} Terrace",
+    "routen": [
+     "ROUTE_KANGCHENJUNGA_NORTH_RIDGE_BRITISH_ROUTE",
+     "ROUTE_KANGCHENJUNGA_NORTH_FACE_NORTHWEST_FACE_AMERICAN_CANADIAN_ROUTE",
+     "MM_NEU_KANGCHENJUNGA_URUBKO_VARIANTE_2014"
+    ]
+   },
+   {
+    "ort": 41,
+    "name": "Große Rinne unter der Scharte",
+    "feld": 23758,
+    "de": "{Name}-Rinne",
+    "en": "{Name} Gully",
+    "routen": [
+     "ROUTE_KANGCHENJUNGA_CENTRAL_YALUNG_SIDE_CENTRAL_SUMMIT_ROUTE_FIRST_ASCENT_1978"
+    ]
+   },
+   {
+    "ort": 44,
+    "name": "Rampe zum Südgrat",
+    "feld": 447084,
+    "de": "{Name}-Rampe",
+    "en": "{Name} Ramp"
+   },
+   {
+    "ort": 50,
+    "name": "Südwestsporn des Südgipfels",
+    "feld": 29639,
+    "de": "{Name}-Sporn",
+    "en": "{Name} Spur",
+    "routen": [
+     "ROUTE_KANGCHENJUNGA_SOUTH_SOUTH_RIDGE_YALUNG_SIDE_FIRST_ASCENT_1978",
+     "MM_NEU_KANGCHENJUNGA_SOUTH_SOWJET_1989"
+    ]
+   },
+   {
+    "ort": 154,
+    "name": "Schulter unter dem Jongsang",
+    "feld": 336796,
+    "de": "{Name}-Schulter",
+    "en": "{Name} Shoulder"
+   },
+   {
+    "ort": 157,
+    "name": "Großes Couloir in der Südostwand",
+    "feld": 489492,
+    "de": "{Name}-Couloir",
+    "en": "{Name} Couloir",
+    "routen": [
+     "ROUTE_DOME_KANG_SOUTH_CORRIDOR_TO_EAST",
+     "ROUTE_DOME_KANG_SOUTH_FACESOUTHEAST_RIDGE"
+    ]
+   }
+  ],
+  "massiv_98_principal_cordillera_aconcagua": [
+   {
+    "ort": 22,
+    "name": "Messner-Ausstieg",
+    "feld": 17761,
+    "ab": 1974,
+    "lage": "Ausstieg links durch das Eisfeld",
+    "lage_en": "Left-hand finish up the ice field",
+    "de": "{Name}-Ausstieg",
+    "en": "{Name} Finish",
+    "routen": [
+     "MM_NEU_ACONCAGUA_MESSNER_AUSSTIEG_1974",
+     "MM_NEU_ACONCAGUA_ARGENTINISCHE_UNTERE_VARIANTE_1992",
+     "MM_NEU_ACONCAGUA_ARGENTINISCHE_OBERE_VARIANTE_1992",
+     "MM_NEU_ACONCAGUA_MEDICINE_BUDDHA_2009"
+    ]
+   }
+  ]
+ }
+}

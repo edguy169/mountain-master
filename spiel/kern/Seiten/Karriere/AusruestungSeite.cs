@@ -7,8 +7,8 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Die Ausrüstung: zuhause, eingelagert und dabei (oberflaeche/gear_home.png, gear_stored.png und gear_with_you.png, P31, P139, P141, P245, Merkliste 58).</summary>
 public sealed class AusruestungSeite : Lebensseite
 {
-    private string _wo = "", _teil = ""; private readonly HashSet<string> _bestellt = new(StringComparer.Ordinal);
-    protected override void VonVorn() { base.VonVorn(); (_wo, _teil) = ("", ""); _bestellt.Clear(); }
+    private string _wo = "", _teil = ""; private bool _billig; private readonly HashSet<string> _bestellt = new(StringComparer.Ordinal);
+    protected override void VonVorn() { base.VonVorn(); (_wo, _teil, _billig) = ("", "", false); _bestellt.Clear(); }
     internal AusruestungSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Ausruestung, "Gear, was man hat, was fehlt und was es kostet",
         new Angabe("punkte", Typ.Liste, "Orte auf der Weltkarte bei Eingelagertem, je x und y von 0 bis 1 und name, sonst leer")) { }
 
@@ -26,15 +26,17 @@ public sealed class AusruestungSeite : Lebensseite
     }
 
     private Fahrt? Reise() => K.Fahrten.Laufende(Ich) ?? K.Fahrten.Naechste(Ich);
-    private IReadOnlyList<string> Fehlt(Fahrt f) => K.Geld.Braucht(Ich, f.Ziel, f.Route, f.Art).Where(t => !K.Geld.Hat(Ich, t)).ToArray();
+    private IReadOnlyList<string> Fehlt(Fahrt f) => K.Geld.Braucht(Ich, f.Ziel, f.Route, f.Art).Where(t => !K.Geld.Hat(Ich, t, f.Ziel)).ToArray();
 
     /// <summary>Oben auf Papier: was man für die nächste Tour braucht und was davon fehlt.</summary>
     private Block Fuer(Fahrt f)
     {
-        var braucht = K.Geld.Braucht(Ich, f.Ziel, f.Route, f.Art); var fehlt = Fehlt(f); var hab = K.Geld.Ausruestung(Ich); var z = new List<Blattzeile>();
+        var braucht = K.Geld.Braucht(Ich, f.Ziel, f.Route, f.Art); var fehlt = Fehlt(f); var hab = K.Geld.Ausruestung(Ich).Concat(K.Geld.TeileBei(Ich, K.Expeditionen.Startort(f.Ziel))).ToArray(); var z = new List<Blattzeile>();
         foreach (string t in braucht) { bool da = !fehlt.Contains(t), kaputt = da && hab.Where(a => a.Teil == t).All(a => a.Zustand != Geraetezustand.Gut); z.Add(new(Teilname(t), da ? kaputt ? T("karriere_ausruestung.angeschlagen") : T("karriere_ausruestung.da") : T("karriere_ausruestung.fehlt"), da && !kaputt ? "ok" : "achtung")); }
-        var k = new List<Knopf>(); if (fehlt.Count > 0 && Daheim) { int m = K.Geld.Preis(Ich, fehlt); if (m > 0) k.Add(Tut("alles", T("karriere_ausruestung.kaufe_alles", ("m", M(m))), () => K.Geld.KaufeFehlendes(Ich, fehlt), K.Geld.Konto(Ich) <= 0 ? T("karriere_tour.kein_geld") : "", true)); }
-        return new Block("reise", T("karriere_ausruestung.reise", ("berg", Bergname(f.Ziel)), ("tag", F.TagMonat(f.Laeuft ? f.BergAb : f.Abreise))), "breit", true, z, k.ToArray()) { Text = new[] { T(f.Laeuft ? "karriere_ausruestung.diese_reise" : "karriere_ausruestung.naechste_reise") } };
+        var k = new List<Knopf>(); var wahl = Array.Empty<Wahlreihe>(); if (fehlt.Count > 0 && Daheim) { int m = K.Geld.Preis(Ich, fehlt, _billig); if (m > 0) { k.Add(Tut("alles", T("karriere_ausruestung.kaufe_alles", ("m", M(m))), () => K.Geld.KaufeFehlendes(Ich, fehlt, f.Ziel, _billig), K.Geld.Konto(Ich) <= 0 ? T("karriere_tour.kein_geld") : "", true));
+            // Neu oder so billig wie möglich (P141, WM-LÜCKEN F29). Vorgeschlagen ist das Neue
+            wahl = new[] { new Wahlreihe("", new[] { Zeigt("neu", T("karriere_ausruestung.das_neueste"), () => _billig = false, !_billig), Zeigt("billig", T("karriere_ausruestung.das_billigste"), () => _billig = true, _billig) }) }; } }
+        return new Block("reise", T("karriere_ausruestung.reise", ("berg", Bergname(f.Ziel)), ("tag", F.TagMonat(f.Laeuft ? f.BergAb : f.Abreise))), "breit", true, z, k.ToArray()) { Wahl = wahl, Text = new[] { T(f.Laeuft ? "karriere_ausruestung.diese_reise" : "karriere_ausruestung.naechste_reise") } };
     }
 
     /// <summary>Jedes Teil, das es gibt, eine Zeile, mit dem Stück, das man davon hat.</summary>
@@ -49,6 +51,7 @@ public sealed class AusruestungSeite : Lebensseite
                 {
                     var k = new List<Knopf>(); if (i == 0 && a.Zustand == Geraetezustand.Angeschlagen && !a.ZuAlt) k.Add(Tut("flicken_" + id, T("karriere_ausruestung.flicken"), () => K.Geld.Flicke(Ich, id), "", true));
                     if (Daheim && i == 0 && a.Verkaufswert > 0) k.Add(Tut("verkaufen_" + id, T("karriere_ausruestung.verkaufen", ("m", M(a.Verkaufswert))), () => K.Geld.Verkaufe(Ich, id)));
+                    if (i == 0 && a.Zustand != Geraetezustand.Kaputt && K.Expeditionen.LagertBei(Ich).Length > 0) { int miete = K.Expeditionen.Teilmiete(Ich, a.Modell); k.Add(Tut("lassen_" + id, T("karriere_ausruestung.hier_lassen", ("m", M(miete))), () => K.Expeditionen.LagereTeilEin(Ich, a.Modell), Zuwenig(miete))); }
                     string modell = Modellname(id, a.Modell), teil = Teilname(id), stand = a.Zustand switch { Geraetezustand.Gut => "gut", Geraetezustand.Kaputt => "kaputt", _ => a.ZuAlt ? "alt" : "angeschlagen" };
                     z.Add(new Blattzeile(teil, T("karriere_ausruestung.stand_" + stand), a.Zustand == Geraetezustand.Gut ? "ok" : "achtung", k.ToArray()) { Vorn = T("karriere_ausruestung.seit", ("jahr", a.GekauftJahr)), Unten = modell == teil ? "" : modell, Klick = i == 0 ? Zeigt("teil_" + id, teil, () => _teil = id, _teil == id) : null });
                 }
@@ -95,18 +98,18 @@ public sealed class AusruestungSeite : Lebensseite
         return new Block("bestellen", T("karriere_ausruestung.von_zuhause"), "rechts", false, z.Count > 0 ? z : new List<Blattzeile> { new(T("karriere_ausruestung.nichts_fehlt"), "") });
     }
 
-    /// <summary>Zelte, Seile und Kocher früherer Expeditionen. Einzelne Teile stehen dabei, sobald es die Regel dafür gibt (Merkliste 58).</summary>
+    /// <summary>Zelte, Seile und Kocher früherer Expeditionen und einzelne eigene Teile, die irgendwo liegen (Merkliste 58).</summary>
     private IEnumerable<Block> Lager()
     {
-        var alle = K.Expeditionen.Eingelagertes(Ich); string noch = T("karriere_ausruestung.noch_nicht_von_hier"); int i = 0;
+        var alle = K.Expeditionen.Eingelagertes(Ich); int i = 0;
         foreach (var g in alle)
         {
             var p = K.Expeditionen.Lagerpreise(Ich, g.Bei); string start = K.Expeditionen.Startort(g.Bei); var plan = K.Fahrten.Von(Ich).FirstOrDefault(f => f.Stand == Fahrtstand.Geplant && K.Expeditionen.Startort(f.Ziel) == start); bool knapp = K.Geld.Konto(Ich) < p.EinJahr && g.BezahltBis <= K.Heute.AddMonths(3);
             var z = g.Teile.Select(m => new Blattzeile(Modellname(Markt.Teile.First(t => t.Modelle.Any(x => x.Id == m)).Id, m), "")).ToList(); z.Add(plan is null ? new(T("karriere_ausruestung.nichts_geplant"), "") : new(T("karriere_ausruestung.brauchst_du", ("berg", Bergname(plan.Ziel)), ("monat", F.MonatJahr(plan.Abreise.Month, plan.Abreise.Year))), "", "ok")); z.Add(new(T(knapp ? "karriere_ausruestung.miete_knapp" : "karriere_ausruestung.miete_weiter", ("m", M(p.EinJahr)), ("tag", F.Tag(g.BezahltBis))), "", knapp ? "achtung" : ""));
-            yield return new Block("lager" + i++, start, "lager", false, z, new Knopf("heim" + i, T("karriere_ausruestung.heimschicken", ("m", M(p.Heim))), () => null, noch), new Knopf("weg" + i, T("karriere_ausruestung.verschenken"), () => null, noch)) { Neben = Landname(K.Regeln.Berge[g.Bei].Laender[0]), Zahlen = new[] { new Blattzeile(T("karriere_ausruestung.material"), F.Gewicht(g.Kg)), new Blattzeile(T("karriere_ausruestung.miete"), T("karriere_ausruestung.im_monat", ("m", M((int)Math.Ceiling(g.ImMonat))))), new Blattzeile(T("karriere_ausruestung.bezahlt_bis"), F.TagMonatJahr(g.BezahltBis), knapp ? "achtung" : "") } };
+            yield return new Block("lager" + i++, start, "lager", false, z, Tut("heim" + i, T("karriere_ausruestung.heimschicken", ("m", M(p.Heim))), () => K.Expeditionen.HoleHeim(Ich, g.Bei), Zuwenig(p.Heim)), Tut("weg" + i, T("karriere_ausruestung.verschenken"), () => K.Expeditionen.Verschenke(Ich, g.Bei))) { Neben = Landname(K.Regeln.Berge[g.Bei].Laender[0]), Zahlen = new[] { new Blattzeile(T("karriere_ausruestung.material"), F.Gewicht(g.Kg)), new Blattzeile(T("karriere_ausruestung.miete"), T("karriere_ausruestung.im_monat", ("m", M((int)Math.Ceiling(g.ImMonat))))), new Blattzeile(T("karriere_ausruestung.bezahlt_bis"), F.TagMonatJahr(g.BezahltBis), knapp ? "achtung" : "") } };
         }
         var daheim = new List<Blattzeile>(); if (K.Expeditionen.Zuhause(Ich) is > 0 and var kg) daheim.Add(new(T("karriere_ausruestung.material_daheim"), F.Gewicht(kg)));
-        yield return new Block("einlagern", alle.Count == 0 ? T("karriere_ausruestung.nichts_eingelagert") : T("karriere_ausruestung.mehr_einlagern"), "lager", false, daheim) { Text = new[] { T("karriere_ausruestung.einlagern_satz") } };
+        yield return new Block("einlagern", alle.Count == 0 ? T("karriere_ausruestung.nichts_eingelagert") : T("karriere_ausruestung.mehr_einlagern"), "lager", false, daheim) { Text = new[] { T(K.Expeditionen.LagertBei(Ich).Length > 0 ? "karriere_ausruestung.einlagern_hier" : "karriere_ausruestung.einlagern_satz") } };
     }
 
     protected override void Mehr(JsonObject o)

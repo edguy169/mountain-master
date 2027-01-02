@@ -6,9 +6,9 @@ public sealed partial class Expeditionsthema
     private void VerbindeFristen()
     {
         Faellig("expeditionen/erinnerung", v => Erinnert((int)v.Zahl, (Fristart)int.Parse(v.Angabe, System.Globalization.CultureInfo.InvariantCulture))); Faellig("expeditionen/material", v => MaterialGehtLos((int)v.Zahl));
-        Auf<FahrtVerschoben>(m => { if (_exp.TryGetValue(m.Fahrt.Nr, out var x)) { x.Marken.Remove("material"); FristenFuer(m.Fahrt, x); } });
+        Auf<FahrtVerschoben>(m => NeueFristen(m.Fahrt, true)); Auf<ReisetageAnders>(m => NeueFristen(m.Fahrt, false)); Auf<LeiterWechsel>(m => NeueFristen(m.Fahrt, false));
         K.Fragen.BeiAntwort("expeditionen/fehlt", (q, wahl) => { if (Geplant((int)q.Zahl) is not { } f) return; switch (q.Angabe.Split(' ')[wahl]) { case "kleiner": if (!MachKleiner(f.Nr)) K.Fahrten.SageAb(f, Platzgrund.ZuWenigLeute); break; case "jahr": if (!K.Planung.VerschiebeUmEinJahr(f.Nr)) K.Fahrten.SageAb(f, Platzgrund.ZuWenigLeute); break; case "ab": K.Fahrten.SageAb(f, Platzgrund.Abgesagt); break; } });
-        K.Fragen.BeiAntwort("expeditionen/material", (q, wahl) => { if (Geplant((int)q.Zahl) is { } f && _exp.TryGetValue(f.Nr, out var x)) { if (wahl == 0) x.Marken["material"] = 1; else Fliegt(f, x); } });
+        K.Fragen.BeiAntwort("expeditionen/material", (q, wahl) => { if (Geplant((int)q.Zahl) is { } f && _exp.TryGetValue(f.Nr, out var x)) { if (wahl == 0) x.Marken["material"] = 1; else Fliegt(f, x, true); } });
     }
 
     public IReadOnlyList<Frist> Fristen(int fahrtNr)
@@ -19,23 +19,36 @@ public sealed partial class Expeditionsthema
         l.Add(new(Fristart.Leute, leute, f.Leute.Count >= x.Plan.Gebraucht)); l.Add(new(Fristart.Material, f.BergAb.AddDays(-R.SchiffTage), x.Marken.ContainsKey("material"))); l.Add(new(Fristart.Geld, K.Geld.Zahltag(f), K.Geld.IstBezahlt(fahrtNr))); l.Add(new(Fristart.Abreise, f.Abreise, f.Stand != Fahrtstand.Geplant)); l.Add(new(Fristart.Anmarsch, f.BergAb, f.Stand is Fahrtstand.AmBerg or Fahrtstand.Rueckreise)); return l.OrderBy(y => y.Bis).ToArray();
     }
 
+    /// <summary>Der Tag oder der Leiter ist ein anderer. Was bisher gefragt und vorgemerkt war, gilt nicht mehr, es fängt mit den neuen Tagen von vorn an (REDWM 2, 6, 20).</summary>
+    private void NeueFristen(Fahrt f, bool andererTag)
+    {
+        if (f.Stand != Fahrtstand.Geplant || !_exp.TryGetValue(f.Nr, out var x)) return; if (andererTag) x.Marken.Remove("material"); foreach (var q in K.Fragen.Offen.Where(q => q.Zahl == f.Nr && q.Art is "expeditionen/material" or "expeditionen/fehlt" && q.Zahl == f.Nr).ToArray()) K.Fragen.NimmZurueck(q.Nr); FristenFuer(f, x);
+    }
     private void FristenFuer(Fahrt f, Expedition x)
     {
-        if (f.Stand != Fahrtstand.Geplant) return; var schiff = f.BergAb.AddDays(-R.SchiffTage); if (schiff > K.Heute) Merke(schiff, "expeditionen/material", 0, f.Nr); else if (!x.Marken.ContainsKey("material")) Merke(K.Heute.AddDays(1), "expeditionen/material", 0, f.Nr); if (!f.Leute.Contains(K.Spieler) || f.Leiter != K.Spieler || !K.SpielerLebt) return;
+        K.Vormerkliste.StreicheZu("expeditionen/erinnerung", f.Nr); K.Vormerkliste.StreicheZu("expeditionen/material", f.Nr); if (f.Stand != Fahrtstand.Geplant) return; var schiff = f.BergAb.AddDays(-R.SchiffTage); if (schiff > K.Heute) Merke(schiff, "expeditionen/material", 0, f.Nr); else if (!x.Marken.ContainsKey("material")) Merke(K.Heute.AddDays(1), "expeditionen/material", 0, f.Nr); if (!f.Leute.Contains(K.Spieler) || f.Leiter != K.Spieler || !K.SpielerLebt) return;
         // Zwei Wochen vor jeder Frist hält das Spiel an und sagt, was fehlt
-        foreach (var y in Fristen(f.Nr)) if (!y.Erledigt && y.Art != Fristart.Anmarsch && y.Bis.AddDays(-R.ErinnerungTage) is var tag && tag > K.Heute) Merke(tag, "expeditionen/erinnerung", K.Spieler, f.Nr, ((int)y.Art).ToString(System.Globalization.CultureInfo.InvariantCulture));
+        // Liegt die Frist näher, fragt es gleich am nächsten Morgen (REDWM 26). Für die Leute bleibt auch dann so lange Zeit, bis die ersten Antworten da sind
+        foreach (var y in Fristen(f.Nr)) if (!y.Erledigt && y.Art != Fristart.Anmarsch && Erinnerungstag(f, y) is { } tag) Merke(tag, "expeditionen/erinnerung", K.Spieler, f.Nr, ((int)y.Art).ToString(System.Globalization.CultureInfo.InvariantCulture));
     }
 
+    private DateOnly? Erinnerungstag(Fahrt f, Frist y)
+    {
+        var tag = y.Bis.AddDays(-R.ErinnerungTage); if (tag > K.Heute) return tag; var morgen = K.Heute.AddDays(1);
+        if (y.Art == Fristart.Leute) { var spaeter = K.Heute.AddDays(R.ErinnerungTage); return spaeter < f.Abreise ? spaeter : morgen < f.Abreise ? morgen : null; }
+        return y.Art != Fristart.Genehmigung && y.Bis >= morgen ? morgen : null;      // nach der Genehmigung wird ohnehin gleich gefragt
+    }
     private void Erinnert(int nr, Fristart art)
     {
         if (Geplant(nr) is not { } f || !_exp.TryGetValue(nr, out var x) || f.Leiter != K.Spieler || !K.SpielerLebt || Fristen(nr).FirstOrDefault(y => y.Art == art) is not { Erledigt: false } was) return; if (was.Bis.AddDays(-R.ErinnerungTage) > K.Heute) return;      // inzwischen verschoben
+        if (art == Fristart.Leute && was.Bis < K.Heute) was = was with { Bis = K.Heute.AddDays(Math.Clamp(f.Abreise.DayNumber - K.Heute.DayNumber - 1, 0, R.ErinnerungTage)) }; if (was.Bis < K.Heute) return;
         if (art == Fristart.Material) { FrageMaterial(f, x, was.Bis); return; } if (art == Fristart.Leute) { FrageFehlt(f, x, was.Bis); return; }
         K.Halte(Anhaltegrund.Termin, 0, Text("frist_" + (int)art, ("ziel", Berg(f.Ziel)), ("tag", was.Bis.Day), ("monat", Monat(was.Bis))));
     }
     /// <summary>Mit dem Schiff dauert es acht Wochen und kostet wenig, mit dem Flugzeug ist es in Tagen da und kostet viel.</summary>
     private void FrageMaterial(Fahrt f, Expedition x, DateOnly bis)
     {
-        if (!SelbstDran(K.Spieler)) return; double kg = Bedarfkg(x.Plan, Math.Max(f.Leute.Count, 1)); K.Fragen.Stelle("expeditionen/material", Text("frage_material", ("ziel", Berg(f.Ziel)), ("kg", (int)kg), ("tag", bis.Day), ("monat", Monat(bis))), new[] { Text("mit_schiff", ("m", (int)Math.Round(kg * R.SchiffM))), Text("mit_flugzeug", ("m", (int)Math.Round(kg * K.Zeit.Fracht(f.Leiter, f.Ziel, f.Abreise, false).JeKg))) }, 0, 0, bis, 0, f.Nr);
+        if (!SelbstDran(K.Spieler) || Offen("expeditionen/material", f.Nr)) return; double kg = NochKg(f, x); if (kg < 1) { x.Marken["material"] = 1; return; } K.Fragen.Stelle("expeditionen/material", Text("frage_material", ("ziel", Berg(f.Ziel)), ("kg", (int)kg), ("tag", bis.Day), ("monat", Monat(bis))), new[] { Text("mit_schiff"), FliegtFuer(f, x, K.Spieler) is var mehr && mehr > 0 ? Text("mit_flugzeug", ("m", mehr)) : Text("mit_flugzeug_frei") }, 0, 0, bis, 0, f.Nr);
     }
     /// <summary>Wer selbst nichts sagt, schickt das Material rechtzeitig mit dem Schiff.</summary>
     private void MaterialGehtLos(int nr)
@@ -43,16 +56,23 @@ public sealed partial class Expeditionsthema
         if (Geplant(nr) is not { } f || !_exp.TryGetValue(nr, out var x) || x.Marken.ContainsKey("material")) return; var schiff = f.BergAb.AddDays(-R.SchiffTage); if (schiff > K.Heute) return; if (schiff.AddDays(1) >= K.Heute || K.Leute.Startexpedition(nr) is not null) x.Marken["material"] = 1; else Fliegt(f, x);      // für das Schiff ist es zu spät
     }
     /// <summary>Das Material fliegt. Was das mehr kostet als das Schiff, legen alle zusammen, die selbst zahlen.</summary>
-    private void Fliegt(Fahrt f, Expedition x)
+    private void Fliegt(Fahrt f, Expedition x, bool gefragt = false)
     {
-        x.Marken["material"] = 2; double kg = Bedarfkg(x.Plan, Math.Max(f.Leute.Count, 1)) - (_lager.TryGetValue(f.Leiter, out var l) ? l.Where(g => g.Start == Startort(f.Ziel)).Sum(g => g.Kg) : 0); int mehr = (int)Math.Round(Math.Max(0, kg) * Math.Max(0, K.Zeit.Fracht(f.Leiter, f.Ziel, f.Abreise, false).JeKg - R.SchiffM)); if (mehr <= 0 || x.Geber.Length > 0 && K.Geld.GeberGibt(x.Geber, mehr)) return;
-        var zahlt = f.Leute.Where(w => x.Abgemacht.GetValueOrDefault(w)?.Geld is not (Beitragsart.Eingeladen or Beitragsart.Pro)).ToArray(); foreach (int w in zahlt) if (K.Bestand.Lebt(w)) K.Geld.Muss(w, (int)Math.Ceiling(mehr / (double)zahlt.Length), Zahlgrund.Reise);
+        x.Marken["material"] = 2; int mehr = FliegtMehr(f, x); if (mehr <= 0 || x.Geber.Length > 0 && K.Geld.GeberGibt(x.Geber, mehr)) return;
+        var zahlt = Selbstzahler(f, x); foreach (int w in zahlt) if (K.Bestand.Lebt(w)) { int je = (int)Math.Ceiling(mehr / (double)zahlt.Length); K.Geld.Muss(w, je, Zahlgrund.Reise); if (w == K.Spieler && !gefragt) Sage(Text("material_fliegt", ("ziel", Berg(f.Ziel)), ("m", je)), f.Leiter); }
     }
+    /// <summary>Was noch hinmuss. Was dort schon eingelagert ist, bleibt, wo es ist.</summary>
+    private double NochKg(Fahrt f, Expedition x) => Math.Max(0, Bedarfkg(x.Plan, Math.Max(f.Leute.Count, 1)) - Eingelagert(f.Leiter, f.Ziel));
+    private int FliegtMehr(Fahrt f, Expedition x) => (int)Math.Round(NochKg(f, x) * Math.Max(0, K.Zeit.Fracht(f.Leiter, f.Ziel, f.Abreise, false).JeKg - R.SchiffM));
+    private static int[] Selbstzahler(Fahrt f, Expedition x) => f.Leute.Where(w => x.Abgemacht.GetValueOrDefault(w)?.Geld is not (Beitragsart.Eingeladen or Beitragsart.Pro)).ToArray();
+    /// <summary>Was das Flugzeug ihn selbst mehr kostet. Das Schiff steckt schon in den Kosten der Fahrt (REDWM 61).</summary>
+    private int FliegtFuer(Fahrt f, Expedition x, int wer) { int mehr = FliegtMehr(f, x); var zahlt = Selbstzahler(f, x); return mehr <= 0 || !zahlt.Contains(wer) || x.Geber.Length > 0 && K.Geld.Geberkasse(x.Geber) >= mehr ? 0 : (int)Math.Ceiling(mehr / (double)zahlt.Length); }
+    private bool Offen(string art, int nr) => K.Fragen.Offen.Any(q => q.Art == art && q.Zahl == nr);
 
     /// <summary>Es sind zu wenige Leute zusammengekommen. Der Spieler entscheidet: kleiner, ein Jahr später, absagen oder trotzdem so (P243, P247).</summary>
     private void FrageFehlt(Fahrt f, Expedition x, DateOnly bis)
     {
-        if (!SelbstDran(K.Spieler)) return; var l = new List<(string A, TextRef T)>(); if (KleinerePlanung(f, x) is { } k) l.Add(("kleiner", Text("fehlt_kleiner", ("art", T(Text("artname_" + (int)k.Art)))))); if (K.Planung.GehtEinJahrSpaeter(f.Nr)) l.Add(("jahr", Text("fehlt_jahr"))); l.Add(("so", Text("fehlt_trotzdem"))); l.Add(("ab", Text("fehlt_absagen"))); int so = l.FindIndex(y => y.A == "so");
+        if (!SelbstDran(K.Spieler) || Offen("expeditionen/fehlt", f.Nr)) return; var l = new List<(string A, TextRef T)>(); if (KleinerePlanung(f, x) is { } k) l.Add(("kleiner", Text("fehlt_kleiner", ("art", T(Text("artname_" + (int)k.Art)))))); if (K.Planung.GehtEinJahrSpaeter(f.Nr)) l.Add(("jahr", Text("fehlt_jahr"))); l.Add(("so", Text("fehlt_trotzdem"))); l.Add(("ab", Text("fehlt_absagen"))); int so = l.FindIndex(y => y.A == "so");
         K.Fragen.Stelle("expeditionen/fehlt", Text("frage_fehlt", ("ziel", Berg(f.Ziel)), ("da", f.Leute.Count), ("braucht", x.Plan.Gebraucht), ("tag", bis.Day), ("monat", Monat(bis))), l.Select(y => y.T).ToArray(), 0, so, bis, 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
     }
 

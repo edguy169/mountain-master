@@ -8,6 +8,8 @@
   "karriere_ausruestung.angeschlagen": "angeschlagen",
   "karriere_ausruestung.da": "da",
   "karriere_ausruestung.kaufe_alles": "Alles Fehlende kaufen, {m}",
+  "karriere_ausruestung.das_neueste": "Das neueste Modell",
+  "karriere_ausruestung.das_billigste": "Das billigste",
   "karriere_ausruestung.reise": "{berg}, {tag}",
   "karriere_ausruestung.diese_reise": "Diese Reise",
   "karriere_ausruestung.naechste_reise": "Deine nächste Tour",
@@ -47,11 +49,10 @@
   "karriere_ausruestung.miete_knapp": "Das nächste Jahr kostet {m} am {tag}, und das hast du nicht. Dann ist alles weg.",
   "karriere_ausruestung.heimschicken": "Heimschicken, {m}",
   "karriere_ausruestung.verschenken": "Verschenken",
-  "karriere_ausruestung.noch_nicht_von_hier": "Das geht nur vor Ort, nach einer Expedition.",
   "karriere_ausruestung.material_daheim": "Zelte, Seile und Kocher zuhause",
   "karriere_ausruestung.nichts_eingelagert": "Nichts eingelagert",
   "karriere_ausruestung.mehr_einlagern": "Etwas einlagern",
-  "karriere_ausruestung.einlagern_satz": "Nach einer Expedition kannst du deine Sachen dort lassen, wo der Anmarsch beginnt.",
+  "karriere_ausruestung.einlagern_satz": "In jedem Ort, wo ein Anmarsch beginnt, kannst du einzelne Sachen lassen und sie dir bei der nächsten Tour dort holen. Bis dahin fehlen sie dir zuhause und an anderen Bergen.",
   "karriere_ausruestung.nutzt_seil": "Es hält dich, wenn du stürzt, und du brauchst es zum Abseilen.",
   "karriere_ausruestung.nutzt_steigeisen": "Für harten Schnee und Eis, wo Schuhe rutschen würden.",
   "karriere_ausruestung.nutzt_pickel": "Für Schnee, Eis und Gletscher. Damit bremst du, wenn du rutschst.",
@@ -69,5 +70,7 @@
   "karriere_ausruestung.kein_fehlt": "fehlt",
   "karriere_ausruestung.kein_keins": "keins",
   "karriere_ausruestung.kein_noch_nicht": "noch nicht erfunden",
-  "karriere_ausruestung.kein_nicht_hier": "gibt es hier nicht"
+  "karriere_ausruestung.kein_nicht_hier": "gibt es hier nicht",
+  "karriere_ausruestung.einlagern_hier": "Hier kannst du jetzt etwas lassen. Wähle es bei deinen Sachen aus.",
+  "karriere_ausruestung.hier_lassen": "Hier lassen, {m} im Jahr"
 }

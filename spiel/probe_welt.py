@@ -74,4 +74,19 @@ async def wm_reise(neu,ok,ordner):
                 ok(await g.inner_text('.b-ergebnis')!=vor,f'{wie} {berg}: eine andere Art ändert Preis und Tage');await bild('travel_'+name+'_changed');await k('zurueck','tour');await bild('plan_'+name);await k('zurueck')
         await k('nav'+H+'vorhaben','vorhaben');await g.locator('.b-geplant .reihe .klein').first.click();await s.steht(H+'fahrt');await bild('trip');await k('kanreise','anreise');await bild('travel_planned')
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
-WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt),('wm_reise',wm_reise)]
+async def wm_mitlauf(neu,ok,ordner):
+    """Mit eigenem Team bei einer großen Expedition (P235): fragen, jeden Punkt ändern, abschicken, und die Frage eines anderen Teams. Alles über die echten Knöpfe."""
+    from probe_ablauf import sprache
+    from probe_oberflaeche import FOTOS
+    os.makedirs(FOTOS+'/pruefung',exist_ok=True);H='karriere_'
+    for deutsch,w,h in ((False,1920,1080),(True,1280,720)):
+        s=await neu(w,h);await sprache(s,deutsch);g=s.g;wie=f'{"de" if deutsch else "en"}_{w}'
+        async def bild(name):await g.wait_for_timeout(200);await s.pruefe(f'{wie} {name}');await s.foto(f'wm_{name}.jpg' if not deutsch and w==1920 else f'pruefung/wm_{name}_{wie}.jpg')
+        async def antwort(nr):await g.locator('.karrierefrage .antworten button:not([disabled])').nth(nr).click();await g.wait_for_timeout(350)
+        await auf(s,'mitlauf frage',H+'zuhause');await s.klick(merk='nav'+H+'vorhaben',nach=H+'vorhaben');await s.klick(merk='kgenehmigung',nach=H+'genehmigung');await g.fill('.suche','Pumori');await g.wait_for_timeout(700);await g.locator('.b-fahrten .hin').last.click();await g.wait_for_timeout(300);await bild('permit_holders')
+        await g.locator('[data-merk^="kteam"]:not([disabled])').first.click();await g.wait_for_timeout(500);await bild('own_team_ask');zahl=await g.locator('.karrierefrage .antworten button').count();ok(zahl==6,f'{wie}: sechs Antworten, gefunden {zahl}');await antwort(2);await antwort(2);await antwort(4);await bild('own_team_terms');await antwort(0);ok(await g.locator('.karrierefrage').count()==0,f'{wie}: die Anfrage ist weg')
+        await auf(s,'mitlauf_leiter frage',None);await zeig_frage(s);await bild('own_team_asked_by_others')
+        await auf(s,'mitlauf plan',H+'zuhause');await s.klick(merk='nav'+H+'vorhaben',nach=H+'vorhaben');await g.locator('.b-geplant .reihe .klein').first.click();await s.steht(H+'fahrt');await bild('own_team_trip')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:5]));await g.close()
+async def zeig_frage(s):await s.g.evaluate('document.body.removeAttribute("data-steht")');s.kern.an('!karriere seite karriere_zuhause');await s.g.wait_for_timeout(800);await s.klick(merk='fragen') if not await s.g.evaluate('!!document.querySelector(".karrierefrage")') else None;await s.g.wait_for_timeout(500)
+WELT=[('wm_entwurf',wm_entwurf),('wm_welt',wm_welt),('wm_reise',wm_reise),('wm_mitlauf',wm_mitlauf)]

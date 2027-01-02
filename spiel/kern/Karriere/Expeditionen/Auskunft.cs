@@ -4,7 +4,7 @@ namespace MountainMaster.Kern.Karriere.Expeditionen;
 public sealed partial class Expeditionsthema
 {
     string IExpeditionen.Startort(string ziel) => Startort(ziel);
-    public Lagerpreis Lagerpreise(int wer, string bei) => _lager.TryGetValue(wer, out var l) && l.FirstOrDefault(g => g.Ziel == bei && g.Start.Length > 0) is { } g ? new((int)Math.Ceiling(Miete(bei, g.Kg) * 12), (int)Math.Round(g.Kg * R.SchiffM)) : new(0, 0);
+    public Lagerpreis Lagerpreise(int wer, string bei) => _lager.TryGetValue(wer, out var l) && l.FirstOrDefault(g => g.Ziel == bei && g.Start.Length > 0) is { } g ? new((int)Math.Ceiling(Miete(bei, Gewicht(wer, g)) * 12), (int)Math.Round(Gewicht(wer, g) * R.SchiffM)) : new(0, 0);
     public double Zuhause(int wer) => _lager.TryGetValue(wer, out var l) ? l.Where(g => g.Start.Length == 0).Sum(g => g.Kg) : 0;
 
     public Materialstand Material(int fahrtNr)

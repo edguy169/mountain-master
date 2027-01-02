@@ -16,6 +16,8 @@ public sealed class Weltgeschichte
     private readonly SortedSet<string> _preise = new(StringComparer.Ordinal); private readonly SortedDictionary<string, double> _zeiten = new(StringComparer.Ordinal);
 
     public IReadOnlyCollection<Neuroute> Routen => _routen.Values;
+    /// <summary>Wie Stellen am Berg hier heißen, nach der Nummer des Orts auf der Karte (Merkliste 54).</summary>
+    public IReadOnlyDictionary<int, Ortsname> Stellen { get; set; } = new Dictionary<int, Ortsname>();
     public Neuroute? Route(string id) => _routen.GetValueOrDefault(id);
     /// <summary>Das Jahr der ersten Besteigung seit 1963, null wenn dort seitdem niemand der Erste war.</summary>
     public int? Bestiegen(string ziel) => _gipfel.TryGetValue(ziel, out int j) ? j : null;
@@ -58,12 +60,14 @@ public sealed class Weltgeschichte
     {
         ["routen"] = new JsonArray(_routen.Values.Select(r => (JsonNode?)new JsonArray(r.Id, r.Ziel, r.Name, r.Jahr, r.Wer, new JsonArray(r.Felder.Select(f => (JsonNode?)f).ToArray()))).ToArray()),
         ["gipfel"] = Paare(_gipfel), ["menschen"] = Paare(_menschen), ["preise"] = new JsonArray(_preise.Select(p => (JsonNode?)p).ToArray()), ["zeiten"] = Paare(_zeiten),
+        ["stellen"] = new JsonArray(Stellen.OrderBy(s => s.Key).Select(s => (JsonNode?)new JsonArray(s.Key, s.Value.De, s.Value.En, s.Value.Wo, s.Value.WoEn)).ToArray()),
     };
     private static JsonObject Paare<T>(IEnumerable<KeyValuePair<string, T>> x) => new(x.Select(p => KeyValuePair.Create(p.Key, (JsonNode?)JsonValue.Create(p.Value))));
 
     public static Weltgeschichte Laden(JsonObject o)
     {
         var g = new Weltgeschichte(); foreach (var r in o["routen"]!.AsArray()) g.Dazu(new(r![0]!.GetValue<string>(), r[1]!.GetValue<string>(), r[2]!.GetValue<string>(), r[3]!.GetValue<int>(), r[4]!.GetValue<string>(), r[5]!.AsArray().Select(f => f!.GetValue<int>()).ToArray()));
-        foreach (var (z, j) in o["gipfel"]!.AsObject()) g._gipfel[z] = j!.GetValue<int>(); foreach (var (z, n) in o["menschen"]!.AsObject()) g._menschen[z] = n!.GetValue<int>(); foreach (var p in o["preise"]!.AsArray()) g._preise.Add(p!.GetValue<string>()); foreach (var (r, h) in o["zeiten"]!.AsObject()) g._zeiten[r] = h!.GetValue<double>(); return g;
+        foreach (var (z, j) in o["gipfel"]!.AsObject()) g._gipfel[z] = j!.GetValue<int>(); foreach (var (z, n) in o["menschen"]!.AsObject()) g._menschen[z] = n!.GetValue<int>(); foreach (var p in o["preise"]!.AsArray()) g._preise.Add(p!.GetValue<string>()); foreach (var (r, h) in o["zeiten"]!.AsObject()) g._zeiten[r] = h!.GetValue<double>();
+        g.Stellen = (o["stellen"]?.AsArray() ?? new JsonArray()).ToDictionary(s => s![0]!.GetValue<int>(), s => new Ortsname(s![1]!.GetValue<string>(), s[2]!.GetValue<string>(), s[3]?.GetValue<string>(), s[4]?.GetValue<string>())); return g;
     }
 }

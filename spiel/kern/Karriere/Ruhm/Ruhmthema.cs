@@ -18,7 +18,7 @@ public sealed partial class Ruhmthema : Thema, IRuhm
     {
         R = Ruhmregeln.Von(K.Regeln, K.Kern.Wertregeln);
         _name = NeueAngaben("name", (Name n) => n.Schreibe(), Name.Lies);
-        VerbindePrivat(); VerbindeTouren(); VerbindeGeschichte(); VerbindeNews(); VerbindePost(); VerbindeKarriere(); VerbindeEhrung(); VerbindeRueckblick(); VerbindeVermarktung(); VerbindeEreignisse();
+        VerbindePrivat(); VerbindeTouren(); VerbindeGeschichte(); VerbindeStellen(); VerbindeNews(); VerbindePost(); VerbindeKarriere(); VerbindeEhrung(); VerbindeRueckblick(); VerbindeVermarktung(); VerbindeEreignisse();
     }
 
     protected override void Kommt(Mensch p) => NameKommt(p);

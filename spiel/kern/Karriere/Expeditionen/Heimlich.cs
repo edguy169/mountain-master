@@ -20,7 +20,7 @@ public sealed partial class Expeditionsthema
         // Hat ein anderer die Erstbesteigung vor, die er heimlich schon gemacht hat, erzählt er es sofort, egal wie er ist
         Auf<FahrtGeplant>(m => { foreach (var s in _still.Values.Where(s => s.Ziel == m.Fahrt.Ziel && s.Oben.Length > 0 && !s.Leute.Contains(m.Fahrt.Leiter)).ToArray()) if (!K.Ruhm.SchonGeschafft(s.Ziel)) Erzaehle(s.Fahrt); });
         K.Fragen.BeiAntwort("expeditionen/erzaehlen", (q, wahl) => { if (wahl == 0) Erzaehle((int)q.Zahl); else if (q.Angabe.Length == 0) Merke(K.Heute.AddYears(3), "expeditionen/spaeter", K.Spieler, q.Zahl); }); Faellig("expeditionen/spaeter", v => { if (_still.TryGetValue((int)v.Zahl, out var s) && SelbstDran(K.Spieler) && s.Leute.Contains(K.Spieler)) FrageErzaehlen(s, true); });
-        K.Fragen.BeiAntwort("expeditionen/strafe", (q, wahl) => { if (wahl == 0 && _sperre.TryGetValue(K.Spieler, out var l)) foreach (var s in l) if (s.Land == q.Angabe && s.Offen > 0 && K.Geld.Zahle(K.Spieler, s.Offen, Zahlgrund.Genehmigung)) s.Offen = 0; });
+        K.Fragen.BeiAntwort("expeditionen/strafe", (q, wahl) => { if (wahl == 0 && _sperre.TryGetValue(K.Spieler, out var l)) foreach (var s in l) if (s.Land == q.Angabe && s.Offen > 0) { if (K.Geld.Zahle(K.Spieler, s.Offen, Zahlgrund.Genehmigung)) s.Offen = 0; else Sage(Text("strafe_reicht_nicht", ("land", Landwort(s.Land)), ("m", s.Offen)), 0); } });
     }
 
     // ---- Wer macht es (P281)? ------------------------------------------------------------------------------------------------------------------------------
@@ -37,10 +37,12 @@ public sealed partial class Expeditionsthema
     public bool WuerdeHeimlich(int wer, string ziel, DateOnly tag) => MachtHeimlich(wer, ziel, tag, true);
     private int Gebuehr(Fahrt f) => Math.Max(Regel(0, f.Ziel, f.Abreise, f.Leute.Count).Preis, R.GebuehrWennZu(K.Regeln.Berge[f.Ziel], f.Abreise.Year, f.Leute.Count));
     public void GehHeimlich(int fahrtNr) { if (Geplant(fahrtNr) is { } f) GehtHeimlich(f); }
+    /// <summary>Dieses Land bestraft ihn, wenn es auffliegt.</summary>
+    private string Strafland(Fahrt f, Heimlichkeit wo) { var l = K.Regeln.Berge[f.Ziel].Laender.Select(x => Expeditionsregeln.Damals(x, f.Abreise.Year)).ToArray(); return wo == Heimlichkeit.Grenze ? l.First(x => x != "China") : l[0]; }
     /// <summary>Im Auftrag eines Vereins oder Staates macht es niemand. Wer nicht mitmachen will, kommt gar nicht erst mit.</summary>
     private void GehtHeimlich(Fahrt f)
     {
-        if (_exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0) { K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); return; } _antrag.Remove(f.Nr); var wo = Wo(f.Leiter, f.Ziel, f.Abreise); var laender = K.Regeln.Berge[f.Ziel].Laender.Select(l => Expeditionsregeln.Damals(l, f.Abreise.Year)).ToArray(); _heimlich[f.Nr] = new(wo, Gebuehr(f), wo == Heimlichkeit.Grenze ? laender.First(l => l != "China") : laender[0], false); K.Geld.SetzeKosten(f.Nr, Zahlgrund.Genehmigung, 0);
+        if (_exp.TryGetValue(f.Nr, out var x) && x.Geber.Length > 0) { K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); return; } _antrag.Remove(f.Nr); var wo = Wo(f.Leiter, f.Ziel, f.Abreise); _heimlich[f.Nr] = new(wo, Gebuehr(f), Strafland(f, wo), false); K.Geld.SetzeKosten(f.Nr, Zahlgrund.Genehmigung, 0);
         foreach (int w in f.Leute.ToArray()) if (w != f.Leiter && !SelbstDran(w) && f.Stand == Fahrtstand.Geplant && !MachtHeimlich(w, f.Ziel, f.Abreise, true)) { K.Fahrten.Heraus(f, w, Ausfallgrund.Abgesagt); if (f.Leiter == K.Spieler && K.SpielerLebt) Sage(Text("macht_nicht_heimlich", ("wer", Name(w))), w); }
     }
 
@@ -89,7 +91,7 @@ public sealed partial class Expeditionsthema
         }
         if (K.Bestand.Lebt(leiter)) NotiereBilanz(leiter, R.BilanzHeimlich);
         // Wer dort gerade etwas geplant hat, bekommt keine Genehmigung mehr
-        foreach (int w in leute) foreach (var f in K.Fahrten.Von(w).Where(f => f.Stand == Fahrtstand.Geplant).ToArray()) if (_antrag.TryGetValue(f.Nr, out var a) && a.Land == land) { if (f.Leiter == w) { _antrag.Remove(f.Nr); K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); } else K.Fahrten.Heraus(f, w, Ausfallgrund.Abgesagt); }
+        foreach (int w in leute) foreach (var f in K.Fahrten.Von(w).Where(f => f.Stand == Fahrtstand.Geplant).ToArray()) if (_antrag.TryGetValue(f.Nr, out var a) && a.Land == land) { if (f.Leiter == w) { _antrag.Remove(f.Nr); K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); } else K.Fahrten.Heraus(f, w, Ausfallgrund.DarfNicht); }
     }
     /// <summary>Wo die Genehmigung nichts kostet, gibt es auch keine Geldstrafe, nur die Sperre. Reicht sein Geld nicht, erfährt er es nur, gefragt wird er im nächsten Januar, in dem er zahlen könnte.</summary>
     private void FrageStrafe(Sperre s) { if (s.Offen <= 0) return; if (K.Geld.Konto(K.Spieler) < s.Offen) { K.Beziehungen.Notiere(0, Text("frage_strafe", ("land", Landwort(s.Land)), ("m", s.Offen))); return; } K.Fragen.Stelle("expeditionen/strafe", Text("frage_strafe", ("land", Landwort(s.Land)), ("m", s.Offen)), new[] { Text("strafe_zahlen", ("m", s.Offen)), Text("strafe_nicht") }, 0, 1, K.Heute.AddDays(30), 0, s.Offen, s.Land); }

@@ -10,7 +10,7 @@ namespace MountainMaster.Kern.Karriere.Fern;
 /// Ferne Touren ohne Karte (WM-E, P345). Kommt eine Fahrt am Berg an, wird sie am Abend mit allen anderen dieses Tages gerechnet, je Karte nebeneinander. Was dabei geschah, erfährt die Welt erst an dem Tag, an dem es geschieht (P116).
 /// Gibt es zu einem Ziel noch kein Blatt, antwortet wie bisher der Platzhalter.
 /// </summary>
-public sealed partial class Fernthema : FernPlatzhalter
+public sealed partial class Fernthema : FernPlatzhalter, IFern
 {
     public override int Version => 1;
     /// <summary>So viele Felder aller aufgeschlagenen Blätter bleiben im Speicher, zusammen rund 600 MB. Damit bleiben alle offen, denn ein Blatt aufzuschlagen dauert so lange wie die Tour darauf (FIX-9). ANNAHME</summary>
@@ -46,7 +46,7 @@ public sealed partial class Fernthema : FernPlatzhalter
         if (!HatBlatt(ziel)) return base.Routen(ziel); string karte = _regal.KarteVon(ziel)!; if (Gegend(karte).Liste.TryGetValue(ziel, out var fertig)) return fertig; var b = Blatt(karte); var l = new List<Fernroute>(); int linien = b.Routen.Length - b.Linien.Length; var schon = Gegend(karte).Zustand.Begangen;
         for (int i = 0; i < b.Routen.Length; i++)
         {
-            var r = b.Routen[i]; if (r.Ziel != ziel || r.Felder.Length < 2 || r.GleichWie is not null) continue; var linie = i >= linien ? b.Linien[i - linien] : null; bool frueher = linie is null && VonFrueher(r); schon.TryGetValue(r.Id, out var e); if (r.Versuch && e is null) continue;
+            var r = b.Routen[i]; if (r.Ziel != ziel || r.Felder.Length < 2 || r.GleichWie is not null) continue; var linie = i >= linien ? b.Linien[i - linien] : null; bool frueher = linie is null && VonFrueher(r); schon.TryGetValue(r.Id, out var e); if (r.Versuch) continue;
             l.Add(new Fernroute(r.Id, e?.Name ?? (frueher ? r.Name : ""), frueher || e is not null, e?.Tag.Year ?? (frueher ? r.Jahr ?? 0 : 0), r.WertFels, r.WertEis, r.Hoehenmeter, linie?.Stunden ?? 0, linie?.InDerWand ?? false, linie?.Gefahr ?? 0, b.OhneGipfel(r.Id)));
         }
         Raeume(); return Gegend(karte).Liste[ziel] = l.OrderBy(r => !r.Bekannt).ToArray();
@@ -66,9 +66,20 @@ public sealed partial class Fernthema : FernPlatzhalter
         if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { if (schluss is null) base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage), zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
         var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
-        var ohne = gross ? K.Expeditionen.WerOhneGeht(f.Leiter, f.Leute, f.Ziel) : Array.Empty<int>(); bool flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : ohne.Count < f.Leute.Count);
-        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null && !WartetAufDach(y)); var mit = gross ? K.Expeditionen.Mitlauf(f.Nr) : null; _fahrten[f.Nr] = new Fernfahrt { Dach = mit?.Dach ?? 0, Ausgemacht = mit?.Was, LeiterZuerst = mit is { } mi && K.Expeditionen.BestehtAufErsten(mi.Dach), HatTeam = gross && K.Expeditionen.TeamBei(f.Nr) > 0, Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Flaschen = flaschen, Ohne = flaschen ? ohne.ToArray() : Array.Empty<int>(), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
+        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null && !WartetAufDach(y)); _fahrten[f.Nr] = Neu(f, karte, route, ab, bis < ab ? ab : bis, zurueck, gross, schluss);
         if (!wartet) Merke(K.Heute, "fern/rechnen");
+    }
+
+    public int? TageNachPlan(Fahrt f)
+    {
+        if (f.Art != Fahrtart.Expedition || f.Leute.Count < R.ExpeditionLeute || !HatBlatt(f.Ziel) || f.Route.Length == 0) return null; string karte = _regal.KarteVon(f.Ziel)!; var b = Blatt(karte); if (b.Route(f.Route) is not { Felder.Length: > 1 } r || b.Hoehe(r.Felder[^1]) < R.ExpeditionAb || b.EndetInDerWand(r.Felder[^1])) return null;
+        var x = Neu(f, karte, f.Route, f.BergAb, f.BergBis, 0, true, null); var g = Gegend(karte); return Lauf(x, true).Auf(g.Eigener(K, _regal, x.Ziel)).TageNachPlan();
+    }
+    private Fernfahrt Neu(Fahrt f, string karte, string route, DateOnly ab, DateOnly bis, int zurueck, bool gross, DateOnly? schluss)
+    {
+        var ohne = gross ? K.Expeditionen.WerOhneGeht(f.Leiter, f.Leute, f.Ziel) : Array.Empty<int>(); bool flaschen = gross && (K.Expeditionen.Von(f.Nr) is { } plan ? plan.Flaschen > 0 : ohne.Count < f.Leute.Count);
+        var mit = gross ? K.Expeditionen.Mitlauf(f.Nr) : null;
+        return new Fernfahrt { Dach = mit?.Dach ?? 0, Ausgemacht = mit?.Was, LeiterZuerst = mit is { } mi && K.Expeditionen.BestehtAufErsten(mi.Dach), HatTeam = gross && K.Expeditionen.TeamBei(f.Nr) > 0, Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Stil = f.Stil, Krieg = K.Zeit.Sicherheit(f.Ziel, K.Heute) == Unsicherheit.Krieg, Flaschen = flaschen, Ohne = flaschen ? ohne.ToArray() : Array.Empty<int>(), Gehoert = K.Expeditionen.GehoertWem(f.Nr), Versprochen = K.Expeditionen.MitGipfelplatz(f).Order().ToArray(), Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
     }
 
     /// <summary>Wie es ihnen heute geht, nur wer nicht ganz gesund, jung und in Form ist.</summary>
@@ -148,7 +159,7 @@ public sealed partial class Fernthema : FernPlatzhalter
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was));
         foreach (var (wer, zu, v, s) in a.Folgen) if (K.Bestand.Lebt(wer) && K.Bestand.Lebt(zu)) K.Beziehungen.Aendere(wer, zu, v, s);
         if (!a.Geschafft && a.Grund != 0) K.Beziehungen.Gescheitert(f, a.Grund);
-        foreach (var (kosten, fuer) in a.Rettung) K.Zeit.Gerettet(f, fuer, kosten); K.Zeit.Anlaesse(f, a.Anlaesse);
+        foreach (var (kosten, fuer) in a.Rettung) K.Zeit.Gerettet(f, fuer, kosten); K.Zeit.Anlaesse(f, a.Anlaesse); K.Zeit.Lawinen(f, a.Lawinen);
         foreach (int w in a.SahAlles) if (K.Bestand.Lebt(w)) Sah(w, x.Route); Melde(new FerneTourVorbei(f, a.Hoechster, a.Stunden, a.Versuche, x.Expedition, a.Hochtraegertote, a.Stil));
         bool neu = a.Geschafft && Begangen(x.Karte, x.Route) is { } e && e.Tag == a.Gipfeltag && e.Leute.Any(a.Durch.Contains); K.Zeit.BeendeBerg(f, new Bergergebnis(a.Oben.Where(f.Leute.Contains).ToArray(), a.Oben.Length > 0 || a.Geschafft ? a.Gipfeltag : null, x.Route, neu, a.Flaschen) { Ohne = a.Ohne });
     }

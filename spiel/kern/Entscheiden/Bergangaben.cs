@@ -5,6 +5,14 @@ public enum Angabeart : byte { Wort, Zahl, Meter, Zentimeter, Kilo, Uhr, Person,
 /// <summary>Die Namen der Werte, die ein Ereignis mitbringen kann (TEXTWERTE). Welches Ereignis welche hat und welche Wörter vorkommen, steht in spiel/TEXTWERTE.md, das Programm zählt es aus.</summary>
 public static partial class Bergangaben
 {
+    /// <summary>Die Werte, die ein Satz nennen darf. Ist jemand darin der Spieler selbst oder schon der, von dem der Satz handelt, fällt der Wert weg, sonst läse der Spieler seinen eigenen Namen wie den eines Fremden (TEXTE 1).</summary>
+    public static IReadOnlyDictionary<string, object>? OhneSelbst(IReadOnlyDictionary<string, object>? a, int spieler, int? wer, int? wen)
+    {
+        if (a is null) return null; Dictionary<string, object>? r = null;
+        foreach (var (n, w) in a) if (w is int nr && (nr == spieler || nr == wer || nr == wen) && Namen.TryGetValue(n, out var was) && was.Art == Angabeart.Person) { r ??= new(a, StringComparer.Ordinal); r.Remove(n); }
+        return r ?? a;
+    }
+
     /// <summary>Jeder Wert mit seiner Art und dem, was er heißt (für TEXTWERTE.md, im Spiel steht das nirgends).</summary>
     public static readonly IReadOnlyDictionary<string, (Angabeart Art, string Was)> Namen = new Dictionary<string, (Angabeart, string)>(StringComparer.Ordinal)
     {
@@ -121,6 +129,8 @@ public static partial class Bergangaben
         ["sucher"] = (Angabeart.Zahl, "So viele suchen"),
         ["tage"] = (Angabeart.Zahl, "So viele Tage"),
         ["tage_weg"] = (Angabeart.Zahl, "So viele Tage ist es noch bis ins Tal"),
+        ["bericht"] = (Angabeart.Wort, "Haben sie einen Wetterbericht gehört oder gelesen, sonst sehen sie es nur am Himmel"),
+        ["radio"] = (Angabeart.Wort, "Kam der Wetterbericht aus dem Radio"),
         ["tot_geglaubt"] = (Angabeart.Wort, "Hielt man ihn für tot"),
         ["um_wen"] = (Angabeart.Person, "Um wen es geht"),
         ["unfall"] = (Angabeart.Wort, "Was für ein Unfall"),

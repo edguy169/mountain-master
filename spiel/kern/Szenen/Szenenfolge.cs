@@ -104,6 +104,12 @@ public sealed partial class Szenenfolge
         if (kennung is "berg.sturm" or "berg.gewitter" or "berg.schneefall" && g.Abwaerts && Seit("umgekehrt", 24, out _) && war.Erstmals("umkehr_richtig")) MerkeJetzt(g, "berg.umkehr_war_richtig", null, null, false, false, ("grund", "wetter"));
     }
 
+    /// <summary>Am Berg hat sich geändert, wie es weiterginge, etwa wer vorsteigt. Die offene Karte behält ihren Text und bekommt die neuen Möglichkeiten (FIX-15 B).</summary>
+    internal void NeueWahlen()
+    {
+        if (Offen is not { Gewaehlt: null } s) return; if (_t.Frage is not { } f) { Offen = null; Hole(); return; } s.Wahlen = Knoepfe(f.Gruppe, f); s.BisZiel = BisZiel(f.Gruppe, f);
+    }
+
     /// <summary>Der Spieler bricht den Einsatz ab. Das geht in jedem Schritt, auch wenn gerade keine Frage offen ist (RETTUNG Punkt 4). Falsch, wenn keiner läuft.</summary>
     public bool BrichEinsatzAb() { if (ZuEnde || !_t.BrichEinsatzAb()) return false; Offen = null; _wahl = null; Hole(); return true; }
 

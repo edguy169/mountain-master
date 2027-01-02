@@ -245,7 +245,7 @@ public sealed partial class Bergansicht
         foreach (var o in G.Orte.OrderByDescending(o => o.Feld >= 0 && linie.Contains(o.Feld)))
         {
             bool gipfel = o.Art == "gipfel", platz = o.Art is "lager" or "huette" || berg && o.Art == "scharte";
-            if (!gipfel && !platz || platz && (!o.StehtIm(q.Jahr) || o.Feld >= 0 && k.Grau(o.Feld))) continue;      // von Plätzen, die man nie gesehen hat, weiß man nichts
+            if (!gipfel && !platz || o.Name.Length == 0 || platz && (!o.StehtIm(q.Jahr) || o.Feld >= 0 && k.Grau(o.Feld))) continue;      // von Plätzen, die man nie gesehen hat, weiß man nichts
             string name = Ortsname(o.Name);
             // Lagerplätze, die nur eine bestimmte Expedition benutzt hat, sind keine Wegpunkte, davon stehen am Everest Hunderte
             if (berg && platz && o.Expedition) continue;

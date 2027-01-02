@@ -11,4 +11,6 @@ public interface ISeiten
     bool SpieltAmBerg { get; }
     /// <summary>Der Spieler klettert diese Fahrt gerade auf der Karte und will heim (Anfrage 79). Ja heißt, die Seiten bringen ihn hinunter, sonst endet die Fahrt sofort.</summary>
     bool BringtHeim(Fahrt f) => false;
+    /// <summary>Die letzte Führung, die der Spieler selbst gespielt hat, nach ihrem ersten Tag.</summary>
+    DateOnly GefuehrtAm => default;
 }

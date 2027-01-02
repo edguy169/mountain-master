@@ -15,7 +15,7 @@ public sealed partial class Spielkern
     public WeltAmBerg BaueWelt(int jahr, long? saat = null, string? ziel = null)
     {
         if (Daten is null || Gelaende is null) throw new InvalidOperationException("Erst eine Gegend betreten");
-        return Welt = new WeltAmBerg(Daten, Gelaende, jahr, saat ?? Wuerfel.RandInt(1, int.MaxValue), ziel);
+        BenenneStellen(jahr); return Welt = new WeltAmBerg(Daten, Gelaende, jahr, saat ?? Wuerfel.RandInt(1, int.MaxValue), ziel);
     }
 
     private void SpeichereWelt(JsonObject stand)
@@ -42,6 +42,15 @@ public sealed partial class Spielkern
         }
         // Welche Routen und Rekorde hier gelten, steht dabei. Ohne Eintrag gilt die echte Geschichte
         var g = o["geschichte"] is JsonObject x ? Gelaende!.Mit(Weltgeschichte.Laden(x)) : Gelaende!.Grund; if (!ReferenceEquals(g, Gelaende)) Gelaende = g;
-        Welt = WeltAmBerg.Laden(o, Daten!, Gelaende!);
+        Welt = WeltAmBerg.Laden(o, Daten!, Gelaende!); BenenneStellen(Welt.Jahr.Jahr);
+    }
+
+    private Stellennamen? _stellennamen; private Datenbestand? _stellenAus;
+    /// <summary>Stellen am Berg, die nach Menschen heißen, für alle Karten.</summary>
+    public Stellennamen Stellennamen { get { if (!ReferenceEquals(_stellenAus, Daten)) (_stellennamen, _stellenAus) = (new Stellennamen(Daten!["stellen"]), Daten); return _stellennamen!; } }
+    /// <summary>In der Karriere stehen die Namen in der Geschichte dieser Welt, bei einer einzelnen Tour gilt das echte Jahr. Auf einem Etappenblatt zeigt niemand Namen.</summary>
+    private void BenenneStellen(int jahr)
+    {
+        if (Gelaende is not { } g || Blatt is not null) return; var namen = g.Geschichte?.Stellen ?? Stellennamen.FuerJahr(g.Ordner, jahr); if (g.Geschichte is null) g.Umbenannt(namen); Bergnamen.Merke(g.Ordner, namen.Values);
     }
 }

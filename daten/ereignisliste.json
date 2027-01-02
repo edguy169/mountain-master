@@ -9063,6 +9063,42 @@
    "person": []
   },
   {
+   "nr": 566,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Wind hat aus einem Lager Vorräte geholt",
+   "auswahl": [],
+   "beispiel": "Die Hälfte der Riegel ist weg",
+   "kennung": "berg.vorrat_verweht",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 567,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Essen in einem Lager ist verdorben",
+   "auswahl": [],
+   "beispiel": "Das Essen hier isst keiner mehr",
+   "kennung": "berg.essen_verdorben",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
    "nr": 357,
    "regel": [
     "P78",
@@ -12268,6 +12304,7 @@
    "werte": [
     "jahr",
     "naehe",
+    "tag",
     "ziel"
    ],
    "bedingungen": {}
@@ -13809,7 +13846,8 @@
    "antworten": [],
    "werte": [
     "naehe",
-    "was"
+    "was",
+    "zahl"
    ],
    "bedingungen": {}
   },
@@ -13963,6 +14001,427 @@
    "leute": [],
    "werte": [],
    "person": []
+  },
+  {
+   "nr": 566,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Eine Fahrt fällt ganz aus, bevor sie losgeht",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.fahrt_faellt_aus",
+   "weg": [
+    "tagebuch",
+    "halt"
+   ],
+   "texte": [
+    "karriere_planung.platzt_leute",
+    "karriere_planung.platzt_genehmigung",
+    "karriere_planung.platzt_geld",
+    "karriere_planung.platzt_geld_ich",
+    "karriere_planung.platzt_abgesagt",
+    "karriere_planung.platzt_kein_plan"
+   ],
+   "antworten": [],
+   "werte": [
+    "leiter",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 567,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die Fahrt findet statt, aber ohne den Spieler",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.fahrt_ohne_dich",
+   "weg": [
+    "tagebuch",
+    "halt"
+   ],
+   "texte": [
+    "karriere_planung.ohne_dich_gesund",
+    "karriere_planung.ohne_dich_unterwegs",
+    "karriere_planung.ohne_dich_geld",
+    "karriere_planung.ohne_dich_darf_nicht"
+   ],
+   "antworten": [],
+   "werte": [
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 568,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Jemand aus dem Team kann nicht mitfahren",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.jemand_faellt_aus",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_planung.faellt_aus_gesund",
+    "karriere_planung.faellt_aus_unterwegs",
+    "karriere_planung.faellt_aus_geld",
+    "karriere_planung.faellt_aus_darf_nicht",
+    "karriere_planung.faellt_aus_abgesagt"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 569,
+   "regel": [
+    "P247"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Leiter fällt aus, und ein anderer leitet die Fahrt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.leiter_faellt_aus",
+   "weg": [
+    "tagebuch",
+    "halt"
+   ],
+   "texte": [
+    "karriere_planung.leiter_du",
+    "karriere_planung.leiter_neu"
+   ],
+   "antworten": [],
+   "werte": [
+    "neu",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 570,
+   "regel": [
+    "P92"
+   ],
+   "wo": "Zuhause",
+   "wann": "An dem Berg ist ein Bergführer Pflicht, und niemand im Team ist einer",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.nur_mit_fuehrer",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_planung.nur_mit_fuehrer"
+   ],
+   "antworten": [],
+   "werte": [
+    "m",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 571,
+   "regel": [
+    "P131"
+   ],
+   "wo": "Unterwegs",
+   "wann": "In einer unsicheren Gegend wird das Team überfallen, entführt oder muss zahlen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "unterwegs.zwischenfall",
+   "weg": [
+    "tagebuch",
+    "halt"
+   ],
+   "texte": [
+    "karriere_planung.zwischenfall_raub",
+    "karriere_planung.zwischenfall_entfuehrt",
+    "karriere_planung.zwischenfall_ueberfall",
+    "karriere_planung.wieder_frei",
+    "karriere_planung.schutzgeld"
+   ],
+   "antworten": [],
+   "werte": [
+    "m",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 572,
+   "regel": [
+    "P219"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Ziel, das man sich gesetzt hat, ist erreicht",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.ziel_erreicht",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_planung.ziel_erreicht"
+   ],
+   "antworten": [],
+   "werte": [
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 573,
+   "regel": [
+    "P90"
+   ],
+   "wo": "Zuhause",
+   "wann": "Auf einer Führung ist ein Kunde gestorben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.kunden_tot",
+   "weg": [
+    "tagebuch",
+    "halt"
+   ],
+   "texte": [
+    "karriere_beziehungen.kunden_tot",
+    "karriere_beziehungen.kunden_tot_ruf"
+   ],
+   "antworten": [],
+   "werte": [
+    "tote",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 574,
+   "regel": [
+    "P161"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Spieler gibt die Leitung eines Vereins ab",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.amt_abgegeben",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.amt_abgegeben"
+   ],
+   "antworten": [],
+   "werte": [
+    "verein"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 575,
+   "regel": [
+    "P161"
+   ],
+   "wo": "Zuhause",
+   "wann": "Jemand gibt die Leitung eines Vereins ab",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.neuigkeit_verein_abgegeben",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_verein_abgegeben"
+   ],
+   "antworten": [],
+   "werte": [
+    "verein",
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 576,
+   "regel": [
+    "P211"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Spieler war als Erster durch eine Stelle geklettert und darf sie benennen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.stelle_benennen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_ruhm.frage_stelle"
+   ],
+   "antworten": [
+    "karriere_ruhm.stellenname",
+    "karriere_ruhm.stelle_ohne_namen"
+   ],
+   "werte": [
+    "stelle",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 577,
+   "regel": [
+    "P211"
+   ],
+   "wo": "Zuhause",
+   "wann": "Eine Stelle am Berg bekommt einen Namen",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.neuigkeit_stelle",
+   "weg": [
+    "zeitung"
+   ],
+   "texte": [
+    "karriere_ruhm.news_stelle"
+   ],
+   "antworten": [],
+   "werte": [
+    "stelle",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 578,
+   "regel": [
+    "P92"
+   ],
+   "wo": "Zuhause",
+   "wann": "Für das Schiff ist es zu spät, das Material fliegt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.material_fliegt",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.material_fliegt"
+   ],
+   "antworten": [],
+   "werte": [
+    "m",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 579,
+   "regel": [
+    "P245"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach einer Expedition reicht das Geld nicht für Strafe, Zimmer oder Fracht",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.kein_geld_am_ende",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.strafe_reicht_nicht",
+    "karriere_expeditionen.lagern_reicht_nicht",
+    "karriere_expeditionen.heimschicken_reicht_nicht"
+   ],
+   "antworten": [],
+   "werte": [
+    "kg",
+    "land",
+    "m",
+    "ort"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 580,
+   "regel": [
+    "P84"
+   ],
+   "wo": "Zuhause",
+   "wann": "Die Zusage für eine Fahrt geht am Ende doch nicht",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.platz_geht_nicht",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.firma_geht_nicht",
+    "karriere_expeditionen.geht_nicht_unterwegs",
+    "karriere_expeditionen.geht_nicht_voll"
+   ],
+   "antworten": [],
+   "werte": [
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 581,
+   "regel": [
+    "P84"
+   ],
+   "wo": "Zuhause",
+   "wann": "Der Leiter lehnt ein Gegenangebot ab",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.handeln_abgelehnt",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.leiter_nein_braucht_nicht",
+    "karriere_expeditionen.leiter_nein_zuviel"
+   ],
+   "antworten": [],
+   "werte": [
+    "wer"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 582,
+   "regel": [
+    "P185"
+   ],
+   "wo": "Unterwegs",
+   "wann": "Die Genehmigung wird für den nächsten Berg umgeschrieben",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "unterwegs.genehmigung_umgeschrieben",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_expeditionen.umgeschrieben"
+   ],
+   "antworten": [],
+   "werte": [
+    "tage",
+    "ziel"
+   ],
+   "bedingungen": {}
   }
  ]
 }

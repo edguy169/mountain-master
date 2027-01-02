@@ -359,6 +359,8 @@ public static class Bergereignisse
         new("berg.zelt_beschaedigt", Ereignisgruppe.Lager, false, Keine, Keine, "Ein Zelt ist angeschlagen, steht aber noch (P118)"),
         new("berg.lager_verschneit", Ereignisgruppe.Lager, false, Keine, new[] { "ort" }, "Das Lager liegt unter Schnee (P118)"),
         new("berg.depot_gefunden", Ereignisgruppe.Lager, false, Keine, Keine, "Man findet das Depot wieder (P118)"),
+        new("berg.vorrat_verweht", Ereignisgruppe.Lager, false, Keine, new[] { "ort" }, "Der Wind hat aus einem Lager Vorräte geholt (P118)"),
+        new("berg.essen_verdorben", Ereignisgruppe.Lager, false, Keine, new[] { "ort" }, "Essen in einem Lager ist verdorben (P118)"),
         new("berg.depot_weg", Ereignisgruppe.Lager, false, Keine, Keine, "Das Depot ist nicht zu finden oder weggeweht (P118)"),
         new("berg.fixseile_weg", Ereignisgruppe.Gefahr, false, Keine, Keine, "Fixseile sind weg oder begraben (P99, P69, P102)"),
         new("berg.zelte_flachgelegt", Ereignisgruppe.Lager, false, Keine, new[] { "ort" }, "Man legt die Zelte flach, bevor man das Lager verlässt oder ein Sturm kommt (P118)"),

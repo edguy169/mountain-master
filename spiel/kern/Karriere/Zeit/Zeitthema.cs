@@ -20,8 +20,9 @@ public sealed partial class Zeitthema : ZeitPlatzhalter, IZeit
         VerbindeReisen(); VerbindeWahl(); VerbindeGefahr(); VerbindeBerg(); VerbindeGeschichte();
     }
 
-    protected override void Schreibe(JsonObject teil) { SchreibeGefahr(teil); SchreibeBerg(teil); SchreibeGeschichte(teil); SchreibeWahl(teil); if (_bleibt.Count > 0) teil["bleibt"] = new JsonArray(_bleibt.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray()); }
-    protected override void Lies(JsonObject teil) { LiesGefahr(teil); LiesBerg(teil); LiesGeschichte(teil); LiesWahl(teil); _bleibt.Clear(); foreach (var b in (teil["bleibt"]?.AsArray() ?? new JsonArray()).Chunk(2)) _bleibt[b[0]!.GetValue<int>()] = b[1]!.GetValue<string>(); }
+    protected override void SpielerWechselt(int alt, bool kannteWelt) => _weg = null;
+    protected override void Schreibe(JsonObject teil) { SchreibeGefahr(teil); SchreibeBerg(teil); SchreibeGeschichte(teil); SchreibeWahl(teil); if (_bleibt.Count > 0) teil["bleibt"] = new JsonArray(_bleibt.SelectMany(b => new JsonNode?[] { b.Key, b.Value }).ToArray()); if (_weg is { } w) teil["weg"] = new JsonArray(w.Ab.DayNumber, w.Ziel, w.Oben); }
+    protected override void Lies(JsonObject teil) { LiesGefahr(teil); LiesBerg(teil); LiesGeschichte(teil); LiesWahl(teil); _bleibt.Clear(); foreach (var b in (teil["bleibt"]?.AsArray() ?? new JsonArray()).Chunk(2)) _bleibt[b[0]!.GetValue<int>()] = b[1]!.GetValue<string>(); _weg = teil["weg"] is JsonArray w ? (DateOnly.FromDayNumber(w[0]!.GetValue<int>()), w[1]!.GetValue<string>(), w[2]!.GetValue<bool>()) : null; }
     /// <summary>In einem alten Stand gab es dieses Thema noch nicht. Es hat keine Angaben je Person, laufende Fahrten rechnet weiter, wer sie schon hat.</summary>
     protected override void Nachtragen() { }
 }

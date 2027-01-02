@@ -96,6 +96,9 @@ public enum Wohnhindernis : byte { Keins, MitDerStelle, MitKindern, ZuTeuer }
 /// <param name="Umzug">Was der Umzug am selben Ort kostet.</param>
 /// <param name="Kredit">So viel gäbe die Bank höchstens dafür.</param>
 /// <param name="KannKaufen">Reicht, was er hat, zusammen mit dem Kredit?</param>
+/// <summary>Was ein Kauf mit diesem Kredit bedeutet, bevor er ihn abschließt (WM-LÜCKEN F15). Hoechstens ist, was die Bank leiht, Bleibt steht nach dem Kauf auf dem Konto.</summary>
+public sealed record Kaufvorschau(int Preis, int Umzug, int Hoechstens, int Kredit, int Rate, int Jahre, int ImMonatUebrig, int Bleibt);
+
 public sealed record Wohnangebot(Wohnung Wohnung, int ImMonat, Wohnhindernis Nein, int Umzug, int Kaufpreis, int Kredit, bool KannKaufen);
 /// <param name="Name">Leer, wenn der Geber keinen Namen hat.</param>
 public sealed record Geldquelle(string Name, int Betrag);
@@ -174,7 +177,7 @@ public interface IGeld
     int Ueberschuss(int wer);
     Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis);
     /// <summary>Hat er dieses Teil, heil und passend? Kennung wie in daten/ausruestung.json.</summary>
-    bool Hat(int wer, string teil);
+    bool Hat(int wer, string teil, string ziel = "");
     /// <summary>An diesem Tag muss das ganze Geld für eine Fahrt da sein (P247).</summary>
     DateOnly Zahltag(Fahrt f) => f.Abreise;
     /// <summary>Ist alles bezahlt?</summary>
@@ -209,6 +212,8 @@ public interface IGeld
     Haushaltslage Haushalt(int wer) => new(Wohnung.Klein, false, Lebensart.Normal, Fahrzeug.Keins, 0, 1, 3, 60, 280, 0, 0, 0, false);
     /// <summary>Was die Bank ihm heute leihen würde, je Laufzeit (P138).</summary>
     IReadOnlyList<Kreditangebot> Kreditrahmen(int wer) => Array.Empty<Kreditangebot>();
+    /// <summary>Haftet für diesen Kredit das Haus, und unterschreibt der Partner dann mit (WM-LÜCKEN B12)?</summary>
+    (bool Haftet, bool PartnerSagtNein) KreditAufsHaus(int wer, int betrag, int jahre) => (false, false);
     /// <summary>So viel Kredit auf fünf Jahre traut er sich für ein großes Projekt oder seinen Lebenstraum (P220). Mit Partner entscheidet er das nicht allein, das fragt man bei Thema 3 (P259).</summary>
     int TrautSichKredit(int wer, bool traum) => 0;
     /// <summary>Wie viele Stufen dem Partner am gemeinsamen Leben fehlen, 0 wenn er zufrieden ist. Jede kostet im halben Jahr 5 Sympathie (P264).</summary>
@@ -219,6 +224,11 @@ public interface IGeld
     int Kaufpreis(int wer, Wohnung w) => 0;
     /// <summary>So viel Kredit gäbe es dafür höchstens.</summary>
     int Kaufkredit(int wer, Wohnung w) => 0;
+    /// <summary>Um wie viel Prozent man sich in dieser Wohnung oder mit diesem Essen besser (oder, unter null, schlechter) erholt (WM-LÜCKEN F18).</summary>
+    int ErholtInDerWohnung(Wohnung w) => 0;
+    int ErholtMitDemEssen(Lebensart a) => 0;
+    /// <summary>Preis, Rate, was im Monat und auf dem Konto bleibt, wenn er mit diesem Kredit kauft (WM-LÜCKEN F15).</summary>
+    Kaufvorschau KaufVorschau(int wer, Wohnung w, int kredit) => new(0, 0, 0, 0, 0, 25, 0, 0);
     /// <summary>Reichen seine Punkte, um mit ins Zelt zu ziehen (P264)?</summary>
     bool ZeltPunkte(IReadOnlyCollection<string> zuege, double sympathie) => true;
     /// <summary>Was eine Versicherung für diese Tour kosten würde (P151).</summary>
@@ -253,6 +263,10 @@ public interface IGeld
     int Jahresgeld(string kennung) => 0;
     /// <summary>Was er als Bergführer am Tag verdienen würde (P89).</summary>
     double Fuehrerlohn(int wer) => 0;
+    /// <summary>Was ein Bergführer aus diesem Land für so viele Tage kostet, wo man ohne keinen Zutritt hat.</summary>
+    int FuehrerVorOrt(string ziel, DateOnly tag, int tage) => 0;
+    /// <summary>Das Land sperrt seine Berge und gibt die Gebühr zurück, an die, die sie bezahlt haben. Die für das Umbuchen hat der Leiter bezahlt.</summary>
+    void GebuehrZurueck(int fahrtNr, int gebuehr, int umgebucht) { }
     /// <summary>Nimmt dieser Verein ihn mit? Eigenes Land und Ansehen ab 100, bei großen Vereinen für den Himalaya ab 600.</summary>
     bool VereinNimmt(string kennung, int wer, bool himalaya) => true;
     /// <summary>Passt er zu diesem Schwerpunkt (P150)? Beim Spieler zählt nur, was er schon gemacht hat.</summary>
@@ -297,7 +311,7 @@ public interface IGeld
     /// <summary>Die Rate im Monat für diesen Kredit.</summary>
     int Kreditrate(int betrag, int jahre) => 0;
     /// <summary>Was diese Teile zusammen kosten, wenn er sie jetzt alle kauft. Was es hier nicht gibt, zählt nicht.</summary>
-    int Preis(int wer, IReadOnlyList<string> teile) => 0;
+    int Preis(int wer, IReadOnlyList<string> teile, bool billig = false) => 0;
     /// <summary>Woher das Geld für eine Fahrt kommt und was noch fehlt (Anfrage 110).</summary>
     Fahrtgeld? GeldFuer(int fahrtNr) => null;
 
@@ -330,7 +344,14 @@ public interface IGeld
     /// <summary>Kauft oder bestellt ein Stück. Mit <paramref name="altesVerkaufen"/> geht das alte gleich weg. Gibt nein, wenn das Geld fehlt.</summary>
     bool Kaufe(int wer, Marktangebot a, bool altesVerkaufen = false) => false;
     /// <summary>Kauft das neueste Modell von allem, was von dieser Liste fehlt oder kaputt ist. Was es zuhause nicht gibt, wird bestellt. Gibt, was er nicht bezahlen konnte.</summary>
-    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile) => Array.Empty<string>();
+    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "", bool billig = false) => Array.Empty<string>();
+    /// <summary>Eigene Teile, die an diesem Ort eingelagert sind (Merkliste 58).</summary>
+    IReadOnlyList<Ausruestungsstueck> TeileBei(int wer, string ort) => Array.Empty<Ausruestungsstueck>();
+    double Teilegewicht(int wer, string ort) => 0;
+    /// <summary>Ein Teil bleibt an diesem Ort. Die Miete rechnet und nimmt Thema 5.</summary>
+    bool LegeTeilHin(int wer, string modell, string ort) => false;
+    /// <summary>Was dort liegt, hat er wieder bei sich, oder es ist weg.</summary>
+    void TeileZurueck(int wer, string ort, bool weg) { }
     bool Verkaufe(int wer, string teil) => false;
     /// <summary>Aus angeschlagen wird wieder gut (P139).</summary>
     bool Flicke(int wer, string teil) => false;
@@ -384,6 +405,8 @@ public interface IGeld
     void SuchtStelle(int wer) { }
     /// <summary>Er kommt zu spät von dieser Fahrt, weil er gerettet wurde oder jemandem in Not geholfen hat. Dann fehlt nur der Lohn (P79). Muss vor <see cref="FahrtVorbei"/> kommen.</summary>
     void Entschuldige(int wer, int fahrtNr) { }
+    /// <summary>Bitte: Dieser Bergführer bekommt in diesem Monat keine Kunden mehr (Anfrage 115).</summary>
+    void KeineKunden(int fuehrer) { }
     /// <summary>Er muss bezahlen, auch wenn er es nicht hat. Was fehlt, bleibt als Schuld stehen (P79).</summary>
     void Muss(int wer, int betrag, Zahlgrund wofuer) { if (!Zahle(wer, betrag, wofuer)) Zahle(wer, Math.Max(0, Konto(wer)), wofuer); }
     /// <summary>Bezahlt etwas. Gibt nein und bucht nichts, wenn das Geld nicht reicht.</summary>

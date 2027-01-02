@@ -41,6 +41,8 @@ public sealed partial class Geldregeln
     public double Leben(Lebensart a, int erwachsene, int kinder) => _food[(int)a].M * (erwachsene + kinder * _kindAnteil);
     /// <summary>Wie viel besser oder schlechter man sich zuhause erholt, 0,05 sind 5 % besser.</summary>
     public double Erholung(Wohnung w, Lebensart a) => _erholung[(int)w] + _food[(int)a].Erholung;
+    public double ErholungWohnen(Wohnung w) => _erholung[(int)w];
+    public double ErholungEssen(Lebensart a) => _food[(int)a].Erholung;
     /// <summary>Was ein Tag zuhause der Verfassung bringt (P137).</summary>
     public int Verfassung(Lebensart a, bool arbeitstag) => arbeitstag ? _food[(int)a].Arbeitstag : _food[(int)a].Frei;
     public bool CampingGeht(string beruf) => _campingNur.Contains(beruf);

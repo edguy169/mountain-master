@@ -223,7 +223,7 @@ public sealed class Beobachter
     /// <summary>Hat die Stelle einen eigenen Satz, oder steht sie nur als Merkpunkt in der Karte?</summary>
     private (bool Allein, bool Eigen) Markant(object ort)
     {
-        if (ort is not int nr || nr < 0) return default; var o = _k.Gelaende!.Orte[nr]; if (o.Art is "gipfel" or "huette" or "lager" or "ort") return default;
+        if (ort is not int nr || nr < 0) return default; var o = _k.Gelaende!.Orte[nr]; if (o.Art is "gipfel" or "huette" or "lager" or "ort" || o.Name.Length == 0) return default;
         return (o.Art == "markant", _k.Texte.Berg.Fassungen("berg.markante_stelle").Any(f => f.Worte.Any(w => w.Was == "stelle" && w.Werte.Contains(o.Name))));
     }
 

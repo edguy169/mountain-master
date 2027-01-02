@@ -54,7 +54,7 @@ public sealed partial class Expeditionsthema
     {
         if (Geplant(dachNr) is not { } g || !_antrag.TryGetValue(dachNr, out var a) || !a.Erteilt) return "keine"; if (Verschlossen(g.Leiter)) return "staat"; if (g.Leute.Contains(wer)) return "dabei"; if (_dach.ContainsValue(dachNr)) return "schon"; if (g.Abreise < K.Heute.AddMonths(R.LeuteMonate)) return "spaet";
         var f = eigene > 0 ? Geplant(eigene) : null; if (f is not null && f.Leiter != wer) return "leiter"; int leute = f?.Leute.Count ?? 1; var r = Regel(g.Leiter, g.Ziel, g.Abreise, g.Leute.Count); if (!DeckAb(a, r, f?.Ziel ?? g.Ziel)) return "berg"; if (r.FesteRoute && f is { Route.Length: > 0 } && g.Route.Length > 0 && f.Route != g.Route) return "route";
-        if (g.Leute.Count + leute > r.Hoechstens) return "voll"; if (f is not null && !KannMit(f, g)) return "zeit"; return "";
+        if (g.Leute.Count + leute > r.Hoechstens) return "voll"; if (f is not null && !KannMit(f, g)) return "zeit"; if (f is not null && ZuLang(f, r)) return "dauer"; return "";
     }
     /// <summary>Steht dieser Berg auf der Genehmigung? Ihr eigener immer, sonst die kleinen im selben Land und, wo sie fürs ganze Gebiet gilt, alle offenen dort (P185).</summary>
     private bool DeckAb(Antrag a, Erlaubnisregel r, string ziel) { if (a.Ziel == ziel) return true; var b = K.Regeln.Berge[ziel]; return b.Laender.Contains(r.Land) && (b.Hoehe <= R.KleinBis || r.Gebiet && b.Gebiet == K.Regeln.Berge[a.Ziel].Gebiet) && Regel(0, ziel, DateOnly.FromDayNumber(a.Von), 2).Stand != Genehmigungsstand.Gesperrt; }
@@ -110,9 +110,9 @@ public sealed partial class Expeditionsthema
     private bool FragtBeiAnderen(Fahrt f)
     {
         if (f.Art != Fahrtart.Expedition || _dach.ContainsValue(f.Nr) || !K.Bestand.Lebt(f.Leiter) || Verschlossen(f.Leiter) || GeberVon(f.Nr).Length > 0) return false;
-        foreach (var g in Genehmigte(f.Ziel).Where(g => g.Nr != f.Nr && SelbeSaison(f, g)).OrderBy(g => Math.Abs(g.Abreise.DayNumber - f.Abreise.DayNumber)).ThenBy(g => g.Nr))
+        foreach (var g in Genehmigte(f.Ziel).Where(g => g.Nr != f.Nr && SelbeSaison(f, g) && !(_exp.TryGetValue(f.Nr, out var schon) && schon.Marken.ContainsKey("team_" + g.Nr.ToString(CultureInfo.InvariantCulture)))).OrderBy(g => Math.Abs(g.Abreise.DayNumber - f.Abreise.DayNumber)).ThenBy(g => g.Nr))
         {
-            if (MitlaufHindernis(g.Nr, f.Leiter, f.Nr).Length > 0) continue; var a = Bietet(f, g);
+            if (MitlaufHindernis(g.Nr, f.Leiter, f.Nr).Length > 0) continue; var a = Bietet(f, g); if (_exp.TryGetValue(f.Nr, out var x)) x.Marken["team_" + g.Nr.ToString(CultureInfo.InvariantCulture)] = 1;          // jeden fragt er nur einmal
             if (SelbstDran(g.Leiter)) { FrageMitlauf(Wer_.SpielerAlsLeiter, g, f.Nr, a, a, false, Text("mitlauf_fragt", ("wer", Name(f.Leiter)), ("ziel", Berg(f.Ziel)), ("leute", f.Leute.Count))); return true; }
             var (ja, gegen, _) = SagtLeiter(g, f.Leiter, f.Leute, f.Ziel, a); if (!ja && gegen is { } b && NimmtTeamAn(f, g, b)) (ja, a) = (true, b); if (!ja) continue; UnterDach(f, g, a); Melde(new GenehmigungEntschieden(f.Nr, true)); return true;
         }
@@ -130,13 +130,13 @@ public sealed partial class Expeditionsthema
 
     /// <summary>Ein Satz für das, was gerade ausgemacht wird.</summary>
     /// <param name="sie">Spricht man über ein anderes Team und nicht über das eigene?</param>
-    private string Satz(Fahrt g, int teamleute, Mitlaufabsprache a, bool sie)
+    private TextRef[] Saetze(Fahrt g, int teamleute, Mitlaufabsprache a, bool sie)
     {
-        string w = sie ? "sie_" : "wir_", geld = a.Geld ? T(Text("mitlauf_" + w + "geld", ("m", Anteil(g, teamleute)))) : "", hilfe = a.HilfeBis > 0 ? T(Text("mitlauf_" + w + "hilfe", ("lager", a.HilfeBis))) : "";
-        return string.Join('\n', new[] { geld, hilfe, a is { Geld: false, HilfeBis: 0 } ? T(Text("mitlauf_" + w + "nichts")) : "", T(Text("mitlauf_" + w + "was_" + (int)a.Was)), T(Text("mitlauf_" + w + "zuerst_" + (int)a.Zuerst)) }.Where(x => x.Length > 0));
+        string w = sie ? "sie_" : "wir_"; return new[] { a.Geld ? Text("mitlauf_" + w + "geld", ("m", Anteil(g, teamleute))) : null, a.HilfeBis > 0 ? Text("mitlauf_" + w + "hilfe", ("lager", a.HilfeBis)) : null, a is { Geld: false, HilfeBis: 0 } ? Text("mitlauf_" + w + "nichts") : null, Text("mitlauf_" + w + "was_" + (int)a.Was), Text("mitlauf_" + w + "zuerst_" + (int)a.Zuerst) }.OfType<TextRef>().ToArray();
     }
+    private string Satz(Fahrt g, int teamleute, Mitlaufabsprache a, bool sie) => string.Join('\n', Saetze(g, teamleute, a, sie).Select(T));
     /// <summary>Was ausgemacht ist, für die Seiten.</summary>
-    public IReadOnlyList<string> Mitlaufzeilen(int dachNr, int teamleute, Mitlaufabsprache a, bool sie) => K.Fahrten.Finde(dachNr) is { } g ? Satz(g, teamleute, a, sie).Split('\n') : Array.Empty<string>();
+    public IReadOnlyList<string> Mitlaufzeilen(int dachNr, int teamleute, Mitlaufabsprache a, bool sie) => K.Fahrten.Finde(dachNr) is { } g ? Saetze(g, teamleute, a, sie).Select(x => K.Kern.Texte.Hole(x)).ToArray() : Array.Empty<string>();
 
     /// <param name="ihres">Was auf dem Tisch liegt. Steht etwas anderes da, ist es ein Gegenangebot.</param>
     /// <param name="letztes">Jetzt heißt es nur noch ja oder nein.</param>
@@ -172,7 +172,7 @@ public sealed partial class Expeditionsthema
         }
     }
     /// <summary>Daraus wird nichts. Ein Team ohne Genehmigung braucht jetzt einen anderen Weg.</summary>
-    private void Ohne_(Wer_ rolle, Fahrt? f) { if (f is null || DarfLos(f.Nr)) return; if (rolle == Wer_.SpielerAlsLeiter) Melde(new GenehmigungEntschieden(f.Nr, false)); else if (!K.Fragen.Offen.Any(q => q.Zahl == f.Nr && q.Art is "expeditionen/leer" or "expeditionen/antrag") && !Beantragt(f.Nr)) FrageLeer2(f); }
+    private void Ohne_(Wer_ rolle, Fahrt? f) { if (f is null || DarfLos(f.Nr)) return; if (rolle == Wer_.SpielerAlsLeiter) LeerAusgegangen(f); else if (!K.Fragen.Offen.Any(q => q.Zahl == f.Nr && q.Art is "expeditionen/leer" or "expeditionen/antrag") && !Beantragt(f.Nr)) FrageLeer2(f); }
 
     /// <summary>Der Leiter hat geantwortet. Beim zweiten Mal heißt es ja oder nein.</summary>
     private void MitlaufPost(int nr, string angabe)

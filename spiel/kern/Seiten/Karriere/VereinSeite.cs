@@ -7,8 +7,8 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Vereine und Stiftungen (oberflaeche/club.png, P146, P147, P250, P252, P275 bis P279, Anfragen 42, 86 und 111). Eine eigene Stiftung gibt es nicht (Auftraggeber, 01.01.2027).</summary>
 public sealed class VereinSeite : Lebensseite
 {
-    private int _fahrt;
-    protected override void VonVorn() { base.VonVorn(); _fahrt = 0; }
+    private int _fahrt; private bool _abgeben;
+    protected override void VonVorn() { base.VonVorn(); _fahrt = 0; _abgeben = false; }
     internal VereinSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Verein, "Clubs and foundations (P147, P252)") { }
     protected override string Titel => T("karriere_verein.titel");
     protected override string Menuepunkt => Karriereseitennamen.Vorhaben;
@@ -30,6 +30,7 @@ public sealed class VereinSeite : Lebensseite
     {
         var z = new List<Blattzeile> { new(T("karriere_verein.ziel"), Ziel(v)), new(T("karriere_verein.bisher"), v.Versuche == 0 ? T("karriere_verein.noch_keiner") : T(v.Versuche == 1 ? "karriere_verein.ein_versuch" : "karriere_verein.versuche", ("zahl", v.Versuche))) }; var meinung = K.Expeditionen.WieZufrieden(Ich); z.Add(new(T("karriere_verein.meinung_" + meinung.ToString().ToLowerInvariant()), "", meinung is Vereinsmeinung.Unzufrieden or Vereinsmeinung.WillNeuen ? "achtung" : "ok"));
         var k = new List<Knopf>(); if (v.FahrtNr > 0) { int nr = v.FahrtNr; k.Add(Zu("expedition", T("karriere_verein.expedition"), K.Fahrten.Finde(nr)?.Leute.Contains(Ich) == true ? Karriereseitennamen.Leiten : Karriereseitennamen.Vorhaben, () => A.Fahrt = nr) with { Haupt = true }); } foreach (var q in K.Fragen.Offen.Where(q => q.Art is "expeditionen/auftrag" or "expeditionen/stelle")) k.Add(ZurFrage(q, true)); if (v.Ziel.Length > 0) k.Add(ZumBerg("ziel", v.Ziel));
+        if (K.Expeditionen.KannAmtAbgeben(Ich)) { k.Add(Tut("abgeben", T(_abgeben ? "karriere_verein.wirklich_abgeben" : "karriere_verein.abgeben"), () => { if (_abgeben) K.Expeditionen.GibAmtAb(Ich); _abgeben = !_abgeben; })); if (_abgeben) k.Add(Tut("behalten", T("karriere_verein.doch_behalten"), () => _abgeben = false)); }
         return new Block("verein", g.Name, "breit", true, z, k.ToArray()) { Neben = T("karriere_verein.du_leitest"), Zahlen = new[] { new Blattzeile(T("karriere_verein.kasse"), M(K.Geld.Geberkasse(g.Kennung))), new Blattzeile(T("karriere_verein.jedes_jahr"), M(K.Geld.Jahresgeld(g.Kennung))), new Blattzeile(T("karriere_verein.foerdert"), Ziele(g.Ziele)) } };
     }
     private Block Keiner(string mein) => new("verein", T("karriere_verein.keiner"), "breit", true, Array.Empty<Blattzeile>()) { Text = new[] { T(mein.Length > 0 ? "karriere_verein.kader" : "karriere_verein.keiner_satz") } };

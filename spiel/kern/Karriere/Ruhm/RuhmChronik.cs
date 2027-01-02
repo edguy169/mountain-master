@@ -155,7 +155,7 @@ public sealed partial class Ruhmthema
         teil["drama"] = Zahlen(_drama); teil["preise"] = new JsonArray(_preisWeg.Select(p => (JsonNode?)p).ToArray());
         foreach (var (name, d) in new[] { ("grenze", _grenze), ("listen", _listenVoll), ("zeiten", _listenZeit) }) { var o = new JsonObject(); foreach (var (k, v) in d) o[k] = v; teil[name] = o; }
         teil["nebenbei"] = new JsonArray(_nebenbei.Select(n => (JsonNode?)new JsonArray(n.Ziel, n.Frei, n.Winter, n.Flaschen, n.Rang, n.Leute)).ToArray());
-        var namen = new JsonObject(); foreach (var (k, v) in _routennamen) namen[k] = v; teil["namen"] = namen; SchreibeVermisste(teil); SchreibeNews(teil); SchreibePost(teil); SchreibeEreignisse(teil); SchreibeEhrung(teil); SchreibeRueckblick(teil); SchreibeVermarktung(teil); SchreibePrivat(teil);
+        var namen = new JsonObject(); foreach (var (k, v) in _routennamen) namen[k] = v; teil["namen"] = namen; SchreibeVermisste(teil); SchreibeStellen(teil); SchreibeNews(teil); SchreibePost(teil); SchreibeEreignisse(teil); SchreibeEhrung(teil); SchreibeRueckblick(teil); SchreibeVermarktung(teil); SchreibePrivat(teil);
     }
 
     private void LiesChronik(JsonObject teil)
@@ -176,6 +176,6 @@ public sealed partial class Ruhmthema
         foreach (var r in teil["rettung"]?.AsArray() ?? new JsonArray()) _rettung[r![0]!.GetValue<int>()] = (Zahlen(r[1]), Zahlen(r[2]));
         foreach (int nr in Zahlen(teil["drama"])) _drama.Add(nr); foreach (var p in teil["preise"]!.AsArray()) _preisWeg.Add(p!.GetValue<string>());
         foreach (var (name, d) in new[] { ("grenze", _grenze), ("listen", _listenVoll), ("zeiten", _listenZeit) }) foreach (var (k, v) in teil[name]!.AsObject()) d[k] = v!.GetValue<int>();
-        foreach (var (k, v) in teil["namen"]!.AsObject()) _routennamen[k] = v!.GetValue<string>(); LiesVermisste(teil); LiesNews(teil); LiesPost(teil); LiesEreignisse(teil); LiesEhrung(teil); LiesRueckblick(teil); LiesVermarktung(teil); LiesPrivat(teil);
+        foreach (var (k, v) in teil["namen"]!.AsObject()) _routennamen[k] = v!.GetValue<string>(); LiesVermisste(teil); LiesStellen(teil); LiesNews(teil); LiesPost(teil); LiesEreignisse(teil); LiesEhrung(teil); LiesRueckblick(teil); LiesVermarktung(teil); LiesPrivat(teil);
     }
 }

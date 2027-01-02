@@ -133,7 +133,9 @@ public sealed partial class Ruhmthema
             var v = _vermisst[i]; if (v.Ziel != f.Ziel || v.Route.Length > 0 && v.Route != route || K.Heute < v.Ab || f.Leute.Contains(v.Wer) || f.Leute.FirstOrDefault(K.Bestand.Lebt) is not (> 0 and var finder)) continue;
             // Von den Alten kennt niemand die Route, dann liegt er für diese Gruppe meist daneben
             var d = Suche.GetProperty("gruppen_weit_weg_auf_derselben_route"); double chance = d.GetProperty(v.AufDerRoute && (v.Route.Length > 0 || Wuerfel.Random() < .25) ? "liegt auf der Route" : "liegt daneben").GetDouble();
-            if (Wuerfel.Random() >= chance) continue; _vermisst.RemoveAt(i--); bool weit = Wuerfel.Random() < K.Regeln.Daten["verschollen"].GetProperty("dann_klaert_sich").GetProperty("wie_weit_er_war").GetDouble();
+            // Liegt er auf der Karte des Spielers und ist dort schon gefunden, steht es fest. Sonst entscheidet der Wurf, und die Karte erfährt es (REDWM 53)
+            var hier = v.Wer > 0 ? K.Kern.Verschollene.Alle.LastOrDefault(t => t.Nummer == v.Wer) : null; bool schon = hier is { Bekannt: true }; if (!schon && Wuerfel.Random() >= chance) continue;
+            _vermisst.RemoveAt(i--); if (hier is not null && !schon) Notfall.Verschollene.Gefunden(K.Kern.Notfallregeln.Verschollen, hier, K.Heute, Wuerfel); bool weit = hier?.WieWeitGeklaert ?? Wuerfel.Random() < K.Regeln.Daten["verschollen"].GetProperty("dann_klaert_sich").GetProperty("wie_weit_er_war").GetDouble();
             bool erster = v.WarOben && weit && Berichtige(v); Melde(new Gefunden(v.Wer, v.Name, v.Ziel, f.Leute.Contains(f.Leiter) && K.Bestand.Lebt(f.Leiter) ? f.Leiter : finder, v.Seit, weit && v.WarOben, erster));
         }
     }

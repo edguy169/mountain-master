@@ -39,7 +39,7 @@ public sealed partial class Spielkern
     }
 
     /// <summary>Eine Tour in der Karriere räumt am Ende ihre Leute aus der Kartei, so wie jede. Wer zur Welt gehört, bleibt.</summary>
-    private void HalteLeute() => Kartei.Bleibt = nr => Karrierewelt?.Bestand.Finde(nr) is not null;
+    private void HalteLeute() { Kartei.Bleibt = nr => Karrierewelt?.Bestand.Finde(nr) is not null; KriegHier = () => Karrierewelt is { SpielerAmBerg: { } f } k && k.Zeit.Sicherheit(f.Ziel, k.Heute) == Unsicherheit.Krieg; }
 
     // ---- Wenn der Spieler am Berg ist (P78) -----------------------------------------------------------------------------------
 
@@ -79,7 +79,7 @@ public sealed partial class Spielkern
         if (Karrierewelt is not { SpielerAmBerg: not null, Seiten: Seiten.Karriere.Seitenthema s } k || s.Nachspiel.Count > 0 || Bergtour is null && Expedition is null || !Koerper(k.Spieler).Tot) return;
         s.MerkeNachspiel(Nachspieltexte(k.Spieler));
     }
-    internal void VergissKarriere() { Karrierewelt = null; Kartei.Bleibt = null; }
+    internal void VergissKarriere() { Karrierewelt = null; Kartei.Bleibt = null; KriegHier = null; }
 
     /// <summary>Beim Weiterspielen mit einer neuen Figur dieselbe Wahl der Themen wie vorher, sonst alle echten.</summary>
     private Themenwahl? _naechsteWahl;
@@ -97,7 +97,7 @@ public sealed partial class Spielkern
     private void LadeKarriere(JsonObject stand)
     {
         Karrierewelt = stand[KarriereImStand] is JsonObject o ? Karrierewelt.Laden(this, o, _naechsteWahl) : null;
-        if (Karrierewelt is null) { Kartei.Bleibt = null; return; }
+        if (Karrierewelt is null) { Kartei.Bleibt = null; KriegHier = null; return; }
         HalteLeute();
         Seiten.Karriere.Karriereseiten.MeldeAn(this);
     }

@@ -51,7 +51,7 @@ public sealed partial class Spielkern
     /// <summary>Alles, was an Nummern von Leuten oder an der Karte von eben hängt.</summary>
     private void VergissAlles()
     {
-        _koerper.Clear(); _beziehungen = null; _linienbuch = null; _lagerbuch = null; Verschollene = new(); Einsaetze.Clear(); Berganlaesse.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); VergissExpedition();
+        _koerper.Clear(); _beziehungen = null; _linienbuch = null; _lagerbuch = null; Verschollene = new(); Einsaetze.Clear(); Berganlaesse.Clear(); Berglawinen.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); VergissExpedition();
         if (Welt is null) return; var leer = new System.Text.Json.Nodes.JsonArray(); Unterwegs.Gefahren.Wechten.Laden(leer); Unterwegs.Gefahren.Kletternde.Laden(leer); Unterwegs.Rechnung.Stecken?.VergissEigene();
     }
 

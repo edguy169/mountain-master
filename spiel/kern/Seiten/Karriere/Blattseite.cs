@@ -153,8 +153,8 @@ public abstract class Blattseite : Karriereseite
     /// <summary>Was ihm für diese Tour noch fehlt, mit dem Knopf zum Kaufen (P139, P140).</summary>
     protected Blattzeile Ausruestungszeile(int ich, string ziel, string route, Fahrtart art)
     {
-        var fehlt = K.Geld.Braucht(ich, ziel, route, art).Where(t => !K.Geld.Hat(ich, t)).ToArray(); if (fehlt.Length == 0) return new(T("karriere_tour.ausruestung"), T("karriere_tour.ausruestung_da"), "ok"); var markt = Kern.Lagerplaner.Packliste.Markt;
-        return new(T("karriere_tour.ausruestung"), T("karriere_tour.fehlt", ("was", string.Join(", ", fehlt.Select(t => T(markt.Teil(t).TextSchluessel))))), "achtung", new Knopf("kaufen", T("karriere_tour.kaufen", ("m", M(K.Geld.FehlendeAusruestung(ich, ziel, art)))), () => { K.Verteiler.Schritt(() => K.Geld.KaufeFehlendes(ich, fehlt)); return null; }, K.Geld.Konto(ich) <= 0 ? T("karriere_tour.kein_geld") : ""));
+        var fehlt = K.Geld.Braucht(ich, ziel, route, art).Where(t => !K.Geld.Hat(ich, t, ziel)).ToArray(); if (fehlt.Length == 0) return new(T("karriere_tour.ausruestung"), T("karriere_tour.ausruestung_da"), "ok"); var markt = Kern.Lagerplaner.Packliste.Markt;
+        return new(T("karriere_tour.ausruestung"), T("karriere_tour.fehlt", ("was", string.Join(", ", fehlt.Select(t => T(markt.Teil(t).TextSchluessel))))), "achtung", new Knopf("kaufen", T("karriere_tour.kaufen", ("m", M(K.Geld.FehlendeAusruestung(ich, ziel, art)))), () => { K.Verteiler.Schritt(() => K.Geld.KaufeFehlendes(ich, fehlt, ziel)); return null; }, K.Geld.Konto(ich) <= 0 ? T("karriere_tour.kein_geld") : ""));
     }
     /// <summary>Warum man sich diesen Berg gerade nicht in 3D ansehen kann, leer, wenn es geht. Am Berg ist schon eine andere Karte aufgeschlagen.</summary>
     protected string Ohne3D(string ziel) => K.SpielerAmBerg is not null ? T("karriere_fahrt.schon_los") : K.Zeit.HatKarte(ziel) ? "" : T("karriere_tour.keine_karte");
