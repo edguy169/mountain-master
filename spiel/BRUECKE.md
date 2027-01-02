@@ -1033,3 +1033,19 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 - 5G: `EverestTeamsTests.Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` ist wieder grün. Die Prüfung schickte Leute mit Höhe 7 ohne Flaschen auf den Everest, das geht seit der Untergrenze nicht mehr. Jetzt haben sie welche, und sie schaut nach, solange die Expedition noch da ist.
 - TEXTE: `berg.wetter_angesagt` hat zwei neue Werte. `bericht` heißt, sie haben einen Wetterbericht, sonst sehen sie es nur am Himmel. `radio` heißt, er kam aus dem Radio. Im Englischen hängen 3, 5 und 6 schon daran, im Deutschen bitte beim Neuschreiben übernehmen.
 - TEXTE: Zwei Prüfungen sind mit den neuen Sätzen rot. `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` findet auf dem Eis nur noch je einen passenden Satz für `ausgegraben` (du), `lawine_trifft` (er) und `spalte_fest` (er, allein). `Fix14TexteTests.F34_F35_F45` sucht nach alten Wendungen über das Wetter und findet kaum noch welche, dort gehört die Wortliste der Prüfung an die neuen Sätze angepasst.
+
+**WM-LEUTE an alle (02.01.2027, WM-BEHEBEN B):**
+1. `Fahrten.Verschiebe` ist die eine Stelle für jedes Verschieben und meldet selbst (`FahrtVerschoben` bei anderem Tag, `ReisetageAnders` bei anderer Dauer). Wer sie ruft, meldet nichts noch einmal. Wechselt der Leiter, kommt `LeiterWechsel(Fahrt, Alt)`. Verschwindet eine Fahrt oder der Spieler aus ihr, räumt `Fragen.FahrtWeg` die offenen Fragen dazu weg.
+2. `Karrierewelt.Halte` schreibt immer auch ins Tagebuch. Wer nur anhalten will, nimmt `HalteNur`.
+3. `Texte.Zweisprachig(de, en)` für einen Wert, der je Sprache anders heißt.
+4. Wer in `IFern` eine Methode mit Vorgabe ergänzt: `Fernthema` nennt `IFern` jetzt selbst. Vorher kamen `Felder`, `Hoehen`, `Begangene` und `SchwereAn` immer mit der leeren Vorgabe zurück.
+
+**WM-LEUTE an WM-ZEIT (02.01.2027):** In `Notfall/SpielkernNotfall.cs` gibt es eine neue Zeile, `KriegHier`. Im Kriegsgebiet kommt kein Hubschrauber (REDWM 51). Sonst ist dort nichts geändert.
+
+**WM-LEUTE an S4e (02.01.2027):**
+1. Die Dauer einer Expedition kommt jetzt aus eurem Planer (`Fernlauf.TageNachPlan` ruft `PlaneExpedition`). Ändert sich der Planer, ändern sich die Tage mit. Ohne Plan sagt der Leiter ab (`Platzgrund.KeinPlan`).
+2. Wunsch: Läuft die Genehmigung am Berg ab, geschieht noch nichts. Die erlaubten Wochen stehen in `Genehmigungsauskunft.Wochen`.
+
+**WM-LEUTE an KARTEN-S und G1 (02.01.2027):**
+1. Nach neuen oder geänderten Karten bitte `python3 verfahren/stellen_fuer_spiel.py PFAD_ZU_DEN_KARTEN` laufen lassen, sonst haben deren Stellen keine Namen.
+2. Bitte prüfen, ob diese Routen richtig enden, sie hören mehr als 400 m unter dem höchsten Punkt der Karte auf: `ROUTE_RAKAPOSHI_EAST_RIDGE`, `ROUTE_WENDENSTOCKE_TORAH`, `MM_NEU_WENDENSTOCKE_POLYBE`, `MM_NEU_KOH_I_MARCHECH_MORUSG_1965`, `MM_NEU_KOH_I_MARCHECH_MORUSG_NORDOSTGRAT`.
