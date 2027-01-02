@@ -86,4 +86,5 @@ C15 gibt es nicht. C24, C26, C27 und C29 gehören anderen Chats.
 - Neue Prüfungen: 28 in `FundeLeuteTests`, `FundePlanTests` und `FundeLeitenTests`, alle grün. Kleineres Ziel, Antrag und Umbuchen sind über die echten Knöpfe geprüft.
 - Eine Karriere von 1963 bis 2000 mit 74 Mal Laden, ohne Absturz. Fünf Jahre Vereine und Staaten ebenso.
 - Die Prüfungen zu Einladungen, Genehmigungen, Vereinen, Staat, eigenem Team, Beziehungen, Texten und Seiten sind grün. Vier davon waren an neuen Wortlaut oder an neue Fragen anzupassen.
-- Weiter rot und nicht von hier: `Funde3Tests.OF2_OF3` und `OF14_OF34` (suchen alte Sätze, stehen schon bei 5H) und `HochtraegerTests.So_oft_wie_im_Konzept_faellt_einer_auf` (war schon vorher rot).
+- Nach dem letzten Zusammenführen liefen die neuen Prüfungen und die zu Einladung, Genehmigung, eigenem Team, Staat, Texten und Planung noch einmal, alle grün. Die lange Karriere lief kurz davor.
+- Rot war schon vorher und ist nicht von hier: `HochtraegerTests.So_oft_wie_im_Konzept_faellt_einer_auf`.
