@@ -102,21 +102,21 @@ public static class BewegungTests
         var u = Unterwegs(Ort.Eiger, 1966); var s = u.Rechnung; var g = s.G; var v = s.V;
         // fester Fels, an dem im Halbjahr jedes gesuchte Wetter vorkommt (welches Feld das ist, hängt von der Karte ab)
         bool Kommt(int f, Func<Wetterlage, bool> so) { try { Zeit(v, f, so, 1966, 6, 12); return true; } catch (PruefungFehlt) { return false; } }
-        int fels = Feld(g, i => g.Fels[i] == 5 && g.Eis[i] == 0 && g.Fest[i] == 0 && g.Z[i] > 2000 && Kommt(i, w => w is { Schlimm: false, Dunkel: false, Nass: 1, Vereist: false, Grad: > -20 })
-            && Kommt(i, w => w is { Schlimm: false, Dunkel: false, Vereist: true, Grad: > -20 }) && Kommt(i, w => w is { Sturm: true, Dunkel: false, Nass: 0, Vereist: false, Grad: > -20 })), eis = Feld(g, i => g.Eis[i] >= 5 && g.Fels[i] == 0 && g.Z[i] > 3000 || g.Eis[i] == 5 && g.Z[i] > 3000), firn = Feld(g, i => s.IstFirn(i) && g.Eis[i] == 3 && g.Steil[i] >= 40 && g.Fels[i] == 0);
+        int fels = Feld(g, i => g.Fels[i] == 5 && g.Eis[i] == 0 && g.Fest[i] == 0 && g.Z[i] > 2000 && Kommt(i, w => w is { Schlimm: false, AmMann: <= Windstufe.Leicht, Dunkel: false, Nass: 1, Vereist: false, Grad: > -20 })
+            && Kommt(i, w => w is { Schlimm: false, AmMann: <= Windstufe.Leicht, Dunkel: false, Vereist: true, Grad: > -20 }) && Kommt(i, w => w is { AmMann: Windstufe.Sturm, Dunkel: false, Nass: 0, Vereist: false, Grad: > -20 })), eis = Feld(g, i => g.Eis[i] >= 5 && g.Fels[i] == 0 && g.Z[i] > 3000 || g.Eis[i] == 5 && g.Z[i] > 3000), firn = Feld(g, i => s.IstFirn(i) && g.Eis[i] == 3 && g.Steil[i] >= 40 && g.Fels[i] == 0);
         var wer = Mensch(6, u.Welt.Jahr);
         double S(int f, Func<Wetterlage, bool> so, Geher? w = null, double last = 0, double[]? uhren = null) { var (t, h) = Zeit(v, f, so, 1966, 6, 12, uhren); return s.Summe(w ?? wer, f, t, h, lastAnteil: last).Summe; }
         double n = S(fels, Neutral);
         Nahe(1, n, 1e-9, "6 gegen 5, neutral");
         Nahe(n - .5, S(fels, Neutral, last: .8), 1e-9, "schwerer Rucksack");
-        Nahe(n - 1.5, S(fels, w => w is { Sturm: true, Dunkel: false, Nass: 0, Vereist: false, Grad: > -20 }), 1e-9, "Sturm");
+        Nahe(n - 1.5, S(fels, w => w is { AmMann: Windstufe.Sturm, Dunkel: false, Nass: 0, Vereist: false, Grad: > -20 }), 1e-9, "Sturm");
         var fremd = Mensch(6, u.Welt.Jahr); fremd.KenntWeg = false;
-        bool Nacht(Wetterlage w) => w is { Dunkel: true, Schlimm: false, Nass: 0, Vereist: false, Grad: > -20 };
+        bool Nacht(Wetterlage w) => w is { Dunkel: true, Schlimm: false, AmMann: <= Windstufe.Leicht, Nass: 0, Vereist: false, Grad: > -20 };
         Nahe(n - .5, S(fels, Nacht), 1e-9, "dunkel auf bekannter Route"); Nahe(n - 1, S(fels, Nacht, fremd), 1e-9, "dunkel und unbekannt");
-        Nahe(n - 1.4, S(fels, w => w is { Schlimm: false, Dunkel: false, Nass: 1, Vereist: false, Grad: > -20 }), 1e-9, "nass");
-        Nahe(2.0 / 3 * 0 + 1.0 / 3, S(fels, w => w is { Schlimm: false, Dunkel: false, Vereist: true, Grad: > -20 }), 1e-9, "vereist wird es zu Fels mit Eis: im Fels einen Punkt weniger, und das Eiskönnen zählt mit");
+        Nahe(n - 1.4, S(fels, w => w is { Schlimm: false, AmMann: <= Windstufe.Leicht, Dunkel: false, Nass: 1, Vereist: false, Grad: > -20 }), 1e-9, "nass");
+        Nahe(2.0 / 3 * 0 + 1.0 / 3, S(fels, w => w is { Schlimm: false, AmMann: <= Windstufe.Leicht, Dunkel: false, Vereist: true, Grad: > -20 }), 1e-9, "vereist wird es zu Fels mit Eis: im Fels einen Punkt weniger, und das Eiskönnen zählt mit");
         var ohne = Mensch(6, u.Welt.Jahr); ohne.Ausstattung[Teil.Steigeisen] = null;
-        bool Kalt(Wetterlage w) => w is { SchlechteSicht: false, Schlimm: false, Vereist: false, Nass: 0, Grad: > -20 and < 0 };
+        bool Kalt(Wetterlage w) => w is { SchlechteSicht: false, Schlimm: false, AmMann: <= Windstufe.Leicht, Vereist: false, Nass: 0, Grad: > -20 and < 0 };
         Nahe(4.5, S(firn, Kalt) - S(firn, Kalt, ohne), 1e-9, "ohne Steigeisen ab 35 Grad 4 Punkte weniger, und der gute Tritt im harten Firn fällt auch weg");
         // Gerade Eisgeräte von 1963 gegen gebogene ab 1970
         var neu = Mensch(6, u.Welt.Jahr); neu.Ausstattung[Teil.Eisgeraete] = new Geraet(u.Welt.Ausruestung.Modell("eis_1970"));
@@ -134,7 +134,7 @@ public static class BewegungTests
         var u = Unterwegs(Ort.Eiger, 1968, 4); var s = u.Rechnung; var g = s.G; var v = s.V; var leute = new[] { Mensch(5, u.Welt.Jahr), Mensch(5, u.Welt.Jahr) };
         int f = Feld(g, i => s.IstFirn(i) && Math.Max(g.Fels[i], g.Eis[i]) < 3 && g.Steil[i] is > 10 and < 25 && g.Z[i] > 3300 && g.Spalten[i] == 0 && g.Serac[i] == 0);
         var st = An(g, f, 200, 50); (DateOnly T, double H)? tief = null;
-        for (var t = new DateOnly(1968, 1, 1); tief is null; t = t.AddDays(1)) if (v.Schnee(t, 10).Stufe(f) == Schneestufe.Knietief) tief = (t, 10);
+        for (var t = new DateOnly(1968, 1, 1); tief is null; t = t.AddDays(1)) if (v.Schnee(t, 10).Stufe(f) == Schneestufe.Knietief && v.Um(f, t, 10).AmMann <= Windstufe.Leicht && v.Um(f, t, 12).AmMann <= Windstufe.Leicht) tief = (t, 10);
         var (tag, uhr) = tief!.Value;
         double ohne = Regeln.GehStunden(5, 200, 50) * Regeln.BodenMal(s.Schwerster(f), Untergrund.Fest, Schneestufe.Keiner, false) * Regeln.HoeheMal(g.Z[f], false, false);
         Nahe(2, s.GehStunden(leute[0], st, tag, uhr) / ohne, 1e-9, "knietief dauert das Spuren doppelt so lang");

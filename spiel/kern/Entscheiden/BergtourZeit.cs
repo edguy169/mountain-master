@@ -12,6 +12,12 @@ public sealed partial class Bergtour
     // ANNAHMEN: So viel Kraft wollen sie am Ende einer Stelle noch haben. So lange rasten sie am Stück, danach schlafen sie gleich. Mehr Nächte rechnet keiner aus
     private const double KraftBleibt = 10; private const double KeinGewinn = .1; private const int RastBis = 3; internal const int NaechteZaehltBis = 30;
 
+    /// <summary>Die geplanten Nächte auf einen anderen Weg zum selben Ziel übertragen, jede auf die Stelle mit der ähnlichsten Höhe.</summary>
+    private Dictionary<int, int> Uebertragen(Berggruppe g, Weg weg, int ab)
+    {
+        var d = new Dictionary<int, int>(); foreach (var (s, zahl) in g.Nachtplan) if (s > g.Stelle && zahl > 0) { double z = _g.Z[g.Auf.Stellen[s].FeldVon]; int best = -1; for (int i = ab + 1; i < weg.Stellen.Count; i++) if (best < 0 || Math.Abs(_g.Z[weg.Stellen[i].FeldVon] - z) < Math.Abs(_g.Z[weg.Stellen[best].FeldVon] - z)) best = i; if (best > 0) d[best] = d.GetValueOrDefault(best) + zahl; }
+        return d;
+    }
     /// <summary>
     /// Geht den Rest des Wegs in Gedanken durch, Stelle für Stelle. Reicht die Kraft für die nächste nicht, rasten sie erst. Wird es dunkel, schlafen sie dort, wo sie dann sind, nach denselben Regeln wie in <see cref="SchlaeftImFels"/>.
     /// Wie viel eine Nacht bringt, hängt an dem Platz, den sie bis dahin erreicht haben, und nicht daran, wo sie gerade im Seil hängen.
@@ -24,6 +30,8 @@ public sealed partial class Bergtour
         int n = leute.Count, ende = weg.Stellen.Count; if (ab >= ende || stunden <= 0) return default; var e = (double[])energie.Clone(); var mal = new double[n]; for (int i = 0; i < n; i++) mal[i] = braucht[i] / Math.Max(.01, plan.Energie(leute[i].Nummer, ab, ende)); double hMal = stunden / Math.Max(.01, plan.StundenAb[ab]);
         var rast = nach >= 3 || Verlauf.Rasten.Count == 0 ? null : Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var los = g.Jetzt.AddHours(nach); var t = los; var wach = nach >= 3 ? t : rast is null ? g.LosAb : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr);
         var w = E.R.ImFels; bool imFels = !g.Abwaerts && !g.NurHin && !Verlauf.Expedition && !(plan.Stunden < w.WachBis) && !(plan.Stunden <= w.EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= w.OhneSchlafAb)); double klettern = 0; int naechte = 0;
+        // Auf einem Umweg zum selben Ziel schlafen sie ungefähr dort, wo sie es auf dem alten Weg wollten (EICHEN-Q). Sonst sähe er um die Nächte kürzer aus
+        IReadOnlyDictionary<int, int>? naechtePlan = ReferenceEquals(weg, g.Auf) ? g.Nachtplan : !g.Abwaerts && g.Nachtplan.Count > 0 && weg.Stellen[^1].FeldBis == g.Auf.Stellen[^1].FeldBis ? Uebertragen(g, weg, ab) : null;
         void Nacht(int s, int zahl = 1)
         {
             var bringt = NachtAn(g, leute, weg, s); for (; zahl > 0; zahl--)
@@ -34,7 +42,7 @@ public sealed partial class Bergtour
         for (int s = ab; s < ende; s++)
         {
             double h = (plan.StundenAb[s] - plan.StundenAb[s + 1]) * hMal * (plan.Stunden > E.R.LangeWand.Ab ? E.R.LangeWand.Mal : 1); if (naechte >= NaechteZaehltBis) { klettern += h; t = t.AddHours(h); continue; }
-            if (s > ab && !g.Abwaerts && ReferenceEquals(weg, g.Auf) && g.Nachtplan.TryGetValue(s, out int geplant) && geplant > 0) Nacht(s, geplant);
+            if (s > ab && !g.Abwaerts && naechtePlan is not null && naechtePlan.TryGetValue(s, out int geplant) && geplant > 0) Nacht(s, geplant);
             else if (imFels && weg.Stellen[s].Klettern && (t - wach).TotalHours >= w.WachBis && plan.StundenAb[s] >= w.FertigIn && Dunkel(t) && NachtAn(g, leute, weg, s).Min() >= Vorausschau.ErholungMindestens) Nacht(s);
             // Reicht die Kraft nicht, rasten sie. Hilft das nicht genug oder wird es dunkel, bleiben sie über Nacht
             for (int gerastet = 0, runde = 0; runde < 12; runde++)

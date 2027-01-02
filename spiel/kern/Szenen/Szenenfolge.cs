@@ -147,7 +147,7 @@ public sealed partial class Szenenfolge
     /// <summary>Für den Spieler ist die Tour vorbei. Sind andere noch unterwegs, rechnet sie im Hintergrund zu Ende.</summary>
     private void Schluss()
     {
-        ZuEnde = true; if (_t.Fertig) return; if (_t.Frage is { } f) _t.Antworte(f.Rat.Nr); if (_t.Notfrage is { } n) _t.AntworteNotfall(n.Rat); if (Teamfrage is not null) _k.Gemeinschaft!.Antworte(false); var vorher = _t.Spielweise; _t.Spielweise = Spielweise.Ueberspringen; _t.Laufe(); _t.Spielweise = vorher; _t.Ereignisse.Clear(); _t.Meldungen.Clear(); _t.Notmeldungen.Clear();
+        ZuEnde = true; if (_t.Fertig) return; if (_t.Frage is { } f) _t.Antworte(f.Rat.Nr); if (_t.Notfrage is { } n) _t.AntworteNotfall(n.Rat); if (Teamfrage is { } tf) _k.Gemeinschaft!.Antworte(tf.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen && tf.Seil); var vorher = _t.Spielweise; _t.Spielweise = Spielweise.Ueberspringen; _t.Laufe(); _t.Spielweise = vorher; _t.Ereignisse.Clear(); _t.Meldungen.Clear(); _t.Notmeldungen.Clear();
     }
 
     // ---- Merken, was passiert ist --------------------------------------------------------------------------------------------------------------------
@@ -250,6 +250,12 @@ public sealed partial class Szenenfolge
                 int n = _wartet.Count; MerkeJetzt(g, k, wer.Nummer, null, f.Moeglich[will.Nr].Art != rat, true, ("grund", Willgrund(f, wer, will.Nr)), ("zahl", f.Wuensche.Count)); if (_wartet.Count > n) { gesagt.Add(_wartet[^1]); _wartet.RemoveAt(_wartet.Count - 1); } if (gesagt.Count >= 1) break;
             }
         }
+        if (f?.Lage == Lagenart.Zwischenfall)
+        {
+            // Wie bei den Nachrichten im Lager kommt die Fassung, die am längsten nicht dran war
+            var anfang = f.Moeglich[0].Art == Was.NochHinauf ? "szene.frage_seil_" : "szene.frage_hoehle_"; _wartet.RemoveAll(s => s.Schluessel.StartsWith(anfang, StringComparison.Ordinal));
+            _wartet.Add(new Satz("", Enumerable.Range(1, 3).Select(i => anfang + i).OrderBy(Erzaehler.ZuletztDran).First(), tag, uhr, g.Feld));
+        }
         // Am Ende zählt nur noch, wie es ausging
         if (ende) _wartet.RemoveAll(s => s.Kennung != "berg.rueckweg" && (!_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil || s.Kennung is "berg.erschoepft" or "berg.muede"));
         // Auf einer Karte zu einer Rettung steht nur, was zur Not gehört (FIX-14, Punkt 32)
@@ -260,6 +266,7 @@ public sealed partial class Szenenfolge
         _wartet.RemoveAll(s => s.Zeit < jetztUm.AddMinutes(-20) && !_r.IstNotfall(s.Kennung) && !Erzaehler.StimmtNoch(s, hier, tag, uhr));
         if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0 && g.Unglueck is { } un && un.Wen.Contains(not.Opfer.Nummer)) { Erzaehler.Kommt(not.Opfer.Nummer); _wartet.Add(new Satz("berg.braucht_hilfe", Notfalltexte.Schluessel(un.Art), d, h, g.Feld, not.Opfer.Nummer)); } else if (_wartet.Count == 0) MerkeJetzt(g, g.Leute.Contains(not.Opfer) ? "berg.braucht_hilfe" : "berg.hoert_not", not.Opfer.Nummer, null, gesagt.Count == 0); }
         if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
+        if (team is { Art: Teamfragenart.Vorbei or Teamfragenart.Vorlassen }) gesagt.Add(new Satz("", team.Art == Teamfragenart.Vorbei ? "szene.eng_hinten" : "szene.eng_vorn", tag, uhr, g.Feld));
         // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
         _wartet.RemoveAll(s => s.Gesprochen && s.Zeit < jetztUm.AddHours(-_r.RedeGiltStunden));
         // "Hier könntest du bleiben" stimmt nur, solange sie dort sind. Der Kopf der Szene nennt den Ort von jetzt
@@ -326,7 +333,9 @@ public sealed partial class Szenenfolge
     }
     private static Ereignisgruppe Gruppe(Satz s) => s.Kennung.StartsWith("berg.", StringComparison.Ordinal) ? Bergereignisse.Hole(s.Kennung).Gruppe : Ereignisgruppe.Not;
 
-    private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }
+    // An der Engstelle steht oben, was ohne ihn geschähe
+    private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen ? new[] { f.Seil, !f.Seil }.Select((ja, i) => new Szenenwahl(i, Was.Weiter, (f.Art == Teamfragenart.Vorbei ? "szene.eng_vorbei_" : "szene.eng_lassen_") + (ja ? "ja" : "nein"), null, null, Ja: ja)).ToArray()
+        : f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }
         : new[] { new Szenenwahl(0, Was.Weiter, "szene.helfen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.helfen_nein", null, null, Ja: false) };
 
     /// <summary>Was der eigene Kletterer meint, steht nur dabei, wenn er etwas Bedenken macht. Unter jeder Antwort „Damit fühle ich mich wohl“ sagt nichts (FIX-14, Fund 31).</summary>
@@ -396,6 +405,8 @@ public sealed partial class Szenenfolge
     private IReadOnlyList<Szenenwahl> Knoepfe(Berggruppe g, Spielerfrage f)
     {
         var l = new List<Szenenwahl>(); var ich = f.Wer.Jetzt(g.Jetzt);
+        // Die kleinen Fragen haben genau ihre zwei Antworten (FIX-15)
+        if (f.Lage == Lagenart.Zwischenfall) return f.Moeglich.Select((m, i) => new Szenenwahl(i, m.Art, Entscheidungstexte.Schluessel(m.Art), Schrittdauer(m.Schritt), null, i == f.Rat.Nr)).ToArray();
         for (int i = 0; i < f.Moeglich.Count; i++)
         {
             var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : m.Art == Was.Bleiben ? m.Schritt < .5 ? "szene.wahl_kurz_bleiben" : "szene.wahl_weile_bleiben" : m.Art == Was.Warten && m.Schritt <= KurzWarten ? "szene.wahl_warten_kurz" : m.Art == Was.Biwak && g.Jetzt.Hour is >= 4 and < 15 && !_t.V.Lage(g.Feld, g.Jetzt).Dunkel ? "szene.wahl_rasten_bis_morgen" : Entscheidungstexte.Schluessel(m.Art);

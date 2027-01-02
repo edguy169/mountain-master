@@ -42,9 +42,9 @@ public sealed partial class Fernblick
     private struct Feldlage
     {
         public byte Fels, Eis, Fest;
-        public bool Vereist, Firn, Weich, Griffig, Gefroren, Schlimm, Sturm, Unsichtig, AufSchnee, EisWeich;
+        public bool Vereist, Firn, Weich, Griffig, Gefroren, Sturm, Unsichtig, AufSchnee, EisWeich;
         public Schneestufe Tief; public Untergrund Boden;
-        public double FelsDazu, EisDazu, An, Grad;
+        public double FelsDazu, EisDazu, An, Grad, Wind, GehWind; public bool Orkan;
     }
 
     private sealed class Stundenlage { public int Stunde, Abgaenge; public Feldlage[] Feld = null!; }
@@ -229,7 +229,10 @@ public sealed partial class Fernblick
         if (st.Pendel is not null || k.Length == 1 && Vorausschau.BleibtAmSeil(k[0].G, st)) return _vor.RechneGenau(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         foreach (var x in k) if (!x.Heil) return _vor.RechneGenau(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         if (k.Length > 4 || _u.Fixseile.Liegt(st) || lauf is not null && k.Any(x => lauf.IstOben(x.G))) return _vor.RechneGenau(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
-        _vorratStelle = 0; int n = k.Length; var (tag, uhr) = Vorausschau.Zeit(wann); var m = Von(st); var l = Lage(m, tag, uhr); var hell = _welt.Wetter.Hell(_welt.Zone, tag); bool dunkel = hell is not var (hv, hb) || uhr < hv || uhr >= hb; var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal;
+        _vorratStelle = 0; int n = k.Length; var (tag, uhr) = Vorausschau.Zeit(wann); var m = Von(st); var l = Lage(m, tag, uhr);
+        // Orkan am Grat ist selten, das rechnet die genaue Rechnung
+        for (int i = 0; i < m.N; i++) if (l[i].Orkan && _s.OrkanWirftUm(m.Feld[i], tag, uhr)) return _vor.RechneGenau(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
+        var hell = _welt.Wetter.Hell(_welt.Zone, tag); bool dunkel = hell is not var (hv, hb) || uhr < hv || uhr >= hb; var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal;
         Span<double> last = stackalloc double[n], summe = stackalloc double[n]; Span<int> feld = stackalloc int[n]; bool spurDa = _welt.Spuren.Anzahl > 0;
         if (!st.Klettern)
         {
@@ -328,7 +331,7 @@ public sealed partial class Fernblick
                 if (!x.Vereist) { se += (_g.Steil[f] >= _steilEisen ? k.Eisen : 0) + k.EisGeraet[eis] + x.EisDazu; if (!spur) se += x.Firn ? x.Griffig && k.HatEisen ? p.FirnGriffig : 0 : x.Tief > Schneestufe.Keiner ? p.NeuschneeAufEis : 0; else se += p.GuteStufen; }
             }
             s = fels > 0 ? eis > 0 ? _r.SchwaechereSeite * Math.Min(sf, se) + (1 - _r.SchwaechereSeite) * Math.Max(sf, se) : sf : eis > 0 ? se : 10;
-            s -= Abzug(k, f); if (x.Gefroren) s += k.HandDazu; if (x.Schlimm) s += p.Sturm; if (dunkel) s += k.KenntWeg || _firn[f] ? p.DunkelBekannt : p.Dunkel; if (last > _r.LastSchwerAb) s += p.LastSchwer;
+            s -= Abzug(k, f); if (x.Gefroren) s += k.HandDazu; s += x.Wind; if (dunkel) s += k.KenntWeg || _firn[f] ? p.DunkelBekannt : p.Dunkel; if (last > _r.LastSchwerAb) s += p.LastSchwer;
             if (geuebt > 0) s += Math.Min(geuebt, wert <= 6 ? p.EinuebenBis6 : p.EinuebenMax); if (abwaerts) s += _r.AbkletternPunkte;
             if (s < b) (b, feld) = (s, i);
         }
@@ -342,7 +345,7 @@ public sealed partial class Fernblick
         {
             int f = m.Feld[i]; if (_g.Fels[f] < 3) continue; ref var x = ref l[i]; int wert = h.Wert(st[i].Anteil >= 1 - 1e-9 ? 0 : _s.Risse(f));
             double s = h.Fels * k.K.Koennen(Faehigkeit.Fels, wert) + h.Risiko * k.K.Koennen(Faehigkeit.Risiko, wert) + h.Ausdauer * k.K.Koennen(Faehigkeit.Ausdauer, wert) - wert - Abzug(k, f);
-            if (x.Fest >= 2) s += p.Bruechig; if (x.Grad < p.GrosseKaelte) s += p.KlammeFinger; if (x.Schlimm) s += p.Sturm; if (dunkel) s += k.KenntWeg ? p.DunkelBekannt : p.Dunkel; if (s < b) (b, feld) = (s, i);
+            if (x.Fest >= 2) s += p.Bruechig; if (x.Grad < p.GrosseKaelte) s += p.KlammeFinger; s += x.Wind; if (dunkel) s += k.KenntWeg ? p.DunkelBekannt : p.Dunkel; if (s < b) (b, feld) = (s, i);
         }
         return (b, feld);
     }
@@ -364,7 +367,7 @@ public sealed partial class Fernblick
         for (int i = 0; i < m.N; i++)
         {
             int f = m.Feld[i]; ref var x = ref l[i]; var (tief, fertig) = Stellenrechnung.Tiefe(x.Tief, spur[i]); double mi = x.AufSchnee ? k.MischSchnee : k.MischWeg;
-            t += _r.GehStunden(mi, m.Laenge[i], m.Hoch[i]) * _r.BodenMal(Math.Max(_g.Fels[f], _g.Eis[f]), x.Boden, tief, fertig) * _r.GangartZeit(gang, mi, _g.Z[f]) * _r.HoeheMal(_g.Z[f], k.Flasche, m.Hoch[i] < 0);
+            t += _r.GehStunden(mi, m.Laenge[i], m.Hoch[i]) * _r.BodenMal(Math.Max(_g.Fels[f], _g.Eis[f]), x.Boden, tief, fertig) * _r.GangartZeit(gang, mi, _g.Z[f]) * _r.HoeheMal(_g.Z[f], k.Flasche, m.Hoch[i] < 0) * x.GehWind;
         }
         return t * _r.LastZeit(last) * k.GehZeit;
     }

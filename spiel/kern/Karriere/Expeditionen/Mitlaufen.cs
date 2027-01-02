@@ -27,8 +27,8 @@ public sealed partial class Expeditionsthema
     {
         K.Fragen.BeiAntwort("expeditionen/mitlauf", (q, wahl) => NachMitlauf(q, wahl)); Faellig("expeditionen/mitlauf_post", v => MitlaufPost((int)v.Zahl, v.Angabe));
         // Verschiebt sich die große Expedition, geht das Team mit ihr, sonst hätte es keine Genehmigung mehr
-        Auf<FahrtVerschoben>(m => { if (TeamUnter(m.Fahrt.Nr) is { } f && f.Abreise != m.Fahrt.Abreise) { var alt = f.Abreise; if (!K.Expeditionen.DarfLos(m.Fahrt.Nr) || K.Fahrten.Verschiebe(f, m.Fahrt.Abreise).Count > 0) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); else Melde(new FahrtVerschoben(f, alt)); } });
-        Auf<FahrtGeplant>(m => LoeseEin(m.Fahrt));
+        Auf<FahrtVerschoben>(m => { if (TeamUnter(m.Fahrt.Nr) is { } f && f.Abreise != m.Fahrt.Abreise) { if (!K.Expeditionen.DarfLos(m.Fahrt.Nr) || K.Fahrten.Verschiebe(f, m.Fahrt.Abreise).Count > 0) K.Fahrten.SageAb(f, Platzgrund.KeineGenehmigung); } });
+        Auf<FahrtGeplant>(m => LoeseEin(m.Fahrt)); Auf<LeiterWechsel>(m => { if (TeamBei(m.Fahrt.Nr) is > 0 and var team) _wirt[team] = m.Fahrt.Leiter; });
         Auf<FahrtVorbei>(m => { _mitlauf.Remove(m.Fahrt.Nr); _wirt.Remove(m.Fahrt.Nr); _zugesagt.Remove(m.Fahrt.Nr); _abgerechnet.Remove(m.Fahrt.Nr); }); Auf<FahrtGeplatzt>(m => { _mitlauf.Remove(m.Fahrt.Nr); _wirt.Remove(m.Fahrt.Nr); _zugesagt.Remove(m.Fahrt.Nr); });
     }
 
@@ -202,7 +202,7 @@ public sealed partial class Expeditionsthema
     {
         _dach[f.Nr] = g.Nr; _mitlauf[f.Nr] = a; _wirt[f.Nr] = g.Leiter; int teil = a.Geld ? Anteil(g, f.Leute.Count) : 0; K.Geld.SetzeKosten(f.Nr, Zahlgrund.Genehmigung, teil); K.Geld.SetzeKosten(g.Nr, Zahlgrund.Genehmigung, (_antrag.GetValueOrDefault(g.Nr)?.Preis ?? 0) - teil);
         if (!K.Beziehungen.Kennt(f.Leiter, g.Leiter)) K.Beziehungen.LerntKennen(f.Leiter, g.Leiter, Kennenlernort.UeberFreunde);
-        if (f.Abreise != g.Abreise) { var alt = f.Abreise; if (K.Fahrten.Verschiebe(f, g.Abreise).Count == 0) Melde(new FahrtVerschoben(f, alt)); }
+        if (f.Abreise != g.Abreise) K.Fahrten.Verschiebe(f, g.Abreise);
         if (f.Route.Length == 0 && f.Ziel == g.Ziel && g.Route.Length > 0) K.Fahrten.SetzeZiel(f, f.Ziel, g.Route);
     }
 

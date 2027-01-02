@@ -30,6 +30,11 @@ def grundtemperatur(z,hoehe,tag):
     if hoehe<=H[0]:return g(0)+J*((hoehe-H[0])/1000)
     if hoehe>=H[-1]:o=H[-1]+W['temperatur']['boden_uebergang_m'];u=g(len(H)-1);return u+(t5500(z['breite'],tag)+J*(o/1000-5.5)-u)*((hoehe-H[-1])/(o-H[-1]))
     j=next(j for j in range(len(H)) if H[j+1]>hoehe);u=g(j);return u+(g(j+1)-u)*((hoehe-H[j])/(H[j+1]-H[j]))
+def luftwechsel(z,m):
+    """Wie weit ein Umschwung andere Luft bringt, 1 bis 0. Im Monsun und in den Tropen kommt der Niederschlag aus derselben warmen Luft, es wird dabei nicht kälter (WETTER Punkt 2)."""
+    L=W['temperatur']['luftwechsel']
+    if abs(z['breite'])<W['niederschlag']['schauer']['tropen_bis_grad']:return L['tropen']
+    return 1-(1-L['monsun'])*min(1,(z['monsun']['chance'][m] if 'monsun' in z else 0)/L['voller_monsun_ab_chance'])
 def gefuehlt(t,v):return t if v<5 or t>10 else 13.12+.6215*t-11.37*v**.16+.3965*t*v**.16
 def stufe(v):return [n for n,g in W['windstufen_kmh'].items() if v>=g][-1]
 def schauer(z,m,art,blitz,leicht,regen,r):
@@ -43,7 +48,7 @@ def schritt(zone,hoehe,tag,s,ph,r,schneefall):
     """Wetter von acht Stunden. schneefall: Zufall nur dafür, ob es wirklich schneit (LAWINEN L2). s: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht. ph: Phase. r: Zufall nur für diese Zone und diesen Schritt."""
     z=Z[zone];m=tag.month-1;_,_,art,st,dt=ph;T=W['temperatur'];N=W['niederschlag'];V=W['wind_kmh'];km=hoehe/1000
     g=T['tag_nacht'];am=g['bis_2000_m']+(g['ab_4000_m']-g['bis_2000_m'])*min(1,max(0,(hoehe-2000)/2000));am*=1 if art=='gut' else g['bei_schlechtem_wetter_mal'];am*=z['boden']['tag_nacht_mal'] if 'boden' in z else 1
-    t=grundtemperatur(z,hoehe,tag)+dt+(-am,am,0)[s]
+    t=grundtemperatur(z,hoehe,tag)+dt*luftwechsel(z,m)+(-am,am,0)[s]
     lo,hi=V[art];v=(8+8*km)*(.15+1.5*z['wind'][m]**1.5)*(lo+(hi-lo)*st)*(1+r.uniform(-1,1)*V['zufall_je_schritt'])
     nass=art!='gut' and r.random()<(N['in_der_sturmphase'] if art=='sturm' else N['chance_je_schritt']['grund']+N['chance_je_schritt']['niederschlag']*z['niederschlag'][m])
     mo=z.get('monsun');leicht=art=='gut' and s>0 and mo is not None and mo['chance'][m]>0 and r.random()<mo['chance'][m]        # im Monsun schneit es auch in guten Phasen fast jeden Nachmittag kurz (W2)

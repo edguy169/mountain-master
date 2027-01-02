@@ -148,6 +148,7 @@ public sealed class Bewegungsregeln
         Haken = new Hakenregeln(d.GetProperty("mit_haken"));
         Sichern = new Sicherungsregeln(d.GetProperty("sicherung"), d.GetProperty("gleichzeitig"), d.GetProperty("sturz_im_firn"));
         Abseilen = new Abseilregeln(d.GetProperty("abseilen")); Pendeln = new Pendelregeln(d.GetProperty("pendeln")); Fixseil = new Fixseilregeln(d.GetProperty("fixseil")); Etappen = new Etappenregeln(d.GetProperty("etappen")); Nass = new Nassregeln(d.GetProperty("nass")); Eisanteil = new Eisanteilregeln(d.GetProperty("eisanteil"));
+        { var w = d.GetProperty("wind"); _windPunkte = L(w, "punkte"); _windGehen = L(w, "gehen_mal"); WirftUmJe100 = Z(w, "orkan_wirft_um_je_100_m"); WirftUmAb = Z(w, "ausgesetzt_ab_grad"); }
         BlitzJeStunde = Z(d.GetProperty("blitz"), "je_stunde"); BlitzTot = Z(d.GetProperty("blitz"), "tot"); FesterSchneeBisGrad = Z(d.GetProperty("fester_schnee"), "hoechstens_grad");
 
         var z = d.GetProperty("ausruestung_zeit");
@@ -244,6 +245,16 @@ public sealed class Bewegungsregeln
     public double Rutscht(double meter) => RutschtJe100 <= 0 ? 0 : 1 - Math.Pow(1 - RutschtJe100, meter / 100);
     /// <summary>Und wie oft kann er sich dann nicht halten? Dieselbe Rechnung wie beim Griff in festem Fels: Abstand zum eigenen Können samt Müdigkeit, Nässe und Einüben, und die Gangart.</summary>
     public double RutschtWeg(Gangart g, double summe) => HaeltNicht(g, summe, 0);
+
+    // ---- Wind (WETTER Punkt 1) ----------------------------------------------------------------------------------------------------------------
+    private readonly double[] _windPunkte, _windGehen;
+    /// <summary>So viele Punkte kostet das Wetter beim Klettern: der Wind, der ankommt, oder das Gewitter wie bisher. Es zählt nur das Schlimmere.</summary>
+    public double WindPunkte(in Wetterlage w) => Math.Min(_windPunkte[(int)w.AmMann], w.Gewitter ? Punkte.Sturm : 0);
+    /// <summary>So viel länger dauert das Gehen in diesem Wind.</summary>
+    public double WindGehen(Windstufe w) => _windGehen[(int)w];
+    /// <summary>So oft wirft ihn im Orkan je 100 m eine Bö um, auf Graten und wo es ausgesetzt und mindestens so steil ist.</summary>
+    public double WirftUmJe100 { get; }
+    public double WirftUmAb { get; }
 
     public bool BrauchtKraft(string baustein) => _kraftFormen.Contains(baustein);
     public bool DuennesEis(string baustein) => _duennFormen.Contains(baustein);

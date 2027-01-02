@@ -81,5 +81,6 @@ public sealed partial class Expeditionsthema
     {
         int i = Array.IndexOf(Kleiner, x.Plan.Art); if (i < 0) return null; int n = f.Leute.Count; for (i++; i < Kleiner.Length; i++) { var (von, bis, _, _) = R.Grenzen(Kleiner[i]); if (n < von || n > bis) continue; if (Kleiner[i] == Expeditionsart.Alpinstil && K.Regeln.Berge[f.Ziel].Hoehe >= 7000 && !K.Beziehungen.HaeltFuerMoeglich(f.Leiter, f.Leiter, Wagnis.Alpinstil, K.Regeln.Berge[f.Ziel].Hoehe)) continue; if (Stelle(Kleiner[i], f.Leiter, f.Ziel, f.Abreise, n) is { } p) return p with { Gebraucht = Math.Min(p.Gebraucht, n) }; } return null;
     }
+    public bool GehtKleiner(int fahrtNr) => Geplant(fahrtNr) is { } f && _exp.TryGetValue(fahrtNr, out var x) && KleinerePlanung(f, x) is not null;
     public bool MachKleiner(int fahrtNr) { if (Geplant(fahrtNr) is not { } f || !_exp.TryGetValue(fahrtNr, out var x) || KleinerePlanung(f, x) is not { } p) return false; x.Unten.Clear(); Stelle(fahrtNr, p); return true; }
 }

@@ -76,7 +76,7 @@ public static class SeitenTests
         int seiten = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Count(x => x.Name is not (Seitennamen.Rueckfrage or Seitennamen.Rollen or Seitennamen.Karriere or Seitennamen.Kindheit or Seitennamen.Morgen)); for (int i = 0; (i < 30_000 || besucht.Count < seiten) && gesamt.Elapsed.TotalSeconds < 300; i++)
         {
             besucht.Add(seite);
-            var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art is not ("beenden" or "speichern" or "laden" or "karriere")).ToList();
+            var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art is not ("beenden" or "speichern" or "laden" or "karriere" or "kindheit")).ToList();
             var art = arten[r.Next(arten.Count)];
             if (art.Art is "neue_tour" && i % 7 != 0 || art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" && r.Next(6) > 0) continue;   // sonst wächst das Team ins Uferlose
             var daten = new JsonObject();

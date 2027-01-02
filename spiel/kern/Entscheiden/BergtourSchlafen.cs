@@ -24,10 +24,12 @@ public sealed partial class Bergtour
         // Reicht der nächste Tag von einer Hütte aus für Gipfel und Rückweg, schlafen sie dort und nicht im Zelt weiter oben
         bool Reicht(int i) => Vorsichtig(auf[i] + Zurueck(i)) <= GipfeltagBis; bool Huette(int i) => AnHuette(st[i].FeldVon);
         var stand = leute.Select(l => (A: l.Koerper.Anpassung, K: l.Koerper.Hoehenkrankheit)).ToArray(); (double A, double K)[] Nacht(double z) => leute.Select((l, i) => _k.NachNacht(l.Koerper, stand[i].A, stand[i].K, z)).ToArray();
+        // Unter Steinschlag zeltet niemand, wenn es kurz darunter sicher ist. Vorher zählte nur, wie hoch sie kommen (EICHEN-Q, Rainier)
+        var drohtNachts = new Dictionary<int, double>(); double Droht(int i) => drohtNachts.TryGetValue(i, out double d) ? d : drohtNachts[i] = V.Bleiben(leute, st[i].FeldVon, gut, 9).Max();
         int start = g.Stelle, hier = start, ruhe = 0, nacht = 0; bool erste = true;
         while (nacht < NaechteBis && (hier == 0 && start == 0 || Vorsichtig(auf[hier] + Zurueck(hier)) > GipfeltagBis))
         {
-            int wahl = -1, notfalls = -1; foreach (int i in plaetze) if (i > hier && _g.Z[st[i].FeldVon] > (hier == 0 ? 0 : _g.Z[st[hier].FeldVon] + 100) && auf[hier] - auf[i] <= TagBis) { if (notfalls < 0) notfalls = i; if (Nacht(_g.Z[st[i].FeldVon]).Max(x => x.K) < _k.KopfwehAb && !(wahl >= 0 && Huette(wahl) && !Huette(i) && Reicht(wahl))) wahl = i; if (wahl == i && Huette(i) && Reicht(i)) break; }
+            int wahl = -1, notfalls = -1; foreach (int i in plaetze) if (i > hier && _g.Z[st[i].FeldVon] > (hier == 0 ? 0 : _g.Z[st[hier].FeldVon] + 100) && auf[hier] - auf[i] <= TagBis) { if (notfalls < 0) notfalls = i; if (Nacht(_g.Z[st[i].FeldVon]).Max(x => x.K) < _k.KopfwehAb && (wahl < 0 || Droht(i) <= Math.Max(Droht(wahl), E.R.UntenHingenommen)) && !(wahl >= 0 && Huette(wahl) && !Huette(i) && Reicht(wahl))) wahl = i; if (wahl == i && Huette(i) && Reicht(i)) break; }
             if (wahl < 0 && !erste && ruhe < RuhetageBis && Nacht(_g.Z[st[hier].FeldVon]).Max(x => x.K) <= stand.Max(x => x.K)) { ruhe++; nacht++; stand = Nacht(_g.Z[st[hier].FeldVon]); g.Nachtplan[hier]++; continue; }
             if (wahl < 0) wahl = notfalls; if (wahl < 0) break; stand = Nacht(_g.Z[st[wahl].FeldVon]); hier = wahl; erste = false; g.Nachtplan[wahl] = 1; nacht++;
         }

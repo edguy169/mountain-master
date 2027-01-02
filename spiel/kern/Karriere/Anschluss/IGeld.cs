@@ -157,7 +157,10 @@ public enum Vermarktung : byte { Interviews, Vortraege, Buch, Film }
 /// <summary>Bekommt jemand in dieser Zeit frei, und was kostet es ihn (P79)?</summary>
 /// <param name="VerlorenerLohn">M für die Tage, die nicht bezahlt sind.</param>
 /// <param name="Kuendigung">Er bekommt nur frei, wenn er kündigt.</param>
-public sealed record Urlaubsauskunft(bool Geht, int VerlorenerLohn, bool Kuendigung);
+/// <param name="SchuleWieder">Ein Lehrer, der in der Schulzeit fehlt, fängt erst an diesem Tag wieder an (P218).</param>
+/// <param name="StudiumWeiter">Fehlt ein Student an Studientagen, geht es erst an diesem Tag weiter.</param>
+/// <param name="LehrjahrWeg">Wer in der Lehre länger fehlt, verliert das Jahr (P300).</param>
+public sealed record Urlaubsauskunft(bool Geht, int VerlorenerLohn, bool Kuendigung, DateOnly? SchuleWieder = null, DateOnly? StudiumWeiter = null, bool LehrjahrWeg = false);
 
 /// <summary>Anschluss von Thema 6, Geld (WM5.1 bis WM5.4): Konto, Beruf, Urlaub, Wohnung, Ausrüstung und Geldgeber.</summary>
 public interface IGeld
@@ -381,6 +384,7 @@ public interface IGeld
     /// <summary>Nach einer Trennung: So viele Kinder leben beim anderen, für jedes zahlt er bis zu diesem Tag Unterhalt (P202).</summary>
     void SetzeUnterhalt(int wer, int kinder, DateOnly bis) { }
     void SetzeAlpenverein(int wer, bool mitglied) { }
+    (bool Mitglied, int Beitrag) Alpenverein(int wer) => (false, 0);
     /// <summary>Er zieht gleich zur nächsten Fahrt weiter und spart sich die Heimreise. Fällt diese Fahrt aus, geht die Gutschrift wieder ab.</summary>
     void SpartHeimreise(int fahrtNr, int wer, int betrag) => Bekomme(wer, betrag, Einnahme.Zurueck);
     /// <summary>Versichert ihn für diese Fahrt. Was er dabei angibt, gilt. Klettert er etwas anderes, zahlt sie nichts.</summary>

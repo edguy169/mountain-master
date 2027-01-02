@@ -266,6 +266,8 @@ public sealed class Leiterregeln
 
     /// <summary>Ab dieser Sympathie ist jemand ein Freund (P297).</summary>
     public const double FreundAb = 58;
+    /// <summary>So sehr vertraut er ihm, dass er ihm eine Aufgabe überlässt.</summary>
+    public bool Ueberlaesst(Person leiter, Person wer) => leiter.Vertrauen(wer) >= Schwelle(leiter, "abgeben", "vertrauen_ab");
     public bool FreieHand(Person leiter, Person fuehrer) => leiter.Vertrauen(fuehrer) >= Schwelle(leiter, "freie_hand", "vertrauen_ab") && fuehrer[Faehigkeit.Risiko] >= _freieRisiko;
 
     /// <summary>

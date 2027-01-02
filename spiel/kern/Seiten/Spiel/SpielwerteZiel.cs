@@ -127,6 +127,7 @@ public sealed partial class Spielwerte
             Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Bergauswahl(b, berge), Jahreszeile(g.Ab), Monatszeile(),
             _z.BergOffen ? Ausgangszeile() : Routenzeile(true), Zeile("stil", "seite.ziel_stil", Weisenname(_z.Stil)),
         };
+        if (!_z.BergOffen && !OhneRoute && Zielroute is { } erste && Erstbegehung(erste, _z.Jahr) is { Length: > 0 } wann) l.Insert(6, Zeile("", "seite.ziel_erstbegehung", wann, 0));
         if (!_z.BergOffen && !OhneRoute && Schwerste(b) is { Length: > 0 } schwer) l.Insert(6, Zeile("", "seite.route_schwerste", schwer, 0)); if (Winterwort(b) is { Length: > 0 } winter) l.Insert(5, Zeile("", "seite.ziel_winter", winter, 0));
         l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz, 0));
         if (Weise(_z.Stil) == Expeditionsart.Alpinstil) l.Add(Zeile("solo", "seite.ziel_wer", T(Allein ? "seite.ziel_wer_solo" : "seite.ziel_wer_team")));
@@ -135,6 +136,7 @@ public sealed partial class Spielwerte
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
         if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"), 0)); }
         if (!MitLagern) l.Add(Zeile("los", "seite.ziel_los", Loswort(_z.Losgehzeit), Loszeiten.Select(Loswort), Array.IndexOf(Loszeiten, _z.Losgehzeit)));
+        if (!MitLagern) l.Add(Zeile("umkehr", "seite.ziel_umkehr", Umkehrwort(_z.Umkehrstunde), Loszeiten.Select(Umkehrwort), Array.IndexOf(Loszeiten, _z.Umkehrstunde)));
         if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); l.Add(Zeile("bescheid", "seite.ziel_bescheid", JaNein(_z.Bescheid))); }
         if (!_z.BergOffen && Abstiegsrouten(b) is { Count: > 0 } wege) l.Add(Zeile("abstieg", "seite.ziel_abstieg", wege.FirstOrDefault(r => r.Id == _z.Abstieg)?.Name ?? T("seite.abstieg_selbst"), wege.Select(r => r.Name).Prepend(T("seite.abstieg_selbst")), wege.ToList().FindIndex(r => r.Id == _z.Abstieg) + 1));
         l.Add(Zeile("worum", "seite.ziel_worum", T(Worumnamen[_z.Worum])));
@@ -195,6 +197,7 @@ public sealed partial class Spielwerte
             case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
             case "zeit": if (KannAufZeit) _z.AufZeit = !_z.AufZeit; break;
             case "los": if (!MitLagern) _z.Losgehzeit = Naechstes(Loszeiten, _z.Losgehzeit, richtung); break;
+            case "umkehr": if (!MitLagern) _z.Umkehrstunde = Naechstes(Loszeiten, _z.Umkehrstunde, richtung); break;
             case "funk": _z.Funk = !_z.Funk; break;
             case "radio": _z.Radio = !_z.Radio; break;
             case "bescheid": _z.Bescheid = !_z.Bescheid; break;
@@ -207,7 +210,16 @@ public sealed partial class Spielwerte
 
     /// <summary>Wann sie am ersten Tag losgehen: wann die Figur es für richtig hält, oder zu einer vollen Stunde (Auftrag FIX-13, Entscheidung zum Alleingang).</summary>
     private static readonly int?[] Loszeiten = Enumerable.Range(0, 24).Select(h => (int?)h).Prepend(null).ToArray();
+    private string Umkehrwort(int? h) => h is { } x ? Fmt.Uhr(x) : T("seite.ziel_umkehr_selbst");
     private string Loswort(int? h) => h is { } x ? Fmt.Uhr(x) : T("seite.ziel_los_selbst");
+    // ---- Wer die Route zuerst gemacht hat (FIX-15, F11) ----
+    /// <summary>Jahr und Namen, leer wenn man es nicht weiß, wenn es nur ein Versuch war oder noch nicht passiert ist. Zusätze in Klammern fallen weg.</summary>
+    public string Erstbegehung(Route r, int jahr)
+    {
+        if (r.Versuch || r.Jahr is not int j || j > jahr || r.Erstbegeher is not { Length: > 0 } wer) return "";
+        wer = System.Text.RegularExpressions.Regex.Replace(wer, @"\s*\([^()]*\)", "").Trim(); if (Englisch) wer = wer.Replace(" mit den Führern ", " with guides ").Replace(" mit dem Führer ", " with guide ").Replace(" mit ", " with ").Replace(" und ", " and ");
+        return j.ToString(System.Globalization.CultureInfo.InvariantCulture) + ", " + wer;
+    }
     private JsonObject Routenzeile(bool mitErst)
     {
         var r = Routen(Berg); var alle = r.Select(x => Routenname(x.Id)!).ToList(); if (mitErst) alle.Add(T("seite.route_erst_ansehen")); bool eigen = _z.Linien.Gewaehlt is not null; if (eigen) alle.Add(Zielname);

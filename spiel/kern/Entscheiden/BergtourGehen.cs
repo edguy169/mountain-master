@@ -71,7 +71,7 @@ public sealed partial class Bergtour
         foreach (var s in g.Seile) if (!s.Drueber && s.Leute.All(l => !l.Lebt)) s.Drueber = true;
         if (halt || g.Seile.Any(s => !s.Drueber)) return;
         // Beim Gehen verfehlt man den Weg nur bei Nacht, Nebel oder Sturm (beim Klettern steckt das schon in der Stelle). Bis sie es merken, laufen sie umsonst. ANNAHME: Danach stehen sie wieder vor derselben Stelle
-        if (!st.Klettern && (g.Verirrt || V.Lage(st.FeldVon, beginn).SchlechteSicht && _w.Random() < _u.VerfehltChance(leute.Select(l => l.Geher).ToArray(), V.Lage(st.FeldVon, beginn), g.Technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal) * (AufDemWeg(g, st, beginn) ? _u.AufDemWegMal : 1)))
+        if (!st.Klettern && (g.Verirrt || V.Lage(st.FeldVon, beginn).SchlechteSicht && _w.Random() < _u.VerfehltChance(leute.Select(l => l.Geher).ToArray(), V.Lage(st.FeldVon, beginn), g.Technik == Technik.Schnell || leute.Any(l => V.Tempowunsch?.Invoke(l) == Gangart.Schnell) ? Gangart.Schnell : Gangart.Normal) * (AufDemWeg(g, st, beginn) ? _u.AufDemWegMal : 1)))
         { g.VerirrtSeit ??= beginn; g.Verirrt = true; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf(); } return; }
         if (Rettung?.Vorbei is not null) Findet(g, st);
         if (st.Pendel is { Zurueck: false }) Hinuebergependelt(g);

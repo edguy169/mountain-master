@@ -116,6 +116,18 @@ public sealed partial class Unterwegs
     private void Tritt(Lauf a, Stelle st, Vorgehen wie, int f, int glied, double m, double nach, int vorn, bool spur, bool ohneSeil)
     {
         double uhr = a.Uhr + nach;
+        if (!st.Klettern && Rechnung.OrkanWirftUm(f, a.Tag, a.Uhr))
+        {
+            bool einer = false; var da = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i]).ToArray();
+            foreach (int i in da)
+            {
+                if (a.Tot[i] || a.Wurf.Random() >= WirftUm(a.Leute, wie, f, m, a.Tag, a.Uhr, i)) continue;
+                bool ab = Faellt(a, i, NachDemUmwerfen(a.Leute, st, f, a.Tag, a.Uhr, i, !ohneSeil), _r.Sichern.SeillaengeM / 2, nach); einer |= a.Tot[i] || a.Liegt[i];
+                a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = Sturzgrund.Ausgerutscht, Halt = !ab ? Sturzhalt.Gehalten : ohneSeil ? Sturzhalt.OhneSeil : Sturzhalt.NichtsDazwischen };
+                if (ab && !ohneSeil) foreach (int j in da) if (j != i && !a.Tot[j]) a.Neu(j, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, 100, false, nach, Grund: Sturzgrund.Mitgerissen, Halt: Sturzhalt.NichtsDazwischen));
+            }
+            if (einer) { a.Stopp(nach, f); return; }
+        }
         double loest = Gefahren.LoestAus(f, a.Tag, uhr, m * 100, wie.Gangart == Gangart.Schnell) * Gefahren.Augen(Gefahrensorte.Lawine, a.Blick);
         if (loest > 0)
         {

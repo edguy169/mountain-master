@@ -69,7 +69,7 @@ public sealed partial class Spielwerte
     private void Schicke(Expedition x, int[] leute)
     {
         if (x.MussWarten != Wortgrund.Keiner && _t.Wortbruch is null) { _t.Wortbruch = leute; return; }
-        var warum = Warumsatz(x, leute); bool los = x.SchickeZumGipfel(leute); if (los && leute.All(n => x.Angriff?.Leute.Contains(n) == true)) return; if (warum.Length > 0 || leute.Length == 0) _t.Abend.Insert(0, Fmt.Fest(() => T(los ? "seite.keiner_bleibt" : "seite.keiner_geht", ("gruende", los ? Warumsatz(x, leute.Where(n => x.Angriff?.Leute.Contains(n) != true).ToArray()) : Warumsatz(x, leute.Length > 0 ? leute : null)))));
+        leute = leute.Where(n => x.Erreicht(_t.Ich, n)).ToArray(); var warum = Warumsatz(x, leute); bool los = x.SchickeZumGipfel(leute); if (los && leute.All(n => x.Angriff?.Leute.Contains(n) == true)) return; if (warum.Length > 0 || leute.Length == 0) _t.Abend.Insert(0, Fmt.Fest(() => T(los ? "seite.keiner_bleibt" : "seite.keiner_geht", ("gruende", los ? Warumsatz(x, leute.Where(n => x.Angriff?.Leute.Contains(n) != true).ToArray()) : Warumsatz(x, leute.Length > 0 ? leute : null)))));
     }
     /// <summary>Wer warum nicht geht, in einem Satzteil. Leer, wenn es keinen Grund gibt. Ohne Namen sind alle außer dem Leiter gemeint.</summary>
     private string Warumsatz(Expedition x, IEnumerable<int>? wer = null) => string.Join("; ", x.WarumKeiner(wer).Select(g => T("szene.wer_was", ("wer", Aufgezaehlt(g.Wer.Select(x.Von).ToArray())), ("was", T(g.Warum == Keinergrund.OhneFlasche && x.Plan.Flaschen ? "seite.keiner_unmoeglich" : "seite.keiner_" + Klein(g.Warum.ToString()))))));

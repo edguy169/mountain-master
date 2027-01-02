@@ -29,7 +29,7 @@ public static class EigenesTeamTests
         Raeume(k); var f = Plane(k, ich, new[] { ich, fr[1] }, Pumori, Expeditionsart.Alpinstil, 12); Ist.Wahr(k.Expeditionen.DarfLos(f.Nr), "ohne eigenen Antrag"); Ist.Gleich(g.Nr, k.Expeditionen.Mitlauf(f.Nr)!.Value.Dach, "auf der Genehmigung des Freundes"); Ist.Gleich(soll, k.Expeditionen.Mitlauf(f.Nr)!.Value.Was, "mit derselben Abmachung"); Ist.Gleich(g.Abreise, f.Abreise, "sie reisen zusammen"); Ist.Gleich("schon", k.Expeditionen.MitlaufHindernis(g.Nr, fr[2], 0), "ein zweites Team geht nicht mehr");
         var neu = Weltprobe.NachDemLaden(k); Ist.Gleich(soll, neu.Expeditionen.Mitlauf(f.Nr)!.Value.Was, "auch nach dem Laden");
         // Verschiebt sich die große Expedition, geht das Team mit
-        Tu(k, () => { var alt = g.Abreise; Ist.Gleich(0, k.Fahrten.Verschiebe(g, g.Abreise.AddDays(10)).Count, "sie können"); k.Verteiler.Melde(new FahrtVerschoben(g, alt)); }); Ist.Wahr(f.Stand == Fahrtstand.Geplant && f.Abreise == g.Abreise, "das Team reist mit ihnen später");
+        Tu(k, () => Ist.Gleich(0, k.Fahrten.Verschiebe(g, g.Abreise.AddDays(10)).Count, "sie können")); Ist.Wahr(f.Stand == Fahrtstand.Geplant && f.Abreise == g.Abreise, "das Team reist mit ihnen später");
     }
 
     [Pruefung]

@@ -43,8 +43,9 @@ public sealed class Wechten
     {
         if (_tage.TryGetValue((stufe, tag), out var x)) return x;
         if (_tage.Count > 20000) _tage.Clear();
-        bool sturm = false; var z = Wechtenzustand.Fest;
-        for (int s = 0; s < 3; s++) { sturm |= _v.Schritt(stufe, tag * 3 + s).Wind >= Windstufe.Sturm; var u = Um(stufe, tag * 3 + s); if (_r.WechteBricht(3, u) > _r.WechteBricht(3, z)) z = u; }
+        // Neu aufbauen kann sie nur ein Sturm mit Frost und frischem Schnee. Vorher baute sie auch ein warmer Sommersturm wieder auf (EICHEN-Q)
+        bool sturm = false, schnee = false; var z = Wechtenzustand.Fest; for (int s = 0; s < 3; s++) schnee |= _v.Schritt(stufe, tag * 3 + s).SchneeCm > 0;
+        for (int s = 0; s < 3; s++) { var w = _v.Schritt(stufe, tag * 3 + s); sturm |= schnee && w.Wind >= Windstufe.Sturm && w.Grad < 0; var u = Um(stufe, tag * 3 + s); if (_r.WechteBricht(3, u) > _r.WechteBricht(3, z)) z = u; }
         return _tage[(stufe, tag)] = (sturm, z);
     }
 
@@ -68,7 +69,7 @@ public sealed class Wechten
         return groesse;
     }
 
-    /// <summary>Wie viele mittlere und große Wechten in dieser Höhe im Schnitt noch hängen, und wie oft je Tag eine davon bricht. Für alles, was unter ihnen liegt.</summary>
+    /// <summary>Wie viele mittlere und große Wechten in dieser Höhe im Schnitt noch hängen, und wie oft je Tag eine davon bricht und genau hier herunterkommt. Für alles, was unter ihnen liegt.</summary>
     public (double Mittel, double Gross) BrichtJeTag(int feld, DateOnly tag, double uhr)
     {
         (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr);
@@ -88,7 +89,7 @@ public sealed class Wechten
                 _noch[(stufe, heute)] = n;
             }
             var jetzt = Zustand(feld, tag, uhr);
-            return (n[0] * _r.WechteBricht(2, jetzt), n[1] * _r.WechteBricht(3, jetzt));
+            return (n[0] * _r.WechteBricht(2, jetzt) * _r.WechteBreite.Mittel, n[1] * _r.WechteBricht(3, jetzt) * _r.WechteBreite.Gross);
         }
     }
 

@@ -105,7 +105,7 @@ public sealed class Stellenrechnung
         double s = double.IsNaN(sf) ? double.IsNaN(se) ? 10 : se : double.IsNaN(se) ? sf : R.SchwaechereSeite * Math.Min(sf, se) + (1 - R.SchwaechereSeite) * Math.Max(sf, se);
         s -= wer.Koerper.Stellenabzug(G.Z[f]);
         if (w.Gefroren && wer.Koerper.HandschuhWeg) s += wer.Koennen(Faehigkeit.Ueberleben) >= p.NotbehelfAb ? p.Notbehelf : p.TeilFehlt;       // eine nackte Hand am kalten Fels
-        if (w.Schlimm) s += p.Sturm;
+        s += R.WindPunkte(w);
         if (w.Dunkel) s += wer.KenntWeg || IstFirn(f) ? p.DunkelBekannt : p.Dunkel;
         if (lastAnteil > R.LastSchwerAb) s += p.LastSchwer;
         s += Math.Min(Math.Max(wer.Eingeuebt, linie is not null && wer.Geuebt.TryGetValue(linie, out var geuebt) ? p.Geuebt(geuebt) : 0), wert <= 6 ? p.EinuebenBis6 : p.EinuebenMax);
@@ -175,7 +175,7 @@ public sealed class Stellenrechnung
             double s = h.Fels * wer.Koennen(Faehigkeit.Fels, wert) + h.Risiko * wer.Koennen(Faehigkeit.Risiko, wert) + h.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer, wert) - wert - wer.Koerper.Stellenabzug(G.Z[f]);
             if (Festigkeit(f, tag) >= 2) s += p.Bruechig;
             if (w.Grad < p.GrosseKaelte) s += p.KlammeFinger;
-            if (w.Schlimm) s += p.Sturm;
+            s += R.WindPunkte(w);
             if (w.Dunkel) s += wer.KenntWeg ? p.DunkelBekannt : p.Dunkel;
             if (s < b.Summe) b = new Punktstand(s, f, s, double.NaN);
         }
@@ -240,7 +240,7 @@ public sealed class Stellenrechnung
             var g = st.Glieder[i]; int f = g.Feld;
             var (tief, fertig) = Tiefe(schnee.Stufe(f), spur?[i] ?? Spurstand.Keine);
             double m = R.GehMischung(au, ei, ori, AufSchnee(f, tag, tief));
-            t += R.GehStunden(m, g.LaengeM, g.Hoehenmeter) * R.BodenMal(Schwerster(f), Boden(f, tag, uhr), tief, fertig) * R.GangartZeit(gang, m, G.Z[f]) * R.HoeheMal(G.Z[f], flasche, g.Hoehenmeter < 0);
+            t += R.GehStunden(m, g.LaengeM, g.Hoehenmeter) * R.BodenMal(Schwerster(f), Boden(f, tag, uhr), tief, fertig) * R.GangartZeit(gang, m, G.Z[f]) * R.HoeheMal(G.Z[f], flasche, g.Hoehenmeter < 0) * R.WindGehen(V.Um(f, tag, uhr).AmMann);
         }
         return t * la * wer.Koerper.Gehen.Zeit;
     }
@@ -248,6 +248,9 @@ public sealed class Stellenrechnung
     /// <summary>Wie tief man wirklich spurt. In einer Spur, die man nur noch ahnt, ist es knöcheltief.</summary>
     public static (Schneestufe Tief, bool Fertig) Tiefe(Schneestufe schnee, Spurstand spur) =>
         schnee == Schneestufe.Keiner ? (schnee, false) : spur switch { Spurstand.Gut => (schnee, true), Spurstand.ZuAhnen => (Schneestufe.Knoecheltief, false), _ => (schnee, false) };
+
+    /// <summary>Kann ihn hier der Orkan umwerfen? Auf Graten immer, an ausgesetzten Stellen, wenn es steil genug zum Abrutschen ist (WETTER Punkt 1).</summary>
+    public bool OrkanWirftUm(int f, DateOnly tag, double uhr) => R.WirftUmJe100 > 0 && (Felsgrat(f) || Firngrat(f) || G.Steil[f] >= R.WirftUmAb && V.Welt.Talwind.Seite(G, f) > 0) && V.Um(f, tag, uhr).AmMann == Windstufe.Orkan;
 
     /// <summary>
     /// Stunden zum Klettern einer Stelle ab Wert 3, für einen Kletterer mit dieser Summe. Es zählt das schwerste Feld, die Zeit läuft nach Metern (P105). Bei Fels mit Eis zählt der Anteil (P97).
@@ -317,11 +320,12 @@ public sealed class Stellenrechnung
     {
         double m = R.SeilMischung(wer.Koennen(Faehigkeit.Ausdauer), wer.Koennen(Faehigkeit.Kraft)), t = 0;
         // Wem die Stelle leicht fällt, der ist am Seil nicht langsamer als ohne: Er klettert einfach und hängt sich nur ein (EICHEN-H, wie beim Haken)
-        double leicht = st.Klettern ? Math.Min(1, R.SummeZeit(Summe(wer, st, tag, uhr, abwaerts).Summe) * R.JahrMal(Jahr)) : 1;
+        // Der Wind bremst ihn am Seil genauso wie ohne (WETTER Punkt 1)
+        double leicht = 1; if (st.Klettern) { var s = Summe(wer, st, tag, uhr, abwaerts); double wind = R.WindPunkte(V.Um(s.Feld, tag, uhr)), ohne = R.SummeZeit(s.Summe - wind); leicht = Math.Min(1, ohne * R.JahrMal(Jahr)) * R.SummeZeit(s.Summe) / ohne; }
         foreach (var g in st.Glieder)
         {
             int f = g.Feld, w = Schwerster(f);
-            double x = G.Steil[f] <= R.Fixseil.SteilAb || w < 3 ? R.GehStunden(m, g.LaengeM, Math.Abs(g.Hoehenmeter)) * R.BodenMal(2, Untergrund.Fest, Schneestufe.Keiner, false) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, false)
+            double x = G.Steil[f] <= R.Fixseil.SteilAb || w < 3 ? R.GehStunden(m, g.LaengeM, Math.Abs(g.Hoehenmeter)) * R.BodenMal(2, Untergrund.Fest, Schneestufe.Keiner, false) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, false) * R.WindGehen(V.Um(f, tag, uhr).AmMann)
                 : R.KletterMinuten(Seilart.OhneSeil, w) * leicht / 60 * g.LaengeM / 100 * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true);
             t += x;
         }

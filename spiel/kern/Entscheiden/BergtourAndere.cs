@@ -6,7 +6,7 @@ namespace MountainMaster.Kern.Entscheiden;
 // Was eine Tour von den anderen am Berg mitbekommt (P116, S4.6). Gefüllt wird es in kern/Teams. Ist nichts gesetzt, sind sie allein.
 public sealed partial class Bergtour
 {
-    /// <summary>So viele Stunden ist die nächste Kletterstelle noch besetzt, 0 wenn sie losgehen können.</summary>
+    /// <summary>So viele Stunden ist die nächste Kletterstelle noch besetzt, 0 wenn sie losgehen können, unter 0 solange der Spieler noch nicht gesagt hat, was er an der Engstelle tut.</summary>
     public Func<Berggruppe, double>? Besetzt { get; set; }
     /// <summary>Wer das Fixseil an dieser Stelle gelegt hat.</summary>
     public Func<Berggruppe, Stelle, Fixseilherkunft>? SeilVon { get; set; }
@@ -22,7 +22,7 @@ public sealed partial class Bergtour
 
     private bool MussWarten(Berggruppe g)
     {
-        if (Besetzt is null || !g.Naechste.Klettern || g.Seile.Any(s => s.Drueber || s.Lauf.Fortschritt > 0) || Besetzt(g) is not (> .02 and var h)) return false;
+        if (Besetzt is null || !g.Naechste.Klettern || g.Seile.Any(s => s.Drueber || s.Lauf.Fortschritt > 0)) return false; double h = Besetzt(g); if (h < 0) return true; if (h <= .02) return false;
         if (g.GewartetAn != (g.Weg, g.Stelle)) { g.GewartetAn = (g.Weg, g.Stelle); Melde(g, "berg.engstelle").Mit(("minuten", (int)Math.Max(5, Math.Round(h * 60)))); }
         Ruhe(g, h, false); if (h >= LangesWarten && !g.NeuEntscheiden) { g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.Wetter; }
         return true;

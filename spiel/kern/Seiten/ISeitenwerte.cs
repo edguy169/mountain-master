@@ -122,7 +122,16 @@ public interface ISeitenwerte
     string SpielweiseWaehlen(int nr);
     string AbstandWaehlen(int nr);
     string VorsteigenLassen(int nr);
+    string NochEinmal(int nr);
     string EinsatzAbbrechen();
+    /// <summary>Schmerztablette oder Aufputschmittel, Antwort ist die Seite danach (FIX-15).</summary>
+    string TabletteNehmen(string id);
+    /// <summary>Das Tempo, das er für seine Seilschaft will, null heißt wie gewohnt, und die Wahl am Berg (FIX-15).</summary>
+    Bewegung.Gangart? Spielertempo => null;
+    string TempoWaehlen(int nr);
+    int? Spielerumkehr => null;
+    /// <summary>Jahr und Namen der Erstbegeher, leer wenn man es nicht weiß (FIX-15, F11).</summary>
+    string Erstbegehung(Route r, int jahr) => "";
 
     void BlattWaehlen(string was);
     JsonObject Blatt();
@@ -149,6 +158,7 @@ public interface ISeitenwerte
     /// <summary>Ja, solange man die Kindheit spielt oder den Jungen dafür baut.</summary>
     bool InKindheit { get; }
     string KindheitBeginnen(bool ganz);
+    string KindheitVomStart() => KindheitBeginnen(true);
     /// <summary>Die Karriere ohne Kindheit, oder in derselben Welt mit jemand Neuem weiter (P22, P186). Danach baut man die eigene Figur.</summary>
     string KarriereBeginnen(bool weiter);
     /// <summary>Back auf der ersten Seite von New climber.</summary>
