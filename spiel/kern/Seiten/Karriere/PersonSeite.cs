@@ -111,7 +111,7 @@ public sealed partial class PersonSeite : Karriereseite
         if (p.Lebt)
         {
             unter = beruf.Length > 0 ? T(P + "unter_beruf", ("alter", K.Bestand.Alter(w)), ("beruf", beruf), ("ort", ort)) : T(P + "unter", ("alter", K.Bestand.Alter(w)), ("ort", ort));
-            if (Ich(w)) unter += " " + T(P + "unter_talent", ("talent", T(P + "talent_" + k.Talent.ToString().ToLowerInvariant())), ("feld", Klein(T(Bezeichnungen.Schluessel(k.Schwerpunkt))))); else if (Erfaehrt(w) && K.Fahrten.Laufende(w) is { } f) unter += " " + T(P + "gerade_in", ("ziel", Berg(f.Ziel)));
+            if (Ich(w)) unter += " " + T(P + (k.Schwerpunkt == Schwerpunkt.Allrounder ? "unter_talent_allround" : "unter_talent"), ("talent", T(P + "talent_" + k.Talent.ToString().ToLowerInvariant())), ("feld", Klein(T(Bezeichnungen.Schluessel(k.Schwerpunkt))))); else if (Erfaehrt(w) && K.Fahrten.Laufende(w) is { } f) unter += " " + T(P + "gerade_in", ("ziel", Berg(f.Ziel)));
             if (p.Art != Personenart.Angehoeriger)
             {
                 werte.Add(Paar(T(P + "in_der_szene"), T(Ruhmtexte.Name(K.Ruhm.InDerSzene(w)).Schluessel))); werte.Add(Paar(T(P + "oeffentlich"), T(Ruhmtexte.Name(K.Ruhm.Bekannt(w)).Schluessel)));
