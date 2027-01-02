@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind siebenunddreißig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind neununddreißig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -318,6 +318,21 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** nicht gesucht (Prüfung beim Abreisen, `KannKlettern`).
 - **Wo noch:** die laufende Woche zeigt währenddessen weiter "Training" und "Crag", "Climbing form" steht auf "As good as ever".
 - **Vorschlag:** Vor dem Zusagen prüfen und den Knopf mit "Krank bis 30. August" sperren. Fällt später etwas aus, den Spieler mit Grund anhalten.
+
+### F38, Art 16 und 18, Schwere B: Aus China darf man 1963 allein zum Matterhorn, die Freunde nicht
+- **Was der Spieler erlebt:** Neue Figur aus China, 1963. Beim Matterhorn sagt jeder Freund "I am not allowed to go there." Man selbst plant trotzdem, reist 53 Tage, steht am 23. Juni am Berg und hat nichts bezahlt.
+- **Nachstellen:** `redwm9/proben/p81.py` (neue Karriere als Erwachsener, Vorschlag Land China), dann `p83.py` (Matterhorn, "Plan this trip", weiterspielen). Bild `redwm9/bilder/F38_china_matterhorn.jpg`.
+- **Erwartet:** Was für die anderen gilt, gilt auch für den Spieler: Knopf grau mit dem Grund.
+- **Bekommen:** "Plan this trip" ist frei. Dazu widersprechen sich die Zeilen: "Permit, Not needed" mit Warndreieck, rechts "You will not get a permit, or not in time.", "Cost 0 M", "You have for it 0 M" bei 1,558 M auf dem Konto.
+- **Ursache:** `Karriere/Planung/PlanungZiele.cs:164` (`Darf`) wird für Freunde und Rechnerkletterer gefragt, `Seiten/Karriere/PlanenSeite.cs:82` sperrt den Knopf nur, wenn man schon weg ist.
+- **Wo noch:** aus dem Code auch für andere Länder mit Staatskader (nicht nachgespielt).
+- **Vorschlag:** Beim Spieler dieselbe Prüfung, der Grund steht am Knopf.
+
+### F39, Art 18, Schwere C: "Other work" ist eine leere Überschrift
+- **Was der Spieler erlebt:** In derselben neuen Karriere steht unter "Work and money" die Überschrift "Other work" und darunter nichts.
+- **Nachstellen:** `p81.py`, Zuhause, "Work and money". Bild `redwm9/bilder/F39_andere_arbeit_leer.jpg`.
+- **Erwartet:** Der Grund ("Wer vom Staat bezahlt wird, sucht sich keine Arbeit aus") oder keine Überschrift.
+- **Vorschlag:** einen Satz dazu.
 
 ## Abweichungen von den Entwürfen (25 Seiten nebeneinander verglichen)
 Das sind fehlende Teile, keine eigenen Fehler. Nur zur Kenntnis:
