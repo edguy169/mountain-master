@@ -128,7 +128,7 @@ public sealed class Erzaehler
                 case "verletzung": zustaende.Add(Wort(e.Werte[i])); break;
             }
         if (zustand is not null) zustaende.Add(zustand);
-        return Finde(e, Berglage(e.Feld, e.Tag, e.Uhr, wer, wen, ort, allein, richtung, teil, zustaende, ursache) with { Unterkunft = unterkunft, Zahl = zahl, Angaben = e.Angaben, Gedaechtnis = Gedaechtnis, Um = wer, Wann = e.Tag.DayNumber * 24 + e.Uhr, Kann = was => KannVerlieren?.Invoke(wer, was) == true }, wer, wen, ort, uhr, linie, belegt, muss, gesprochen);
+        return Finde(e, Berglage(e.Feld, e.Tag, e.Uhr, wer, wen, ort, allein, richtung, teil, zustaende, ursache) with { Unterkunft = unterkunft, Zahl = zahl, Angaben = Entscheiden.Bergangaben.OhneSelbst(e.Angaben, Spieler, wer, wen), Gedaechtnis = Gedaechtnis, Um = wer, Wann = e.Tag.DayNumber * 24 + e.Uhr, Kann = was => KannVerlieren?.Invoke(wer, was) == true }, wer, wen, ort, uhr, linie, belegt, muss, gesprochen);
     }
 
     internal Satz? Finde(Bergereignis e, Berglage lage, int? wer, int? wen, int? ort, double? uhr, string? linie, IReadOnlyList<Satz> belegt, bool muss, bool gesprochen)

@@ -25,6 +25,8 @@ public sealed partial class Geldthema
         double wohnen = K.Bestand.Alter(wer) < 18 || K.Beziehungen.KontoBei(wer) != 0 ? 0 : (Wohnkosten(g, land) - R.Instandhaltung(w) * land) * Hausanteil(wer);
         return new(preis, umzug, hoechstens, kredit, rate, KaufJahre, (int)Math.Round(Ueberschuss(wer, g) + wohnen - rate), Konto(wer) - preis + kredit - umzug);
     }
+    public int ErholtInDerWohnung(Wohnung w) => (int)Math.Round(100 * R.ErholungWohnen(w));
+    public int ErholtMitDemEssen(Lebensart a) => (int)Math.Round(100 * R.ErholungEssen(a));
     public int VerkaufWohnung(int wer) => (int)Math.Round(_geld[wer].Eigen * R.VerkaufAnteil);
     public int LebenKostet(int wer, Lebensart a) => (int)Math.Round(R.Leben(a, K.Beziehungen.HatPartner(wer) ? 2 : 1, K.Beziehungen.Kinder(wer)) * R.Lebenskosten(Land(wer), K.Heute.Year));
     public (int Preis, int ImMonat, int Verkauf) FahrzeugKostet(Fahrzeug f) => (R.Fahrzeugpreis(f), R.FahrzeugImMonat(f), (int)Math.Round(R.Fahrzeugpreis(f) * R.FahrzeugVerkauf));
@@ -36,6 +38,6 @@ public sealed partial class Geldthema
         if (!k.Bezahlt) foreach (int w in f.Leute) { if (ImKader(w) || k.Gezahlt.ContainsKey(w)) continue; fehlt += Math.Max(0, teile[w] + (Umsonst(k, w) ? 0 : K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten) - k.NurFuer(w) - Math.Max(0, Konto(w))); }
         return new Fahrtgeld(kosten.Posten, kosten.Summe, geber, teile, fehlt, k.Antrag.Length == 0 ? "" : Gebername(k.Antrag));
     }
-    public int Preis(int wer, IReadOnlyList<string> teile) => ImKader(wer) ? 0 : teile.Where(t => !Hat(wer, t)).Sum(t => Angebot(wer, t, int.MaxValue, false)?.Zusammen ?? 0);
+    public int Preis(int wer, IReadOnlyList<string> teile, bool billig = false) => ImKader(wer) ? 0 : teile.Where(t => !Hat(wer, t)).Sum(t => Angebot(wer, t, int.MaxValue, billig)?.Zusammen ?? 0);
     private string Gebername(string kennung) => R.Geber.FirstOrDefault(g => g.Id == kennung)?.Name ?? kennung;
 }

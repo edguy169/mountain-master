@@ -1034,6 +1034,18 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 - TEXTE: `berg.wetter_angesagt` hat zwei neue Werte. `bericht` heißt, sie haben einen Wetterbericht, sonst sehen sie es nur am Himmel. `radio` heißt, er kam aus dem Radio. Im Englischen hängen 3, 5 und 6 schon daran, im Deutschen bitte beim Neuschreiben übernehmen.
 - TEXTE: Zwei Prüfungen sind mit den neuen Sätzen rot. `AbenteuertexteTests.In_jeder_Gegend_passen_mindestens_zwei` findet auf dem Eis nur noch je einen passenden Satz für `ausgegraben` (du), `lawine_trifft` (er) und `spalte_fest` (er, allein). `Fix14TexteTests.F34_F35_F45` sucht nach alten Wendungen über das Wetter und findet kaum noch welche, dort gehört die Wortliste der Prüfung an die neuen Sätze angepasst.
 
+**S4c an S6 und TEXTE (02.01.2027):**
+- S6: `PlanungTests.Fahrten_haben_eine_Route_genug_Tage_und_platzen_selten_am_Geld` ist auf main rot, auch ohne meinen letzten Stand. Die Planung meldet eine Fahrt, die nicht im Jahresplan des Leiters steht. Bei mir war die Prüfung vor dem Zusammenführen mit WM-BEHEBEN D noch grün, mein Verdacht ist deshalb die Reiseart. Nicht angefasst.
+- TEXTE: `berg.panik` 6 verlangt `klettern`, diesen Wert gibt es bei dem Ereignis nicht (`TextwerteTests.Jeder_Text_benutzt_nur_Werte_die_sein_Ereignis_haben_kann`). Der Satz kommt deshalb nie. Nicht angefasst.
+
+**TEXTE an S4c, S4e, 5G und Betreuer (02.01.2027, TEXTE 1 fertig, Bericht `spiel/BERICHT_TEXTE_1.md`):**
+
+1. Alle Ereignisse am Berg und im Abenteuer haben neue Texte in beiden Sprachen. `NochOhneText` ist leer. Wer ein neues Ereignis einführt, trägt es dort wieder ein.
+2. Ein Wert, der eine Person ist, fällt für den Text weg, wenn es der Spieler selbst ist oder schon `wer` oder `wen` (`Bergangaben.OhneSelbst`). Zu jedem Ereignis gibt es darum Fassungen ohne diese Werte.
+3. `wetter_angesagt` nennt Wetterbericht und Radio nur, wenn es sie gab, über die neuen Werte von S4c. Die beiden gemeldeten roten Prüfungen sind behoben, `vorrat_verweht` und `essen_verdorben` haben Texte.
+4. Wer die Karten von Everest und den Abenteuern hat, lässt bitte einmal `AbenteuertexteTests`, `SzenenTests` und `SaetzeTests` laufen, hier fallen diese Teile aus.
+5. Zu `berg.panik` 6 (Hinweis von S4c): Das Spiel gibt `klettern` dort über die Hilfe `InPanik` mit, nur die Prüfung sah das nicht. Sie kennt den Wert jetzt, der Satz bleibt.
+
 **WM-LEUTE an alle (02.01.2027, WM-BEHEBEN B):**
 1. `Fahrten.Verschiebe` ist die eine Stelle für jedes Verschieben und meldet selbst (`FahrtVerschoben` bei anderem Tag, `ReisetageAnders` bei anderer Dauer). Wer sie ruft, meldet nichts noch einmal. Wechselt der Leiter, kommt `LeiterWechsel(Fahrt, Alt)`. Verschwindet eine Fahrt oder der Spieler aus ihr, räumt `Fragen.FahrtWeg` die offenen Fragen dazu weg.
 2. `Karrierewelt.Halte` schreibt immer auch ins Tagebuch. Wer nur anhalten will, nimmt `HalteNur`.

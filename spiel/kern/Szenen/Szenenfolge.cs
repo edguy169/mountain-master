@@ -147,7 +147,7 @@ public sealed partial class Szenenfolge
     /// <summary>Für den Spieler ist die Tour vorbei. Sind andere noch unterwegs, rechnet sie im Hintergrund zu Ende.</summary>
     private void Schluss()
     {
-        ZuEnde = true; if (_t.Fertig) return; if (_t.Frage is { } f) _t.Antworte(f.Rat.Nr); if (_t.Notfrage is { } n) _t.AntworteNotfall(n.Rat); if (Teamfrage is not null) _k.Gemeinschaft!.Antworte(false); var vorher = _t.Spielweise; _t.Spielweise = Spielweise.Ueberspringen; _t.Laufe(); _t.Spielweise = vorher; _t.Ereignisse.Clear(); _t.Meldungen.Clear(); _t.Notmeldungen.Clear();
+        ZuEnde = true; if (_t.Fertig) return; if (_t.Frage is { } f) _t.Antworte(f.Rat.Nr); if (_t.Notfrage is { } n) _t.AntworteNotfall(n.Rat); if (Teamfrage is { } tf) _k.Gemeinschaft!.Antworte(tf.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen && tf.Seil); var vorher = _t.Spielweise; _t.Spielweise = Spielweise.Ueberspringen; _t.Laufe(); _t.Spielweise = vorher; _t.Ereignisse.Clear(); _t.Meldungen.Clear(); _t.Notmeldungen.Clear();
     }
 
     // ---- Merken, was passiert ist --------------------------------------------------------------------------------------------------------------------
@@ -260,6 +260,7 @@ public sealed partial class Szenenfolge
         _wartet.RemoveAll(s => s.Zeit < jetztUm.AddMinutes(-20) && !_r.IstNotfall(s.Kennung) && !Erzaehler.StimmtNoch(s, hier, tag, uhr));
         if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0 && g.Unglueck is { } un && un.Wen.Contains(not.Opfer.Nummer)) { Erzaehler.Kommt(not.Opfer.Nummer); _wartet.Add(new Satz("berg.braucht_hilfe", Notfalltexte.Schluessel(un.Art), d, h, g.Feld, not.Opfer.Nummer)); } else if (_wartet.Count == 0) MerkeJetzt(g, g.Leute.Contains(not.Opfer) ? "berg.braucht_hilfe" : "berg.hoert_not", not.Opfer.Nummer, null, gesagt.Count == 0); }
         if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
+        if (team is { Art: Teamfragenart.Vorbei or Teamfragenart.Vorlassen }) gesagt.Add(new Satz("", team.Art == Teamfragenart.Vorbei ? "szene.eng_hinten" : "szene.eng_vorn", tag, uhr, g.Feld));
         // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
         _wartet.RemoveAll(s => s.Gesprochen && s.Zeit < jetztUm.AddHours(-_r.RedeGiltStunden));
         // "Hier könntest du bleiben" stimmt nur, solange sie dort sind. Der Kopf der Szene nennt den Ort von jetzt
@@ -326,7 +327,9 @@ public sealed partial class Szenenfolge
     }
     private static Ereignisgruppe Gruppe(Satz s) => s.Kennung.StartsWith("berg.", StringComparison.Ordinal) ? Bergereignisse.Hole(s.Kennung).Gruppe : Ereignisgruppe.Not;
 
-    private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }
+    // An der Engstelle steht oben, was ohne ihn geschähe
+    private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen ? new[] { f.Seil, !f.Seil }.Select((ja, i) => new Szenenwahl(i, Was.Weiter, (f.Art == Teamfragenart.Vorbei ? "szene.eng_vorbei_" : "szene.eng_lassen_") + (ja ? "ja" : "nein"), null, null, Ja: ja)).ToArray()
+        : f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }
         : new[] { new Szenenwahl(0, Was.Weiter, "szene.helfen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.helfen_nein", null, null, Ja: false) };
 
     /// <summary>Was der eigene Kletterer meint, steht nur dabei, wenn er etwas Bedenken macht. Unter jeder Antwort „Damit fühle ich mich wohl“ sagt nichts (FIX-14, Fund 31).</summary>

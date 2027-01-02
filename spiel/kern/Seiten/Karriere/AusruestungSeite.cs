@@ -7,8 +7,8 @@ namespace MountainMaster.Kern.Seiten.Karriere;
 /// <summary>Die Ausrüstung: zuhause, eingelagert und dabei (oberflaeche/gear_home.png, gear_stored.png und gear_with_you.png, P31, P139, P141, P245, Merkliste 58).</summary>
 public sealed class AusruestungSeite : Lebensseite
 {
-    private string _wo = "", _teil = ""; private readonly HashSet<string> _bestellt = new(StringComparer.Ordinal);
-    protected override void VonVorn() { base.VonVorn(); (_wo, _teil) = ("", ""); _bestellt.Clear(); }
+    private string _wo = "", _teil = ""; private bool _billig; private readonly HashSet<string> _bestellt = new(StringComparer.Ordinal);
+    protected override void VonVorn() { base.VonVorn(); (_wo, _teil, _billig) = ("", "", false); _bestellt.Clear(); }
     internal AusruestungSeite(Spielkern kern, Karriereablauf ablauf) : base(kern, ablauf, Karriereseitennamen.Ausruestung, "Gear, was man hat, was fehlt und was es kostet",
         new Angabe("punkte", Typ.Liste, "Orte auf der Weltkarte bei Eingelagertem, je x und y von 0 bis 1 und name, sonst leer")) { }
 
@@ -33,8 +33,10 @@ public sealed class AusruestungSeite : Lebensseite
     {
         var braucht = K.Geld.Braucht(Ich, f.Ziel, f.Route, f.Art); var fehlt = Fehlt(f); var hab = K.Geld.Ausruestung(Ich).Concat(K.Geld.TeileBei(Ich, K.Expeditionen.Startort(f.Ziel))).ToArray(); var z = new List<Blattzeile>();
         foreach (string t in braucht) { bool da = !fehlt.Contains(t), kaputt = da && hab.Where(a => a.Teil == t).All(a => a.Zustand != Geraetezustand.Gut); z.Add(new(Teilname(t), da ? kaputt ? T("karriere_ausruestung.angeschlagen") : T("karriere_ausruestung.da") : T("karriere_ausruestung.fehlt"), da && !kaputt ? "ok" : "achtung")); }
-        var k = new List<Knopf>(); if (fehlt.Count > 0 && Daheim) { int m = K.Geld.Preis(Ich, fehlt); if (m > 0) k.Add(Tut("alles", T("karriere_ausruestung.kaufe_alles", ("m", M(m))), () => K.Geld.KaufeFehlendes(Ich, fehlt, f.Ziel), K.Geld.Konto(Ich) <= 0 ? T("karriere_tour.kein_geld") : "", true)); }
-        return new Block("reise", T("karriere_ausruestung.reise", ("berg", Bergname(f.Ziel)), ("tag", F.TagMonat(f.Laeuft ? f.BergAb : f.Abreise))), "breit", true, z, k.ToArray()) { Text = new[] { T(f.Laeuft ? "karriere_ausruestung.diese_reise" : "karriere_ausruestung.naechste_reise") } };
+        var k = new List<Knopf>(); var wahl = Array.Empty<Wahlreihe>(); if (fehlt.Count > 0 && Daheim) { int m = K.Geld.Preis(Ich, fehlt, _billig); if (m > 0) { k.Add(Tut("alles", T("karriere_ausruestung.kaufe_alles", ("m", M(m))), () => K.Geld.KaufeFehlendes(Ich, fehlt, f.Ziel, _billig), K.Geld.Konto(Ich) <= 0 ? T("karriere_tour.kein_geld") : "", true));
+            // Neu oder so billig wie möglich (P141, WM-LÜCKEN F29). Vorgeschlagen ist das Neue
+            wahl = new[] { new Wahlreihe("", new[] { Zeigt("neu", T("karriere_ausruestung.das_neueste"), () => _billig = false, !_billig), Zeigt("billig", T("karriere_ausruestung.das_billigste"), () => _billig = true, _billig) }) }; } }
+        return new Block("reise", T("karriere_ausruestung.reise", ("berg", Bergname(f.Ziel)), ("tag", F.TagMonat(f.Laeuft ? f.BergAb : f.Abreise))), "breit", true, z, k.ToArray()) { Wahl = wahl, Text = new[] { T(f.Laeuft ? "karriere_ausruestung.diese_reise" : "karriere_ausruestung.naechste_reise") } };
     }
 
     /// <summary>Jedes Teil, das es gibt, eine Zeile, mit dem Stück, das man davon hat.</summary>

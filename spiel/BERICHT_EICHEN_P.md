@@ -48,3 +48,12 @@ Alle Annahmen stehen in `ZAHLEN_OFFEN.md`.
 
 Neu sind `Flaschen15Tests`, `FlaschenWelt15Tests`, `Packen15Tests` und `Schlafzeug15Tests`, dazu ein Vergleich in `KarriereWegTests`. Dass sie vorher rot waren, ist gezeigt für die Packseite, die eigene Wahl auf der Packliste, den selbst gegangenen Gipfeltag, den World Mode und das Zelt. Die übrigen Prüfungen zu gemischten Teams lassen sich mit dem alten Programm nicht ausführen, weil es dort gar keine gemischten Teams gab.
 
+**Abschluss:** rund 300 betroffene Prüfungen grün, in zwei Läufen von je höchstens 19 Minuten. Ein eigener Gesamtlauf über alles war nicht nötig.
+
+Diese sind rot und gehören nicht zu diesem Auftrag:
+
+| Prüfung | Was ist |
+|---|---|
+| `PlanungTests.Fahrten_haben_eine_Route…` | Seit dem Zusammenführen rot, auch ohne meinen letzten Stand. Liegt bei S6, steht in der Brücke |
+| `TextwerteTests.Jeder_Text_benutzt_nur…`, `AbenteuertexteTests.In_jeder_Gegend…`, `Fix14TexteTests.F34_F35_F45…` | Kommen von den neuen Sätzen, liegen bei TEXTE, stehen in der Brücke |
+| `BasislagerTests.Ein_kleineres_Ziel`, `SpielstandSeitenTests.Zufaellige_Klicks…` | Waren schon vorher rot |

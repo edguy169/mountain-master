@@ -212,6 +212,8 @@ public interface IGeld
     Haushaltslage Haushalt(int wer) => new(Wohnung.Klein, false, Lebensart.Normal, Fahrzeug.Keins, 0, 1, 3, 60, 280, 0, 0, 0, false);
     /// <summary>Was die Bank ihm heute leihen würde, je Laufzeit (P138).</summary>
     IReadOnlyList<Kreditangebot> Kreditrahmen(int wer) => Array.Empty<Kreditangebot>();
+    /// <summary>Haftet für diesen Kredit das Haus, und unterschreibt der Partner dann mit (WM-LÜCKEN B12)?</summary>
+    (bool Haftet, bool PartnerSagtNein) KreditAufsHaus(int wer, int betrag, int jahre) => (false, false);
     /// <summary>So viel Kredit auf fünf Jahre traut er sich für ein großes Projekt oder seinen Lebenstraum (P220). Mit Partner entscheidet er das nicht allein, das fragt man bei Thema 3 (P259).</summary>
     int TrautSichKredit(int wer, bool traum) => 0;
     /// <summary>Wie viele Stufen dem Partner am gemeinsamen Leben fehlen, 0 wenn er zufrieden ist. Jede kostet im halben Jahr 5 Sympathie (P264).</summary>
@@ -222,6 +224,9 @@ public interface IGeld
     int Kaufpreis(int wer, Wohnung w) => 0;
     /// <summary>So viel Kredit gäbe es dafür höchstens.</summary>
     int Kaufkredit(int wer, Wohnung w) => 0;
+    /// <summary>Um wie viel Prozent man sich in dieser Wohnung oder mit diesem Essen besser (oder, unter null, schlechter) erholt (WM-LÜCKEN F18).</summary>
+    int ErholtInDerWohnung(Wohnung w) => 0;
+    int ErholtMitDemEssen(Lebensart a) => 0;
     /// <summary>Preis, Rate, was im Monat und auf dem Konto bleibt, wenn er mit diesem Kredit kauft (WM-LÜCKEN F15).</summary>
     Kaufvorschau KaufVorschau(int wer, Wohnung w, int kredit) => new(0, 0, 0, 0, 0, 25, 0, 0);
     /// <summary>Reichen seine Punkte, um mit ins Zelt zu ziehen (P264)?</summary>
@@ -306,7 +311,7 @@ public interface IGeld
     /// <summary>Die Rate im Monat für diesen Kredit.</summary>
     int Kreditrate(int betrag, int jahre) => 0;
     /// <summary>Was diese Teile zusammen kosten, wenn er sie jetzt alle kauft. Was es hier nicht gibt, zählt nicht.</summary>
-    int Preis(int wer, IReadOnlyList<string> teile) => 0;
+    int Preis(int wer, IReadOnlyList<string> teile, bool billig = false) => 0;
     /// <summary>Woher das Geld für eine Fahrt kommt und was noch fehlt (Anfrage 110).</summary>
     Fahrtgeld? GeldFuer(int fahrtNr) => null;
 
@@ -339,7 +344,7 @@ public interface IGeld
     /// <summary>Kauft oder bestellt ein Stück. Mit <paramref name="altesVerkaufen"/> geht das alte gleich weg. Gibt nein, wenn das Geld fehlt.</summary>
     bool Kaufe(int wer, Marktangebot a, bool altesVerkaufen = false) => false;
     /// <summary>Kauft das neueste Modell von allem, was von dieser Liste fehlt oder kaputt ist. Was es zuhause nicht gibt, wird bestellt. Gibt, was er nicht bezahlen konnte.</summary>
-    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "") => Array.Empty<string>();
+    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile, string ziel = "", bool billig = false) => Array.Empty<string>();
     /// <summary>Eigene Teile, die an diesem Ort eingelagert sind (Merkliste 58).</summary>
     IReadOnlyList<Ausruestungsstueck> TeileBei(int wer, string ort) => Array.Empty<Ausruestungsstueck>();
     double Teilegewicht(int wer, string ort) => 0;

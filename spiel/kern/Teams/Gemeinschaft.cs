@@ -26,6 +26,7 @@ public sealed partial class Gemeinschaft
     {
         if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); _fragen.RemoveAt(0);
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs) return; var t = Spieler!;
+        if (f.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen) { var (hinten, vorn) = f.Art == Teamfragenart.Vorbei ? (f.Gruppe, f.Ihre) : (f.Ihre, f.Gruppe); _eng[Engpaar(hinten, vorn, f.Da)] = ja; return; }
         if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter").Mit(Andere(f.Andere, f.Ihre)).Mit(("grund", "wir_wollen_nicht")); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter").Mit(Andere(t, f.Gruppe)).Mit(("grund", "andere_wollen_nicht")); } return; }
         if (f.Ihre.Not is null) return; if (!ja) { f.Andere.Tour!.Melde(f.Ihre, "berg.hilfe_verweigert", new[] { t.Sprecher(f.Gruppe).Nummer }); return; }
         // Ab jetzt hängt alles an der Tour des Spielers: Trupp, Ausrüstung, der Weg dorthin und was er dort tut (RETTUNG Punkt 4)
@@ -35,7 +36,7 @@ public sealed partial class Gemeinschaft
     /// <summary>Der Spieler überspringt, und eine Frage steht noch offen: Sein Kletterer wägt ab wie jeder andere Leiter.</summary>
     public void AntworteSelbst()
     {
-        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); var t = Spieler!; if (f.Art == Teamfragenart.Zusammen) { Antworte(f.Gruppe.Stand == Gruppenstand.Unterwegs && f.Ihre.Stand == Gruppenstand.Unterwegs && WollenZusammen(t, f.Gruppe, f.Andere, f.Ihre) is { Ja: true }); return; }
+        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); var t = Spieler!; if (f.Art is Teamfragenart.Vorbei or Teamfragenart.Vorlassen) { Antworte(f.Seil); return; } if (f.Art == Teamfragenart.Zusammen) { Antworte(f.Gruppe.Stand == Gruppenstand.Unterwegs && f.Ihre.Stand == Gruppenstand.Unterwegs && WollenZusammen(t, f.Gruppe, f.Andere, f.Ihre) is { Ja: true }); return; }
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs || f.Ihre.Not is null || f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da) is null) { Antworte(false); return; }
         _fragen.RemoveAt(0); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
     }
@@ -216,9 +217,17 @@ public sealed partial class Gemeinschaft
             foreach (var b in l)
             {
                 if (ReferenceEquals(b.Gruppe, g) || b.Bis <= g.Jetzt || !(gesehen ??= new(ReferenceEqualityComparer.Instance)).Add(b) || !Vor(b) || b.Gruppe is { } an && SindZusammen(an, g)) continue;
-                if (b.Gruppe is { } vorn && b.Abwaerts == g.Abwaerts && !g.Abwaerts && je < R.VorlassenUnter * b.StundenJe100 && _teamVon.GetValueOrDefault(vorn.Leute[0].Nummer) is { } tv && !SindKonkurrenten(t, tv))
+                if (b.Gruppe is { } vorn && b.Abwaerts == g.Abwaerts && !g.Abwaerts && _teamVon.GetValueOrDefault(vorn.Leute[0].Nummer) is { } tv)
                 {
-                    _laesstVor[vorn] = meine; t.Tour!.Melde(g, "berg.ueberholt").Mit(Andere(tv, vorn)); tv.Tour!.Melde(vorn, "berg.vorbeigelassen").Mit(Andere(t, g)); Vorgelassen++; continue;
+                    bool vorbei = je < R.VorlassenUnter * b.StundenJe100 && !SindKonkurrenten(t, tv);
+                    // Ist der Spieler in einer der beiden Gruppen und gibt es etwas zu wählen, sagt er es (FIX-15 B, Fund 27). Die Antwort gilt für die zwei an diesem Tag
+                    bool hinten = vorbei && tv != t && FragtIhn(g), davor = tv != t && je < b.StundenJe100 && FragtIhn(vorn);
+                    if (hinten || davor)
+                    {
+                        if (_eng.TryGetValue(Engpaar(g, vorn, g.Jetzt), out bool gesagt)) vorbei = gesagt;
+                        else { _fragen.Add(hinten ? new(Teamfragenart.Vorbei, g, tv, vorn, true, Da: g.Jetzt) : new(Teamfragenart.Vorlassen, vorn, t, g, vorbei, Da: g.Jetzt)); return -1; }
+                    }
+                    if (vorbei) { _laesstVor[vorn] = meine; t.Tour!.Melde(g, "berg.ueberholt").Mit(Andere(tv, vorn)); tv.Tour!.Melde(vorn, "berg.vorbeigelassen").Mit(Andere(t, g)); Vorgelassen++; continue; }
                 }
                 if (b.Bis > bis) bis = b.Bis;
             }
@@ -226,6 +235,9 @@ public sealed partial class Gemeinschaft
         double h = (bis - g.Jetzt).TotalHours; if (h <= .02) return 0; Gewartet++;
         _reserviert = new(g, g.Jetzt, bis.AddHours(meine), felder, true, g.Abwaerts, je) { Seit = da }; return h;
     }
+    /// <summary>Was der Spieler an Engstellen gesagt hat: wer hinten war, wer vorn, an welchem Tag.</summary>
+    private readonly Dictionary<(int Hinten, int Vorn, int Tag), bool> _eng = new();
+    private static (int, int, int) Engpaar(Berggruppe hinten, Berggruppe vorn, DateTime wann) => (hinten.Leute[0].Nummer, vorn.Leute[0].Nummer, DateOnly.FromDateTime(wann).DayNumber);
     /// <summary>Wie oft jemand an einer Engstelle wartete und wie oft jemand vorgelassen wurde.</summary>
     public int Gewartet { get; private set; } public int Vorgelassen { get; private set; }
 

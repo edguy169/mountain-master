@@ -22,13 +22,19 @@
   "1": "Du bist in einem anderen Tal herausgekommen als dem, in dem du losgegangen bist. Hier ist eine Straße.",
   "2": "Der Abstieg endet in einem anderen Tal. Auf der Heimfahrt schläfst du die ganze Zeit.",
   "3": "Du erreichst das Tal auf der anderen Seite. Nach Hause geht es von hier im Sitzen.",
-  "4": "Es gibt wieder Verkehr. Du bist auf der anderen Seite des Bergs unten, und jemand nimmt dich mit."
+  "4": "Es gibt wieder Verkehr. Du bist auf der anderen Seite des Bergs unten, und jemand nimmt dich mit.",
+  "5": "Du bist im anderen Tal unten. Im Zug rücken die Leute ein Stück von dir weg.",
+  "6": "Auf der anderen Seite des Bergs kommst du auf eine Straße. Sie ist so flach, dass du ganz langsam gehst.",
+  "7": "Du bist unten, aber im falschen Tal. Den ganzen Heimweg über schläfst du."
  },
  "berg.pendel": {
   "1": "Hier hört der Riss auf. Der nächste liegt seitlich und tiefer, und hinüber kommt man nur mit einem Pendel.",
   "2": "Zum nächsten Riss hinüber gibt es keine Griffe. Jemand muss sich am Seil ablassen und über die Wand hinüberlaufen.",
   "3": "Die Linie geht {seite} weiter, ein ganzes Stück entfernt, und dazwischen ist der Fels glatt. Da hilft nur pendeln.",
-  "4": "Der Stand ist über einem glatten Stück Wand. Wo es weitergeht, liegt auf der anderen Seite."
+  "4": "Der Stand ist über einem glatten Stück Wand. Wo es weitergeht, liegt auf der anderen Seite.",
+  "5": "Gerade hinauf ist Schluss. Der nächste Riss ist {seite} drüben, und dazwischen gibt es nichts zum Klettern.",
+  "6": "Du schaust nach drüben, {seite} geht es weiter. Hinüber kommt man nur mit Schwung am Seil.",
+  "7": "Das Seil ist oben fest. Jetzt muss jemand ein Stück hinunter und so lange hin und her laufen, bis es reicht."
  },
  "berg.pendel_klappt": {
   "1": "Du läufst über die Wand, streckst dich und bekommst die Risskante beim ersten Mal.",
@@ -38,7 +44,11 @@
   "5": "{wer} läuft los, springt das letzte Stück und hängt auf der anderen Seite.",
   "6": "{wer} weiß jetzt, wie tief {er} hängen muss. {Er} pendelt hinüber und hält sich fest.",
   "7": "{wer} erwischt die Kante mit zwei Fingern, dann mit der ganzen Hand. {Er} ist drüben.",
-  "8": "{wer} pendelt um die Ecke und ist nicht mehr zu sehen, dann bleibt das Seil drüben. {Er} hat es."
+  "8": "{wer} pendelt um die Ecke und ist nicht mehr zu sehen, dann bleibt das Seil drüben. {Er} hat es.",
+  "9": "Drei Schritte zurück, dann läufst du. Am weitesten Punkt finden die Finger den Riss.",
+  "10": "Dass es gleich klappt, hast du nicht gedacht. Du hältst dich drüben fest, und das Seil ist straff.",
+  "11": "{wer} kommt beim ersten Versuch hinüber und schreit so laut, dass es hallt.",
+  "12": "{wer} nimmt Anlauf, und die Hand landet genau im Riss."
  },
  "berg.king_swing": {
   "1": "Du läufst weit nach links über die Wand, und gleich beim ersten Mal hast du die Kante in der Hand. Das war der King Swing.",
@@ -48,7 +58,9 @@
   "5": "{wer} schafft den King Swing beim ersten Mal. Man sieht {ihn} laufen, dann ist {er} um die Ecke.",
   "6": "{wer} braucht {versuch} Versuche für den King Swing. Dann bleibt das Seil drüben.",
   "7": "{wer} verschwindet beim King Swing um die Kante und ruft, dass {er} den Riss hat.",
-  "8": "{wer} hat den King Swing geschafft. Mit der freien Hand winkt {er} herüber."
+  "8": "{wer} hat den King Swing geschafft. Mit der freien Hand winkt {er} herüber.",
+  "9": "Unter dem Boot Flake lässt du dich ab, nimmst Anlauf und bist um die Ecke. Der King Swing, im ersten Versuch.",
+  "10": "{wer} läuft den King Swing in einem Zug. Das Seil summt."
  },
  "berg.pendel_daneben": {
   "1": "Du läufst, streckst dich, und es fehlt eine Handbreit. Das Seil zieht dich ganz zurück.",
@@ -352,7 +364,11 @@
   "2": "Für dieses Stück lohnt sich das Abseilen nicht. Du kletterst mit dem Gesicht zum Fels hinunter.",
   "3": "Hinunter geht es langsamer als hinauf. Jeder Fuß muss den nächsten Tritt erst ertasten.",
   "4": "Du kletterst das steile Stück rückwärts hinunter und suchst zwischen den Beinen den nächsten Tritt.",
-  "5": "Du steigst mit dem Gesicht zum Hang ab und trittst jede Stufe zweimal."
+  "5": "Du steigst mit dem Gesicht zum Hang ab und trittst jede Stufe zweimal.",
+  "6": "Abseilen würde hier länger dauern als klettern. Also kletterst du hinunter.",
+  "7": "Du kletterst hinunter, einen Tritt nach dem anderen, und lässt die Hände tief.",
+  "8": "{meter} zum Hinunterklettern. An deinem eigenen Ellbogen vorbei suchst du den nächsten Tritt.",
+  "9": "Hier kann man hinunterklettern, wenn man sich Zeit lässt. Die lässt du dir."
  },
  "berg.seil_klemmt": {
   "1": "Das Seil lässt sich nicht abziehen. {helfer} steigt noch einmal hinauf, findet den Knoten in einem Riss und macht es frei.",
@@ -483,7 +499,8 @@
   "7": "Die Lawine kommt von weit oben und reißt {wer} mit.",
   "8": "Der Hang kommt ins Rutschen, und {wer} ist darauf. Man sieht einen Arm, dann einen Schuh, dann nur noch Schnee.",
   "9": "Der Schnee hat {wer} erfasst. Er trägt {ihn} weit hinunter, bis er steht.",
-  "10": "{wer} will zur Seite hinauslaufen. Die Lawine ist schneller."
+  "10": "{wer} will zur Seite hinauslaufen. Die Lawine ist schneller.",
+  "11": "Der Schnee holt {wer} ein. Zwei Schritte später ist {er} weg."
  },
  "berg.lawine_obenauf": {
   "1": "Der Schnee steht und wird um die Beine hart. Die Arme sind frei, und du fängst an zu graben.",
@@ -521,7 +538,8 @@
   "6": "Über dir scharrt es. Dann siehst du {wer}, verkehrt herum, und dahinter den Himmel.",
   "7": "{wer} holt {wen} nach {minuten} Minuten heraus. Die Lippen sind blau, aber {er_wen} atmet.",
   "8": "{wer} hat {wen} gefunden und gräbt zuerst den Kopf frei. {Er_wen} macht die Augen auf.",
-  "9": "„Hier!“, ruft {wer}. Dann ist {wen} draußen, zittert und lebt."
+  "9": "„Hier!“, ruft {wer}. Dann ist {wen} draußen, zittert und lebt.",
+  "10": "Du gräbst mit beiden Händen, bis sich ein Arm bewegt. {wen} lebt."
  },
  "berg.eisschlag": {
   "1": "Oben bricht Eis ab und stürzt quer über den Weg. Darunter war niemand.",
@@ -601,7 +619,8 @@
   "6": "Für {wer} gibt es kein Seil zum Hinunterlassen. {Er} muss vorerst in der Spalte bleiben.",
   "7": "Für die wenigen, die ziehen, ist {wer} zu schwer. {Er} rutscht wieder zurück.",
   "8": "Das Seil hat sich in den Rand geschnitten und läuft nicht. {wer} ist immer noch unten.",
-  "9": "{wer} kommt nicht aus der Spalte. {Er} ruft herauf, dass {er} eine Pause braucht."
+  "9": "{wer} kommt nicht aus der Spalte. {Er} ruft herauf, dass {er} eine Pause braucht.",
+  "10": "{wer} hat dreimal versucht herauszukommen. {Er} steckt immer noch in der Spalte, und die Hände werden taub."
  },
  "berg.beide_in_der_spalte": {
   "1": "Du brichst ein, und das Seil zieht {helfer} hinterher. Jetzt ist oben niemand mehr.",
@@ -1003,7 +1022,16 @@
   "10": "{wer} hat lange nichts mehr gesagt. Nach {stunden} Stunden ist kaum noch Kraft da.",
   "11": "{wer} ist fast am Ende der Kraft.",
   "12": "{wer} lässt den Rucksack fallen und setzt sich darauf. Das Gesicht ist grau.",
-  "13": "{wer} muss man alles zweimal sagen. {Er} ist erschöpft."
+  "13": "{wer} muss man alles zweimal sagen. {Er} ist erschöpft.",
+  "14": "Zwischen zwei Schritten lehnst du den Kopf an den Berg. Kraft ist kaum noch da.",
+  "15": "Bis zu dem Stein dort vorn willst du noch, dann rastest du. Du rastest schon vorher.",
+  "16": "Bremsen können die Beine nicht mehr. Von Stufe zu Stufe sackst du hinunter.",
+  "17": "Auf eine einfache Frage fällt dir die Antwort erst nach einer Weile ein. Du bist am Ende.",
+  "18": "{wer} drückt sich bei jedem Schritt mit der Hand vom Knie ab. {Er} ist fast am Ende.",
+  "19": "{wer} schaut schon eine Minute lang denselben Tritt an. Zum Hochsteigen fehlt die Kraft.",
+  "20": "{wer} rutscht die leichten Stücke im Sitzen hinunter. {Er} kann kaum noch stehen.",
+  "21": "{wer} bekommt den Verschluss von der Flasche nicht auf. {Er} ist erschöpft.",
+  "22": "{wer} nickt zu allem. Zum Zuhören ist {er} zu müde."
  },
  "berg.leer": {
   "1": "Du hast dich hingesetzt und kommst nicht mehr hoch.",
@@ -1328,7 +1356,14 @@
   "14": "Der Himmel ist grau, als du losgehst, aber es ist trocken.",
   "15": "Jemand muss noch einmal zurück, den Kocher holen. Dann geht ihr los.",
   "16": "Es dauert, bis alle den Rucksack aufhaben. Dann geht ihr los, einer hinter dem anderen.",
-  "17": "Warten musst du auf niemanden. Du machst den Rucksack zu und gehst."
+  "17": "Warten musst du auf niemanden. Du machst den Rucksack zu und gehst.",
+  "18": "Einer ist zuerst fertig und geht auf und ab. Dann seid ihr alle so weit.",
+  "19": "Die Rucksäcke werden noch einmal angehoben und getauscht. Dann geht ihr.",
+  "20": "Beim Durchzählen fehlt jemand. Kurz danach seid ihr vollzählig und geht los.",
+  "21": "Du machst die Jacke zu und gehst los. Reden muss heute niemand.",
+  "22": "Du sagst dir die Liste vor, Seil, Kocher, Handschuhe. Dann gehst du.",
+  "23": "Draußen ist es noch ganz still. Du gehst los.",
+  "24": "Bei Tageslicht gehst du los und kaust dabei noch."
  },
  "berg.gelaende_neu": {
   "1": "Weg und Geröll. Die Hände brauchst du hier nicht.",
@@ -1451,7 +1486,15 @@
   "18": "„Das sieht schwerer aus als von unten“, sagt {wer}.",
   "19": "Hier ist es steil, und dieses Gelände liegt {wer} nicht so.",
   "20": "{wer} zieht die Handschuhe aus, wieder an und wieder aus. Dann fängt {er} an.",
-  "21": "Auf diesem Stück will {wer} ein straffes Seil."
+  "21": "Auf diesem Stück will {wer} ein straffes Seil.",
+  "22": "Du schaust hinauf. {meter} bis zum nächsten Stand, und gleich am Anfang ist es schwer.",
+  "23": "Die guten Griffe hören hier auf. Was bleibt, ist so groß wie eine Streichholzschachtel.",
+  "24": "Dieses Stück geht nur auf eine Art, und anfangen muss man mit dem linken Fuß.",
+  "25": "Das Seil kommt Stück für Stück. Hier musst du aufpassen.",
+  "26": "Du hängst dir noch zwei Haken an den Gurt, denn hier wird es schwer.",
+  "27": "„Wie lang ist das?“, fragt {wer}. {meter}, und schwer.",
+  "28": "{wer} will mehr Seil und dann wieder weniger. Das Stück macht {ihm} Sorgen.",
+  "29": "{wer} pfeift durch die Zähne, als {er} das nächste Stück sieht."
  },
  "berg.stelle_schwerer_als_gedacht": {
   "1": "Es ist schwerer, als es aussah. Der gute Griff dort oben ist nur ein dunkler Fleck am Fels.",
@@ -1486,7 +1529,23 @@
   "14": "Bei {wer} hat das leichter ausgesehen, als es war.",
   "15": "Es hat geklappt. {wer} will wissen, ob jemand gesehen hat, wie.",
   "16": "{wer} hat das schwere Stück hinter sich und atmet lange aus.",
-  "17": "{wer} ist darüber weg und will etwas trinken."
+  "17": "{wer} ist darüber weg und will etwas trinken.",
+  "18": "Ein weiter Schritt hinüber auf den guten Absatz, dann ist es geschafft.",
+  "19": "Du bist darüber hinweg. An zwei Fingern fehlt ein Stück Haut.",
+  "20": "Du hakst den ganzen Arm hinter einen Block und bleibst so, bis der Atem wieder geht. Das war die Stelle.",
+  "21": "Es ist besser gegangen, als du gedacht hast.",
+  "22": "Noch ein Zug, dann kommen wieder gute Griffe. Du lachst kurz auf.",
+  "23": "Gerade als du drüben bist, fängt die Wade an zu zittern.",
+  "24": "Die schwere Stelle ist vorbei. Du summst etwas und weißt nicht, was.",
+  "25": "Im zweiten Versuch geht es. Du wischst dir die Hände ab und steckst sie in die Taschen.",
+  "26": "{wer} hat das schwere Stück hinter sich und ruft etwas Fröhliches.",
+  "27": "{wer} bekommt eine Hand auf die Kante, dann den Ellbogen, dann das Knie. Geschafft.",
+  "28": "{wer} kommt schnaufend nach, aber {er} kommt.",
+  "29": "{wer} schaut auf die Stelle zurück und schüttelt den Kopf. Geschafft ist sie trotzdem.",
+  "30": "Nach {minuten} Minuten bist du darüber hinweg. Dir ist es wie eine halbe Stunde vorgekommen.",
+  "31": "Du schaust auf die Uhr. Das waren {minuten} Minuten für diese eine Stelle, aber sie ist geschafft.",
+  "32": "{wer} ist darüber hinweg. Es ging schnell, findet {er}. Es waren {minuten} Minuten.",
+  "33": "Nach {minuten} Minuten hat {wer} es geschafft. Dir sind beim Warten die Füße eingeschlafen."
  },
  "berg.gescheitert": {
   "1": "An der glatten Stelle findest du nicht weiter. Du kletterst zurück und stehst wieder am Anfang.",
@@ -1547,7 +1606,11 @@
   "3": "Auf demselben Weg zurück wäre jetzt gefährlicher als weiter.",
   "4": "Du schaust zurück auf das letzte Stück. Dort kommst du nicht mehr hinunter.",
   "5": "Ab hier ist der kürzeste Weg hinaus der nach oben.",
-  "6": "Der Rückweg ist jetzt zu, oder so gut wie."
+  "6": "Der Rückweg ist jetzt zu, oder so gut wie.",
+  "7": "Das letzte Stück ist gerade noch gegangen. Hinunterklettern möchtest du es nicht müssen.",
+  "8": "Was hinter dir liegt, geht im Abstieg kaum. Zurück wäre es jetzt das größere Risiko.",
+  "9": "Du schaust zwischen den Schuhen hinunter. Auf diesem Weg zurück, das wäre kaum zu machen.",
+  "10": "Das Pendel geht nur in eine Richtung. Zurück kommt man hier nicht mehr."
  },
  "berg.umweg": {
   "1": "Du gehst um das gefährliche Stück herum. Das kostet Zeit.",
@@ -1596,7 +1659,22 @@
   "13": "Dein Partner schläft im Sitzen ein, den Becher noch in der Hand.",
   "14": "Eine Tafel Schokolade geht herum. Zurück kommt ein einziges Stück.",
   "15": "Du isst mit der Kapuze auf dem Kopf. Das Brot ist weich, bevor es im Mund ist.",
-  "16": "Du sitzt in der Sonne, und es ist so warm, dass du den Pullover ausziehst."
+  "16": "Du sitzt in der Sonne, und es ist so warm, dass du den Pullover ausziehst.",
+  "17": "Mütze und Handschuhe legst du zum Trocknen auf einen Stein und setzt dich daneben.",
+  "18": "Du ziehst die Schuhe aus und hältst die Füße in die Luft. Sie dampfen.",
+  "19": "Eine Ameise trägt einen Krümel von deinem Brot davon. Den Rest isst du.",
+  "20": "Eine Viertelstunde liegst du mit dem Rücken auf dem Fels.",
+  "21": "Du machst Rast und siehst zu, wie die Schatten länger werden.",
+  "22": "Bei der Rast machst du die Lampe aus, um Batterie zu sparen. Die Augen gewöhnen sich daran.",
+  "23": "Du isst im Dunkeln und merkst erst am Geschmack, was es ist.",
+  "24": "Du drehst dem Schnee den Rücken zu und isst schnell. Am Ende liegt auf den Knien eine weiße Schicht.",
+  "25": "Zur Rast kriechst du hinter einen Block. Im Windschatten ist gerade genug Platz.",
+  "26": "Du trittst dir im Schnee einen Sitz aus und legst den Rucksack darauf.",
+  "27": "Du füllst Schnee in die Flasche und trägst sie unter der Jacke, bis er schmilzt.",
+  "28": "Um die letzte getrocknete Aprikose wird verhandelt. Sie wird geteilt.",
+  "29": "Ihr sitzt in einer Reihe, und die Flasche geht von einem zum anderen.",
+  "30": "Du lehnst dich an den Rucksack und isst in Ruhe.",
+  "31": "Du isst eine halbe Dose Sardinen und packst den Rest ein. Dann isst du ihn doch auch noch."
  },
  "berg.last_zu_schwer": {
   "1": "Der Rucksack wiegt {kilo}, und die Riemen schneiden ein. Das ist zu viel für dich.",
@@ -1669,7 +1747,13 @@
   "9": "Du schaust hinauf, bis der Nacken weh tut. Das Ende sieht man von hier nicht.",
   "10": "Jeder sortiert seine Sachen, und das dauert. Dann wird ausgemacht, wer mit wem klettert.",
   "11": "Am Einstieg liegt ein flacher Stein, auf dem schon viele gesessen und sich die Schuhe gebunden haben.",
-  "12": "Du sortierst, was an den Gurt kommt und was im Rucksack bleibt. Dann gibt es hier unten nichts mehr zu tun."
+  "12": "Du sortierst, was an den Gurt kommt und was im Rucksack bleibt. Dann gibt es hier unten nichts mehr zu tun.",
+  "13": "{linie}, aus dem Jahr {jahr}. Hier fängt es an.",
+  "14": "Am Einstieg legst du das Seil aus und suchst die beste Stelle zum Anfangen.",
+  "15": "Du bist am Einstieg. Der Rucksack wird noch einmal umgepackt, das Schwere nach unten.",
+  "16": "Der Himmel ist klar. Du bist am Einstieg, und zum Warten gibt es keinen Grund.",
+  "17": "Du bist früh am Einstieg. Der Fels ist so kalt, dass die Finger steif werden.",
+  "18": "Am Einstieg ist graues Licht. Den ersten Absatz kann man schon erkennen."
  },
  "berg.platz_erreicht": {
   "1": "{Wo}, gegen {uhr}. Hier kann man den Rucksack absetzen, ohne ihn festzubinden.",
@@ -1681,7 +1765,13 @@
   "7": "Einer nach dem anderen kommt an und setzt sich neben die Rucksäcke.",
   "8": "Hier geht weniger Wind. Man muss nicht mehr schreien, um sich zu verstehen.",
   "9": "Von hier sieht man {gegenueber_den}, {gegenueber_richtung}.",
-  "10": "Es ist gerade noch hell genug, um sich umzusehen."
+  "10": "Es ist gerade noch hell genug, um sich umzusehen.",
+  "11": "Ein guter Platz. Du legst dich kurz flach hin und schaust in den Himmel.",
+  "12": "Zu Mittag bist du da, gegen {uhr}. Erst einmal wird gegessen.",
+  "13": "Am Nachmittag kommst du an und leerst die Steinchen aus den Schuhen.",
+  "14": "Schon am Vormittag bist du hier. Du setzt dich kurz hin.",
+  "15": "Für die Rucksäcke ist gerade genug Platz. Ihr setzt euch obendrauf.",
+  "16": "Du bist da. „So“, sagst du laut und nimmst den Rucksack ab."
  },
  "berg.markante_stelle": {
   "1": "{ort}. Bis hierher wolltest du kommen.",
@@ -1808,7 +1898,9 @@
   "1": "Um diese Tageszeit ist das Eis faul. Den Pickel kann man mit der Hand hineindrücken.",
   "2": "Das Eis ist zu warm. Die Schraube geht leicht hinein und ginge genauso leicht wieder heraus.",
   "3": "Unter dem Eis läuft Wasser. Beim Schlagen klingt es hohl.",
-  "4": "Mit dem Pickel lösen sich ganze Brocken. Du musst doppelt so tief schlagen."
+  "4": "Mit dem Pickel lösen sich ganze Brocken. Du musst doppelt so tief schlagen.",
+  "5": "Die Haue geht hinein wie in nassen Zucker. Mit dem ganzen Gewicht hängst du dich lieber nicht daran.",
+  "6": "Auf dem Eis war Sonne. Eine Handbreit Matsch musst du wegräumen, bevor es fest wird."
  },
  "berg.fels_bruechig": {
   "1": "Der Fels ist brüchig. Du klopfst jeden Griff ab, und die Hälfte klingt hohl.",
@@ -1820,7 +1912,7 @@
  "berg.wetter_kippt": {
   "1": "Die Wolken kommen jetzt aus der anderen Richtung und hängen tiefer. Das Wetter schlägt um.",
   "2": "{Gegenueber_name} ist verschwunden. Vorhin war der Gipfel noch zu sehen. Das Wetter ändert sich.",
-  "3": "Der Wind hat gedreht. Es riecht nach Niederschlag.",
+  "3": "Der Wind hat gedreht. Es riecht nach Regen oder Schnee.",
   "4": "Auf einmal ist es wärmer. Das ist kein gutes Zeichen, das Wetter hält nicht.",
   "5": "Zuerst spürst du es im Gesicht. Die Luft ist feucht, und das war sie vorher nicht.",
   "6": "Der Höhenmesser zeigt mehr an, als er sollte, und du hast dich nicht bewegt. Der Druck fällt.",
@@ -1973,7 +2065,10 @@
   "6": "Das erste Licht ist grau. Farben sieht man noch keine.",
   "7": "Es wird hell, und vor dem Himmel sieht man {gegenueber_den}.",
   "8": "Im Osten steht ein gelber Streifen, dann ist die Sonne auf den höchsten Gipfeln.",
-  "9": "Es ist Tag, aber man merkt es nur daran, dass man die Wolken sieht."
+  "9": "Es ist Tag, aber man merkt es nur daran, dass man die Wolken sieht.",
+  "10": "Im Osten wird der Himmel erst grün und dann gelb. Die Lampe kannst du ausmachen.",
+  "11": "Die Sonne trifft den höchsten Punkt, und die Grenze vom Licht kommt langsam zu dir herunter.",
+  "12": "Die Sterne gehen aus. Es wird hell, und kälter war es die ganze Nacht nicht."
  },
  "berg.vorhersage_falsch": {
   "1": "Es war gutes Wetter angesagt. Das hier ist keines.",
@@ -1996,15 +2091,18 @@
   "4": "Du schaust auf der Karte nach, wo du gestern hättest sein sollen. Dahin ist es noch ein ganzes Stück.",
   "5": "{wer} hat nachgerechnet. Das Essen reicht {tage} Tage, und der Weg braucht {tage_weg}.",
   "6": "{wer} sagt, dass es viel zu langsam geht.",
-  "7": "„So geht sich das nicht aus“, sagt {wer} und zählt noch einmal die Essensbeutel."
+  "7": "„So schaffen wir das nicht“, sagt {wer} und zählt noch einmal die Essensbeutel."
  },
  "berg.wetter_angesagt": {
-  "1": "In {tage} Tagen soll es schlecht werden, und bis hinunter brauchst du {tage_weg}.",
-  "2": "Das schlechte Wetter wird vor dir da sein, bevor du unten bist.",
-  "3": "Du vergleichst den Wetterbericht mit deinem Plan. Das geht nicht zusammen.",
+  "1": "Länger als {tage} Tage hält das Wetter nicht, und bis hinunter brauchst du {tage_weg}.",
+  "2": "Das schlechte Wetter wird da sein, bevor du unten bist.",
+  "3": "Du schaust zum Himmel und dann, wie weit es noch ist. Das geht nicht zusammen.",
   "4": "„In {tage} Tagen schlägt es um“, sagt {wer}. Ihr bräuchtet {tage_weg}.",
-  "5": "{wer} hat den Wetterbericht gehört. Bis ihr unten seid, hält es nicht.",
-  "6": "{wer} macht das Radio aus. Es kommt schlechtes Wetter, und zwar zu früh."
+  "5": "{wer} glaubt nicht, dass das Wetter hält, bis ihr unten seid.",
+  "6": "{wer} zählt an den Fingern ab. Das schlechte Wetter wird schneller sein als ihr.",
+  "7": "Du vergleichst den Wetterbericht mit deinem Plan. Das geht nicht zusammen.",
+  "8": "{wer} kennt den Wetterbericht auswendig. Bis ihr unten seid, hält es nicht, sagt {er}.",
+  "9": "{wer} macht das Radio aus. Es kommt schlechtes Wetter, und zwar zu früh."
  },
  "berg.steinschlag_voraus": {
   "1": "Vor dir liegen frische Steine. Um diese Tageszeit kommen sie.",
@@ -2014,7 +2112,12 @@
   "5": "Du beobachtest das nächste Stück eine Weile. In zehn Minuten kommen zwei Steine.",
   "6": "{wer} zeigt auf die Einschläge im Fels. Hier kommen Steine herunter.",
   "7": "{wer} bleibt stehen und hebt die Hand. Jetzt hört man es auch. Steine.",
-  "8": "„Bleibt dort nicht stehen“, sagt {wer}."
+  "8": "„Bleibt dort nicht stehen“, sagt {wer}.",
+  "9": "Über das nächste Stück springt ein Stein. Zu hören ist er erst danach.",
+  "10": "Es riecht nach zerschlagenem Fels. Hier ist vor Kurzem etwas heruntergekommen.",
+  "11": "Auf dem nächsten Absatz liegt Schutt mit frischem Staub darauf. Hier kommt etwas herunter.",
+  "12": "{wer} horcht mit schiefem Kopf. „Steine“, sagt {er}.",
+  "13": "{wer} findet im Fels eine Delle mit weißem Staub darin und zeigt hin. Hier fallen Steine."
  },
  "berg.lawinenhang_voraus": {
   "1": "Am Rand des Hangs gräbst du ein Loch. Die oberste Schicht rutscht ab, als du dagegendrückst.",
@@ -2502,7 +2605,17 @@
   "34": "Weiter.",
   "35": "Weiter, und beim nächsten Absatz wird gegessen.",
   "36": "Wir gehen doch weiter, oder?",
-  "37": "Was gibt's da zu reden? Ich gehe."
+  "37": "Was gibt's da zu reden? Ich gehe.",
+  "38": "Das sieht gut aus da oben. Worauf warten wir?",
+  "39": "Besser werden die Verhältnisse nicht. Weiter.",
+  "40": "Der Tag ist noch lang. Gehen wir weiter.",
+  "41": "Keine Wolke, die mir Sorgen macht. Gehen wir.",
+  "42": "Das Wetter sollten wir nutzen, solange es hält.",
+  "43": "So spät ist es nicht. Für das nächste Stück reicht die Zeit.",
+  "44": "Heute läuft es gut. Das will ich nicht verschenken.",
+  "45": "Das letzte Stück schaffen wir auch noch. Weiter.",
+  "46": "Am Himmel siehst du nichts, was dagegen spricht. Du würdest weitergehen.",
+  "47": "Es geht gut, und jetzt abzubrechen kommt für dich nicht in Frage."
  },
  "berg.will_umkehren": {
   "1": "Dir ist das zu gefährlich. Du willst umkehren.",
@@ -2587,7 +2700,10 @@
   "8": "Ich würde außen herum gehen.",
   "9": "Dort drüben dauert es länger. Na und?",
   "10": "Lasst mich erst um die Ecke schauen.",
-  "11": "Lieber ein langer Weg als ein kurzer Sturz. Außen herum."
+  "11": "Lieber ein langer Weg als ein kurzer Sturz. Außen herum.",
+  "12": "Dort drüben fällt uns nichts auf den Kopf. Ich würde außen herum gehen.",
+  "13": "Mitten durch ist mir zu gefährlich. Seitlich vorbei.",
+  "14": "Warum sollen wir es uns schwer machen? Dort drüben geht es leichter."
  },
  "berg.will_haken": {
   "1": "Hier willst du dich an den Haken hochziehen.",
@@ -2697,7 +2813,8 @@
   "5": "Man einigt sich darauf, außen herum zu gehen.",
   "6": "Es dauert eine Weile, dann sind sich alle einig.",
   "7": "Noch ein Wort und noch eins. Dann ist alles gesagt, und man ist sich einig.",
-  "8": "Jemand gibt nach, und damit ist die Sache entschieden."
+  "8": "Jemand gibt nach, und damit ist die Sache entschieden.",
+  "9": "Es wird abgestimmt, und dann steht es fest."
  },
  "berg.fuehrer_entscheidet": {
   "1": "Du hast dir alles angehört. Jetzt sagst du, wie es gemacht wird.",
@@ -2734,7 +2851,11 @@
   "13": "Du kehrst um. Zuerst spürst du gar nichts, und dann, wie müde du bist.",
   "14": "Vom letzten Stück, das du nicht gemacht hast, machst du ein Foto. Dann kehrst du um.",
   "15": "Weiter geht es diesmal nicht. Du nimmst den Rucksack und drehst um.",
-  "16": "Umkehr. Weiter als bis hierher bist du nicht gekommen."
+  "16": "Umkehr. Weiter als bis hierher bist du nicht gekommen.",
+  "17": "Viel war es nicht mehr, {meter_weiter}. Du kehrst um.",
+  "18": "Das ist das Risiko nicht wert. Du drehst um.",
+  "19": "Lange genug angeschaut. Dort kann man umkommen. Also Umkehr.",
+  "20": "Den letzten Haken schlägst du wieder heraus. Es ist zu schwer, du kehrst um."
  },
  "berg.umkehrzeit": {
   "1": "Es ist {uhr}, die ausgemachte Zeit zum Umkehren.",
@@ -2839,7 +2960,10 @@
   "3": "Immer wenn du glaubst, das ist der letzte Aufschwung, kommt noch einer. Aber sie werden kürzer.",
   "4": "Du bist knapp unter dem Gipfel. Du zwingst dich, weiter ordentlich zu treten.",
   "5": "Bis ganz oben sind es noch {meter_weiter}.",
-  "6": "Der höchste Punkt ist zu sehen. Zwischen zwei Schritten musst du stehen bleiben und atmen."
+  "6": "Der höchste Punkt ist zu sehen. Zwischen zwei Schritten musst du stehen bleiben und atmen.",
+  "7": "Es fehlen noch {meter_weiter}. Du rechnest es in Schritte um.",
+  "8": "Jetzt ist es nicht mehr viel, noch {meter_weiter}.",
+  "9": "Der Höhenmesser sagt, es sind noch {meter_weiter}. So ganz glaubst du ihm nicht."
  },
  "berg.gipfel": {
   "1": "Höher geht es nicht. Du stehst auf dem höchsten Punkt. {ort}.",
@@ -2932,7 +3056,14 @@
   "10": "Keiner redet mehr. Man hört nur die Schuhe.",
   "11": "Weit unten sieht man Lichter. Größer werden sie nicht.",
   "12": "Es regnet, und der Abstieg ist rutschig. Zweimal landest du auf dem Hosenboden.",
-  "13": "Seit {stunden} Stunden steigst du jetzt ab."
+  "13": "Seit {stunden} Stunden steigst du jetzt ab.",
+  "14": "Jemand fragt, ob das noch derselbe Berg ist. Es lacht niemand.",
+  "15": "Ihr wechselt euch vorn ab, damit nicht immer derselbe den Weg suchen muss.",
+  "16": "Erst stolpert einer, dann der Nächste. Ihr macht eine Pause, dann geht es weiter hinunter.",
+  "17": "Auf dem Weg hinunter redest du mit dir selbst, damit du wach bleibst.",
+  "18": "Jeden Schritt tastest du erst ab. Das macht den Abstieg doppelt so lang.",
+  "19": "Unter den Fersen ballt sich der Schnee. Du klopfst ihn ab und gehst weiter hinunter.",
+  "20": "Nach {stunden} Stunden Abstieg schaust du nicht mehr auf die Uhr."
  },
  "berg.anderer_abstieg": {
   "1": "Hinunter geht es auf einem anderen Weg als geplant.",
@@ -2959,7 +3090,13 @@
   "9": "Du bist heil zurück. Oben warst du nicht.",
   "10": "Du bist zurück. Jetzt muss sich jemand um die Verletzten und Kranken kümmern.",
   "11": "Ein Rucksack nach dem anderen kommt auf den Boden. Ihr seid zurück.",
-  "12": "Du kommst im Dunkeln an und suchst die Streichhölzer."
+  "12": "Du kommst im Dunkeln an und suchst die Streichhölzer.",
+  "13": "Du bist wieder da. Auf die Frage, wie es war, sagst du, dass du umgekehrt bist.",
+  "14": "Du bist heil wieder unten und schaust hinauf, wie weit es gegangen ist.",
+  "15": "Du stellst den Rucksack dort hin, wo du ihn aufgenommen hast. Oben warst du nicht, aber du bist wieder da.",
+  "16": "Du bist zurück. Auch im Sitzen fühlen sich die Beine noch an, als ob sie gehen.",
+  "17": "Du bist wieder unten. Du drehst dich um und suchst die Stelle, wo du oben gestanden hast.",
+  "18": "Du bist zurück. Jemand läuft los und holt einen Arzt."
  },
  "berg.zurueck_ohne": {
   "1": "Du bist zurück. {um_wen} ist nicht dabei.",
@@ -2977,7 +3114,15 @@
   "4": "Das war es. Die nassen Sachen hängen zum Trocknen.",
   "5": "Du packst aus. Alles riecht nach Rauch und Schweiß.",
   "6": "Hier endet die Tour. Du sortierst aus, was hinüber ist und was man noch brauchen kann.",
-  "7": "{Tage} Tage waren es, und jetzt ist es vorbei."
+  "7": "{Tage} Tage waren es, und jetzt ist es vorbei.",
+  "8": "Die Tour ist zu Ende. Morgen wirst du die Beine spüren.",
+  "9": "Das war die Tour. Du hängst die Sachen auf und gehst alles im Kopf noch einmal durch.",
+  "10": "Die Tour ist vorbei. Du isst mit beiden Händen.",
+  "11": "Die Tour ist vorbei. Die Skizze kommt zurück in die Schublade.",
+  "12": "Das war es für diesmal. Was du anders machen würdest, weißt du schon.",
+  "13": "Die Tour ist vorbei. Du packst Sachen aus, die du gar nicht gebraucht hast.",
+  "14": "Die Tour ist vorbei. Jetzt geht es erst einmal um die Verletzten und Kranken.",
+  "15": "Die Tour ist vorbei, aber nicht alle sind gesund. Auspacken kann man später."
  },
  "berg.andere_gesehen": {
   "1": "Da sind Leute am Berg. Man sieht, dass sie sich bewegen, und sie gehen hinauf.",
@@ -3126,7 +3271,9 @@
   "12": "Im Sturm schlägt das Hängebett gegen den Fels. Du stemmst dich mit den Füßen ab.",
   "13": "Die ganze Nacht bist du angebunden. Jedes Mal, wenn du einnickst, weckt dich das Seil.",
   "14": "Du prüfst noch einmal den Stand, dann versuchst du zu schlafen.",
-  "15": "Unter dir ist nur Luft, und bis du das vergisst, dauert es."
+  "15": "Unter dir ist nur Luft, und bis du das vergisst, dauert es.",
+  "16": "Du schläfst zehn Minuten, wachst auf, verlagerst das Gewicht und schläfst wieder zehn.",
+  "17": "Alles, was du hast, ist angebunden, auch die Schuhe und der Löffel."
  },
  "berg.nacht": {
   "1": "Die Nacht vergeht. Du schläfst ein wenig, aber nie lange.",
@@ -3142,7 +3289,11 @@
   "11": "Der Wind hält dich wach. Gegen Morgen hörst du ihn nicht mehr.",
   "12": "Du frierst. Du reibst dir die Beine, bis die Hände müde sind.",
   "13": "Du liegst wach und siehst zu, wie ein Stern hinter dem Berg verschwindet.",
-  "14": "Es regnet die ganze Nacht. Irgendwo tropft es herein."
+  "14": "Es regnet die ganze Nacht. Irgendwo tropft es herein.",
+  "15": "Der Mond kommt um den Berg und scheint dir ins Gesicht. Du ziehst die Mütze über die Augen.",
+  "16": "Die Nacht ist klar. Jedes Mal, wenn du aufwachst, sind die Sterne ein Stück weiter.",
+  "17": "Im Tal gehen die Lichter nacheinander aus. Eines brennt die ganze Nacht.",
+  "18": "Du hast den ganzen Platz für dich allein und schläfst trotzdem schlecht."
  },
  "berg.morgen": {
   "1": "Es ist Morgen. Erst müssen die Finger warm werden, vorher lässt sich kein Schuh binden.",
@@ -3225,7 +3376,7 @@
   "3": "Das Zelt ist hin, aber es gibt noch eines. Mit steifen Fingern wird es aufgestellt.",
   "4": "Das Zelt ist hin, und ein anderes gibt es nicht.",
   "5": "Ein Zelt ist zerstört, {ort}.",
-  "6": "Es knallt, und dann ist der Sturm herinnen. Das Zelt ist in Fetzen.",
+  "6": "Es knallt, und dann ist der Sturm im Zelt. Das Zelt ist in Fetzen.",
   "7": "Du ziehst deine Sachen unter dem Stoff heraus. Das war einmal das Zelt."
  },
  "berg.zelt_beschaedigt": {
@@ -3308,16 +3459,18 @@
   "6": "Das Depot ist dort, wo es sein soll."
  },
  "berg.vorrat_verweht": {
-  "1": "{ort}: Der Wind war an den Vorräten. Ein Teil ist weg.",
-  "2": "{ort}: Im Lager fehlt einiges. Das hat der Sturm geholt.",
-  "3": "{ort}: Beim Nachzählen fehlt etwas. Der Wind hat es mitgenommen."
-},
-"berg.essen_verdorben": {
-  "1": "{ort}: Das Essen ist verdorben.",
-  "2": "{ort}: Du machst die Säcke auf. Das isst keiner mehr.",
-  "3": "{ort}: Das Essen lag zu lange hier. Es bleibt im Schnee."
-},
-"berg.depot_weg": {
+  "1": "Der Wind war an den Vorräten, {ort}. Ein Teil ist weg.",
+  "2": "{ort}. Ein Sack ist aufgerissen, und der Reis liegt im Schnee. Der Rest ist fortgeweht.",
+  "3": "Du zählst, was noch da ist, und vergleichst es mit der Liste. Es fehlt einiges, das hat der Sturm geholt.",
+  "4": "Die Plane über den Vorräten flattert lose. Was oben lag, ist weg."
+ },
+ "berg.essen_verdorben": {
+  "1": "Das Essen ist verdorben, {ort}.",
+  "2": "{ort}. Du machst einen Sack auf und gleich wieder zu. Das isst keiner mehr.",
+  "3": "Das Essen hat zu lange gelegen. Hinter den Zelten wird es vergraben.",
+  "4": "Das Brot ist grün, und der Speck riecht. Was noch zu brauchen ist, wird aussortiert."
+ },
+ "berg.depot_weg": {
   "1": "Auf allem liegen {schnee_cm} Neuschnee. Das Depot findest du nicht.",
   "2": "Der Stock liegt am Boden, und das Depot hat der Wind geholt.",
   "3": "Das Depot ist nicht da. An vier Stellen gräbst du, dann gibst du auf.",
