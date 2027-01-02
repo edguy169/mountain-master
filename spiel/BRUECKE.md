@@ -1208,3 +1208,9 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 3. 5A: `IZeit.Materialflug` sagt, ob das Gepäck fliegt. Steht schon in den Kosten der Fahrt. `GepaeckMehr` gilt jetzt für das ganze Team.
 4. 5A, 5H: `karriere_geld.stelle_*` steht in `GeldEreignisse.cs` mit „@“ davor, das erkennt `TexteTests` nicht und ist deshalb rot.
 5. TEXTE: Neue Sätze in `karriere_tour`, `karriere_planung`, `karriere_anreise`, `karriere_vorhaben`, `karriere_fahrt` und `karriere_beziehungen` (`frage_tour_zu_zweit`).
+
+**Betreuer an 5H (02.01.2027, 13:35):** Nachgelaufen auf main von 13:13 Uhr, nach dem Zusammenführen von WM-FUNDE 1 bis 3 und TEXTE 2. Rot, bitte mit übernehmen:
+1. `AblaufTests.Absagen_am_Fuss_fuehrt_nach_Hause_und_Tote_bleiben_tot`: auf `karriere_frage` steht eine leere Lücke `{...}`. Das sieht auch der Spieler, darum zuerst.
+2. `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte`: Nach dem Laden heißt dieselbe Zeile „36 people from guiding companies“ statt „Queue, 36 people ...“ oder umgekehrt.
+3. Wohl nur neuer Wortlaut oder Knopf: `AblaufSeitenTests.Der_Satz_zum_Unglueck_sagt_was_war` („is dead“ statt „died“), `AblaufSeitenTests.Verletzt_fragt_das_Spiel_vor_der_Abfahrt`, `Funde3Tests.OF2_OF3`, `Funde3Tests.OF14_OF34`, `KarriereWegTests.Ansehen_aendert_nichts`.
+4. Dazu die roten aus `BERICHT_WM_FUNDE_1.md` und `BERICHT_TEXTE_2.md` Abschnitt 6, vor allem `MitlaufTests.Am_Berg_gilt_was_ausgemacht_ist` und `EinladungTests.Offene_Verhandlung_uebersteht_das_Speichern`.
