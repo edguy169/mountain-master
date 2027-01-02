@@ -104,6 +104,9 @@ public class LeutePlatzhalter : Thema, ILeute
 
     public virtual void Erholt(int wer, double tage) { }
 
+    /// <summary>Der Platzhalter kennt keine Wunden, er gibt jedem einen frischen Körper. Seit dem Krankenhaus (WM-FUNDE 1) fragt die Zeit danach.</summary>
+    public virtual Koerper KoerperFuerTour(int wer) => new(K.Bestand[wer].Kletterer, K.Kern.Koerperregeln);
+
     public virtual void Verletze(int wer, DateOnly bis, int schwere)
     {
         if (!K.Bestand.Lebt(wer) || bis <= K.Heute || KrankBis(wer) >= bis) return;

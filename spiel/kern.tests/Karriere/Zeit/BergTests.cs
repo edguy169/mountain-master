@@ -85,10 +85,11 @@ public static class BergTests
         k.Verteiler.Schritt(k.Zeit.VerlaesstBerg); Ist.Wahr(k.Kern.KarriereBetrittBerg(), "noch einmal"); Ist.Gleich(seile, k.Kern.Unterwegs.Fixseile.Anzahl, "am selben Tag noch einmal betreten ändert nichts an den Seilen");
     }
 
+    // Saat 3 statt 6: Bei 6 gibt das Wetter wochenlang kein Fenster, dann warten alle Teams unten und es gibt nichts zu prüfen
     [Pruefung]
     public static void Speichern_mitten_am_Berg_geht_genau_gleich_weiter()
     {
-        var (k, _, f) = SpielerAmEiger(6, new DateOnly(1963, 7, 5)); Schicke(k, 6, 2); while (k.SpielerAmBerg is null) k.Weiter(); Ist.Wahr(k.Kern.KarriereBetrittBerg(), "die Karte ist da"); Schicke(k, 5, 1); int bester = 0; string? stand = null; Spielstand? s = null;
+        var (k, _, f) = SpielerAmEiger(3, new DateOnly(1963, 7, 5)); Schicke(k, 6, 2); while (k.SpielerAmBerg is null) k.Weiter(); Ist.Wahr(k.Kern.KarriereBetrittBerg(), "die Karte ist da"); Schicke(k, 5, 1); int bester = 0; string? stand = null; Spielstand? s = null;
         for (int t = 0; t < 8 && s is null; t++) { k.FolgeDemBerg(k.Heute.AddDays(1)); bester = k.Zeit.InDerNaehe().Count(x => x.AufDerKarte); if (bester > 0) s = k.Kern.Speicherstand(); } Ist.Wahr(s is not null, "gespeichert, während andere auf der Karte klettern");
         var h = Geladen(k, Themen.Und(() => new Ohr()).Statt("seiten", () => new Selbst()), s); stand = Weltprobe.Stand(k); Ist.Gleich(stand, Weltprobe.Stand(h), "gleich nach dem Laden");
         for (int t = 0; t < 6; t++) { k.FolgeDemBerg(k.Heute.AddDays(1)); h.FolgeDemBerg(h.Heute.AddDays(1)); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(h), $"und {t + 1} Tage später"); }

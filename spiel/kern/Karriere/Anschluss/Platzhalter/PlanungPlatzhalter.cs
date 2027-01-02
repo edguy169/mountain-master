@@ -97,4 +97,7 @@ public class PlanungPlatzhalter : Thema, IPlanung
 
     public virtual int? FaehrtTrotzdem(Fahrt f, int ausgefallen) =>
         f.Art == Fahrtart.Expedition && f.Leute.Count < 3 ? null : f.Leute.Contains(f.Leiter) ? f.Leiter : f.Leute.OrderByDescending(w => K.Leute.Koennen(w, Faehigkeit.Fuehrung)).ThenBy(w => w).First();
+
+    /// <summary>Ohne echte Planung wollen zwei Teams an einem freien Gipfel beide die Ersten sein, wie vor WM-LÜCKEN C. Sonst träfen sie sich nie.</summary>
+    public virtual AndereTeams.Zielart WasWillTeam(Fahrt f) => K.Ruhm.SchonGeschafft(f.Ziel) ? AndereTeams.Zielart.Hinauf : AndereTeams.Zielart.AlsErster;
 }
