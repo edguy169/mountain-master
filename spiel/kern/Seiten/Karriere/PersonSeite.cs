@@ -100,8 +100,10 @@ public sealed partial class PersonSeite : Karriereseite
     internal string Lebensjahre(int von, int? bis) => bis is { } b ? T(P + "von_bis", ("von", Jahr(von)), ("bis", Jahr(b))) : Jahr(von);
     private static string Jahr(int j) => j.ToString(CultureInfo.InvariantCulture);
     private static JsonObject Paar(string name, string wert, string art = "") => new() { ["name"] = name, ["wert"] = wert, ["art"] = art };
-    private string Beruf(int wer) { string b; try { b = K.Geld.Beruf(wer); } catch (KeyNotFoundException) { return ""; } return b.Length == 0 ? "" : Klein(Kern.Texte.Hole(Geldtexte.Beruf(b, K.Bestand.Finde(wer)?.Kletterer.Frau == true))); }
+    private string Beruf(int wer) { string b; try { b = K.Geld.Beruf(wer); } catch (KeyNotFoundException) { return ""; } return b.Length == 0 ? "" : Mitten(Kern.Texte.Hole(Geldtexte.Beruf(b, K.Bestand.Finde(wer)?.Kletterer.Frau == true))); }
     /// <summary>Mitten im Satz schreibt man auf Englisch klein, auf Deutsch bleibt ein Hauptwort groß.</summary>
+    /// <summary>Auf Deutsch bleiben Berufe groß, „Ohne Arbeit“ und „Vom Staat bezahlt“ sind aber keine Hauptwörter.</summary>
+    private string Mitten(string s) => s.StartsWith("Ohne ", StringComparison.Ordinal) || s.StartsWith("Vom ", StringComparison.Ordinal) || s.StartsWith("Lebt ", StringComparison.Ordinal) ? char.ToLowerInvariant(s[0]) + s[1..] : Klein(s);
     private string Klein(string s) => Kern.Texte.Sprache == "de" || s.Length == 0 ? s : char.ToLowerInvariant(s[0]) + s[1..];
     private JsonArray Reiterliste(string[] reiter, string offen, Mensch? p) => Liste(reiter.Select(r => new JsonObject { ["id"] = r, ["name"] = T(P + "reiter_" + (r == "reden" && p is not null && Ich(p.Nummer) ? "leben" : r), ("wer", p?.Kletterer.Vorname ?? "")), ["an"] = r == offen }));
 

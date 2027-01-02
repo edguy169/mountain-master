@@ -41,7 +41,7 @@ public sealed partial class Planungsthema
     /// <summary>Ein Text in einem Text. Er geht als Schlüssel mit und wird erst beim Zeigen zu Worten (REDWM 77).</summary>
     private static string T(TextRef t) => Ruhm.Ruhmtexte.Verpackt(t);
     private TextRef Zielname(Vorsatz v) => v.Berg.Length > 0 && R.Ziel(v.Nr).Suche.Berge.Length != 1 ? TextRef.Von("karriere_planung.ziel_mit_berg", ("ziel", T(Planungstexte.Ziel(v.Nr))), ("berg", K.Regeln.Berge[v.Berg].Name)) : Planungstexte.Ziel(v.Nr);
-    private string Routenname(string ziel, string route) => Route(ziel, route) is { Route.Name.Length: > 0 } r ? K.Regeln.Berge[ziel].Name + ", " + (K.Ruhm.Routenname(ziel, r.Route.Id) is { Length: > 0 } hier ? hier : K.Kern.Werte?.Routenname(r.Route.Id, K.Zeit.KarteVon(ziel)) is { Length: > 0 } n ? n : r.Route.Jahr < Startregeln.ErstesJahr ? K.Kern.Bergnamen.Menschen(r.Route.Name) : r.Route.Name) : K.Regeln.Berge[ziel].Name;
+    private string Routenname(string ziel, string route) => Route(ziel, route) is { Route.Name.Length: > 0 } r ? K.Regeln.Berge[ziel].Name + ", " + (K.Ruhm.Routenname(ziel, r.Route.Id) is { Length: > 0 } hier ? hier : K.Kern.Werte?.Routenname(r.Route.Id, K.Zeit.KarteVon(ziel)) is { Length: > 0 } n ? n : r.Route.Jahr < Startregeln.ErstesJahr ? K.Kern.Bergnamen.Buchname(r.Route.Name, K.Kern.Texte.Sprache == Texte.Grundsprache) : r.Route.Name) : K.Regeln.Berge[ziel].Name;
 
     // ---- Der Traum --------------------------------------------------------------------------------------------------------------------------------
 

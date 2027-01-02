@@ -17,11 +17,11 @@ public sealed partial class Beziehungsthema
         BeiWahl("paar_getrennt", (f, w, _) => { if (w != "raushalten") HaeltZu(w == "zu_ihm" ? f.Von : (int)f.Zahl, w == "zu_ihm" ? (int)f.Zahl : f.Von); });
         BeiWahl("traum_weg", (f, w, _) => RaetZumTraum(f.Von, w, (int)f.Zahl));
         BeiWahl("vorschlagen", (f, w, _) => { if (w != "schlaegt_vor") return; bool ja = LegtWortEin(K.Spieler, f.Von, (int)f.Zahl); if (Lebt(f.Von)) Schreibe(f.Von, TextRef.Von(ja ? "karriere_beziehungen.vorschlag_ja" : "karriere_beziehungen.vorschlag_nein", ("wer", Name(f.Von)))); });
-        Auf<Umgezogen>(m => { if (Befreundet(m.Wer) && K.Geld.Haushalt(m.Wer).Wohnung != Wohnung.Camping) Schreibe(m.Wer, TextRef.Von("karriere_beziehungen.bekannte_umgezogen", ("wer", Name(m.Wer)), ("ort", m.Nach), ("von", m.Von), ("nah", K.Zeit.WohnenNah(K.Spieler, m.Wer) ? 1 : 0))); });
+        Auf<Umgezogen>(m => { if (Befreundet(m.Wer) && K.Geld.Haushalt(m.Wer).Wohnung != Wohnung.Camping) Schreibe(m.Wer, TextRef.Von("karriere_beziehungen.bekannte_umgezogen", ("wer", Name(m.Wer)), ("ort", Ortsnamen.ImSatz(K.Kern, m.Nach)), ("von", Ortsnamen.ImSatz(K.Kern, m.Von)), ("nah", K.Zeit.WohnenNah(K.Spieler, m.Wer) ? 1 : 0))); });
         Auf<WohnungGewechselt>(m =>
         {
             if (!Befreundet(m.Wer) || (m.Alt == Wohnung.Camping) == (m.Neu == Wohnung.Camping)) return; string grund = K.Geld.Vertraege(m.Wer).Count > 0 ? "sponsor" : Kinder(m.Wer) > 0 ? "kind" : "arbeit";
-            Schreibe(m.Wer, TextRef.Von(m.Neu == Wohnung.Camping ? "karriere_beziehungen.bekannte_zelt" : "karriere_beziehungen.bekannte_aus_zelt_" + grund, ("wer", Name(m.Wer)), ("ort", Wer(m.Wer).Heimat), ("grund", grund)));
+            Schreibe(m.Wer, TextRef.Von(m.Neu == Wohnung.Camping ? "karriere_beziehungen.bekannte_zelt" : "karriere_beziehungen.bekannte_aus_zelt_" + grund, ("wer", Name(m.Wer)), ("ort", Ortsnamen.ImSatz(K.Kern, Wer(m.Wer).Heimat)), ("grund", grund)));
         });
         // Mit dem ersten Geld vom Sponsor zieht einer in eine Wohnung oder eben nicht (P268). Nach einem Jahr weiß man es
         Auf<VertragGeschlossen>(m => { if (m.Geber is Geberart.Firma or Geberart.Foerderer && Befreundet(m.Wer) && K.Geld.Haushalt(m.Wer).Wohnung == Wohnung.Camping && K.Geld.Vertraege(m.Wer).Count == 1) Merke(K.Heute.AddYears(1).AddDays(1), "beziehungen/zelt_noch", m.Wer, 0, m.Name); });

@@ -107,9 +107,9 @@ public sealed partial class Ruhmthema
         if (jetzt == Bekanntheit.Legende)
         {
             // Erst die Schule im Heimatort, dann die Straße, dann eine Hütte. Bei jeder Legende bleibt alles drei
-            _benannt[wer] = 7; Melden(Newsart.Ehrung, Ruhmtexte.Von("karriere_ruhm.news_legende", ("wer", NameVon(wer)), ("ort", K.Kern.Anlage.OrtsName(K.Bestand[wer].Kletterer.Heimat))), "", new[] { wer }, Math.Max(_huerdePerson[2], AnsehenOderEhrung(wer)), true);
+            _benannt[wer] = 7; Melden(Newsart.Ehrung, Ruhmtexte.Von("karriere_ruhm.news_legende", ("wer", NameVon(wer)), ("ort", Ortsnamen.ImSatz(K.Kern, K.Bestand[wer].Kletterer.Heimat))), "", new[] { wer }, Math.Max(_huerdePerson[2], AnsehenOderEhrung(wer)), true);
         }
-        if (wer == K.Spieler) Schicke(Postart.Glueckwunsch, Postweg.Brief, 0, wer, "", Ruhmtexte.Von(jetzt switch { Bekanntheit.ImOrt => "karriere_ruhm.post_ruhm_ort", Bekanntheit.ImLand => "karriere_ruhm.post_ruhm_land", Bekanntheit.Weltweit => "karriere_ruhm.post_ruhm_welt", _ => "karriere_ruhm.post_ruhm_legende" }, ("ort", K.Kern.Anlage.OrtsName(K.Bestand[wer].Kletterer.Heimat))), 7);
+        if (wer == K.Spieler) Schicke(Postart.Glueckwunsch, Postweg.Brief, 0, wer, "", Ruhmtexte.Von(jetzt switch { Bekanntheit.ImOrt => "karriere_ruhm.post_ruhm_ort", Bekanntheit.ImLand => "karriere_ruhm.post_ruhm_land", Bekanntheit.Weltweit => "karriere_ruhm.post_ruhm_welt", _ => "karriere_ruhm.post_ruhm_legende" }, ("ort", Ortsnamen.ImSatz(K.Kern, K.Bestand[wer].Kletterer.Heimat))), 7);
     }
 
     private void SchreibeEhrung(JsonObject teil) { teil["kandidaten"] = Zahlen(_kandidaten); teil["benannt"] = Zahlen(_benannt.SelectMany(p => new[] { p.Key, p.Value })); }

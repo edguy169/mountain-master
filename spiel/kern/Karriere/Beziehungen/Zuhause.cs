@@ -280,9 +280,9 @@ public sealed partial class Beziehungsthema
 
     private void PartnerUndUmzug(string nach, DateOnly am)
     {
-        if (!HabPartner || !Ich.HatPartner) return; if (ZiehtMit(K.Spieler, nach)) { Schreibe(Er, TextRef.Von("karriere_beziehungen.zieht_mit", Wer2, ("ort", nach), ("am", Datum(am.DayNumber)))); return; }
+        if (!HabPartner || !Ich.HatPartner) return; if (ZiehtMit(K.Spieler, nach)) { Schreibe(Er, TextRef.Von("karriere_beziehungen.zieht_mit", Wer2, ("ort", Ortsnamen.ImSatz(K.Kern, nach)), ("am", Datum(am.DayNumber)))); return; }
         string hier = Wohnland(K.Spieler), dort = LandVon(nach, Wer(K.Spieler).Land); bool schulkind = Ich.Kinder.Any(t => !Ich.Fort.Contains(t) && (Tag - t) / Jahr is >= 6 and < 18);
-        FrageMit("umzug", TextRef.Von("karriere_beziehungen.frage_umzug", Wer2, ("ort", nach), ("grund", schulkind ? "schulkind" : hier == dort ? "will_nicht" : D.SelbeSprache(hier, dort) ? "ausland" : "sprache")), new[] { "hier_bleiben", "allein_ziehen", "sich_trennen" }, "hier_bleiben", "hier_bleiben", Math.Min(30, am.DayNumber - Tag - 1), Er);
+        FrageMit("umzug", TextRef.Von("karriere_beziehungen.frage_umzug", Wer2, ("ort", Ortsnamen.ImSatz(K.Kern, nach)), ("grund", schulkind ? "schulkind" : hier == dort ? "will_nicht" : D.SelbeSprache(hier, dort) ? "ausland" : "sprache")), new[] { "hier_bleiben", "allein_ziehen", "sich_trennen" }, "hier_bleiben", "hier_bleiben", Math.Min(30, am.DayNumber - Tag - 1), Er);
     }
     private void UmzugGefragt(string wahl)
     {

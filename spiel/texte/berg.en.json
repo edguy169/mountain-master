@@ -2753,15 +2753,15 @@
  "berg.aufgabe_verpatzt": {
   "1": {
    "person": "du",
-   "text": "You don't get your load to {ort}. {wen} was counting on it."
+   "text": "You didn't get your load to {ort}, and {wen} was counting on it."
   },
   "2": {
    "person": "du",
-   "text": "You leave your load short of {ort}. {wen} had given you the job, and it isn't done."
+   "text": "You left your load below {ort}. {wen} gave you that job, and it isn't done."
   },
   "3": {
    "person": "du",
-   "text": "Your load hasn't arrived at {ort}. {wen} will think less of you for it."
+   "text": "Your load never got to {ort}, and {wen} is annoyed with you."
   },
   "4": {
    "person": "dich",
@@ -2769,11 +2769,11 @@
   },
   "5": {
    "person": "dich",
-   "text": "{wer} has left the load short of {ort}. The job you gave {ihm} isn't done."
+   "text": "{wer} left the load below {ort}. You gave {ihm} that job, and it isn't done."
   },
   "6": {
    "person": "dich",
-   "text": "The load {wer} was carrying never reached {ort}. You trust {ihn} less with the next one."
+   "text": "The load {wer} was carrying never got to {ort}. You won't trust {ihn} so easily with the next one."
   },
   "7": {
    "person": "er",
@@ -2781,11 +2781,11 @@
   },
   "8": {
    "person": "er",
-   "text": "{wer} has left the load short of {ort}, and {wen} holds it against {ihm}."
+   "text": "{wer} left the load below {ort}, and {wen} is annoyed with {ihm}."
   },
   "9": {
    "person": "er",
-   "text": "The load {wer} was carrying never reached {ort}. {wen} isn't pleased."
+   "text": "The load {wer} was carrying never got to {ort}, and {wen} isn't happy about it."
   }
  },
  "berg.redet_rein": {
@@ -2795,11 +2795,11 @@
   },
   "2": {
    "person": "du",
-   "text": "You take {wen}'s job over and then leave it half way. Nothing gets done."
+   "text": "You take the job away from {wen} and then leave it half done."
   },
   "3": {
    "person": "du",
-   "text": "You change what you told {wen} twice before breakfast. {Er_wen} gives up on it for today."
+   "text": "You've told {wen} two different things before breakfast. {Er_wen} gives up on it for today."
   },
   "4": {
    "person": "dich",
@@ -2807,11 +2807,11 @@
   },
   "5": {
    "person": "dich",
-   "text": "{wer} takes your job out of your hands and then leaves it. Nothing gets done."
+   "text": "{wer} takes the job away from you and then leaves it half done."
   },
   "6": {
    "person": "dich",
-   "text": "{wer} changes your orders twice before breakfast. You give up on it for today."
+   "text": "{wer} has told you two different things before breakfast. You give up on it for today."
   },
   "7": {
    "person": "er",
@@ -2819,17 +2819,17 @@
   },
   "8": {
    "person": "er",
-   "text": "{wer} takes {wen}'s job over and then leaves it half way."
+   "text": "{wer} takes the job away from {wen} and then leaves it half done."
   },
   "9": {
    "person": "er",
-   "text": "{wer} changes {wen}'s orders twice before breakfast. The job stays undone."
+   "text": "{wer} has told {wen} two different things before breakfast, and the job doesn't get done."
   }
  },
  "berg.unglueck_verhindert": {
   "1": {
    "person": "du",
-   "text": "{ort} has been hit, and nobody was there. You had kept {wen} out of it."
+   "text": "The camp's been hit ({ort}), and nobody was in it. Without you, {wen} would have been there."
   },
   "2": {
    "person": "du",
@@ -2841,7 +2841,7 @@
   },
   "4": {
    "person": "dich",
-   "text": "{ort} has been hit, and nobody was there. {wer} had kept you out of it."
+   "text": "The camp's been hit ({ort}), and nobody was in it. Without {wer}, you'd have been there."
   },
   "5": {
    "person": "dich",
@@ -2853,7 +2853,7 @@
   },
   "7": {
    "person": "er",
-   "text": "{ort} has been hit, and nobody was there. {wer} had kept {wen} out of it."
+   "text": "The camp's been hit ({ort}), and nobody was in it. Without {wer}, {wen} would have been there."
   },
   "8": {
    "person": "er",
@@ -2877,7 +2877,7 @@
    "wenn": {
     "grund": "vorraete"
    },
-   "text": "There wasn't enough food and gas up there to go on. It was your expedition, and they say so."
+   "text": "There wasn't enough food and gas up there to go on. You were in charge, and they don't let you forget it."
   },
   "3": {
    "person": "du",
@@ -2891,11 +2891,11 @@
    "wenn": {
     "grund": "zu_spaet"
    },
-   "text": "They turned round because of the time. It was your expedition, and they say so."
+   "text": "They had to turn back because it was too late in the day. You were in charge, and they don't let you forget it."
   },
   "5": {
    "person": "du",
-   "text": "No summit, and you can't blame the weather. Some of them blame you."
+   "text": "You didn't get to the top, and you can't blame the weather. Some of them blame you."
   },
   "6": {
    "person": "er",
@@ -2923,11 +2923,11 @@
    "wenn": {
     "grund": "zu_spaet"
    },
-   "text": "They turned round because of the time. Some say {wer} should have seen it coming."
+   "text": "They had to turn back because it was too late in the day. Some say {wer} should have seen it coming."
   },
   "10": {
    "person": "er",
-   "text": "No summit, and nobody can blame the weather. Some of them blame {wer}."
+   "text": "They didn't get to the top, and nobody can blame the weather. Some of them blame {wer}."
   },
   "11": {
    "person": "du",
@@ -2935,7 +2935,7 @@
   },
   "12": {
    "person": "du",
-   "text": "The expedition ends below the summit. The weather was good enough, your planning wasn't."
+   "text": "The expedition's over, and nobody got to the top. The weather was good enough. Your planning wasn't."
   },
   "13": {
    "person": "er",
@@ -2943,7 +2943,7 @@
   },
   "14": {
    "person": "er",
-   "text": "The expedition ends below the summit. Some say {wer} planned it badly."
+   "text": "The expedition's over, and nobody got to the top. Some say {wer} planned it badly."
   }
  },
  "berg.auftrag_erledigt": {

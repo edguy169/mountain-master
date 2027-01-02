@@ -18,6 +18,8 @@ public sealed class GanzeTour : IDisposable
     public string Weg { get; private set; } = "";
 
     public GanzeTour(int nr, TextWriter? aus = null) { _ordner = SeitenTests.NeuerOrdner(); _r = new Random(nr); _s = new SeitenTests.Spieler(_ordner, 1000 + nr); _aus = aus; Hole(); }
+    /// <summary>Nach jedem Klick, zum Mitlesen (TEXTE 3).</summary>
+    internal Action? Nach { get; set; }
     public Spielkern Kern => _s.Kern; internal string Ordner => _ordner;
 
     /// <summary>Beim Vorspulen fragt das Spiel an jedem Tag mit eigenem Aufstieg. Prüfungen, denen das gleich ist, lassen die Figur ohne sich gehen.</summary>
@@ -27,7 +29,7 @@ public sealed class GanzeTour : IDisposable
     private void Pruefe()
     {
         string t = Werte.ToJsonString(); if (Halt is { } was && t.Contains(was, StringComparison.Ordinal)) { Kern.Speichere(); throw new Gefunden(); } foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "leiten.", "expedition.", "linie.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal) && !t.Contains("[" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {t[Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40)..][..Math.Min(120, t.Length - Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40))]}");
-        Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben");
+        Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben, " + System.Text.RegularExpressions.Regex.Match(t, ".{0,160}\\{[a-z_]+\\}.{0,80}").Value);
         Ist.Wahr(Hier is Seitennamen.Frage or Seitennamen.KarriereFrage || !t.Contains("\"gesicht\":{}", StringComparison.Ordinal), $"{Hier}: ein Gesicht fehlt " + string.Join(", ", (Kern.Expedition is null ? Enumerable.Empty<MountainMaster.Kern.Leiten.Expeditionsteilnehmer>() : Kern.Expedition.Leute).Where(l => Kern.Kartei.Finde(l.Nummer) is null).Select(l => $"{l.Nummer} {l.M.Wer.Name} HT {l.Hochtraeger} wo {l.Wo}")) + (t.IndexOf("\"gesicht\":{}", StringComparison.Ordinal) is var i0 and >= 0 ? t[Math.Max(0, i0 - 300)..Math.Min(t.Length, i0 + 200)] : ""));
         // Wer den Tag im Lager verbringt, liest nur, was dort geschah, nicht den Weg der anderen mit „du“
         if (_einTag >= 0 && Hier == Seitennamen.Expedition && Werte["heute"]!.GetValue<string>().Length > 0 && Kern is { Lagerszenen: { } l, Expedition: { } ex } && ex.Leute.First(m => m.Nummer == l.Erzaehler.Spieler) is { Heute: MountainMaster.Kern.Leiten.Tagwerk.Ruhen or MountainMaster.Kern.Leiten.Tagwerk.Frei } ich && l.Tagebuch[^1].Tag == ex.Heute.AddDays(-1))
@@ -41,6 +43,7 @@ public sealed class GanzeTour : IDisposable
         var zeige = _s.Antworten.Where(x => x["art"]!.GetValue<string>() == "zeige").Select(x => x["daten"]!.AsObject()).ToList(); foreach (var z in zeige) { if (z["ueber"]!.GetValue<bool>()) Drueber = z["seite"]!.GetValue<string>(); else { Seite = z["seite"]!.GetValue<string>(); Drueber = null; } }
         if (t > .7) _aus?.WriteLine($"    LANG {t:0.00} s {von}/{art}{d.ToJsonString()}"); bool szene = von is Seitennamen.AmBerg or Seitennamen.Frage || von == Seitennamen.Expedition || art is "los" or "laden"; if (szene) { if (t > LaengsteSzene) (LaengsteSzene, LaengsteWas) = (t, von + "/" + art + d.ToJsonString()); } else if (t > LaengsterKlick) (LaengsterKlick, LaengsterWas) = (t, von + "/" + art);
         if (zeige.Count > 0) Hole(); else if (a.Count > 0) { Werte = a; Pruefe(); }
+        Nach?.Invoke();
         if (!FragtAmEigenenTag && Hier == Seitennamen.Frage && Kern.Werte.FrageNachEigenemTag) Klick("antwort", ("nr", 2));
     }
 

@@ -342,7 +342,7 @@ public sealed partial class Beziehungsthema
     {
         if (minus <= 0 || !HabPartner) return HabPartner;
         Wirkt(Er, K.Spieler, 0, -minus); Z.Grund = warum; var w = werte.Prepend(Wer2).ToArray();
-        void Zeile() => Schreibe(Er, TextRef.Von("karriere_beziehungen.aerger_" + warum, w));
+        void Zeile() => Schreibe(Er, TextRef.Von("karriere_beziehungen.aerger_" + warum, w.Append(("tag", K.Heute.DayNumber)).ToArray()));
         bool fragen = antworten is not null && !PartnerFragt && !Z.Geht; if (!fragen) Zeile();
         if (!PruefeTrennung(true)) return false; if (!fragen) return true; if (PartnerFragt || Z.Geht) { Zeile(); return true; }
         FrageMit(warum, TextRef.Von("karriere_beziehungen.frage_" + warum, w), antworten!, vorschlag, antworten![^1], 14, Er); return HabPartner;
@@ -563,7 +563,7 @@ public sealed partial class Beziehungsthema
         if (Wer(p).Heimat == nach) { if (IstSpieler(wer) || IstSpieler(p)) Z.AlleinSeit = 0; return; }       // wieder am selben Ort, dann leben sie auch wieder zusammen
         _ziehenGerade = true;
         bool mit = !IstSpieler(wer) && !IstSpieler(p) || Mitgezogen(wer, p, nach);
-        if (mit) { K.Leute.ZiehtUm(p, nach); if (IstSpieler(wer) || IstSpieler(p)) Z.AlleinSeit = 0; if (IstSpieler(wer) && K.Geld.Haushalt(wer).Wohnung == Wohnung.Camping) Schreibe(p, TextRef.Von("karriere_beziehungen.zelt_weiter", ("wer", Name(p)), ("ort", nach))); }
+        if (mit) { K.Leute.ZiehtUm(p, nach); if (IstSpieler(wer) || IstSpieler(p)) Z.AlleinSeit = 0; if (IstSpieler(wer) && K.Geld.Haushalt(wer).Wohnung == Wohnung.Camping) Schreibe(p, TextRef.Von("karriere_beziehungen.zelt_weiter", ("wer", Name(p)), ("ort", Ortsnamen.ImSatz(K.Kern, nach)))); }
         else { Z.AlleinSeit = Tag; Schreibe(IstSpieler(wer) ? p : wer, TextRef.Von("karriere_beziehungen.bleibt_hier", ("wer", Name(IstSpieler(wer) ? p : wer)))); }
         _ziehenGerade = false;
     }

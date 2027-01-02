@@ -31,7 +31,7 @@
   "karriere_wohnung.ansehen": "Look",
   "karriere_wohnung.wohin": "Move somewhere else",
   "karriere_wohnung.kein_ort": "There's no place of that name.",
-  "karriere_wohnung.nach": "Move to {ort}",
+  "karriere_wohnung.nach": "Move house ({ort})",
   "karriere_wohnung.anderswo": "Somewhere else",
   "karriere_wohnung.weg": "{tage}, {m}",
   "karriere_wohnung.halber_tag": "half a day",
@@ -49,12 +49,12 @@
   "karriere_wohnung.kommt_nicht_mit": "{name} doesn't want to go with you.",
   "karriere_wohnung.bleiben": "Stay after all",
   "karriere_wohnung.ziehen": "Move on {tag}, {m}",
-  "karriere_wohnung.beschlossen": "You're moving to {ort} on {tag}.",
+  "karriere_wohnung.beschlossen": "You're moving house on {tag} ({ort}).",
   "karriere_wohnung.moebel": "Movers",
   "karriere_wohnung.fahrt": "Travel",
   "karriere_wohnung.packen": "Packing",
   "karriere_wohnung.fruehestens": "Earliest",
   "karriere_wohnung.suche": "Find a town",
   "karriere_wohnung.ab_monat": "{art} from {tag}.",
-  "karriere_wohnung.davon_kredit": "You have to pay off the loan with {kredit} M of it, and {m} M are left."
+  "karriere_wohnung.davon_kredit": "You have to pay off the loan with {kredit} of it, and {m} are left."
 }
