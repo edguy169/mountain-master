@@ -346,9 +346,16 @@ public sealed partial class Planungsthema
     /// </summary>
     private void RechnetAus(int nr)
     {
-        if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || RechenTag(f) > HeuteNr || K.Leute.Startexpedition(nr) is not null) return; if (f.Art != Fahrtart.Expedition || SelbstDran(f.Leiter) || K.Fern.TageNachPlan(f) is not { } oben) return; if (oben <= 0) { K.Fahrten.SageAb(f, Platzgrund.KeinPlan); return; }
+        if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || RechenTag(f) > HeuteNr || K.Leute.Startexpedition(nr) is not null) return; if (f.Art != Fahrtart.Expedition || SelbstDran(f.Leiter) || K.Fern.TageNachPlan(f) is not { } oben) return; if (oben <= 0) oben = AndererWeg(f); if (oben <= 0) { K.Fahrten.SageAb(f, Platzgrund.KeinPlan); return; }
         double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, f.Abreise).Gehtage; int tage = (int)Math.Ceiling(gehtage) + oben + (int)Math.Ceiling(gehtage * FernR.RueckmarschMal); if (K.Expeditionen.Genehmigung(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count).Wochen is > 0 and var wochen) tage = Math.Min(tage, wochen * 7);
         if (tage != Tag(f.BergBis) - Tag(f.BergAb) + 1) K.Fahrten.Verschiebe(f, f.Abreise, tage);
+    }
+    /// <summary>Für seinen Weg findet sich kein Plan. Bevor er alles absagt, sieht er sich die anderen an, die ihm auch gefallen (STABIL). Sein Traum und sein Projekt bleiben, wie sie sind.</summary>
+    private int AndererWeg(Fahrt f)
+    {
+        if (_fahrten.GetValueOrDefault(f.Nr) is { Art: Vorhabenart.Projekt or Vorhabenart.Traum }) return 0;
+        string alt = f.Route; foreach (var r in Routen(f.Leiter, f.Ziel).Where(r => r != alt).ToArray()) { K.Fahrten.SetzeZiel(f, f.Ziel, r); if (K.Fern.TageNachPlan(f) is > 0 and var t) return t; }
+        K.Fahrten.SetzeZiel(f, f.Ziel, alt); return 0;
     }
     /// <summary>Hat er jetzt, was er am Stichtag zahlen muss?</summary>
     private bool Rechnet(int w, Fahrt f, int tage)
