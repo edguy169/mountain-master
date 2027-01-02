@@ -209,4 +209,21 @@ public static class LueckenATests
         Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_leute.bleibt_daheim"), "er bleibt daheim");
         var geladen = Karrierewelt.Laden(k.Kern, System.Text.Json.Nodes.JsonNode.Parse(k.Speichern().ToJsonString())!.AsObject()); Ist.Wahr(geladen.Speichern().ToJsonString() == k.Speichern().ToJsonString(), "der Spielstand behält es");
     }
+
+    [Pruefung]
+    public static void F30_auf_der_Tourseite_kauft_er_Bild_und_Fuehrer_mit_Preis_und_Ankunft()
+    {
+        var k = Griffe.Welt(30); int ich = k.Spieler; k.Allein(ich); k.Sauber(ich, 1_000); var s = Auf(k, Karriereseitennamen.Tour);
+        Druecke(s, "vorschlag0");
+        var preis = k.Geld.Bildpreise; var kaufbar = Zeilen(s, "bilder").Where(z => z["knoepfe"]!.AsArray().Count > 0).ToArray(); Ist.Wahr(kaufbar.Length > 0, "es gibt etwas zu kaufen");
+        var b = kaufbar[0]["knoepfe"]![0]!; string id = (string)b["id"]!;
+        Ist.Wahr(((string)b["text"]!).Contains((id == "fuehrer" ? preis.Buch : preis.Bild).ToString()), "mit Preis");
+        Ist.Wahr(((string)Bloecke(s).First(x => (string)x["id"]! == "bilder")["titel"]!).Contains(preis.Tage.ToString()), "und wann es da ist");
+        int konto = k.Geld.Konto(ich); Druecke(s, id);
+        Ist.Wahr(k.Geld.Konto(ich) < konto, "bezahlt");
+        var danach = Zeilen(s, "bilder").First(z => (string?)z["id"] == id); Ist.Gleich(0, danach["knoepfe"]!.AsArray().Count, "nicht zweimal"); string unterwegs = (string)danach["wert"]!;
+        for (int i = 0; i <= preis.Tage; i++) { k.Weiter(1); foreach (var q in k.Fragen.Offen.ToArray()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); }
+        s.Oeffne(Karriereseitennamen.Tour); var spaeter = (string)Zeilen(s, "bilder").First(z => (string?)z["id"] == id)["wert"]!;
+        Ist.Wahr(spaeter.Length > 0 && spaeter != unterwegs, "die Post hat es gebracht");
+    }
 }

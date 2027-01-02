@@ -372,6 +372,10 @@ public interface IGeld
     /// <summary>Das Bild oder Buch kommt nach einer Woche mit der Post und meldet sich mit <see cref="PostVomBerg"/>.</summary>
     bool BestelleBild(int wer, string ziel, string seite) => false;
     bool BestelleBuch(int wer, string ziel) => false;
+    /// <summary>Was ein Bild und ein Führer kosten und wie lange die Post braucht (P223).</summary>
+    (int Bild, int Buch, int Tage) Bildpreise => default;
+    /// <summary>Schon bestellt und noch nicht da. Beim Führer ist die Seite leer.</summary>
+    bool BildUnterwegs(int wer, string ziel, string seite) => false;
     /// <summary>Schreibt jemandem und bittet um ein Bild. Sagt er ja, kommt es nach einer Woche.</summary>
     Bildantwort BitteUmBild(int wer, int gefragt, string ziel, string seite) => Bildantwort.HatKeins;
     /// <summary>Auf dieser Fahrt zahlt er so und nicht wie üblich geteilt (P149). Beim Pro ist <paramref name="betrag"/> sein Lohn, beim Gast, was er höchstens dazugibt.</summary>

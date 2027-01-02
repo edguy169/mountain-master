@@ -84,6 +84,7 @@ public sealed class PlanenSeite : Blattseite
         if (K.Beziehungen.Partner is { } zuhause && !P.Mit.Contains(zuhause.Nummer) && K.Beziehungen.WasSagtDieFamilie(ich, P.Ziel, P.Ab, bis) is not Familienantwort.KeinPartner and var sagt) z.Add(new(K.Bestand[zuhause.Nummer].Kletterer.Vorname, T("karriere_familie.sagt_" + sagt.ToString().ToLowerInvariant()), sagt == Familienantwort.Einverstanden ? "ok" : "achtung"));
         string grund = K.Expeditionen.DarfSelbstPlanen(ich, P.Ziel) is { } verbot ? Kern.Texte.Hole(verbot) : K.Fahrten.Frei(ich, P.Ab, bis) ? "" : T("karriere_tour.schon_weg");
         yield return new Block("plan", T("karriere_tour.plan"), "links", false, z, new Knopf("planen", T("karriere_tour.planen"), Plane, grund, true), new Knopf("merken", T("karriere_tour.merken"), () => { K.Verteiler.Schritt(() => K.Planung.MerkeLinie(ich, P.Ziel, P.Route)); P.Meldung = T("karriere_tour.gemerkt"); return null; }, P.Route.Length == 0 || P.Linie is not null ? T("karriere_tour.merken_nicht") : K.Planung.Merkliste(ich).Any(m => m.Route == P.Route) ? T("karriere_tour.schon_gemerkt") : ""), new Knopf("anders", T("karriere_tour.anderer_berg"), () => { A.Plan = new Tourplan { Gast = P.Gast }; return null; })) { Text = P.Meldung.Length > 0 ? new[] { P.Meldung } : Array.Empty<string>() };
+        if (Bilderblock(ich) is { } bilder) yield return bilder;
         yield return Meinung(ich, a, wert); yield return Wer(ich, bis);
     }
     private Tourwert? Wert(int ich, Reiseweg r)
@@ -101,6 +102,22 @@ public sealed class PlanenSeite : Blattseite
     {
         var q = K.Zeit.Reisewege(P.Entwurf(K)); string wert = q is null ? T("karriere_tour.anreise_wert", ("tage", Tage(r.TageHin)), ("m", M(r.Kosten))) : Reisewort(q); if (Math.Ceiling(r.Gehtage) >= 1) wert += ", " + T("karriere_tour.zu_fuss", ("tage", Tage((int)Math.Ceiling(r.Gehtage)))); var s = K.Zeit.Sicherheit(P.Ziel, P.Ab); if (K.Zeit.SchutzgeldDort(P.Ziel, P.Ab) is > 0 and var schutz) wert += ". " + T("karriere_tour.schutzgeld", ("m", M(schutz))); return new(T("karriere_tour.anreise"), s >= Unsicherheit.Unsicher ? wert + ". " + T("karriere_tour.unsicher_" + s.ToString().ToLowerInvariant()) : wert, s >= Unsicherheit.Unsicher ? "achtung" : "", q is null ? Array.Empty<Knopf>() : new[] { Zu("anreise", T("karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = 0) });
     }
+    /// <summary>Bilder der Bergseiten und den Führer kauft man selbst (P223). Sie kommen mit der Post.</summary>
+    private Block? Bilderblock(int ich)
+    {
+        string ziel = P.Ziel; var preis = K.Geld.Bildpreise; var hier = P.Route.Length > 0 ? K.Fern.SeiteVon(ziel, P.Route) : ""; var z = new List<Blattzeile>();
+        void Ding(string id, string seite, string name, int m, bool hat, bool gibt, Action bestellen)
+        {
+            if (hat) z.Add(new(name, T("karriere_tour.bild_hast"), "gut") { Id = id });
+            else if (K.Geld.BildUnterwegs(ich, ziel, seite)) z.Add(new(name, T("karriere_tour.bild_post")) { Id = id });
+            else if (gibt) z.Add(new(name, "", "", new Knopf(id, T("karriere_tour.bild_kaufen", ("m", M(m))), () => { K.Verteiler.Schritt(bestellen); return null; }, K.Geld.Konto(ich) < m ? T("karriere_tour.kein_geld") : "")) { Id = id });
+        }
+        foreach (var seite in new[] { "nord", "ost", "sued", "west" })
+            Ding("bild_" + seite, seite, T("karriere_tour.bild_" + seite) + (seite == hier ? " " + T("karriere_tour.bild_deine") : ""), preis.Bild, K.Geld.HatBild(ich, ziel, seite), K.Geld.GibtBild(ziel, seite), () => K.Geld.BestelleBild(ich, ziel, seite));
+        Ding("fuehrer", "", T("karriere_tour.fuehrerbuch"), preis.Buch, K.Geld.HatBuch(ich, ziel), K.Ruhm.SchonGeschafft(ziel), () => K.Geld.BestelleBuch(ich, ziel));
+        return z.Count == 0 ? null : new Block("bilder", T("karriere_tour.bilder", ("tage", preis.Tage)), "links", false, z);
+    }
+
     private Blattzeile Ausruestung(int ich) => Ausruestungszeile(ich, P.Ziel, P.Route, Fahrtartvon(P.Ziel));
     private Fahrtart Fahrtartvon(string ziel) => K.Zeit.Anmarsch(ziel, P.Ab.Year).Gehtage > 0 && K.Expeditionen.Stelle(Expeditionsart.Alpinstil, K.Spieler, ziel, P.Ab) is not null && K.Regeln.Berge[ziel].Hoehe >= 6000 ? Fahrtart.Expedition : Fahrtart.Tour;
     private Blattzeile Urlaub(int ich, DateOnly bis)
