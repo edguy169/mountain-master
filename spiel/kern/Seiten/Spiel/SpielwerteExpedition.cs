@@ -499,7 +499,7 @@ public sealed partial class Spielwerte
         if (_t.Frage == Bergwahl) return Bau(T("seite.los_frage"), Bergantworten());
         if (_t.Frage == Routenwahl) return Bau(T("seite.los_welche_route"), Routenantworten());
         if (_t.Frage == Mitreden) { var mit = Bau(Fmt.Lies(_t.Gruppenfrage), Mitredeantworten()); mit["gruende"] = Texteliste(_t.Gruppengruende.Select(Fmt.Lies)); return mit; }
-        if (_t.Frage == AbstiegFrage) return Bau(T("seite.abstieg_frage"), Abstiege().Select(a => Abstiegssatz(a.Name, a.Ab, a.Drueben)).Append(Abstiegssatz(T("seite.abstieg_bleibt"), Gruppe!.Ab, Abgeschnitten(Gruppe.Ab, _t.Expedition ? Ex!.Lager[0].Feld : _kern.Bergtour!.Verlauf.Ausgangspunkt), true)));
+        if (_t.Frage == AbstiegFrage) return Bau(T("seite.abstieg_frage"), Abstiegsantworten());
         if (_t.Frage == NaechstesZiel) return Bau(T("seite.zurueck_anderer_berg"), AndereBerge().Select(b => Bergname(b)).Append(T("allgemein.zurueck")));
         if (_t.Frage is AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe) return Bau(T(_t.Frage == AbenteuerUmkehren ? "seite.abenteuer_frage_umkehren" : _t.Frage == AbenteuerAllein ? "seite.abenteuer_frage_allein" : "seite.abenteuer_frage_hilfe"), new[] { T(_t.Frage == AbenteuerUmkehren ? "entscheiden.was_umkehren" : _t.Frage == AbenteuerAllein ? "entscheiden.was_allein" : "seite.abenteuer_tat_hilfe"), T("seite.abenteuer_frage_nein") });
         if (_t.Frage == HeimFrage) return Bau(T("seite.heim_frage"), new[] { T("seite.heim_ja"), T("seite.heim_nein") });

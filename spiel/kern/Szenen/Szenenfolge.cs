@@ -292,10 +292,26 @@ public sealed partial class Szenenfolge
         // Erst, was bis hierher war, der Reihe nach. Dann das Neueste, das Wichtigste zuerst, und was dazu noch auffällt
         var wann = nimmt.Where(s => _r.IstSzene(s.Kennung)).Select(s => (DateTime?)s.Zeit).Max(); bool Davor(Satz s) => wann is { } w ? s.Zeit < w.AddMinutes(-6) || s.Zeit <= w && !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Seil : s.Zeit < jetztUm.AddMinutes(-15);
         var vorher = nimmt.Where(s => s.Kennung.Length > 0 && Davor(s)).OrderBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); var jetzt = nimmt.Where(s => !vorher.Contains(s)).OrderBy(s => _r.IstSzene(s.Kennung) ? 0 : 1).ThenBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); if (jetzt.Length == 0 && gesagt.Count == 0) (vorher, jetzt) = (vorher[..^1], vorher[^1..]);
+        // Höchstens vier Sätze, auch wenn ein Text aus zweien besteht (P39, FIX-15 B, Fund 10)
+        var zuviel = Zuviele(vorher.Concat(jetzt).Concat(gesagt).ToList()); if (zuviel.Count > 0) { vorher = vorher.Where(s => !zuviel.Contains(s)).ToArray(); jetzt = jetzt.Where(s => !zuviel.Contains(s)).ToArray(); gesagt.RemoveAll(zuviel.Contains); }
         foreach (var s in vorher.Concat(jetzt).Concat(gesagt)) { Erzaehler.Gelesen(s); if (!uebersprungen && s.Kennung.Length > 0 && _k.Texte.Berg.Fassung(s.Schluessel)?.Verlust is { } weg) _t.Verliert(g, s.Wer ?? Erzaehler.Spieler, weg); } _wartet.Clear(); var o = _k.Gelaende!.OrteAmFeld(hier).Where(x => g.WarOben || _k.Gelaende.Orte[x].Art != "gipfel").OrderBy(x => nimmt.Any(s => s.Ort == x) ? 0 : 1).ToArray();
         var ganzOben = nimmt.FirstOrDefault(s => s.Kennung is "berg.gipfel" or "berg.route_zu_ende" or "berg.route_fertig");       // von dort geht es gleich auf einem anderen Weg hinunter
         return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : nimmt.FirstOrDefault(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Feld == hier && s.Ort is >= 0)?.Ort ?? -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, BisZiel = not is null && team is null && f is not null ? BisZiel(g, f) : null, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
     }
+    /// <summary>
+    /// Was nicht mehr auf die Seite passt. Zuerst bleibt, was die Lage oder die Frage erklärt, wobei etwas verloren geht und wie sie vom Fuß des Abstiegs zurückkommen, dann das Wichtigste. Nur Zitate stehen nie da.
+    /// </summary>
+    private List<Satz> Zuviele(List<Satz> alle)
+    {
+        bool Muss(Satz s) => s.Kennung.Length == 0 || s.Kennung == "berg.rueckweg" || _k.Texte.Berg.Fassung(s.Schluessel)?.Verlust is not null;
+        var reihe = alle.Select((s, i) => (s, i)).OrderBy(x => Muss(x.s) ? 0 : 1).ThenBy(x => x.s.Kennung.Length == 0 ? 0 : _r.Rang(x.s.Kennung)).ThenBy(x => x.i).Select(x => x.s).ToList();
+        if (reihe.Count > 0 && reihe[0].Gesprochen && reihe.FirstOrDefault(s => !s.Gesprochen) is { } worum) { reihe.Remove(worum); reihe.Insert(0, worum); }
+        int frei = _r.Saetze; var weg = new List<Satz>(); foreach (var s in reihe) { int n = Satzzahl(Erzaehler.Text(s)); if (n <= frei || weg.Count == 0 && frei == _r.Saetze) frei -= n; else weg.Add(s); }
+        return weg;
+    }
+    /// <summary>So viele Sätze hat ein Text.</summary>
+    private static int Satzzahl(string text) => Math.Max(1, System.Text.RegularExpressions.Regex.Split(text.Trim(), @"(?<=[.!?][""“”’]?)\s+(?=\p{Lu}|[""“„])").Count(s => s.Length > 0));
+
     /// <summary>Stehen sie noch an dem Ort, von dem der Satz redet? Ein Absatz in der Wand liegt oft ein Stück neben dem Ende der Seillänge. Hat dieses Ende selbst einen Namen, sind sie dort und nicht mehr am Absatz.</summary>
     private bool AmOrt(int ort, int satz, int feld)
     {
@@ -410,7 +426,7 @@ public sealed partial class Szenenfolge
         for (int i = 0; i < f.Moeglich.Count; i++)
         {
             var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : m.Art == Was.Bleiben ? m.Schritt < .5 ? "szene.wahl_kurz_bleiben" : "szene.wahl_weile_bleiben" : m.Art == Was.Warten && m.Schritt <= KurzWarten ? "szene.wahl_warten_kurz" : m.Art == Was.Biwak && g.Jetzt.Hour is >= 4 and < 15 && !_t.V.Lage(g.Feld, g.Jetzt).Dunkel ? "szene.wahl_rasten_bis_morgen" : Entscheidungstexte.Schluessel(m.Art);
-            var dauer = m.Art == Was.Umkehren ? Dauer(m.Schritt, false) : Schrittdauer(m.Schritt);
+            var dauer = m.Art == Was.Umkehren ? Dauer(m.Schritt, false) ?? TextRef.Von("szene.dauer_sofort") : Schrittdauer(m.Schritt);     // ganz unten sind sie gleich wieder weg (FIX-15 B, Fund 10)
             // Schnell steht nur da, wenn es für dasselbe Stück auch sichtbar schneller geht (FIX-14, Punkt 27)
             if (m.Art == Was.Schnell && l.FindIndex(x => x.Art is Was.Weiter or Was.Abstieg) is >= 0 and var normal)
             {
