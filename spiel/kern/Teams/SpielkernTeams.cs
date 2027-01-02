@@ -103,7 +103,7 @@ public sealed partial class Spielkern
             if (klemmen is not null && !a.Hat(Teil.Steigklemmen)) a[Teil.Steigklemmen] = new Geraet(klemmen) { Gekauft = tag.Year };
             m[i] = Mitglied(leute[i], a, last[i]); m[i].Ziel = ziel; m[i].Rationen = tageEssen; if (kenntWeg) m[i].Geher.KenntWeg = true;
         }
-        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); g.PacktNochZelt = liste.Schlafzelt(n, tag.Year).Kg / n; return g;
+        var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf, tag, ohneSeil)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null, Ortsfuehrer = Fuehrerpflicht(tag) }; g.Leute.AddRange(m); g.PacktNochZelt = liste.Schlafzelt(n, tag.Year).Kg / n; return g;
     }
     /// <summary>Ohne den Schalter Frei gehören Trittleitern dazu, sobald am Weg Kletterfels liegt.</summary>
     internal bool LeiternNoetig(Packergebnis p, Weg auf) => p[Teil.Trittleitern] is null && Unterwegs.Rechnung.BrauchtHaken(auf);
@@ -246,8 +246,9 @@ public sealed partial class Spielkern
     {
         foreach (var w in Teamregeln.Firmen.Wege)
         {
-            if (w.Route is null || w.Seite is null || Teamregeln.Firmen.Hergerichtet(w.Route, tag) is null || x.Firmen.Any(f => f.Route == w.Route && f.Beginn.Year == tag.Year) || Firmenkarte(w.Route) is not { } k) continue;
-            var g = Teamregeln.Firmen.Everest(tag.Year, w.Seite); x.KommenFirmen(w.Route, g, k, k.Lager[..^1].Select((_, i) => (double)Gelaende!.Z[k.Feld(i)]).ToArray(), tag, Teamregeln.Firmen.Saisonende(w, tag));
+            if (w.Routen.FirstOrDefault(r => Gelaende!.Route(r) is not null) is not { } route || Teamregeln.Firmen.Hergerichtet(route, tag) is null || x.Firmen.Any(f => f.Route == route && f.Beginn.Year == tag.Year) || Firmenkarte(route) is not { } k) continue;
+            // ANNAHME: Außer am Everest nennt das Konzept nur die Zahl der Teams, sie sind so groß wie die am Everest
+            var g = Teamregeln.Firmen.Gruppe(w, tag.Year); x.KommenFirmen(route, g, k, k.Lager[..^1].Select((_, i) => (double)Gelaende!.Z[k.Feld(i)]).ToArray(), tag, Teamregeln.Firmen.Saisonende(w, tag));
         }
     }
 

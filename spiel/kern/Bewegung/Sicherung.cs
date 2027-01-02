@@ -66,15 +66,15 @@ public sealed class Sicherung
         int f = st.Feld; double summe = gefuehlt ?? st.Summe;
         double zeit = summe >= S.LeichtAb ? S.Leicht : summe > S.SchwerBis ? S.Normal : S.Schwer;
         zeit /= vorn.Sicherungsmut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1);
-        var (haelt, minuten) = TeilHier(leute, f, tag, uhr);
+        var (haelt, minuten, stand) = TeilHier(leute, f, tag, uhr, zeit);
         // Was schon steckt, hängt er zuerst ein, das dauert eine halbe Minute. In der übrigen Zeit legt er eigene
         bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null; var (anteil, alt) = Steckt(f, eigene, neuBohren, tag);
         int drin = Math.Min(JeSeillaenge(f, eigene, neuBohren), (int)Math.Floor(zeit / S.StecktMinuten + 1e-9)), n = minuten <= 0 ? 0 : (int)Math.Floor((zeit - drin * S.StecktMinuten) / minuten + 1e-9);
         if (mitHaken) haelt = anteil * alt + (1 - anteil) * haelt;
         else if (drin > 0) { haelt = (drin * alt + n * haelt) / (drin + n); n += drin; minuten = S.StecktMinuten; }
         // Mit Haken steckt alle zwei Meter etwas, denn an jedem Teil zieht er sich hoch. Die Zeit dafür ist in der Zeit mit Haken schon drin
-        if (mitHaken) return new Zwischensicherung((int)(S.SeillaengeM / _r.Haken.MeterJeTeil), haelt, 1 - Math.Pow(1 - haelt, S.StandTeile), 0);
-        return new Zwischensicherung(n, haelt, minuten <= 0 ? _s.V.Schnee(tag, uhr).Weich(f) ? S.FaengtWeich : S.FaengtHart : 1 - Math.Pow(1 - haelt, S.StandTeile), (zeit - S.Normal) / 60);
+        if (mitHaken) return new Zwischensicherung((int)(S.SeillaengeM / _r.Haken.MeterJeTeil), haelt, 1 - Math.Pow(1 - Math.Max(haelt, stand), S.StandTeile), 0);
+        return new Zwischensicherung(n, haelt, minuten <= 0 ? _s.V.Schnee(tag, uhr).Weich(f) ? S.FaengtWeich : S.FaengtHart : 1 - Math.Pow(1 - Math.Max(haelt, stand), S.StandTeile), (zeit - S.Normal) / 60);
     }
 
     /// <summary>So viele brauchbare Haken stecken hier auf einer Seillänge.</summary>
@@ -82,7 +82,7 @@ public sealed class Sicherung
     private (double Anteil, double Haelt) Steckt(int f, bool eigene, bool neuBohren, DateOnly tag) { var x = _s.Steckt(f, eigene, neuBohren); return (x.Anteil, x.Haelt * (_s.Festigkeit(f, tag) >= 2 && _s.Risse(f) != 4 ? S.BruechigMal : 1)); }
 
     /// <summary>Wie oft ein Teil hier hält und wie viele Minuten es dauert. Bei Fels mit Eis zählt der Anteil.</summary>
-    private (double Haelt, double Minuten) TeilHier(IReadOnlyList<Geher> leute, int f, DateOnly tag, double uhr)
+    private (double Haelt, double Minuten, double Stand) TeilHier(IReadOnlyList<Geher> leute, int f, DateOnly tag, double uhr, double zeit)
     {
         var g = _s.G; double an = _s.Eisanteil(f, tag, uhr);
         double hf = 0, mf = 0, he = 0, me = 0;
@@ -93,10 +93,21 @@ public sealed class Sicherung
             else if (Ausstattung.Beste(leute, Teil.Felssicherung) is { } fs) (hf, mf) = (HaeltFels(riss, _s.Festigkeit(f, tag), leute), fs.Werte.Minuten * S.RissDauer(riss));
         }
         if (an > 0 && Ausstattung.Beste(leute, Teil.Eisgeraete) is { } eg) (he, me) = (eg.Werte.EisHaelt * (eg.Angeschlagen ? S.AngeschlagenMal : 1) * (_s.EisIstWeich(f, tag, uhr) ? S.WeichesEisMal : 1), S.EisMinuten(Math.Max(_s.Jahr, eg.Modell.KaufbarAb) is var j && eg.Modell.KaufbarAb < 1970 ? 1963 : j) * (_r.DuennesEis(g.Bausteine[g.Baustein[f]]) ? S.DuennesEis : 1));
-        // Hat jemand nur für eines von beiden Material, nimmt er das
-        if (mf <= 0) return (he, me);
-        if (me <= 0) return (hf, mf);
-        return (hf * (1 - an) + he * an, mf * (1 - an) + me * an);
+        return Gemischt(hf, mf, he, me, an, zeit, Ausstattung.Beste(leute, Teil.Seil));
+    }
+
+    /// <summary>
+    /// Fels und Eis nebeneinander. Eisschrauben gehen nur dort, wo Eis ist, Haken nur im Fels. Wer nur eines dabeihat, findet seltener einen Platz und braucht je Teil entsprechend länger. Wer beides hat, nimmt beides oder nur das Bessere, je nachdem, was in der üblichen Zeit mehr hält.
+    /// Vorher sicherte man ohne Haken im Mischgelände, als wäre alles Eis, und wer Haken dazunahm, war schlechter gesichert (FIX-16).
+    /// </summary>
+    /// <returns>Wie oft ein Teil hält, wie lange es dauert, und wie oft eines am Stand hält. Am Stand nimmt er immer das Bessere, Zeit und Platz dafür gibt es dort.</returns>
+    internal (double Haelt, double Minuten, double Stand) Gemischt(double hf, double mf, double he, double me, double an, double zeit, Geraet? seil)
+    {
+        if (an <= 0 || mf <= 0 && me <= 0) return mf <= 0 ? (he, me, he) : (hf, mf, hf); if (an >= 1) return me <= 0 ? (hf, mf, hf) : (he, me, he);
+        double stand = Math.Max(me > 0 ? he : 0, mf > 0 ? hf : 0), wenigste = double.PositiveInfinity; (double, double, double) r = (0, 0, stand);
+        if (mf <= 0) return (he, me / an, stand); if (me <= 0) return (hf, mf / (1 - an), stand);
+        void Nimm(double h, double m) { int n = (int)Math.Floor(zeit / m + 1e-9); double s = seil is null ? -h : Faellt(new Zwischensicherung(n, h, 1 - Math.Pow(1 - stand, S.StandTeile), 0), seil, 0).Schlimm; if (s < wenigste - 1e-12) (wenigste, r) = (s, (h, m, stand)); }
+        Nimm(hf * (1 - an) + he * an, mf * (1 - an) + me * an); Nimm(he, me / an); Nimm(hf, mf / (1 - an)); return r;
     }
 
     private double HaeltFels(int riss, int fest, IReadOnlyList<Geher> leute)
@@ -172,7 +183,7 @@ public sealed class Sicherung
         else if (firn) p = _s.V.Schnee(tag, uhr).Weich(f) ? Math.Clamp((S.FirnVon + S.FirnBis) / 2 + (haelt.Koennen(Faehigkeit.Eis) - 5) * S.FirnJePunkt, S.FirnVon, S.FirnBis) : S.Hart;
         else
         {
-            var (h, min) = TeilHier(leute, f, tag, uhr); bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null, drin = JeSeillaenge(f, eigene) >= S.SeillaengeM / S.TeilJeM;
+            /* Auf 25 Metern findet sich immer ein Platz für das Bessere */ var (_, min, h) = TeilHier(leute, f, tag, uhr, S.Normal); bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null, drin = JeSeillaenge(f, eigene) >= S.SeillaengeM / S.TeilJeM;
             if (drin) h = Math.Max(_s.Risse(f) == 4 ? 0 : h, Steckt(f, eigene, false, tag).Haelt);
             if (!drin && (min <= 0 || _s.Risse(f) == 4)) p = _s.IstEis(f) || _s.IstFirn(f) ? S.Hart : S.Glatt;
             else return Faellt(new Zwischensicherung((int)(S.SeillaengeM / S.TeilJeM), h, S.Glatt, 0), seil, 0, false);

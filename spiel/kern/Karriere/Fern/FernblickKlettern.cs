@@ -34,7 +34,7 @@ public sealed partial class Fernblick
         return new((schwer + ab) * (1 - selbst), ab * (1 - selbst), ab * (1 - selbst));
     }
 
-    private (double Haelt, double Minuten) TeilHier(int f, in Feldlage x, Geraet? fs, Geraet? eg)
+    private (double Haelt, double Minuten, double Stand) TeilHier(int f, in Feldlage x, Geraet? fs, Geraet? eg, double zeit, Geraet? seil)
     {
         var S = _r.Sichern; double an = x.An, hf = 0, mf = 0, he = 0, me = 0;
         if (an < 1)
@@ -43,19 +43,19 @@ public sealed partial class Fernblick
             if (riss == 4) (hf, mf) = (S.BohrhakenHaelt(_s.Jahr), S.BohrhakenMinuten); else if (fs is not null) (hf, mf) = (fs.Werte.Haelt[riss - 1] * (x.Fest >= 2 ? S.BruechigMal : 1) * (fs.Angeschlagen ? S.AngeschlagenMal : 1), fs.Werte.Minuten * S.RissDauer(riss));
         }
         if (an > 0 && eg is not null) (he, me) = (eg.Werte.EisHaelt * (eg.Angeschlagen ? S.AngeschlagenMal : 1) * (x.EisWeich ? S.WeichesEisMal : 1), S.EisMinuten(eg.Modell.KaufbarAb < 1970 ? 1963 : Math.Max(_s.Jahr, eg.Modell.KaufbarAb)) * (_duenn[_g.Baustein[f]] ? S.DuennesEis : 1));
-        return mf <= 0 ? (he, me) : me <= 0 ? (hf, mf) : (hf * (1 - an) + he * an, mf * (1 - an) + me * an);
+        return _u.Sicherung.Gemischt(hf, mf, he, me, an, zeit, seil);
     }
 
     private int JeSeillaenge(double anteil) => anteil <= 0 ? 0 : (int)Math.Floor(anteil * _r.Sichern.SeillaengeM / _s.Stecken!.AbstandM + 1e-9);
 
-    private Zwischensicherung Legt(Kopf vorn, Form m, Feldlage[] l, int i, double summe, Gangart gang, bool mitHaken, Geraet? fs, Geraet? eg)
+    private Zwischensicherung Legt(Kopf vorn, Form m, Feldlage[] l, int i, double summe, Gangart gang, bool mitHaken, Geraet? fs, Geraet? eg, Geraet? seil)
     {
         var S = _r.Sichern; int f = m.Feld[i]; ref var x = ref l[i]; double zeit = (summe >= S.LeichtAb ? S.Leicht : summe > S.SchwerBis ? S.Normal : S.Schwer) / (vorn.G.Sicherungsmut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1));
-        var (haelt, minuten) = TeilHier(f, x, fs, eg); var (anteil, alt) = Steckt(m, fs is not null)[i]; if (x.Fest >= 2 && _s.Risse(f) != 4) alt *= S.BruechigMal;
+        var (haelt, minuten, stand) = TeilHier(f, x, fs, eg, zeit, seil); var (anteil, alt) = Steckt(m, fs is not null)[i]; if (x.Fest >= 2 && _s.Risse(f) != 4) alt *= S.BruechigMal;
         int drin = Math.Min(JeSeillaenge(anteil), (int)Math.Floor(zeit / S.StecktMinuten + 1e-9)), n = minuten <= 0 ? 0 : (int)Math.Floor((zeit - drin * S.StecktMinuten) / minuten + 1e-9);
-        if (mitHaken) { haelt = anteil * alt + (1 - anteil) * haelt; return new Zwischensicherung((int)(S.SeillaengeM / _r.Haken.MeterJeTeil), haelt, 1 - Math.Pow(1 - haelt, S.StandTeile), 0); }
+        if (mitHaken) { haelt = anteil * alt + (1 - anteil) * haelt; return new Zwischensicherung((int)(S.SeillaengeM / _r.Haken.MeterJeTeil), haelt, 1 - Math.Pow(1 - Math.Max(haelt, stand), S.StandTeile), 0); }
         if (drin > 0) { haelt = (drin * alt + n * haelt) / (drin + n); n += drin; minuten = S.StecktMinuten; }
-        return new Zwischensicherung(n, haelt, minuten <= 0 ? x.Weich ? S.FaengtWeich : S.FaengtHart : 1 - Math.Pow(1 - haelt, S.StandTeile), (zeit - S.Normal) / 60);
+        return new Zwischensicherung(n, haelt, minuten <= 0 ? x.Weich ? S.FaengtWeich : S.FaengtHart : 1 - Math.Pow(1 - Math.Max(haelt, stand), S.StandTeile), (zeit - S.Normal) / 60);
     }
 
     private bool Sicherbar(Form m, int n, Geraet? fs, Geraet? eg)
@@ -75,7 +75,7 @@ public sealed partial class Fernblick
         if (_s.Felsgrat(f)) p = S.Felsgrat; else if (_s.Firngrat(f)) p = S.Firngrat; else if (x.Firn) p = x.Weich ? Math.Clamp((S.FirnVon + S.FirnBis) / 2 + (haelt.Koennen[(int)Faehigkeit.Eis] - 5) * S.FirnJePunkt, S.FirnVon, S.FirnBis) : S.Hart;
         else
         {
-            var (h, min) = TeilHier(f, x, fs, eg); var (anteil, alt) = Steckt(m, fs is not null)[i]; bool drin = JeSeillaenge(anteil) >= S.SeillaengeM / S.TeilJeM; if (drin) h = Math.Max(_s.Risse(f) == 4 ? 0 : h, alt * (x.Fest >= 2 && _s.Risse(f) != 4 ? S.BruechigMal : 1));
+            var (_, min, h) = TeilHier(f, x, fs, eg, S.Normal, seil); var (anteil, alt) = Steckt(m, fs is not null)[i]; bool drin = JeSeillaenge(anteil) >= S.SeillaengeM / S.TeilJeM; if (drin) h = Math.Max(_s.Risse(f) == 4 ? 0 : h, alt * (x.Fest >= 2 && _s.Risse(f) != 4 ? S.BruechigMal : 1));
             if (!drin && (min <= 0 || _s.Risse(f) == 4)) p = _eis[f] || _firn[f] ? S.Hart : S.Glatt; else return Faellt(new Zwischensicherung((int)(S.SeillaengeM / S.TeilJeM), h, S.Glatt, 0), seil, 0, false);
         }
         var gehalten = x.Firn || _s.Firngrat(f) ? default : Faellt(new Zwischensicherung(0, 0, 1, 0), seil, 0); return gehalten.Mal((1 - selbst) * p).Und(new Folge(1, 1, 1).Mal((1 - selbst) * (1 - p)));
@@ -119,7 +119,7 @@ public sealed partial class Fernblick
             }
             else
             {
-                for (int i = 1; i < n; i++) if (summe[i] > summe[vorn]) vorn = i; z.Vorn = vorn; double sv = summe[vorn] + dazu; var zw = Legt(k[vorn], m, l, feld[vorn], sv, gang, false, fs, eg); bool quer = _s.Quergang(m.Feld[feld[vorn]]);
+                for (int i = 1; i < n; i++) if (summe[i] > summe[vorn]) vorn = i; z.Vorn = vorn; double sv = summe[vorn] + dazu; var zw = Legt(k[vorn], m, l, feld[vorn], sv, gang, false, fs, eg, sg); bool quer = _s.Quergang(m.Feld[feld[vorn]]);
                 double partner = 0; for (int i = 0; i < n; i++) if (i != vorn) partner = Math.Max(partner, k[i].Koennen[(int)Faehigkeit.Kraft]); var fall = Faellt(zw, sg!, partner);
                 for (int i = 0; i < n; i++)
                 {
@@ -173,7 +173,7 @@ public sealed partial class Fernblick
 
         void Eine(Klettern z, double dazu, ReadOnlySpan<double> s0, ReadOnlySpan<int> feld)
         {
-            z.Vorn = vorn; double sv = s0[vorn] + dazu, partner = 0; bool quer = _s.Quergang(m.Feld[feld[vorn]]); var zw = Legt(k[vorn], m, l, feld[vorn], sv, Gangart.Normal, true, fs, eg); for (int i = 0; i < n; i++) if (i != vorn) partner = Math.Max(partner, k[i].Koennen[(int)Faehigkeit.Kraft]); var fall = Faellt(zw, sg!, partner);
+            z.Vorn = vorn; double sv = s0[vorn] + dazu, partner = 0; bool quer = _s.Quergang(m.Feld[feld[vorn]]); var zw = Legt(k[vorn], m, l, feld[vorn], sv, Gangart.Normal, true, fs, eg, sg); for (int i = 0; i < n; i++) if (i != vorn) partner = Math.Max(partner, k[i].Koennen[(int)Faehigkeit.Kraft]); var fall = Faellt(zw, sg!, partner);
             Span<Steiger> p = stackalloc Steiger[n];
             for (int i = 0; i < n; i++)
             {

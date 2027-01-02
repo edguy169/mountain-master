@@ -56,6 +56,7 @@ public sealed class Vorausschau
     /// So viel Sturzgefahr nehmen sie an einer Stelle hin, um schneller zu sein. Unten nur das, was keiner spürt. Ganz oben ist Zeit die größere Gefahr, dort klettert man leichte Stellen frei hinunter, statt jede Seillänge abzuseilen oder zu sichern.
     /// ANNAHME: Von 7.000 bis 8.000 m steigt es gleichmäßig (EICHEN-C, Zahl in entscheiden_am_berg.json).
     /// </summary>
+    internal const double HakenAbChance = .5;
     internal static double SpuertAb(Entscheidungsregeln r, double hoehe) => r.UntenHingenommen + (r.ObenHingenommen - r.UntenHingenommen) * Math.Clamp((hoehe - 7000) / 1000, 0, 1);
 
     internal static DateTime Wann(DateOnly tag, double uhr) => tag.ToDateTime(TimeOnly.MinValue).AddHours(uhr);
@@ -198,7 +199,9 @@ public sealed class Vorausschau
         Vorgehen Geht(Vorgehen v) => v.Gangart == Gangart.Vorsichtig && U.FrageNurKlettern(leute, st, v, tag, uhr, lauf).Hindernis == Hindernis.NichtVorsichtig ? v with { Gangart = Gangart.Normal } : v;
         // Hat der Spieler gesagt, wer vorsteigt, dann geht der vorn, gesichert oder an Haken (FIX-15 B)
         int voraus = -1; if (st.Klettern && !abwaerts) for (int i = 0; i < n; i++) if (seil[i].SteigtVoraus(st)) voraus = i;
-        Vorgehen MitVorn(Vorgehen v) => voraus < 0 ? v : v with { Vorn = voraus }; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false;
+        Vorgehen MitVorn(Vorgehen v) => voraus < 0 ? v : v with { Vorn = voraus }; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false; double? jeStunde = null;
+        // Ist keine Art sicher, zählt alles zusammen: der eigene Sturz und was in der Zeit von oben kommt. Wer länger sichert, steht auch länger unter den Steinen (FIX-16, vorher zählte nur der Sturz)
+        double Alles(double r, double h) { if (jeStunde is null) { double probe = Math.Max(.1, h); var d = U.Droht(leute, st, new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang }, tag, uhr, probe, karten)[0]; jeStunde = -Math.Log(Math.Max(1e-12, 1 - (d with { Sturz = 0 }).Schlimm)) / probe; } return 1 - (1 - r) * Math.Exp(-jeStunde.Value * h); }
         if (!st.Klettern) { wie = Geht(new Vorgehen { Abwaerts = abwaerts, Gangart = gang, Abstand = seil[0].Wunschgang(st) ?? U.WieWeit(st, n, tag, uhr, karten) }); b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
         else if (st.Pendel is { } pendel)
         {
@@ -217,7 +220,7 @@ public sealed class Vorausschau
                 v = Geht(MitVorn(v)); var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf); if (a.Hindernis != Hindernis.Keins) return;
                 double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil));
                 bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
-                if (wie is null || gut && (!bisher || a.Stunden < zeit) || !gut && !bisher && r < sturz) (wie, b, zeit, sturz) = (v, a, a.Stunden, r);
+                if (wie is null || gut && (!bisher || a.Stunden < zeit) || !gut && !bisher && Alles(r, a.Stunden) < Alles(sturz, zeit)) (wie, b, zeit, sturz) = (v, a, a.Stunden, r);
             }
             if (st.Abseilen && abwaerts && leute.All(l => l.Koerper.KannAbseilen) && Ausstattung.Beste(leute, Teil.Seil) is not null) { }
             // Hängt hier ein Fixseil, gehen sie daran (P69, P99)
@@ -235,13 +238,14 @@ public sealed class Vorausschau
                 if (scheut && abwaerts && wie is null && !(Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Ohne den Schalter Frei: Geht es mit Haken schneller oder, wo frei nichts sicher ist, sicherer, nehmen sie Haken
                 // ANNAHME: Ist frei unsicher und mit Haken sicher, nehmen sie Haken auch dann, wenn es bis viermal so lang dauert
-                if (auchHaken)
+                // Haken nehmen sie erst, wo sie frei nur noch eine Chance von 50 % oder weniger sehen (Konzept, „Frei oder mit Haken?“). Vorher hakten sie sich durch jede Stelle mit etwas Sturzgefahr, und wer Haken dabeihatte, war länger unter den Steinen (FIX-16)
+                if (auchHaken && (wie is null || b!.Klappt <= HakenAbChance))
                 {
                     var v = MitVorn(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }); var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf);
                     if (a.Hindernis == Hindernis.Keins)
                     {
                         double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil)); bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
-                        if (wie is null || gut && !bisher && (a.Stunden <= 4 * b!.Stunden) || (gut || !bisher) && a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) (wie, b, sturz) = (v, a, r);
+                        if (wie is null || gut && !bisher && a.Stunden <= 4 * b!.Stunden && Alles(r, a.Stunden) < Alles(sturz, b.Stunden) || (gut || !bisher) && a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) (wie, b, sturz) = (v, a, r);
                     }
                 }
             }

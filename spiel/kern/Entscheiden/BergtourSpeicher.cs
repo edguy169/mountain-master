@@ -82,7 +82,7 @@ public sealed partial class Bergtour
             ["seile"] = new JsonArray(g.Seile.Select(s => (JsonNode?)new JsonObject { ["wer"] = Feld(s.Leute.Select(l => l.Nummer)), ["drueber"] = s.Drueber, ["fehl"] = s.Fehlversuche, ["oben"] = Feld(s.Leute.Where(l => s.Lauf.IstOben(l.Geher)).Select(l => l.Nummer)), ["verfehlt"] = s.Lauf.Verfehlt, ["versuche"] = s.Lauf.Versuche, ["fortschritt"] = s.Lauf.Fortschritt, ["ueber_boden"] = s.Lauf.UeberBoden, ["vorn"] = s.Vorn }).ToArray()),
         };
         if (offen is not null || g.FrageOffen) o["frage"] = 1; else if (notOffen || g.NotfrageOffen) o["frage"] = 2;
-        if (g.Fuehrer is { } f) o["fuehrer"] = f.Nummer; if (g.Umkehrzeit is { } u) o["umkehrzeit"] = u; if (g.ObenUm is { } ob) o["oben_um"] = ob; if (g.Hilflos is { } h) o["hilflos"] = h;
+        if (g.Fuehrer is { } f) o["fuehrer"] = f.Nummer; if (g.Ortsfuehrer) o["ortsfuehrer"] = true; if (g.Umkehrzeit is { } u) o["umkehrzeit"] = u; if (g.ObenUm is { } ob) o["oben_um"] = ob; if (g.Hilflos is { } h) o["hilflos"] = h;
         if (wege[2].AbPendel >= 0) o["ab_pendel"] = wege[2].AbPendel; if (g.Gedacht is { } gd) o["gedacht"] = Feld(gd); if (g.Angesagt is { } an) o["angesagt"] = Feld(an); if (g.GlaubtenSeit is { } gs) o["glaubten_seit"] = gs; if (g.VerirrtSeit is { } vs) o["verirrt_seit"] = vs; SpeichereNot(o, g); return o;
     }
 
@@ -127,6 +127,6 @@ public sealed partial class Bergtour
             var s = new Seilschaft { Drueber = y!["drueber"]!.GetValue<bool>(), Fehlversuche = y["fehl"]!.GetValue<int>(), Vorn = y["vorn"]?.GetValue<int>(), Lauf = new Stellenlauf { UeberBoden = y["ueber_boden"]!.GetValue<double>(), Verfehlt = y["verfehlt"]?.GetValue<bool>(), Versuche = y["versuche"]!.GetValue<int>(), Fortschritt = y["fortschritt"]!.GetValue<double>() } };
             s.Leute.AddRange(Nummern(y["wer"]).Select(Wer)); foreach (int nr in Nummern(y["oben"])) s.Lauf.Oben.Add(Wer(nr).Geher); g.Seile.Add(s);
         }
-        if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); if (x["anfuehrer"] is { } vorn) g.Anfuehrer = Wer(vorn.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fr) (g.FrageOffen, g.NotfrageOffen) = (fr == 1, fr == 2); LadeNot(x, g); return g;
+        if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Ortsfuehrer = x["ortsfuehrer"]?.GetValue<bool>() ?? false; if (x["anfuehrer"] is { } vorn) g.Anfuehrer = Wer(vorn.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); if (x["frage"]?.GetValue<int>() is { } fr) (g.FrageOffen, g.NotfrageOffen) = (fr == 1, fr == 2); LadeNot(x, g); return g;
     }
 }

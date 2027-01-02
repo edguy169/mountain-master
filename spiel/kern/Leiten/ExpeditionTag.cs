@@ -420,7 +420,15 @@ public sealed partial class Expedition
             double ab = halb == 0 ? los : geschlafen ? 4 : los + hinauf / 2;
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) x.M.Koerper.Energie = Math.Clamp(x.M.Koerper.Energie - form[x.Nummer] * Kraft(x, Letztes, Letztes + 1, hinauf / 2, .3, b, x.M.Koerper.Flasche), 0, x.M.Koerper.Obergrenze);
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { Geht(x, Letztes, Letztes + 1, hinauf / 2, ab, .3, b); Erreicht(x, Letztes, halb == 0 ? .5 : .99); Trifft(x, b, Letztes, ab + hinauf / 4, t, b.Hin is null ? .3 : .5, Richtung.Hinauf); } Berg.Tritt(Letztes, halb == 0 ? .5 : 1, Heute, ab + hinauf / 2);
-            if (t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || x.M.Koerper.Energie <= 8)) { Um(los + hinauf * (halb + 1) / 2, Warum(0)); return; }
+            bool Schlecht(Expeditionsteilnehmer x) => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || x.M.Koerper.Energie <= 8;
+            // Kann einer nicht weiter, geht einer mit ihm hinunter, und der Rest geht weiter, wenn mindestens zwei bleiben (Konzept: „Kann er mit Begleitung gehen, teilt sich die Gruppe“, FIX-16). Ist einer tot oder trifft es den Führer, kehren alle um
+            var schlecht = t.Where(Schlecht).ToArray();
+            if (schlecht.Length > 0 && schlecht.All(x => x.M.Lebt && x != fuehrer && !x.M.Hilflos) && t.Count - 2 * schlecht.Length >= 2 && t.Where(x => !Schlecht(x) && x != fuehrer && !x.M.Spieler).OrderByDescending(x => x.Hochtraeger).ThenByDescending(x => schlecht.Max(y => x.M.Naehe(y.Nummer))).Take(schlecht.Length).ToArray() is var mit && mit.Length == schlecht.Length)
+            {
+                double um = los + hinauf * (halb + 1) / 2; Melde("berg.wird_begleitet", um, Letztes, new[] { mit[0].Nummer, schlecht[0].Nummer }).Mit(("grund", "krank"), ("kann", schlecht[0].M.Koerper.Gehen.Kann), ("leute", mit.Length), ("verletzung", null)); var zusammen = schlecht.Concat(mit).ToArray();
+                foreach (var x in zusammen) { VomGipfel(x, b, hinunter * .6, um, zusammen, b.Her is null ? .2 : .5); LegtFlaschenAb(x); t.Remove(x); }
+            }
+            if (t.Any(Schlecht)) { Um(los + hinauf * (halb + 1) / 2, Warum(0)); return; }
         }
         // Es ist später geworden als ausgemacht: Hält er sich daran? Sonst entscheidet er selbst
         dunkel = oben + hinunter > 19;

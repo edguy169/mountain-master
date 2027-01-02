@@ -47,7 +47,7 @@ public sealed partial class Bergtour
         if (g.Abwaerts) foreach (var x in Gruppen) if (x.Not is { Gemeldet: null, Angerufen: null } not && not.Boten.Contains(g.Nr) && _g.Z[g.Feld] < _g.Z[x.Feld] && leute.Any(l => l.Koerper.EntscheidetMit) && Rettung!.Dienst.Stufe != Rettungsstufe.Niemand && Huettentelefon(g.Feld, g.Jetzt)) not.Angerufen = g.Jetzt;
         if (g.NotfrageOffen) { g.NotfrageOffen = false; if (g.Not is { } da && g.Leute.FirstOrDefault(l => l.Nummer == da.Wer) is { Lebt: true } wem) { if (!da.Versorgt && FrageVersorgen(g, da, wem) || da.Versorgt && Gefragt(g, da) && FrageOpfer(g, da, wem)) return true; if (!EntscheideNot(g, da, wem) || da.Unterwegs || g.Not is null) return true; Ruhe(g, WarteStunden(g, da), true); return true; } }
         if (g.ToteBesprochen < g.Leute.Count(l => !l.Lebt)) { g.ToteBesprochen = g.Leute.Count(l => !l.Lebt); BringenSieDenToten(g, leute); }
-        if (!g.Versteckt) Vermissen(g); if (g.Not is null) Begleite(g, leute); if (g.Not is not { } n) return false;
+        if (!g.Versteckt) Vermissen(g); if (g.Not is null) { Begleite(g, leute); leute.RemoveAll(l => !g.Leute.Contains(l)); } if (g.Not is not { } n) return false;
         if (n.Art == Notart.Toter) { if (g.Stelle >= g.Weg.Stellen.Count) { g.Geborgen.Add(n.Wer); g.Not = null; return false; } BringeWeiter(g, n); return true; }
         if (g.Hilfsgang is { Von: >= 0 } && g.Stelle >= g.Weg.Stellen.Count) { KommtAn(g); return true; }
         var opfer = g.Leute.FirstOrDefault(l => l.Nummer == n.Wer); if (opfer is null || !opfer.Lebt) { NotVorbei(g, n, opfer); return false; }
@@ -60,7 +60,7 @@ public sealed partial class Bergtour
         if (HubschrauberHolt(g, n, opfer)) return true; TruppKommt(g, n);
         if (n.Art == Notart.InDerSpalte && ZiehenIhnHeraus(g, n, opfer)) return true;
         if (!n.Versorgt && FrageVersorgen(g, n, opfer)) return true; if (!n.Versorgt) { n.Versorgt = true; if (n.Versorgt1 == false) { n.Versorgt1 = null; return NotfallSchritt(g, leute); } if (n.Art is not (Notart.SitzenFest or Notart.InDerSpalte) && Versorge(g, opfer)) return true; }
-        if (n.Unterwegs) { BringeWeiter(g, n); return true; }
+        if (!n.Unterwegs) HelferTragen(g); if (n.Unterwegs) { BringeWeiter(g, n); return true; }
         if (HaeltSich(g, n)) return true; if (n.Probiert) return false;
         if (OpferSchritt(g, n, opfer)) return true; if (n.Probiert) return false;
         // Kommt bestimmt niemand und kann er noch auf die Beine, schleppt er sich selbst hinunter
@@ -137,6 +137,7 @@ public sealed partial class Bergtour
     /// </summary>
     private void Begleite(Berggruppe g, List<Mitglied> leute)
     {
+        if (g.Ortsfuehrer && leute.Any(l => l.Koerper.WillSofortHinunter || l.Koerper.Gehen.Kann != Kann.Selbst) && SchicktKrankeHinunter(g, leute)) return;
         if (g.Abwaerts || leute.Count < 2 || leute.Any(l => l.Spieler) && Spielweise != Spielweise.Ueberspringen) return;
         var m = leute.FirstOrDefault(l => !l.Hilflos && (l.Koerper.WillSofortHinunter || l.Koerper.Gehen.Kann == Kann.NurGestuetzt)); if (m is null) return;
         var andere = leute.Where(l => l != m && !l.Hilflos && l.Koerper.Gehen.Kann == Kann.Selbst && !l.Koerper.WillSofortHinunter).OrderByDescending(l => l.Naehe(m.Nummer)).ThenByDescending(l => l.Wesen.Hat(Wesen.Teamspieler)).ThenBy(l => ReferenceEquals(l, g.Fuehrer)).ThenByDescending(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)).ToList(); if (andere.Count == 0) return;

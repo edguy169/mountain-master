@@ -145,7 +145,7 @@ public static class Bergmessung
         // Losgegangen wird wie bei jeder fernen Tour: Für die Tage der Tour ist kein schlechtes Wetter angesagt, so weit der Bericht reicht
         var (auf, ab) = Ruf<ValueTuple<Weg, Weg>>(k, "Wege", r); double plan = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60; double risiko = leute.Max(l => l[Faehigkeit.Risiko]); var quelle = welt.Vorhersage.Ausruestung(leute.Length, leute.Any(l => MountainMaster.Kern.Entscheiden.Wesenszuege.Von(l, k.Eigenschaften).Hat(Wesen.Vorsichtig)), plan); int tage = Math.Min(Math.Max(1, (int)Math.Ceiling(plan / 9)), Math.Max(1, welt.Vorhersage.Reichweite(welt.Zone, tag.Year, quelle, risiko)));
         for (int t = 0; t < 60 && welt.VorhersageFuerGipfel(r.Felder[^1], tag, tage, tage / 2, quelle, risiko).Any(p => p != Phase.Gut); t++) { tag = tag.AddDays(1); if (tag.DayNumber - von.DayNumber >= saison) tag = von; }          // nach der Saison geht keiner mehr
-        typeof(Spielkern).GetMethod("Frisch", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null); var tour = Vergleich.BeginneFern(k, leute, r, tag, b.Gewicht, w); var a = new Tour { Leute = leute.Length, Koennen = stufen }; var alle = tour.Gruppen[0].Leute.ToArray(); var g = k.Gelaende!;
+        typeof(Spielkern).GetMethod("Frisch", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null); var tour = Vergleich.BeginneFern(k, leute, r, tag, b.Gewicht, w); var a = new Tour { Leute = leute.Length, Koennen = stufen }; var alle = tour.Gruppen[0].Leute.ToArray(); var g = k.Gelaende!; if (OhneTeil.Length > 0) { foreach (var q in alle) q.Geher.Ausstattung[OhneTeil] = null; tour.V.Vergiss(); }
         double wand = 0; int viertel = 0; bool um0 = false; var lebten = new int[5];
         int gemeldet = 0; void Melde() { if (spur is null) return; for (; gemeldet < tour.Ereignisse.Count; gemeldet++) { var e = tour.Ereignisse[gemeldet]; spur.WriteLine($"  * {e.Tag:dd.MM.} {e.Uhr,5:0.0} {g.Z[e.Feld],5:0} m {e.Kennung} {string.Join(" ", e.Werte)}"); } }
         spur?.WriteLine($"{b.Name} Nr {nr}, Können {string.Join("/", stufen)}, los {tag:dd.MM.yyyy}, Plan hinauf {auf.Stellen.Sum(s => s.Minuten) / 60:0.0} h, hinunter {ab.Stellen.Sum(s => s.Minuten) / 60:0.0} h, Rationen {alle[0].Rationen}");
@@ -203,6 +203,8 @@ public static class Bergmessung
 
     // ---- Expeditionen -----------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>--ohneteil: Dieses Teil bleibt zuhause (FIX-16).</summary>
+    public static string OhneTeil = Environment.GetEnvironmentVariable("OHNETEIL") ?? "";
     private static readonly string[] Teile = { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, "biwaksack", "schlafsack" };
     /// <summary>Ist einer von ihnen die Figur des Spielers, als „chef“ oder „mitglied“? Gefragt wird er nicht, und Fragen an den Leiter beantwortet er wie ein gewöhnlicher (FIX-13 B, Funde 12 und 29).</summary>
     public static string Spieler { get; set; } = "";
