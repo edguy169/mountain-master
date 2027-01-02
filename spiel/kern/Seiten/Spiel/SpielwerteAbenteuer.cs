@@ -151,9 +151,11 @@ public sealed partial class Spielwerte
         double bis = t.EssenBeiKm(g); var ort = k.Orte.LastOrDefault(o => Math.Abs(o.Km - bis) < 1e-6);
         var a = new List<JsonNode?>(); string weg = Angabe.Doerfer == Doerfer.JedeWoche ? T("seite.proviant_dorf") : ort is null ? Fmt.Strecke(bis) : T("seite.proviant_bis", ("ort", Kartenname(k, ort.Name)), ("tage", Tage((int)Math.Ceiling(t.BisZumEssen(g))))); a.Add(Paar(T("seite.proviant_naechstes"), weg)); if (t.ReichtNicht(g) is > 0 and var knapp) a.Add(Paar(T("seite.proviant_reicht"), T(knapp == 1 ? "seite.proviant_reicht_halb" : "seite.proviant_reicht_nicht"), "achtung"));
         if (Angabe.Art == Abenteuerart.Wueste) a.Add(Paar(T("seite.proviant_wasser"), Fmt.Gewicht(g.Wasser))); a.Add(Paar(T("seite.spiel_vor_medizin"), g.Medizin.ToString(Fest))); if (kg >= .5) a.Add(Paar(T("seite.proviant_jeder"), last > 1 ? T("seite.proviant_zu_schwer", ("gewicht", Fmt.Gewicht(kg))) : Fmt.Gewicht(kg), last > 1 ? "achtung" : ""));
+        if (InKarriere && _kern.KauftUnterwegs(Wahl.Ziel, _z.Jahr)) a.Add(Paar(T("seite.proviant_kaufen"), T("seite.proviant_kaufen_preis", ("betrag", Fmt.Zahl(Kw!.Geld.EssenAmTag)))));
+        if (Nochzuzahlen(g.Kamele) is var noch && Math.Abs(noch) >= 1) { bool da = ReichtDasGeld(noch); a.Add(Paar(T(noch > 0 ? "seite.proviant_dazu" : "seite.proviant_zurueck"), T(da ? "seite.proviant_geld" : "seite.proviant_geld_fehlt", ("betrag", Fmt.Zahl(Math.Abs(noch)))), da ? "" : "achtung")); }
         return new JsonObject
         {
-            ["zeilen"] = Liste(l), ["nachschub"] = Liste(Bestellbar.Select(o => (JsonNode?)new JsonObject { ["nr"] = o.Nr, ["name"] = Kartenname(k, o.Name), ["an"] = Bestellt.Contains(o.Nr) })), ["angaben"] = Liste(a), ["titel"] = Abenteuertitel, ["zeit"] = T("seite.abenteuer_laenge_zeit", ("laenge", Fmt.Strecke(k.LaengeKm)), ("zeit", Fmt.TagMonatJahr(Abenteuerbeginn))),
+            ["zeilen"] = Liste(l), ["nachschub"] = Liste(Bestellbar.Select(o => (JsonNode?)new JsonObject { ["nr"] = o.Nr, ["name"] = FliegtHier ? T("seite.proviant_ort_preis", ("ort", Kartenname(k, o.Name)), ("betrag", Fmt.Zahl(Kw!.Geld.Flugpreis))) : Kartenname(k, o.Name), ["an"] = Bestellt.Contains(o.Nr) })), ["angaben"] = Liste(a), ["titel"] = Abenteuertitel, ["zeit"] = T("seite.abenteuer_laenge_zeit", ("laenge", Fmt.Strecke(k.LaengeKm)), ("zeit", Fmt.TagMonatJahr(Abenteuerbeginn))),
             ["relief"] = Relief(k, 596, 600, _z.Jahr, null, 0, null, false),
         };
     }
@@ -171,7 +173,7 @@ public sealed partial class Spielwerte
     }
     /// <summary>Danach muss das Essen anders weit reichen, der Leiter packt neu.</summary>
     public void NachschubUmschalten(int ort) { Sicher(); if (_t.Laeuft || !IstAbenteuer || Bestellbar.All(o => o.Nr != ort)) return; var l = Bestellt.ToList(); if (!l.Remove(ort)) l.Add(ort); Wahl.Nachschub = l; Wahl.Essen = null; }
-    public void ProviantNeu() { if (_t.Laeuft || !IstAbenteuer) return; Wahl.Nachschub = null; Wahl.Essen = Wahl.Kamele = null; Wahl.Schlitten = true; }
+    public void ProviantNeu() { if (_t.Laeuft || !IstAbenteuer) return; Wahl.Nachschub = InKarriere && MeineFahrt is { } f ? WiePlan(f) : null; Wahl.Essen = Wahl.Kamele = null; Wahl.Schlitten = true; }
 
     // ---- Unterwegs --------------------------------------------------------------------------------------------------------------------------------------
 
@@ -185,7 +187,7 @@ public sealed partial class Spielwerte
 
     private string StarteAbenteuer()
     {
-        int ich = _z.Teams[0].Leute[0]; double? essen = null; if (Wahl.Essen is not null) essen = Vorschlag().G.Rationen; if (!InKarriere) _kern.VergissKoerper(); _t = new Tourstand { Laeuft = true, Unterwegs = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Abenteuerbeginn, Abenteuer = new() };
+        if (!ReichtDasGeld(Nochzuzahlen(Vorschlag().G.Kamele))) return Seitennamen.Proviant; int ich = _z.Teams[0].Leute[0]; double? essen = null; if (Wahl.Essen is not null) essen = Vorschlag().G.Rationen; if (!InKarriere) _kern.VergissKoerper(); _t = new Tourstand { Laeuft = true, Unterwegs = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Abenteuerbeginn, Abenteuer = new() };
         _kern.BeginneAbenteuer(Wahl.Ziel, Abenteuerbeginn, _t.Leute.Select(n => InKarriere ? _kern.AbenteuerMitglied(n, n == ich, Kern.Karriere.Zeit.Zielwert.Von(Kw!, n, Wahl.Ziel, "")) : _kern.AbenteuerMitglied(n, n == ich)).ToArray(), _t.Leute.Contains(_z.Leitet) ? _z.Leitet : null, Bestellt, Wahl.Kamele, essen, Wahl.Funk, InKarriere ? Kw!.Saat : null, Wahl.Schlitten, Wahl.Wasser); Erzaehle(0); return Seitennamen.Abenteuer;
     }
 

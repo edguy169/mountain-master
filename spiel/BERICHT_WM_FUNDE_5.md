@@ -52,3 +52,50 @@ Alles ist so eingebaut wie vorgeschlagen und im Code als Annahme markiert, wenn 
 
 - Was Hochträger, Gäste und Führer am Berg tun, baut S4e. Die neuen Wege der Firmen hatte er zur selben Zeit eingetragen, es gibt sie nur einmal. Abgesprochen in `spiel/BRUECKE.md`.
 - Im Dschungel am Amazonas kommt ein Satz vom Sand. Das ist bei TEXTE gemeldet.
+
+---
+
+# Nachtrag NACHSCHUB (Chat S4c, 02.01.2027)
+
+Frage 1 von oben ist eingebaut. Frage 2, die Reise zum Nordpol, steht in `spiel/ZAHLEN_OFFEN.md`.
+
+## Ergebnis je Punkt
+
+| Punkt | Ergebnis | Was jetzt im Spiel passiert |
+|---|---|---|
+| 1 Nachschub kostet | **gebaut** | Auf dem Eis fliegt je Ort ein Kleinflugzeug, 1963 für 500 M, 2020 für 300 M. In Wüste und Dschungel kauft man das Essen unterwegs, 2 M je Person und Tag, derselbe Preis wie auf jeder Tour |
+| 2 Preis beim Planen | **gebaut** | Beim Planen steht eine Zeile „Nachschub“ mit Flügen und Preis. Man kann ihn dort weglassen und bis zum Zahltag auf der Seite der Fahrt noch ändern. Der Betrag zählt in die gemeinsame Kasse. Fehlt das Geld, steht es da, auch wenn es ohne Nachschub reichen würde |
+| 2 beim Packen | **gebaut** | An jedem Ort steht der Preis. Wer sich umentscheidet, zahlt den Unterschied oder bekommt ihn zurück. Reicht das Geld nicht, steht es da, und man kommt so nicht los |
+| 3 Andere Kletterer | **gebaut** | Sie zahlen dasselbe. Fehlt jemandem das Geld, lassen sie die Flüge weg und sind dafür länger unterwegs. Reicht es auch dann nicht, läuft es wie bei jeder Fahrt |
+| 4 Ganz durchgespielt | **gemacht** | Grönland längs mit einem Flug und der Amazonas zu Fuß mit Einkaufen in den Dörfern, beide bis nach Hause, unterwegs mehrmals gespeichert und geladen |
+
+Ohne Nachschub dauert es länger: Grönland längs 127 statt 107 Tage, die Antarktis 173 statt 149. Das sagt die Seite sofort an.
+
+## Was beim Durchspielen falsch aussah und behoben ist
+
+- Im Dschungel zogen sie bei Hitze mitten in der Nacht los. Jetzt gehen sie, sobald es hell ist. In 48 Läufen kamen vorher wie nachher 44 an, niemand starb.
+- In den Dörfern tauschte man auf Englisch alle paar Wochen sein zweites Messer. Jetzt kauft man.
+- Beim Planen stand „Erstbesteigung“ und „Zeit am Berg“, obwohl es keinen Berg gibt. Jetzt „Zum ersten Mal geschafft“ und „Unterwegs“.
+- Der Knopf zum Merken einer Route ist bei Abenteuern weg, und der leere Papierstreifen ohne Foto auch.
+- „An Grönland längs“ heißt jetzt „auf der Tour Grönland längs“, und man ist in der Ténéré, nicht an ihr.
+
+## Geprüft
+
+- Vier neue feste Prüfungen: was es kostet und wer verzichtet, das Planen über die Knöpfe, und die beiden ganzen Abenteuer.
+- Die Seiten zum Planen, zur Fahrt, zur Ankunft und zum Packen auf Deutsch im Browser angesehen (`probe_oberflaeche.py --nur karriere_nachschub`).
+- Probelauf mit 400 Leuten von 1963 bis 1990, mit den neuen Kosten: 76 Abenteuer geplant, 26 davon abgesagt. Ohne die Kosten waren es im letzten Bericht 68 und 19, es ziehen also weiter Leute los.
+- Betroffene Prüfungen laufen, darunter Abenteuer, Geld, Geldgeber, Planen, Reisen, Seiten der Karriere, ganze Expeditionen und alte Spielstände.
+- **Rot und nicht aus diesem Auftrag:** zwei aus `Funde3Tests` (`OF2_OF3` und `OF14_OF34`), sie suchen Sätze, die TEXTE umgeschrieben hat. Bei 5H gemeldet.
+- Alte Spielstände laden weiter. Wer dort schon ein Abenteuer bezahlt hat, zahlt nichts nach.
+- Nebenbei gerichtet: Die Prüfung `Ansehen_aendert_nichts` suchte noch einen Knopf, den es am Berg nicht mehr gibt.
+
+## Fragen, jeweils mit Vorschlag
+
+Alles ist so eingebaut wie vorgeschlagen und steht in `spiel/ZAHLEN_OFFEN.md`.
+
+| Nr. | Worum es geht | Vorschlag |
+|---|---|---|
+| 1 | Wer bestellt Nachschub? In Alaska kämen sie mit und ohne nach 13 Tagen an, die zwei Flüge würden aber 1.000 M kosten | Von sich aus bestellt nur, wer dadurch früher ankommt. Der Spieler darf trotzdem |
+| 2 | Wo wird geflogen und wo gekauft? | Auf dem Eis geflogen. In Wüste, Dschungel und im Grand Canyon gibt es Leute, dort kauft man |
+| 3 | Wann zahlt man in den Dörfern? | Das Essen für die geplanten Tage zahlt die Kasse vorher. Abgerechnet wird am Ende: Mehr kostet nach, für nicht gekaufte Tage gibt es Geld zurück |
+| 4 | Was passiert mit den Flügen, wenn man nach dem Zahltag absagt? | Das Geld ist weg, wie bei Fracht und Genehmigung |

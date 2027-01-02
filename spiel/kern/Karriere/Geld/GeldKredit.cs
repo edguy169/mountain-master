@@ -231,6 +231,14 @@ public sealed partial class Geldthema
         return true;
     }
 
+    public bool Versichert(int wer, int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { } f && _geld.Finde(wer)?.Versichert.Find(x => x.Fahrt == fahrtNr) is { } p && !Geschwindelt(f, p) && K.Zeit.Sicherheit(f.Ziel, K.Heute) != Unsicherheit.Krieg;
+    public bool ZahltZuhause(int wer, string land, bool europa) => land == "USA" ? Beruf(wer) is var b && !Berufe.OhneDienst(b) && !Berufe.Saison(b) && b != Berufe.Student && Berufe.Teilzeittage(b) == 0 : europa || land is "Kanada" or "Australien" or "Neuseeland" or "Japan" || ImKader(wer);
+    public void BezahleKrankenhaus(int wer, int kosten, int tage, int flug, bool versichert)
+    {
+        if (_geld.Finde(wer) is null || kosten + flug <= 0) return; bool ich = IstSpieler(wer) && K.SpielerLebt; if (ich) Sage(versichert ? "krankenhaus_versichert" : flug > 0 ? "krankenhaus" : "krankenhaus_daheim", ("tage", tage), ("betrag", kosten), ("flug", flug)); if (versichert) return;
+        if (kosten > 0) Muss(wer, kosten, Zahlgrund.Rettung); if (flug > 0) Muss(wer, flug, Zahlgrund.Reise);
+    }
+
     public void BezahleRettung(IReadOnlyList<int> gerettet, string ziel, int kosten, bool geschwindelt = false)
     {
         var b = K.Regeln.Berge[ziel];

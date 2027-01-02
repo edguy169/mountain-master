@@ -105,6 +105,11 @@ public interface IZeit
     void Lawinen(Fahrt f, IReadOnlyList<Leiten.Tourlawine> fern) { }
     /// <summary>Der Berg, bei dem er gerade wohnt, weil er nach einer Tour nicht heimgefahren ist (P226), sonst leer. Alle Wege rechnen von dort.</summary>
     string WohntBei(int wer) => "";
+    /// <summary>Bis wann er dort im Krankenhaus liegt (P192), null wenn er es nicht tut.</summary>
+    DateOnly? ImKrankenhaus(int wer) => null;
+    /// <summary>Bei welchem Verletzten er dort bleibt, 0 wenn bei niemandem.</summary>
+    int WachtBei(int wer) => 0;
+    void VerlasstKrankenhaus(int wer) { }
     /// <summary>Was ihn die Fahrt nach Hause kostet, nur hin, und wie lange sie dauert. Reicht sein Geld nicht, trampt er, wo das geht.</summary>
     (int Tage, int Kosten) Heimweg(int wer) => (0, 0);
     /// <summary>Er bleibt nach der Tour dort.</summary>
@@ -138,6 +143,10 @@ public interface IZeit
     void WaehleReise(Fahrt f, Reisewahl wahl) { }
     /// <summary>Solange das gilt, rechnet <see cref="Reise"/> für den Spieler mit diesem Entwurf, und eine Fahrt, die jetzt geplant wird, übernimmt seine Wahl. Gespeichert wird es nicht.</summary>
     IDisposable? Entwirf(Reiseentwurf entwurf) => null;
+    /// <summary>Was im Entwurf für dieses Ziel über den Nachschub steht, null ohne Entwurf oder ohne Angabe.</summary>
+    bool? NachschubImEntwurf(string ziel) => null;
+    /// <summary>Was ein Flug mit dem Kleinflugzeug in diesem Jahr kostet.</summary>
+    int Kleinflugzeug(int jahr) => 0;
     /// <summary>Hat er die Reisetage gerade selbst geändert? Dann muss ihm das niemand melden.</summary>
     bool WaehltGerade => false;
     /// <summary>Wer nach einer Tour dort geblieben ist: womit er heimfahren kann. Leer, wenn er nicht dort ist oder schon fährt.</summary>

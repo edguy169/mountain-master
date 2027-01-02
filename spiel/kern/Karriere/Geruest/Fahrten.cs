@@ -24,6 +24,8 @@ public sealed record Fahrtplan(string Von, Fahrtart Art, string Ziel, string Rou
     /// <summary>Der Leiter fährt danach nicht heim, er bleibt erst einmal dort (P226).</summary>
     public bool OhneHeimreise { get; init; }
     public Kletterstil Stil { get; init; }
+    /// <summary>Auf einem Abenteuer keinen Nachschub einfliegen lassen. Ohne Angabe bestellen sie, wenn es Tage spart.</summary>
+    public bool? OhneNachschub { get; init; }
 }
 
 /// <summary>Was am Berg herausgekommen ist.</summary>
@@ -65,6 +67,8 @@ public sealed class Fahrt
     /// <summary>Der Leiter bleibt nach der Tour dort (P226).</summary>
     public bool OhneHeimreise { get; internal set; }
     public Kletterstil Stil { get; internal set; }
+    /// <summary>Auf diesem Abenteuer lassen sie keinen Nachschub einfliegen (NACHSCHUB).</summary>
+    public bool OhneNachschub { get; internal set; }
     /// <summary>Wer am Berg ausgestiegen und dort geblieben ist. Er steht noch bei den Leuten, ist aber nicht mehr mit ihnen unterwegs.</summary>
     public List<int> Geblieben { get; } = new();
     /// <summary>Tage der Heimreise.</summary>
@@ -121,7 +125,7 @@ public sealed class Fahrten
         var (ab, bis, zurueck, tage) = Zeiten(p.Leiter, p.Ziel, p.Abreise, p.Bergtage, schonDort);
         var nein = p.Leute.Where(w => !_k.Bestand.Lebt(w) || !Frei(w, p.Abreise, zurueck)).ToArray();
         if (nein.Length > 0) return new Planergebnis(null, nein);
-        var f = new Fahrt { Nr = _naechste++, Von = p.Von, Art = p.Art, Ziel = p.Ziel, Route = p.Route, Leiter = p.Leiter, LeuteListe = p.Leute.ToList(), Abreise = p.Abreise, BergAb = ab, BergBis = bis, Rueckkehr = zurueck, TageZurueck = tage, OhneHeimreise = p.OhneHeimreise, Stil = p.Stil };
+        var f = new Fahrt { Nr = _naechste++, Von = p.Von, Art = p.Art, Ziel = p.Ziel, Route = p.Route, Leiter = p.Leiter, LeuteListe = p.Leute.ToList(), Abreise = p.Abreise, BergAb = ab, BergBis = bis, Rueckkehr = zurueck, TageZurueck = tage, OhneHeimreise = p.OhneHeimreise, Stil = p.Stil, OhneNachschub = p.Art == Fahrtart.Abenteuer && (p.OhneNachschub ?? !_k.Kern.NachschubLohnt(p.Ziel, p.Abreise.Year, p.Leute.Count)) };
         Trage(f);
         f.Vormerkung = _k.Vormerkliste.Merke(f.Abreise, WeiterArt, 0, f.Nr);
         _k.Verteiler.Melde(new FahrtGeplant(f));
@@ -135,6 +139,13 @@ public sealed class Fahrten
         var ab = abreise.AddDays(schonDort ? 0 : r.TageHin);
         var bis = ab.AddDays(bergtage - 1);
         return (ab, bis, bis.AddDays(1 + r.TageZurueck), r.TageZurueck);
+    }
+
+    /// <summary>Nachschub einfliegen lassen oder nicht. Ohne dauert es oft länger. Können dann nicht alle so lange, bleibt es bei den alten Tagen.</summary>
+    public void StelleNachschub(Fahrt f, bool ohne)
+    {
+        NurGeplant(f); if (f.Art != Fahrtart.Abenteuer || f.OhneNachschub == ohne) return; int Tage() => _k.Kern.Abenteuerplan(f.Ziel, f.BergAb.Year, f.Leute.Count, f.OhneNachschub).Tage;
+        int vorher = Tage(); f.OhneNachschub = ohne; int mehr = Tage() - vorher; if (mehr != 0) Verschiebe(f, f.Abreise, Math.Max(1, f.BergBis.DayNumber - f.BergAb.DayNumber + 1 + mehr));
     }
 
     /// <summary>
@@ -300,7 +311,7 @@ public sealed class Fahrten
     {
         ["naechste"] = _naechste,
         ["liste"] = new JsonArray(_alle.Values.Select(f => (JsonNode?)new JsonArray(f.Nr, f.Von, (int)f.Art, f.Ziel, f.Route, f.Leiter, new JsonArray(f.Leute.Select(l => (JsonNode?)l).ToArray()),
-            f.Abreise.DayNumber, f.BergAb.DayNumber, f.BergBis.DayNumber, f.Rueckkehr.DayNumber, f.TageZurueck, (int)f.Stand, f.Vormerkung, (f.OhneHeimreise ? 1 : 0) + 2 * (int)f.Stil, new JsonArray(f.Geblieben.Select(w => (JsonNode?)w).ToArray()))).ToArray()),
+            f.Abreise.DayNumber, f.BergAb.DayNumber, f.BergBis.DayNumber, f.Rueckkehr.DayNumber, f.TageZurueck, (int)f.Stand, f.Vormerkung, (f.OhneHeimreise ? 1 : 0) + 2 * (int)f.Stil, new JsonArray(f.Geblieben.Select(w => (JsonNode?)w).ToArray()), f.OhneNachschub ? 1 : 0)).ToArray()),
     };
 
     internal void Laden(JsonObject o)
@@ -317,7 +328,7 @@ public sealed class Fahrten
                 Stand = (Fahrtstand)a[12]!.GetValue<int>(), Vormerkung = a[13]!.GetValue<long>(),
             };
             foreach (int w in f.Leute) if (_k.Bestand.Finde(w) is null) throw new FormatException("Fahrt " + f.Nr);
-            if (a.Count > 14) { f.OhneHeimreise = a[14]!.GetValue<int>() % 2 == 1; f.Stil = (Kletterstil)(a[14]!.GetValue<int>() / 2); f.Geblieben.AddRange(a[15]!.AsArray().Select(w => w!.GetValue<int>())); }
+            if (a.Count > 14) { f.OhneHeimreise = a[14]!.GetValue<int>() % 2 == 1; f.Stil = (Kletterstil)(a[14]!.GetValue<int>() / 2); f.Geblieben.AddRange(a[15]!.AsArray().Select(w => w!.GetValue<int>())); } if (a.Count > 16) f.OhneNachschub = a[16]!.GetValue<int>() != 0;
             Trage(f);
         }
     }

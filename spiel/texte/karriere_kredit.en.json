@@ -9,14 +9,14 @@
   "karriere_kredit.zins": "Interest",
   "karriere_kredit.prozent": "{zahl} %",
   "karriere_kredit.hoechstens": "Most they would lend",
-  "karriere_kredit.haus_haftet": "Your home secures this loan",
-  "karriere_kredit.partner_nein": "your partner won't sign",
+  "karriere_kredit.haus_haftet": "If you can't pay, the bank takes your home",
+  "karriere_kredit.partner_nein": "your partner won't sign for your home",
   "karriere_kredit.fragen": "Ask",
   "karriere_kredit.nichts": "The bank won't lend you anything right now.",
   "karriere_kredit.nichts_jahre": "nothing for that long",
-  "karriere_kredit.nein_jung": "You have to be 18 to borrow.",
-  "karriere_kredit.nein_rueckstand": "You are behind with your payments.",
-  "karriere_kredit.nein_raten": "Your payments already take all your pay allows.",
-  "karriere_kredit.nein_lohn": "You earn too little, and you own nothing the bank could take as security.",
-  "karriere_kredit.schon_nach": "Paid off after {monate} months."
+  "karriere_kredit.nein_jung": "You have to be 18 to get a loan.",
+  "karriere_kredit.nein_rueckstand": "You're behind with the payments on your last loan.",
+  "karriere_kredit.nein_raten": "You already pay back as much each month as your wages allow.",
+  "karriere_kredit.nein_lohn": "You earn too little, and you own nothing that the bank could take instead.",
+  "karriere_kredit.schon_nach": "You'd have paid it off after only {monate} months."
 }

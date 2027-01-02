@@ -66,6 +66,22 @@ public sealed partial class Gemeinschaft
         if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) { r.Andere.Add(new Teamhelfer(this, t)); r.Nachbarn = g => Teams.Where(o => o.Tour is not null && o != t).SelectMany(o => o.Tour!.Gruppen).Where(o => o.Stand == Gruppenstand.Unterwegs && o.Leute.All(l => !l.Spieler)); } x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t != Spieler) x.Umweg = SuchtUmweg; }
         return t;
     }
+    /// <summary>
+    /// Die Expedition des Spielers ist in der Welt ein Team wie jedes andere: Ihre Seile und Zelte gehören ihr, und die anderen müssen fragen (WM-FUNDE 1, FIX-15 C F24). Ihren Tag rechnet sie selbst, und gespeichert ist sie schon an ihrer Stelle.
+    /// </summary>
+    internal const int MeineNr = -2;
+    private Team? _meine;
+    private bool Zusammen_(Team a, Team b) => _meine is not null && (a == _meine && b == Spieler || b == _meine && a == Spieler);
+    internal void SetzeMeine(Team? neu)
+    {
+        if (ReferenceEquals(_meine?.Expedition, neu?.Expedition)) return; if (_meine is { } alt) { Teams.Remove(alt); foreach (var k in _erlaubt.Keys.Where(k => neu is null && (k.Von == MeineNr || k.Wer == MeineNr)).ToArray()) _erlaubt.Remove(k); } _meine = neu; if (neu is null) return;
+        if (!_seile.ContainsValue(MeineNr)) MerkeSeile(null);        // was schon hing, gehört niemandem
+        Teams.Add(neu); V.Vergiss();
+    }
+    /// <summary>Was die Expedition des Spielers heute an Seilen gelegt hat, gehört ihr.</summary>
+    internal void MerkeMeineSeile() { if (_meine is not null) MerkeSeile(_meine); }
+    /// <summary>Ohne die Expedition des Spielers, sie steht im Spielstand an ihrer eigenen Stelle.</summary>
+    internal System.Text.Json.Nodes.JsonObject SpeichereOhneMeine() { int wo = _meine is null ? -1 : Teams.IndexOf(_meine); if (wo >= 0) Teams.RemoveAt(wo); try { return Speichern(); } finally { if (wo >= 0) Teams.Insert(wo, _meine!); } }
     /// <summary>Wer im selben Team ist, zählt als Team, wen man schon kennt, als Bekannter, alle anderen sind Fremde (P170).</summary>
     private Naehe Naehe(int wer, int zu) => _teamVon.TryGetValue(wer, out var a) && _teamVon.TryGetValue(zu, out var b) && a != b ? KenntSich?.Invoke(wer, zu) == true ? Entscheiden.Naehe.Bekannter : Entscheiden.Naehe.Fremder : Entscheiden.Naehe.Team;
     /// <summary>Dieses Team holt jemand weg, seine Uhr bleibt stehen (FIX-9).</summary>

@@ -292,7 +292,7 @@ public sealed partial class Planungsthema
 
     public Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten, DateOnly? bisNeu = null)
     {
-        var a = Gewicht(wer, alt.Ziel, alt.Route); var n = Gewicht(wer, ziel, route); bool bezahlt = Tag(alt.Abreise) - HeuteNr <= (alt.Art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour); double verlust = bezahlt ? K.Geld.Kosten(wer, alt.Ziel, alt.Art, alt.Leute.Count, alt.Abreise, Tag(alt.BergBis) - Tag(alt.BergAb) + 1).Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung).Sum(p => p.Betrag) / (double)Math.Max(1, alt.Leute.Count) : 0; double da = Math.Max(0, K.Geld.Konto(wer));
+        var a = Gewicht(wer, alt.Ziel, alt.Route); var n = Gewicht(wer, ziel, route); bool bezahlt = Tag(alt.Abreise) - HeuteNr <= (alt.Art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour); double verlust = bezahlt ? K.Geld.Kosten(wer, alt.Ziel, alt.Art, alt.Leute.Count, alt.Abreise, Tag(alt.BergBis) - Tag(alt.BergAb) + 1).Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung or Zahlgrund.Nachschub).Sum(p => p.Betrag) / (double)Math.Max(1, alt.Leute.Count) : 0; double da = Math.Max(0, K.Geld.Konto(wer));
         return R.Angebot(a, n, n >= a && GehtBeides(wer, alt, bisNeu) is not null, verlust, da, kosten, da - verlust + (n >= Zielgewicht.Gross ? K.Geld.TrautSichKredit(wer, n == Zielgewicht.Traum) : 0), alt.Leiter != wer, Wesen(wer), alt.Leiter != wer && K.Beziehungen.Sympathie(wer, alt.Leiter) >= R.FreundAb);
     }
 }

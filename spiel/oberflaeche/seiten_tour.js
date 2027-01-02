@@ -265,6 +265,9 @@
             d.vorn && d.vorn.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.berg_vorn')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.vorn.map(function (a, i) {
               return h('button', '', { bei: a.geht ? s(b, 'vorn', { nr: i }) : null, an: a.an, aus: !a.geht, merk: 'vorn' + i }, a.name);
             })), d.vorn.filter(function (a) { return a.nicht; }).map(function (a) { return h('p', '.bisziel', null, a.nicht); })]) : null,
+            d.sicherung && d.sicherung.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.berg_seil')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.sicherung.map(function (a, i) {
+              return h('button', '', { bei: a.geht ? s(b, 'sicherung', { nr: i }) : null, an: a.an, aus: !a.geht, merk: 'sicherung' + i }, a.name);
+            }))]) : null,
             d.tempo && d.tempo.length ? h('div', '.abstandwahl', null, [h('span', '', null, t('seite.plan_tempo')), h('div', '.umschalter.schmal.papierwahl', { role: 'group' }, d.tempo.map(function (a) {
               return h('button', '', { bei: s(b, 'tempo', { nr: a.nr }), an: a.an, merk: 'tempo' + a.nr }, a.name);
             }))]) : null,

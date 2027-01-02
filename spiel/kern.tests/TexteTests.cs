@@ -237,6 +237,8 @@ public static class TexteTests
         foreach (string f in Quellen(Path.Combine(Spiel, "oberflaeche"), ".html"))
             foreach (Match m in Regex.Matches(File.ReadAllText(f), @"data-t(?:-alt|-label)?=""([^""]+)"""))
                 s.Add(m.Groups[1].Value);
+        // „@karriere_geld.stelle_profi|job=...“ ist ein Text mit Werten, der erst beim Zeigen geholt wird
+        foreach (string f in Quellen(Path.Combine(Spiel, "kern"), ".cs")) { string t = OhneKommentare(File.ReadAllText(f)); foreach (Match m in Regex.Matches(t, @"""@([a-z_]+\.[a-z_0-9]+)")) s.Add(m.Groups[1].Value); foreach (Match m in Regex.Matches(t, @"@([a-z_]+)\.\{([^}]*)\}")) foreach (Match w in Regex.Matches(m.Groups[2].Value, @"""([a-z_0-9]+)""")) s.Add(m.Groups[1].Value + "." + w.Groups[1].Value); }
         // Die Expeditionen nennen ihre Texte nur mit dem hinteren Teil, Text("...") setzt den vorderen davor
         foreach (string f in Quellen(Path.Combine(Spiel, "kern", "Karriere", "Expeditionen"), ".cs"))
         {

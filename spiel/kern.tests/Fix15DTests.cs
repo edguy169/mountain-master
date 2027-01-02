@@ -1,4 +1,10 @@
 ﻿using System;
+using MountainMaster.Tests.Entscheiden;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Tests.Welt;
+using MountainMaster.Kern.Welt;
+using MountainMaster.Tests.Bewegung;
+using MountainMaster.Kern;
 using System.Linq;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Leiten;
@@ -197,5 +203,155 @@ public static class Fix15DTests
         typeof(Expedition).GetField("_amWetter", verborgen)!.SetValue(x, true);
         typeof(Expedition).GetMethod("MerkeWort", verborgen)!.Invoke(x, null);
         Ist.Wahr(Zahl(Folgeart.AmWetterGescheitert) > 0, "am Wetter gescheitert");
+    }
+
+    /// <summary>F29: An der neuen schweren Stelle wählt der Spieler, wie gesichert wird (P170).</summary>
+    [Pruefung]
+    public static void F29_Der_Spieler_waehlt_die_Sicherung()
+    {
+        int gefragt = 0, gewechselt = 0; string? erstes = null;
+        foreach (var tour in Szenen.Szenentouren.Alle)
+        {
+            foreach (int leute in new[] { 2, 1 })
+            {
+                using var k = Szenen.Szenentouren.Kern(tour, 1, Kern.Entscheiden.Spielweise.Selbst, leute, szenen: true); var t = k.Bergtour!;
+                Szenen.Szenentouren.Lauf(k, null, s =>
+                {
+                    if (t.Sicherungen is not { Count: > 0 } l) return;
+                    gefragt++; erstes ??= $"{tour.Name}: " + string.Join(", ", l.Select(w => $"{w.Art} an {w.An} geht {w.Geht}"));
+                    var anders = l.Where(w => w.Geht && !w.An).ToArray();
+                    if (anders.Length == 0 || gewechselt >= 6) return;
+                    var art = anders[^1].Art; Ist.Wahr(t.Sichere(art), "die Wahl wird angenommen"); typeof(Kern.Szenen.Szenenfolge).GetMethod("NeueWahlen", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.Invoke(k.Szenen, null); gewechselt++;
+                    Ist.Wahr(t.Sicherungen.Any(w => w.Art == art && w.An), $"danach gilt {art}");
+                });
+                if (gewechselt >= 2) break;
+            }
+            if (gewechselt >= 2) break;
+        }
+        Console.WriteLine($"       gefragt {gefragt}, gewechselt {gewechselt}: {erstes}");
+        Ist.Wahr(gewechselt > 0, "irgendwo kann er wechseln");
+    }
+
+    [Pruefung("gegend")]
+    public static void V4_Wer_auf_dieselbe_Route_will_geht_je_einen_Tag_spaeter()
+    {
+        var t = new GanzeTour(3);
+        t.Klick("neue_tour"); t.Klick("wuerfeln"); t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln");
+        t.Klick("weiter"); t.Klick("los"); if (t.Hier == MountainMaster.Kern.Seiten.Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        var x = t.Kern.Gemeinschaft!; var meine = t.Kern.Bergtour!.Verlauf.Ziellinie; var erste = t.Kern.Bergtour!.Verlauf.Beginn.DayNumber; var andere = x.Teams.Where(a => a != x.Spieler && a.Art == MountainMaster.Kern.AndereTeams.Teamart.Eigen).ToArray();
+        Ist.Gleich(2, andere.Length, "zwei weitere Gruppen");
+        foreach (var gruppe in andere.GroupBy(a => a.Route))
+        {
+            var tage = gruppe.Select(a => a.Tour!.Verlauf.Beginn.DayNumber - erste).ToArray(); int ab = gruppe.Key == meine ? 1 : 0; Console.WriteLine($"    {gruppe.Key}: später um {string.Join(",", tage)} Tage");
+            Ist.Gleich(string.Join(",", Enumerable.Range(ab, tage.Length)), string.Join(",", tage), "auf derselben Route je einen Tag später");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void V5_Ein_anpassungsfaehiger_Leiter_wechselt_sofort_die_Route()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3, leute: 3); var x = Fix13BKnoepfeTests.Ex(t);
+        foreach (bool anpassen in new[] { false, true })
+        {
+            if (x.Chef.M.Spieler) x.GetType().GetProperty("Leiter")!.SetValue(x, x.Da.First(p => !p.M.Spieler).Nummer);
+            foreach (var p in x.Da) { p.M.Wer.Koennen[(int)MountainMaster.Kern.Faehigkeit.Fels] = 0; p.M.Wer.Koennen[(int)MountainMaster.Kern.Faehigkeit.Eis] = 0; }
+            var chef = x.Chef.M; var zug = MountainMaster.Kern.Entscheiden.Wesen.Anpassungsfaehig;
+            chef.GetType().GetField("<Wesen>k__BackingField", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(chef, anpassen ? chef.Wesen | zug : chef.Wesen & ~zug);
+            int gefragt = 0; x.AndereRoute = _ => { gefragt++; return null; };
+            var methode = x.GetType().GetMethod("ZuGefaehrlich", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!; var heute = x.GetType().GetProperty("Heute")!;
+            var tag = x.Heute; while (x.Berg.Wetter(tag) != MountainMaster.Kern.Welt.Phase.Gut || x.Berg.Wetter(tag) == MountainMaster.Kern.Welt.Phase.Sturm) tag = tag.AddDays(1); heute.SetValue(x, tag);
+            methode.Invoke(x, null);
+            Console.WriteLine($"    anpassungsfähig {anpassen}: sucht eine andere Route {gefragt} mal");
+            Ist.Gleich(anpassen ? 1 : 0, gefragt, "anpassungsfähige schauen sofort nach einer anderen Route");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void V7_Verschwiegene_Beschwerden_stehen_nicht_auf_der_Seite()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3, leute: 3); var x = Fix13BKnoepfeTests.Ex(t); var l = x.Da.First(p => !p.M.Spieler);
+        void Setze(object o, string name, object wert) { var f = o.GetType().GetProperty(name); if (f?.SetMethod is not null) f.SetValue(o, wert); else o.GetType().GetField($"<{name}>k__BackingField", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(o, wert); }
+        Setze(l.M.Koerper, "Hoehenkrankheit", 30.0); var weh = (MountainMaster.Kern.Leiden)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(MountainMaster.Kern.Leiden)); Setze(weh, "Art", MountainMaster.Kern.Zustandsart.Hoehenkrankheit); Setze(weh, "Stufe", MountainMaster.Kern.Stufe.Leicht); ((System.Collections.IList)l.M.Koerper.Leiden).Add(weh);
+        string Zeile() { t.Zeig(MountainMaster.Kern.Seiten.Seitennamen.Expedition); return string.Join(" | ", t.Werte["gruppen"]!.AsArray().SelectMany(g => g!["leute"]!.AsArray()).Where(m => m!["name"]!.GetValue<string>().StartsWith(l.M.Wer.Name.Split(' ')[0])).Select(m => m!["text"]!.GetValue<string>())); }
+        var offen = Zeile(); l.GetType().GetField("Schwieg", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(l, true); var still = Zeile();
+        Console.WriteLine($"    offen: {offen}; verschwiegen: {still}");
+        Ist.Wahr(offen.Length > 0 && offen != still, "was er verschweigt, steht nicht auf der Seite: " + still);
+    }
+
+    [Pruefung("gegend")]
+    public static void V8_Wer_vorne_geht_entscheidet_ueber_den_Nachsteiger()
+    {
+        using var t = Fix13BKnoepfeTests.Everest(3, leute: 4); var x = Fix13BKnoepfeTests.Ex(t);
+        const System.Reflection.BindingFlags F = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        void Setze(object o, string name, object wert) { var p = o.GetType().GetProperty(name, F); if (p?.SetMethod is not null) p.SetValue(o, wert); else (o.GetType().GetField($"<{name}>k__BackingField", F) ?? o.GetType().GetField(name, F))!.SetValue(o, wert); }
+        var tag = x.Heute; while (x.Berg.Wetter(tag) != MountainMaster.Kern.Welt.Phase.Gut) tag = tag.AddDays(1); Setze(x, "Heute", tag);
+        var ich = x.Da.First(p => p.M.Spieler); var er = x.Da.First(p => !p.M.Spieler && !p.Hochtraeger);
+        var zuege = MountainMaster.Kern.Entscheiden.Wesen.Ehrgeizig | MountainMaster.Kern.Entscheiden.Wesen.Visionaer; Setze(er.M, "Wesen", zuege); er.M.Steht = _ => MountainMaster.Kern.Entscheiden.Naehe.Eng;
+        for (int i = 0; i < er.M.Wer.Koennen.Length; i++) er.M.Wer.Koennen[i] = 10;
+        Setze(er, "Wo", x.Letztes); Setze(ich, "Wo", x.Letztes);
+        var an = (MountainMaster.Kern.Leiten.Gipfelangriff)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(MountainMaster.Kern.Leiten.Gipfelangriff)); Setze(an, "Leute", new[] { ich.Nummer }); Setze(an, "Helfer", Array.Empty<int>()); Setze(an, "Weg", new[] { x.Letztes }); Setze(x, "Angriff", an);
+        var heute = x.Da.ToDictionary(p => p.Nummer, p => new MountainMaster.Kern.Leiten.Tagesauftrag(p.Nummer, p == ich ? MountainMaster.Kern.Leiten.Tagwerk.Gipfelgang : MountainMaster.Kern.Leiten.Tagwerk.Ruhen, p.Wo, 0));
+        var wer = (System.Collections.IEnumerable)x.GetType().GetMethod("Faustgaenger", F)!.Invoke(x, new object[] { heute })!;
+        Ist.Wahr(wer.Cast<object>().Any(), "jemand will nachsteigen");
+        foreach (int antwort in new[] { 1, 2 })
+        {
+            Setze(x, "_nachsteiger", (x.TagNr, er.Nummer, antwort)); Setze(er, "Heute", MountainMaster.Kern.Leiten.Tagwerk.Ruhen); Setze(er, "Wo", x.Letztes); Setze(er, "WarOben", false);
+            x.GetType().GetMethod("AufEigeneFaust", F)!.Invoke(x, new object[] { heute });
+            Console.WriteLine($"    Antwort {antwort}: {er.Heute}");
+            Ist.Gleich(antwort == 1 ? MountainMaster.Kern.Leiten.Tagwerk.Ruhen : MountainMaster.Kern.Leiten.Tagwerk.AufEigeneFaust, er.Heute, "zurückschicken hält ihn unten");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void V9_Der_Spieler_bittet_andere_selbst()
+    {
+        using var t = new GanzeTour(3);
+        t.Klick("neue_tour"); t.Klick("wuerfeln"); t.Klick("weiter"); t.Klick("team_wuerfeln"); t.Klick("team_dazu"); t.Klick("team_wuerfeln"); t.Klick("weiter"); t.Klick("los"); if (t.Hier == MountainMaster.Kern.Seiten.Seitennamen.Frage) t.Klick("antwort", ("nr", 0));
+        var x = t.Kern.Gemeinschaft!; var ich = x.Spieler!; var andere = x.Teams.First(a => a != ich && a.Art == MountainMaster.Kern.AndereTeams.Teamart.Eigen);
+        x.GetType().GetField("_bitte", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.SetValue(x, ((int, int)?)(andere.Nr, ich.Nr));
+        Ist.Wahr(x.Bittfrage is not null, "die Bitte steht an");
+        Console.WriteLine("    " + t.Hier + " " + t.Werte["jetzt"]?.ToJsonString());
+        for (int i = 0; i < 8 && t.Hier != MountainMaster.Kern.Seiten.Seitennamen.Frage; i++) { if (t.Hier == MountainMaster.Kern.Seiten.Seitennamen.AmBerg) t.Klick("wahl", ("nr", 0)); else t.Klick("jetzt", ("nr", t.Werte["jetzt"]!.AsArray()[0]!["nr"]!.GetValue<int>()), ("knopf", 0)); Console.WriteLine("    -> " + t.Hier); }
+        Ist.Gleich(MountainMaster.Kern.Seiten.Seitennamen.Frage, t.Hier, "der Spieler wird gefragt");
+        Console.WriteLine("    " + t.Werte.ToJsonString()[..Math.Min(300, t.Werte.ToJsonString().Length)]);
+        t.Klick("antwort", ("nr", 0)); Console.WriteLine("    " + t.Werte.ToJsonString()[..Math.Min(200, t.Werte.ToJsonString().Length)]);
+        t.Klick("antwort", ("nr", 0)); Ist.Gleich(MountainMaster.Kern.Seiten.Seitennamen.AmBerg, t.Hier, "danach geht die Tour weiter"); Ist.Wahr(x.Bittfrage is null, "nur einmal gefragt");
+    }
+
+    /// <summary>V10: Bei einem Sturz leiden auch Helm und Sicherungsmaterial, nicht nur das Seil (§28).</summary>
+    [Pruefung("gegend")]
+    public static void V10_Ein_Sturz_trifft_nicht_nur_das_Seil()
+    {
+        var welt = BewegungHilfe.Welt(Ort.Yosemite, 2010, 7001); var u = Unterwegs.Baue(JahrTests.Daten, welt); var g = welt.Gelaende;
+        var st = Weg.Auf(g, g.Routen.First(x => x.Name == "Freerider"), BewegungHilfe.Regeln, false, welt.Jahr.Steht).Stellen.First(x => x.Klettern && x.Wert >= 8); var w = new Zufall("v10");
+        int stuerze = 0, helm = 0, haken = 0;
+        for (int i = 0; i < 600; i++)
+        {
+            var leute = new Geher[2];
+            for (int j = 0; j < 2; j++) { var m = BewegungHilfe.Mensch(5, welt.Jahr); m.Ausstattung[Teil.Helm] = Ausstattung.Neueste(welt.Jahr, new[] { Teil.Helm })[Teil.Helm]; leute[j] = m; }
+            var e = u.Versuche(leute, st, new Vorgehen { Seil = Seilart.Gesichert }, new DateOnly(2010, 9, 5), 10, w, new Stellenlauf());
+            if (e.Ausgang != Ausgang.Sturz) continue;
+            stuerze++; if (leute.Any(l => l.Ausstattung[Teil.Helm]!.Zustand != Geraetezustand.Gut)) helm++; if (leute.Any(l => l.Ausstattung[Teil.Felssicherung]!.Zustand != Geraetezustand.Gut)) haken++;
+        }
+        Ist.Wahr(stuerze > 20, $"es wird gestürzt, {stuerze}");
+        Ist.Wahr(helm > 0, $"der Helm leidet bei {helm} von {stuerze} Stürzen"); Ist.Wahr(haken > 0, $"die Sicherung leidet bei {haken} von {stuerze} Stürzen");
+    }
+
+    /// <summary>V11: Wer selbst zum Gipfel geht, sieht seine Einschätzung zum Rückweg und darf trotzdem weiter (K359).</summary>
+    [Pruefung("gegend")]
+    public static void V11_Auch_der_Spieler_schaetzt_den_Rueckweg()
+    {
+        const System.Reflection.BindingFlags Alles = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+        using var t = Fix13BKnoepfeTests.Everest(3); var x = Ex(t);
+        var team = x.Da.Where(l => !l.Hochtraeger && l.M.Lebt).Take(3).ToList(); var ich = team.First(l => l.M.Spieler);
+        foreach (var l in x.Lager) Setze(l, "Steht", true); foreach (var l in team) { Setze(l, "Wo", x.Letztes); Setze(l.M.Koerper, "Energie", 6.0); }
+        Setze(x, "Angriff", new MountainMaster.Kern.Leiten.Gipfelangriff { Leute = team.Select(l => l.Nummer).ToArray(), Helfer = System.Array.Empty<int>(), Weg = System.Array.Empty<int>() });
+        var plane = typeof(MountainMaster.Kern.Leiten.Expedition).GetMethod("PlaneGipfel", Alles)!; var gut = typeof(MountainMaster.Kern.Leiten.Expedition).GetProperty("Gipfelwetter", Alles)!;
+        for (int tag = 0; tag < 60 && !(bool)gut.GetValue(x)!; tag++) Setze(x, "Heute", x.Heute.AddDays(1));
+        plane.Invoke(x, null);
+        var f = x.Gipfelfrage!; Ist.Wahr(f is not null && f.Reicht == false, "mit 6 von 100 an Kraft sieht er, dass es nicht reicht");
+        x.AntworteGipfel(4); Ist.Wahr(x.Gipfelfrage!.Trotzdem, "er darf es übergehen");
+        Setze(x, "Leiter", team.First(l => !l.M.Spieler).Nummer); plane.Invoke(x, null); var m = x.Gipfelfrage; Ist.Wahr(m is { Leitet: false, Reicht: false }, "auch wer nur mitgeht, sieht die Einschätzung");
+        void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
     }
 }

@@ -81,6 +81,8 @@ public sealed partial class Expeditionsthema
 
     /// <summary>Dürfen dort noch mehr Leute mit? Manche Länder und die Trekkingberge haben eine Höchstzahl (REDWM 57).</summary>
     public bool PlatzImTeam(Fahrt f) => _heimlich.ContainsKey(f.Nr) || K.Leute.Startexpedition(f.Nr) is not null || f.Leute.Count < HoechstensLeute(f.Leiter, f.Ziel, f.Abreise) && NochPlatz(f);
+    /// <summary>Der letzte Tag, an dem sie gilt, auch für ein eigenes Team auf fremder Genehmigung. null für eine ganze Saison oder ohne eine (WM-FUNDE 1).</summary>
+    public DateOnly? GiltBis(int fahrtNr) => !_heimlich.ContainsKey(fahrtNr) && _antrag.TryGetValue(Mitlauf(fahrtNr)?.Dach ?? fahrtNr, out var a) && a.Ende > 0 ? DateOnly.FromDayNumber(a.Ende) : null;
     public int HoechstensLeute(int leiter, string ziel, DateOnly tag) => Regel(leiter, ziel, tag, 1).Hoechstens;
     /// <summary>Braucht man hier einen Bergführer, und es ist keiner dabei (REDWM 49)?</summary>
     public bool FuehrerFehlt(string ziel, DateOnly tag, IEnumerable<int> leute) => Regel(0, ziel, tag, 1).Fuehrer && !leute.Any(w => K.Bestand.Lebt(w) && K.Geld.Beruf(w) == Geld.Berufe.Bergfuehrer);

@@ -13,6 +13,7 @@ public sealed partial class Zeitthema
 
     private void VerbindeUnterwegs()
     {
+        VerbindeKrankenhaus();
         Auf<FahrtBeginnt>(m => Hinweg(m.Fahrt)); Auf<VomBergZurueck>(m => Rueckweg(m.Fahrt)); Faellig("zeit/flugwetter", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Hinreise } f) Flugwetter(f); }); Auf<VomBergZurueck>(m => _wartet.Remove(m.Fahrt.Nr)); Auf<FahrtVorbei>(m => _wartet.Remove(m.Fahrt.Nr));
     }
     private bool Verspaetet(Fahrt f, bool hin) => Fest(hin ? "verspaetung" : "verspaetung_heim", f.Nr, hin ? f.Abreise : f.BergBis) < Z.Reisen.VerspaetungChance;
@@ -41,16 +42,17 @@ public sealed partial class Zeitthema
 
     // ---- Die Szene ---------------------------------------------------------------------------------------------------------------------------
 
-    private const int Fassungen = 3;
+    /// <summary>So viele Sätze gibt es mit diesem Anfang, gezählt in den Texten (TEXTE 2). Zum Reisemittel gibt es mehr als drei, sonst liest man bald dieselben.</summary>
+    private int Fassungen(string was) { int n = 1; while (K.Kern.Texte.Gibt(was + (n + 1))) n++; return n; }
     public IReadOnlyList<TextRef> Reiseszene(Fahrt f)
     {
         bool hin = f.Stand == Fahrtstand.Hinreise; if (!K.SpielerLebt || !f.Leute.Contains(K.Spieler) || !hin && f.Stand != Fahrtstand.Rueckreise) return Array.Empty<TextRef>(); var g = Rechne(Aus(f)); var w = hin ? g.Hin : g.Zurueck; string art = w.Fahrer > 0 ? "mitfahren" : Kennwort(w.A.Art); var s = new List<TextRef>();
-        TextRef Satz(string was, string anlass) => TextRef.Von($"{was}{1 + (int)(Fest("szene/" + anlass, f.Nr, f.Abreise) * Fassungen)}"); int tage = Math.Max(1, Ganze(w.A.Tage)); s.Add(TextRef.Von("karriere_reise.womit_" + art, ("tage", tage), ("name", w.Fahrer > 0 ? K.Bestand[w.Fahrer].Name : ""))); s.Add(Satz("karriere_reise.szene_" + art + "_", (hin ? "hin" : "heim") + art));
+        TextRef Satz(string was, string anlass) => TextRef.Von($"{was}{1 + (int)(Fest("szene/" + anlass, f.Nr, f.Abreise) * Fassungen(was))}"); int tage = Math.Max(1, Ganze(w.A.Tage)); s.Add(TextRef.Von("karriere_reise.womit_" + art, ("tage", tage), ("name", w.Fahrer > 0 ? K.Bestand[w.Fahrer].Name : ""))); s.Add(Satz("karriere_reise.szene_" + art + "_", (hin ? "hin" : "heim") + art));
         if (hin) s.Add(Satz("karriere_reise.gegend_" + Gegend(Strasse(f.Ziel, f.Abreise.Year)) + "_", "gegend")); else s.Add(Satz("karriere_reise.heimwaerts_", "heimwaerts"));
         if (_wartet.TryGetValue(f.Nr, out int n) && hin) s.Add(TextRef.Von("karriere_reise.kein_flugwetter", ("tage", n))); if (Verspaetet(f, hin)) s.Add(Satz("karriere_reise.verspaetet_", hin ? "spaet" : "spaet_heim")); return s;
     }
     private string Gegend(Reisepunkt p) => Z.Reisen.Europa(p) ? "europa" : Z.Reisen.Landmasse(p) switch { "Eurasien" => "asien", "Nordamerika" or "Alaska" => "nordamerika", "Südamerika" => "suedamerika", "Afrika" or "Nordafrika" => "afrika", "Arktis" or "Antarktis" or "Ellesmere" or "Baffin" or "Grönland" or "Island" or "Lofoten" => "eis", _ => "insel" };
 
-    private void SchreibeUnterwegs(JsonObject teil) { if (_wartet.Count > 0) teil["wartet"] = new JsonArray(_wartet.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value)).ToArray()); }
-    private void LiesUnterwegs(JsonObject teil) { _wartet.Clear(); foreach (var n in teil["wartet"]?.AsArray() ?? new JsonArray()) _wartet[n![0]!.GetValue<int>()] = n[1]!.GetValue<int>(); }
+    private void SchreibeUnterwegs(JsonObject teil) { SchreibeKrankenhaus(teil); if (_wartet.Count > 0) teil["wartet"] = new JsonArray(_wartet.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value)).ToArray()); }
+    private void LiesUnterwegs(JsonObject teil) { LiesKrankenhaus(teil); _wartet.Clear(); foreach (var n in teil["wartet"]?.AsArray() ?? new JsonArray()) _wartet[n![0]!.GetValue<int>()] = n[1]!.GetValue<int>(); }
 }

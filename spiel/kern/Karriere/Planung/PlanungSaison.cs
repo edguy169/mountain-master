@@ -93,7 +93,7 @@ public sealed partial class Planungsthema
     /// </summary>
     private (bool Ja, int Braucht, int Da) Geld(int wer, string ziel, Fahrtart art, int leute, DateOnly ab, int tage, bool traum, long ausser = 0, Reiseweg? weg = null, Aufstellung? plan = null, int zahlt = -1)
     {
-        if (ImKader(wer)) return (true, 0, 0); int braucht = Braucht(wer, ziel, art, leute, ab, tage, weg, plan, zahlt), da = Aufbringen(wer, art, ab, traum, ausser); if (da >= braucht * R.GeldLuft) return (true, braucht, da); if (art != Fahrtart.Expedition || da < braucht * R.MitHoffnungAb) return (false, braucht, da);
+        if (ImKader(wer)) return (true, 0, 0); int braucht = Braucht(wer, ziel, art, leute, ab, tage, weg, plan, zahlt), da = Aufbringen(wer, art, ab, traum, ausser); /* reicht es nicht, verzichten sie lieber auf den Nachschub */ if (art == Fahrtart.Abenteuer && da < braucht * R.GeldLuft && !SelbstDran(wer) && zahlt < 0 && K.Geld.NachschubVerzichtbar(ziel, ab, leute) is > 0 and var spart) braucht = Math.Min(braucht, Braucht(wer, ziel, art, leute, ab, tage + K.Kern.Abenteuerplan(ziel, ab.Year, leute, true).Tage - K.Kern.Abenteuerplan(ziel, ab.Year, leute).Tage, weg, plan) - spart); if (da >= braucht * R.GeldLuft) return (true, braucht, da); if (art != Fahrtart.Expedition || da < braucht * R.MitHoffnungAb) return (false, braucht, da);
         var frist = Datum(Tag(ab) - R.FristExpedition); bool termin = new[] { K.Heute.Year, K.Heute.Year + 1 }.SelectMany(j => new[] { new DateOnly(j, 1, 31), new DateOnly(j, 9, 30) }).Any(t => t > K.Heute.AddDays(14) && t < frist); return (termin && K.Geld.KannBezahlen(wer, ziel, art, leute, ab, tage, plan), braucht, da);
     }
 
@@ -334,6 +334,7 @@ public sealed partial class Planungsthema
     private void VorDerFrist(int nr)
     {
         if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || K.Leute.Startexpedition(nr) is not null) return; if (PruefTag(f) > HeuteNr) return; int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1; if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) MerktDerPartner(K.Spieler, f, Braucht(K.Spieler, f.Ziel, f.Art, f.Leute.Count, f.Abreise, tage)); bool Reicht(int w) => ImKader(w) || w == K.Spieler && SelbstDran(w) || Rechnet(w, f, tage);
+        if (f.Art == Fahrtart.Abenteuer && !f.OhneNachschub && !SelbstDran(f.Leiter) && K.Kern.Nachschubfluege(f.Ziel, f.Abreise.Year) > 0 && !f.Leute.All(Reicht)) { K.Fahrten.StelleNachschub(f, true); tage = Tag(f.BergBis) - Tag(f.BergAb) + 1; /* länger weg kostet auch Lohn, hilft es nicht, bleibt es dabei */ if (!f.Leute.All(Reicht)) { K.Fahrten.StelleNachschub(f, false); tage = Tag(f.BergBis) - Tag(f.BergAb) + 1; } }
         foreach (int w in f.Leute.Where(w => w != f.Leiter && !Reicht(w)).ToArray()) { if (f.Stand != Fahrtstand.Geplant) return; Ersetze(f, w); } if (f.Stand != Fahrtstand.Geplant) return; if (!Reicht(f.Leiter) && !SelbstDran(f.Leiter)) {
             // Reicht es dem Leiter nicht, wird sie erst kleiner, dann ein Jahr später, und erst dann sagt er ab (P247)
             while (f.Art == Fahrtart.Expedition && K.Expeditionen.MachKleiner(nr)) if (Reicht(f.Leiter)) return; if (!Verschiebe(f)) K.Fahrten.SageAb(f, Platzgrund.KeinGeld); return;

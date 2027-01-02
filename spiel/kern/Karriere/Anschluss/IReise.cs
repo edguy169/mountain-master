@@ -55,4 +55,8 @@ public sealed record Reiseauskunft(string Von, string Nach, IReadOnlyList<Reisez
 }
 
 /// <summary>Eine Fahrt, die man sich erst vorstellt, bevor sie im Fahrtenbuch steht.</summary>
-public sealed record Reiseentwurf(string Ziel, DateOnly Abreise, int Bergtage, IReadOnlyList<int> Leute, Fahrtart Art, Reisewahl Wahl);
+public sealed record Reiseentwurf(string Ziel, DateOnly Abreise, int Bergtage, IReadOnlyList<int> Leute, Fahrtart Art, Reisewahl Wahl)
+{
+    /// <summary>Auf einem Abenteuer Nachschub einfliegen lassen, null wie vorgeschlagen.</summary>
+    public bool? Nachschub { get; init; }
+}

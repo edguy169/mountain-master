@@ -62,13 +62,15 @@ public sealed partial class Spielkern
     public Abenteuer.Abenteuer BeginneAbenteuer(string ziel, DateOnly los, IReadOnlyList<Mitglied> leute, int? leiter = null, IReadOnlyList<int>? nachschub = null, int? kamele = null, double? rationen = null, bool funk = true, long? saat = null, bool schlitten = true, Wasserwahl wasser = Wasserwahl.Fragen)
     {
         var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add, Schlitten = schlitten, Wasserwahl = wasser };
-        t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; KaufeKamele(t); if (Karrierewelt?.SpielerAmBerg is not null) (Abenteuerlernbuch = new(new(Karriereregeln.Daten["fern"]))).Haenge(t); return t;
+        t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; if (Karrierewelt?.SpielerAmBerg is { } fahrt && fahrt.Ziel == ziel) { t.EssenMehr = t.Gruppen[0].Rationen - leute.Count * (fahrt.BergBis.DayNumber - fahrt.BergAb.DayNumber + 1); FluegeZahlen(fahrt, t.Gruppen[0].Nachschub.Count); } KaufeKamele(t); if (Karrierewelt?.SpielerAmBerg is not null) (Abenteuerlernbuch = new(new(Karriereregeln.Daten["fern"]))).Haenge(t); return t;
     }
     /// <summary>In der Karriere kaufen sie ihre Kamele vorher (P349). ANNAHME: Alle teilen sich den Preis und am Ende das Geld zurück. Bei einem einzelnen Abenteuer kostet nichts.</summary>
     private void KaufeKamele(Abenteuer.Abenteuer t)
     {
         var wer = t.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer).ToArray(); KameleKaufen(t.Gruppen.Sum(g => g.Kamele) - (Karrierewelt?.SpielerAmBerg?.Ziel == t.Karte.Ziel ? Abenteuerplan(t.Karte.Ziel, t.Beginn.Year, wer.Length).Kamele : 0), wer);
     }
+    /// <summary>Beim Packen kann man sich bei den Flügen noch umentscheiden. Bezahlt wird nur der Unterschied zu dem, was die Kasse schon bezahlt hat (NACHSCHUB).</summary>
+    private void FluegeZahlen(Karriere.Fahrt f, int bestellt) { if (NachschubFliegt(f.Ziel)) Karrierewelt!.Geld.TeileUnterwegs(f.Leute, (bestellt - (Karrierewelt.Geld.BezahlteFluege(f.Nr) ?? bestellt)) * (double)Karrierewelt.Geld.Flugpreis, Karriere.Zahlgrund.Nachschub, Karriere.Einnahme.Zurueck); }
     /// <summary>Für jedes Kamel, das noch lebt, bekommen sie die Hälfte zurück. ANNAHME: Wer geholt wird, lässt seine Kamele zurück.</summary>
     private void VerkaufeKamele(Abenteuer.Abenteuer t)
     {
@@ -100,7 +102,7 @@ public sealed partial class Spielkern
     /// <summary>Das Abenteuer ist vorbei: Es kommt ins Buch, und jeder, der am Ziel ist, bekommt seinen Wert.</summary>
     public IReadOnlyList<Personenwert> BeendeAbenteuer()
     {
-        var t = Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer"); if (!t.Fertig) throw new InvalidOperationException("Es sind noch Leute unterwegs"); var wert = Abenteuerwert.Alle(t, Abenteuerbuch, Wertregeln); if (Karrierewelt?.SpielerAmBerg is null) Abenteuerwert.Trage(t, Abenteuerbuch, Wertregeln); /* in der Karriere zählt es, wenn die Welt davon erfährt */ VerkaufeKamele(t); if (Karrierewelt is not null) Berganlaesse.AddRange(Karriere.Fern.Fernthema.Anlaesse(t)); Abenteuer = null; NachEntscheidung(); return wert;
+        var t = Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer"); if (!t.Fertig) throw new InvalidOperationException("Es sind noch Leute unterwegs"); var wert = Abenteuerwert.Alle(t, Abenteuerbuch, Wertregeln); if (Karrierewelt?.SpielerAmBerg is null) Abenteuerwert.Trage(t, Abenteuerbuch, Wertregeln); /* in der Karriere zählt es, wenn die Welt davon erfährt */ VerkaufeKamele(t); if (t.EssenMehr is { } essen) EssenAbrechnen(t.Karte.Ziel, essen, t.Gruppen.SelectMany(g => g.Lebende).Select(l => l.Nummer).Distinct().ToArray()); if (Karrierewelt is not null) Berganlaesse.AddRange(Karriere.Fern.Fernthema.Anlaesse(t)); Abenteuer = null; NachEntscheidung(); return wert;
     }
 
     private void SpeichereAbenteuer(JsonObject stand)

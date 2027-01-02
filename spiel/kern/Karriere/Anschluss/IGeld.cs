@@ -1,6 +1,6 @@
 namespace MountainMaster.Kern.Karriere;
 
-public enum Zahlgrund : byte { Reise, Ausruestung, Genehmigung, Traeger, Essen, Wohnen, Rettung, Familie, Umzug, Lernen, Sonstiges, Fahrzeug, Kreditrate, Versicherung, Wetter }
+public enum Zahlgrund : byte { Reise, Ausruestung, Genehmigung, Traeger, Essen, Wohnen, Rettung, Familie, Umzug, Lernen, Sonstiges, Fahrzeug, Kreditrate, Versicherung, Wetter, Nachschub }
 public enum Einnahme : byte { Lohn, Verein, Firma, Stiftung, Foerderer, Buch, Vortrag, Film, Fuehren, Verkauf, Sonstiges, Presse, Werbung, Kredit, Familie, Zurueck, Erbe }
 /// <summary>Woher Geld für eine Fahrt kommt (P142 bis P157).</summary>
 public enum Geberart : byte { Firma, Stiftung, Foerderer, Verein, Staat, Verlag, Sender }
@@ -433,6 +433,12 @@ public interface IGeld
     void SetzeNebenjob(int wer, int tage) { }
     int Kreditmonate(int betrag, int jahre) => 12 * jahre;
     int Hauskredit(int wer) => 0;
+    /// <summary>Zahlt die Versicherung dieser Fahrt für ihn? Ehrlich angegeben und nicht im Krieg (P151, P192).</summary>
+    bool Versichert(int wer, int fahrtNr) => false;
+    /// <summary>Zahlt daheim die Kasse, der Staat oder der Arbeitgeber (P192)?</summary>
+    bool ZahltZuhause(int wer, string land, bool europa) => europa;
+    /// <summary>Krankenhaus und Heimflug (P192).</summary>
+    void BezahleKrankenhaus(int wer, int kosten, int tage, int flug, bool versichert) { }
     void BezahleRettung(IReadOnlyList<int> gerettet, string ziel, int kosten, bool geschwindelt = false) { }
     /// <summary>Die eigene Figur beim Erstellen: der Beruf ist frei wählbar, das Geld wird gewürfelt (P158, P186).</summary>
     void BeginneMit(int wer, string beruf, int geld) { }
@@ -459,6 +465,15 @@ public interface IGeld
     void ZahlenZelt(Fahrt f) { }
     /// <summary>Was ein Zelt jeden kostet.</summary>
     int Zeltpreis => 0;
+    /// <summary>Ein Flug mit dem Kleinflugzeug, der Nachschub an einen Ort bringt, und Essen für einen Menschen und einen Tag (NACHSCHUB).</summary>
+    int Flugpreis => 0;
+    int EssenAmTag => 0;
+    /// <summary>So viele Flüge mit Nachschub hat die Kasse bezahlt. Null, wenn es niemand weiß, etwa in einem alten Spielstand.</summary>
+    int? BezahlteFluege(int fahrtNr) => null;
+    /// <summary>So viel weniger zahlt jeder, wenn sie den Nachschub weglassen. 0, wenn es nicht geht oder der Spieler darüber entscheidet.</summary>
+    int NachschubVerzichtbar(string ziel, DateOnly abreise, int leute) => 0;
+    /// <summary>Alle teilen sich, was unterwegs dazukommt oder mit Minus zurückkommt. Wer auf der Fahrt nichts zahlt, zahlt auch hier nicht und bekommt nichts.</summary>
+    void TeileUnterwegs(IReadOnlyList<int> wer, double betrag, Zahlgrund wofuer, Einnahme woher) { }
     /// <summary>Bezahlt etwas. Gibt nein und bucht nichts, wenn das Geld nicht reicht.</summary>
     bool Zahle(int wer, int betrag, Zahlgrund wofuer);
     void Bekomme(int wer, int betrag, Einnahme woher);

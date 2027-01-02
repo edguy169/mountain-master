@@ -24,7 +24,7 @@ public sealed partial class Gemeinschaft
     internal void Tag(DateOnly heute)
     {
         foreach (var t in Teams)
-            if (t.Expedition is { Stand: Expeditionsstand.Laeuft } x && x.Heute <= heute)
+            if (t != _meine && t.Expedition is { Stand: Expeditionsstand.Laeuft } x && x.Heute <= heute)
             {
                 int seile = _u.Fixseile.Anzahl, vor = x.Gipfel.Count; while (x.Heute <= heute && x.Stand == Expeditionsstand.Laeuft) x.Tag(); if (_u.Fixseile.Anzahl != seile) MerkeSeile(t); x.Ereignisse.Clear(); x.Meldungen.Clear();
                 // Wo heute jemand ging, liegt eine Spur
