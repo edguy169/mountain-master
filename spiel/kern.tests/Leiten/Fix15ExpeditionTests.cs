@@ -25,7 +25,7 @@ public static class Fix15ExpeditionTests
     {
         double Kraft(double stunden)
         {
-            var (e, berg, _) = ExpeditionTests.Baue(1, 8, 0); for (int i = 0; i < 30 && !e.Lager[1].Steht; i++) e.Tag(); Ist.Wahr(e.Lager[1].Steht, "Lager 1 steht"); berg.SeilStunden = stunden;
+            var (e, berg, _) = ExpeditionTests.Baue(1, 8, 0); for (int i = 0; i < 30 && (!e.Lager[1].Steht || berg.Wetter(e.Heute) == Phase.Sturm); i++) e.Tag(); /* bei Sturm geht keiner hinauf */ Ist.Wahr(e.Lager[1].Steht, "Lager 1 steht"); berg.SeilStunden = stunden;
             var wer = e.Da.Where(x => x.Wo == 0).Take(2).ToArray(); Ist.Gleich(2, wer.Length, "zwei sind unten"); // Nur die Arbeit, ohne die Nacht danach, die alles wieder auffüllt
             double vorher = wer.Sum(x => x.M.Koerper.Energie); typeof(Expedition).GetMethod("Mach", Alle)!.Invoke(e, new object[] { wer.ToList(), new Tagesauftrag(wer[0].Nummer, Tagwerk.SeilePruefen, 0, 1) }); return vorher - wer.Sum(x => x.M.Koerper.Energie);
         }
