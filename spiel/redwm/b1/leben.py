@@ -8,7 +8,7 @@ async def leben(bis, sek=360, nein=(), zeig=True):
     H.setdefault('tour',0)
     while time.time()-t0<sek:
         H['zaehl']=H.get('zaehl',0)+1
-        if H['zaehl']%120==0: await H['ns']['frisch']()
+        if H['zaehl']%45==0: await H['ns']['frisch']()
         x=await roh(); s=x['steht']; txt=x['text'].replace('\n',' · ')
         merk_text(s,txt)
         kn=[k_ for k_ in x['knoepfe'] if not k_['aus']]; m=[k_['m'] for k_ in kn]
@@ -64,7 +64,11 @@ async def leben(bis, sek=360, nein=(), zeig=True):
             await warte()
             await neu_seit(leise=True)
         except Exception as e:
-            log(f'FEHLER {tag} {s} {e!r}'); print('FEHLER',tag,s,repr(e)[:300]); break
+            log(f'FEHLER {tag} {s} {e!r}'); print('FEHLER',tag,s,repr(e)[:300])
+            if 'crash' in repr(e).lower() or 'Timeout' in repr(e):
+                H['crash']=H.get('crash',0)+1
+                if H['crash']<8: await H['ns']['frisch'](); continue
+            break
     st=await stand()
     print('Stand',st.get('heute'),st.get('alter'),st.get('konto'),st.get('partner'),st.get('kinder'),st.get('beruf'),st.get('mentor'),'touren',st.get('touren'),'lebt',st.get('lebt'),'in',int(time.time()-t0),'s')
 H['ns']['leben']=leben
