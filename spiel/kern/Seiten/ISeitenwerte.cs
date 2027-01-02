@@ -107,6 +107,8 @@ public interface ISeitenwerte
     void MorgenAufgabe(string id);
     void MorgenRuhig();
     void MorgenFertig();
+    /// <summary>Die Einteilung geht so nicht, der Grund steht an der Aufgabe. Die Auswahl bleibt offen.</summary>
+    bool MorgenGesperrt { get; }
 
     JsonObject Planung();
     string PlanAendern(string id);

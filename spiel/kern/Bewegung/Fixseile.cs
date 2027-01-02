@@ -48,6 +48,8 @@ public sealed class Fixseile
     public int Anzahl => _stuecke.Count;
     /// <summary>Die Nummer des nächsten Stücks. Was später gelegt wird, hat diese oder eine höhere.</summary>
     internal int Naechste => _naechste;
+    /// <summary>Bis zu diesem Morgen ist gerechnet, was auf die Seile heruntergekommen ist. 0: noch nie, etwa in einem alten Spielstand.</summary>
+    internal int Bis { get; set; }
     public IReadOnlyCollection<Fixseilstueck> Stuecke => _stuecke.Values;
 
     /// <summary>So viele Stück braucht ein Weg, jedes 50 m.</summary>
@@ -61,8 +63,9 @@ public sealed class Fixseile
     /// <summary>Legt neue Seile an der Stelle, alte dort sind damit ersetzt. Gibt die Zahl der Stücke.</summary>
     public int Lege(Stelle st, DateOnly tag)
     {
+        int nr = Wetter.TagNr(tag); if (_stuecke.Count == 0) Bis = nr;
         Loesche(st.Glieder.Select(g => g.Feld));
-        int nr = Wetter.TagNr(tag); double frei = 0; var letzte = -1; int n = 0;
+         double frei = 0; var letzte = -1; int n = 0;
         foreach (var g in st.Glieder)
         {
             var hier = new List<int>();
@@ -158,13 +161,13 @@ public sealed class Fixseile
 
     public JsonObject Speichern() => new()
     {
-        ["naechste"] = _naechste,
+        ["naechste"] = _naechste, ["bis"] = Bis,
         ["stuecke"] = new JsonArray(_stuecke.Values.Select(s => (JsonNode?)new JsonArray(s.Nr, s.Feld, s.Gelegt, (int)s.Zustand, s.SchadenSichtbar ? 1 : 0, s.Fest, s.Frei)).ToArray()),
         ["felder"] = new JsonArray(_amFeld.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Value.Prepend(p.Key).Select(i => (JsonNode?)i).ToArray())).ToArray()),
     };
     public void Laden(JsonObject o)
     {
-        _stuecke.Clear(); _amFeld.Clear(); _naechste = o["naechste"]!.GetValue<int>();
+        _stuecke.Clear(); _amFeld.Clear(); _naechste = o["naechste"]!.GetValue<int>(); Bis = o["bis"]?.GetValue<int>() ?? 0;
         foreach (var e in o["stuecke"]!.AsArray())
         {
             int Z(int i) => e![i]!.GetValue<int>();

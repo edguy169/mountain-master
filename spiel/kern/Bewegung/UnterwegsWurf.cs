@@ -202,7 +202,7 @@ public sealed partial class Unterwegs
             if (ohneSeilInDerWand && folge != Unfallfolge.Tot && (folge == Unfallfolge.Schwer || a.Wurf.Random() < Gefahren.R.SteinLeichtFaellt)) { bool ab = Faellt(a, i, Sicherung.FaelltOhneSeil(a.Leute[i], st!, f, 1000, a.Tag, a.Uhr + nach), 100, nach); a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = Sturzgrund.Getroffen, Halt = ab ? Sturzhalt.OhneSeil : Sturzhalt.Gehalten }; }
         }
         if (was == G_.Serac && st is not null) Fixseile.Loesche(st.Glieder.Select(g => g.Feld));
-        if (was is G_.Serac or G_.WechteMittel or G_.WechteGross) Zerstoere(new[] { f }, a.Tag, a.Uhr + nach);
+        if (was is G_.Serac or G_.WechteMittel or G_.WechteGross) Zerstoere(new[] { f }, a.Tag, a.Uhr + nach, Lager?.Invoke());
         if (da.Any(i => a.Liegt[i])) a.Stopp(nach, f);
     }
 
@@ -212,7 +212,7 @@ public sealed partial class Unterwegs
     {
         bool selbst = loeser >= 0;
         var (tag, uhr) = Verhaeltnisse.Zeit(a.Tag, a.Uhr + nach);
-        uint hang = selbst ? _g.LawinenHang[f] : Gefahren.Hang(f, tag, uhr); LawineAb(hang, f, tag, uhr);
+        uint hang = selbst ? _g.LawinenHang[f] : Gefahren.Hang(f, tag, uhr); LawineAb(hang, f, tag, uhr, Lager?.Invoke());
         if (st is not null) { var felder = st.Glieder.Select(g => g.Feld).ToArray(); _welt.Spuren.Loesche(felder); Fixseile.Loesche(felder); }
         var stufe = hang != 0 ? _letzteStufe : Gefahren.Echt(f, tag, uhr).StufeOben;
         if (selbst && hang != 0) Losgetreten?.Invoke(new Losgetreten(a.Nummern, hang, stufe, f, tag, uhr));

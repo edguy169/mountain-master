@@ -203,7 +203,8 @@ public sealed partial class Bergtour
         if (jemand && KannAnrufen(g)) { Angerufen(g, g, n); return; }
         if (Funkt(g) && jemand && HoertWer(g))
         {
-            for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < _welt.Jahr.FunkspruchKommtDurch) { n.Gemeldet = g.Jetzt; break; }
+            double durch = _welt.Jahr.FunkspruchKommtDurch * (V.Lage(g.Feld, g.Jetzt).Sturm ? .5 : 1);          // im Sturm halb so oft (P312, FIX-15 F30)
+            for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < durch) { n.Gemeldet = g.Jetzt; break; }
             if (n.Gemeldet is null) Melde(g, "berg.funk_stumm").Mit(("grund", "niemand_antwortet"), ("fuer", n.Wer)); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }).Mit(("womit", "funk"), ("wer_kommt", Werkommt(g)), ("fuer", n.Wer)); Gesehen(g); n.Entschieden = false; HoerenDavon(g, null); return; }
         }
         if (n.Boten.Count == 0 && n.Angerufen is { } schon && g.Jetzt >= schon) { n.Gemeldet = g.Jetzt; Gesehen(g); n.Entschieden = false; return; }

@@ -73,7 +73,7 @@ public sealed partial class Spielkern
     {
         var x = Gemeinschaft ?? throw new InvalidOperationException("Es ist sonst niemand am Berg"); x.Heute = tag; x.RaeumeAuf(); Welt!.Spuren.RaeumeAuf(tag, 0);
         if (_hobby) HobbysKommen(tag);
-        if (_firmen) RichteHer(x, tag); x.Tag(tag);
+        if (_firmen) RichteHer(x, tag); if (Unterwegs.SeileBis(tag) > 0) Vorausschau.Vergiss(); x.Tag(tag);
     }
 
     // ---- Eine Gruppe zusammenstellen ------------------------------------------------------------------------------------------------------------------------

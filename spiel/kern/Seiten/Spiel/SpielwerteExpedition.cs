@@ -455,14 +455,30 @@ public sealed partial class Spielwerte
         if (ichSelbst && x.Leiter != _t.Ich && !x.ZiehtAb && x.Vorschlag().FirstOrDefault(a => a.Wer == _t.Ich) is { Wer: > 0 } befehl && Leiten.Expedition.Widerspricht(befehl, new(_t.Ich, was, wer.Wo, nach))) return T("seite.spiel_w_absage");
         if (ichSelbst && Rat(was) is { } rat) return T("seite.spiel_w_rat", ("name", Rufname(rat)));
         if (was == Tagwerk.Hinunter) return Morgengruppe.Any(l => _t.MorgenLeute.Contains(l.Nummer) && Ex!.FaehrtUntenHeim(l.Nummer)) ? T("seite.spiel_w_heim") : ""; if (nach == wer.Wo) return "";
-        return string.Join(", ", Kranke().Select(l => T("seite.spiel_w_krank", ("name", Rufname(l.Nummer)))).Concat(_t.MorgenLeute.Count == 1 ? new[] { T("seite.spiel_w_allein") } : Array.Empty<string>()));
+        return string.Join(", ", Kranke().Select(l => T("seite.spiel_w_krank", ("name", Rufname(l.Nummer)))).Concat(_t.MorgenLeute.Count == 1 ? new[] { Solotext(was, nach) } : Array.Empty<string>()));
+    }
+    /// <summary>Wer einzeln gewählt ist, geht allein. Darf er das nicht, steht der Grund dabei, und einen anderen schickt man so nicht hinauf (FIX-15 F23).</summary>
+    private string Solotext(Tagwerk was, int nach)
+    {
+        int n = _t.MorgenLeute[0]; var grund = Ex!.DarfAllein(n, was, nach); if (grund == Bewegung.Alleingrund.Keiner) return T("seite.spiel_w_allein");
+        return T(n != _t.Ich && nach > Ex.Von(n).Wo ? "seite.spiel_w_nicht_allein" : "seite.spiel_w_allein_grund", ("grund", T("seite.allein_" + grund.ToString().ToLowerInvariant())));
+    }
+    /// <summary>Soll ein anderer allein hinauf, obwohl er nicht allein darf, und geht niemand denselben Weg? Sich selbst darf man trotz Warnung schicken.</summary>
+    public bool MorgenGesperrt
+    {
+        get
+        {
+            if (Ex is not { } x || _t.MorgenLeute.Count != 1 || _t.MorgenLeute[0] is var n && n == _t.Ich || Morgengruppe.FirstOrDefault(l => l.Nummer == n) is not { } wer) return false;
+            if (Aufgaben(wer).Berg.FirstOrDefault(a => Kennung(a.Was, a.Nach) == _t.MorgenAufgabe) is not { Nach: var nach, Was: not (Tagwerk.Frei or Tagwerk.Gipfelgang or Tagwerk.Hinunter) } a || nach <= wer.Wo) return false;
+            return x.DarfAllein(n, a.Was, nach) != Bewegung.Alleingrund.Keiner && !_t.VonHand.Any(h => h.Wer != n && h.Von == wer.Wo && h.Nach == nach);
+        }
     }
     /// <summary>Mit wem die eigene Figur bei dieser Aufgabe reden würde, null ohne Rat.</summary>
     private int? Rat(Tagwerk was) => Ex is { } x && was is Tagwerk.MutMachen or Tagwerk.StreitKlaeren && x.Gespraechsrat.Where(r => r.Mut == (was == Tagwerk.MutMachen)).Select(r => (int?)r.Wer).FirstOrDefault() is { } n && x.KannHeute(_t.Ich, was, n) == Lagergrund.Geht ? n : null;
     /// <summary>Soll ein Kranker hinauf, fragt das Spiel vorher nach (RED Prototyp 18 und 92).</summary>
     public void MorgenFertig()
     {
-        if (Morgengruppe.FirstOrDefault(l => _t.MorgenLeute.Contains(l.Nummer)) is not { } wer) return; _t.Frage = ""; if (Aufgaben(wer).Berg.Any(a => a.Nach > wer.Wo && Kennung(a.Was, a.Nach) == _t.MorgenAufgabe) && Kranke().Count > 0) { _t.Frage = KrankHinauf; return; } Einteilen();
+        if (Morgengruppe.FirstOrDefault(l => _t.MorgenLeute.Contains(l.Nummer)) is not { } wer) return; _t.Frage = ""; if (MorgenGesperrt) return; if (Aufgaben(wer).Berg.Any(a => a.Nach > wer.Wo && Kennung(a.Was, a.Nach) == _t.MorgenAufgabe) && Kranke().Count > 0) { _t.Frage = KrankHinauf; return; } Einteilen();
     }
     private void Einteilen()
     {
