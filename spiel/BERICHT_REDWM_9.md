@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind siebenundzwanzig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind achtundzwanzig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
@@ -235,6 +235,15 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** offen.
 - **Wo noch:** "1 day" und "Until something happens" im selben Stand auch.
 - **Vorschlag:** wenn die Zeit nicht läuft, immer sagen warum.
+
+### F28, Art 9 und 7, Schwere B: Genehmigung zugleich "Done" und "Still missing"
+- **Was der Spieler erlebt:** Er hat die Genehmigung beantragt. Auf der Seite der Fahrt steht rechts "Permit: Done", links "Still missing" mit dem Knopf "Apply for it". Drückt er ihn, kommt "You will hear from the office." und alles bleibt, wie es war. Er weiß nicht, ob er sie hat, ob der Antrag läuft oder ob er noch etwas tun muss.
+- **Nachstellen:** Führen für eine Firma annehmen, Ziel Baintha Brakk, bei der Genehmigung "Apply for it", dann Planning, Open. Bild `redwm9/bilder/F28_genehmigung.jpg`, Skript `redwm9/proben/b27.py`.
+- **Erwartet:** überall "beantragt, Antwort Ende des Monats", kein zweiter Antrag angeboten.
+- **Bekommen:** "Done" (rechts und als grüner Haken auf "Lead an expedition"), "Still missing" (links), "apply by 13 November 1986" mit "Apply" (Seite Permits). Im Spielstand liegt genau ein offener Antrag, auch nach drei weiteren Drücken, Geld wird nicht doppelt gebucht.
+- **Ursache:** "Done" heißt bei den Fristen "Antrag gestellt", links zählt erst die erteilte Genehmigung (`Seiten/Karriere/FahrtSeite.cs:50-51`). Den Zustand dazwischen kennt keine der Seiten.
+- **Wo noch:** Fahrt, Lead an expedition, Permits.
+- **Vorschlag:** ein dritter Zustand "beantragt" auf allen drei Seiten, ohne Knopf.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
