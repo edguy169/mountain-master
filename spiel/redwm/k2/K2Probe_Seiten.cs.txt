@@ -1,0 +1,40 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Karriere.Fix11;
+using MountainMaster.Tests.Seiten;
+
+namespace MountainMaster.Tests;
+
+public static class K2Fuenf
+{
+    private static void Weg(GanzeTour t) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); }
+    internal static void Dump(GanzeTour t, string was)
+    {
+        Console.WriteLine($"== {was}: seite {t.Seite} drueber {t.Drueber}");
+        var w = t.Werte; IEnumerable<JsonNode?> L(JsonNode? n) => n as JsonArray ?? new JsonArray();
+        foreach (var b in L(w["bloecke"]))
+        {
+            var kn = L(b!["knoepfe"]).Concat(L(b["wahl"]).SelectMany(x => L(x!["knoepfe"]))).Concat(L(b["zeilen"]).SelectMany(z => L(z!["knoepfe"]))).Select(k => (string?)k!["text"]?.ToString()).ToList();
+            var zl = L(b["zeilen"]).Select(z => $"{z!["text"]} {z["name"]}").Take(8);
+            Console.WriteLine($"  [{b["titel"]}] {b["text"]} || {string.Join(" ; ", zl)} || Knoepfe: {string.Join(" | ", kn.Distinct())} || Wahl: {string.Join(" / ", L(b["wahl"]).Select(x => x!["name"]?.ToString() ?? x["titel"]?.ToString()))}");
+        }
+    }
+
+    [Pruefung]
+    public static void K2_J_Leiter_Seite_und_Planung()
+    {
+        using var t = new GanzeTour(9107, k => { var (w, ich, fr) = Karrierestart.Welt(k, Berufe.Reich, 200000); var f = Karrierestart.Plane(w, ich, Karrierestart.Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); Karriere.Expeditionen.Expeditionsprobe.Raeume(w); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; t.Zeig(Karriereseitennamen.Leiten); Weg(t); Dump(t, "Leiten");
+        t.Zeig(Karriereseitennamen.Genehmigung); Weg(t); Dump(t, "Genehmigung");
+        t.Zeig(Karriereseitennamen.Leiten); Weg(t);
+        var k1 = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["knoepfe"]!.AsArray()).ToList();
+        Console.WriteLine("Leiten Knopf ids: " + string.Join(" ", k1.Select(x => $"{x!["id"]}={x["text"]}")));
+        var sell = k1.FirstOrDefault(x => x!["text"]!.ToString() == "Sell the story"); if (sell is not null) { t.Klick("knopf", ("id", sell["id"]!.ToString())); Dump(t, "nach Sell the story"); Weg(t); }
+        t.Zeig(Karriereseitennamen.Tour); Weg(t); Dump(t, "Fahrtplanung");
+        var open = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["zeilen"]!.AsArray().SelectMany(z => z!["knoepfe"]!.AsArray())).FirstOrDefault(x => x!["text"]!.ToString() == "Open");
+        if (open is not null) { t.Klick("knopf", ("id", open["id"]!.ToString())); Weg(t); Dump(t, "Ziel offen"); }
+    }
+}

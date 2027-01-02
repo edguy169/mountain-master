@@ -1,0 +1,97 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Seiten;
+using MountainMaster.Tests.Karriere.Fix11;
+
+namespace MountainMaster.Tests;
+
+public static class K2Drei
+{
+    private static IEnumerable<JsonNode?> L(JsonNode? n) => n as JsonArray ?? new JsonArray();
+    private static IEnumerable<JsonObject> Knoepfe(GanzeTour t)
+    {
+        var w = t.Werte; foreach (var k in L(w["reiter"]).Concat(L(w["oben"]))) yield return k!.AsObject();
+        foreach (var b in L(w["bloecke"])) { if (b!["hin"] is JsonObject h) yield return h; foreach (var k in L(b["knoepfe"]).Concat(L(b["wahl"]).SelectMany(x => L(x!["knoepfe"]))).Concat(L(b["zeilen"]).SelectMany(z => L(z!["knoepfe"]).Append(z["klick"])))) if (k is JsonObject o) yield return o; }
+    }
+    private static string Txt(JsonObject o) => (o["text"] ?? o["name"])?.ToString() + (o["grund"]?.ToString() is { Length: > 0 } g ? $" (geht nicht: {g})" : "");
+    private static void Weg(GanzeTour t) { for (int i = 0; i < 20 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen"); }
+    private static void Person(GanzeTour t, int nr, bool reden = true) { t.Zeig(Karriereseitennamen.Welt); Weg(t); t.Klick("person", ("id", nr.ToString())); Weg(t); if (reden) { t.Klick("reiter", ("id", "reden")); Weg(t); } }
+    private static string Reden(GanzeTour t) => t.Werte["reden"] is JsonArray a ? string.Join(" / ", a.Select(g => $"[{g!["titel"]}] " + string.Join(", ", L(g["dinge"]).Select(d => $"{d!["id"]}{(d["geht"]?.ToString() == "false" ? "(gesperrt: " + d["hilfe"] + ")" : "")}")))) : "(kein Reden)";
+
+    [Pruefung]
+    public static void K2_D_Babypause_Training() { Training(true, 150); Training(false, 0); }
+    private static string Rest(Karrierewelt k, int wer) { var a = Karriere.Fix11.Innen.Feld<object>(k.Leute, "_lern"); var l = a.GetType().GetMethod("Finde")!.Invoke(a, new object[] { wer }); if (l is null) return "keine"; var r = (System.Collections.IEnumerable)(l.GetType().GetField("Rest")?.GetValue(l) ?? l.GetType().GetProperty("Rest")!.GetValue(l))!; return string.Join("/", r.Cast<object>().Select(x => $"{Convert.ToDouble(x):0.000}")); }
+    private static void Training(bool schwanger, int tage)
+    {
+        using var t = new GanzeTour(9101 + (schwanger ? 0 : 50), k => { var (w, ich, _) = Karrierestart.Welt(k, Berufe.Reich, 200000, koennen: 1); w.Bestand[ich].Kletterer.Frau = true; if (schwanger) w.Schwanger(ich, tage); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler;
+        Console.WriteLine($"Grundwert Kraft {k.Bestand[ich].Kletterer[Faehigkeit.Kraft]} Rest {Rest(k, ich)}; Babypause bis {k.Beziehungen.Babypause(ich)}, darf klettern {k.Leute.KannKlettern(ich)}, Kraft {k.Leute.Koennen(ich, Faehigkeit.Kraft):0.000} Fels {k.Leute.Koennen(ich, Faehigkeit.Fels):0.000}");
+        t.Zeig(Karriereseitennamen.Woche); Weg(t); t.Klick("knopf", ("id", "feld5_0")); Weg(t);
+        Console.WriteLine("Wochenplan Knoepfe: " + string.Join(" | ", Knoepfe(t).Where(x => x["id"]!.ToString().StartsWith("w")).Select(x => x["id"] + " " + Txt(x))));
+        var kraft = Knoepfe(t).Where(x => x["id"]!.ToString().StartsWith("w")).ElementAt(3); t.Klick("knopf", ("id", kraft["id"]!.ToString())); Weg(t); t.Klick("knopf", ("id", "feld6_0")); Weg(t); t.Klick("knopf", ("id", kraft["id"]!.ToString())); Weg(t); if (Knoepfe(t).Any(y => y["id"]!.ToString() == "behalten")) { t.Klick("knopf", ("id", "behalten")); Weg(t); }
+        var vor = k.Leute.Koennen(ich, Faehigkeit.Kraft); var bis = k.Heute.AddDays(120); for (int i = 0; i < 200 && k.Heute < bis; i++) { foreach (var q in k.Fragen.Offen.ToList()) k.Fragen.Beantworte(q.Nr, q.OhneAntwort); k.Weiter(bis.DayNumber - k.Heute.DayNumber); }
+        Console.WriteLine($"Grundwert Kraft {k.Bestand[ich].Kletterer[Faehigkeit.Kraft]} Rest {Rest(k, ich)}; nach 120 Tagen mit '{Txt(kraft)}' am Samstag: Kraft {vor:0.000} -> {k.Leute.Koennen(ich, Faehigkeit.Kraft):0.000}, Babypause noch {k.Beziehungen.Babypause(ich)}");
+    }
+
+    [Pruefung]
+    public static void K2_E_Fremde_ueber_Bekannte()
+    {
+        using var t = new GanzeTour(9102, k => { var (w, ich, fr) = Karrierestart.Welt(k, Berufe.Reich, 200000); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler; var bek = k.Beziehungen.Bekannte(ich).ToHashSet();
+        int f = 0, y = 0;
+        foreach (int a in bek) { if (k.Beziehungen.Vertrauen(a, ich) < 50) continue; y = k.Beziehungen.Bekannte(a).FirstOrDefault(b => b != ich && !bek.Contains(b) && k.Bestand.Lebt(b) && k.Bestand[b].Art == Personenart.Kletterer && k.Leute.KannKlettern(b)); if (y > 0) { f = a; break; } }
+        if (y == 0) { f = bek.First(); k.Beziehungen.Aendere(f, ich, 30, 60); y = k.Bestand.Lebende.First(p => p.Art == Personenart.Kletterer && p.Nummer != ich && !bek.Contains(p.Nummer) && k.Leute.KannKlettern(p.Nummer)).Nummer; k.Beziehungen.LerntKennen(f, y, Kennenlernort.Tour); }
+        Console.WriteLine($"Freund {k.Bestand[f].Name} vertraut mir {k.Beziehungen.Vertrauen(f, ich):0}, kennt {k.Bestand[y].Name}; ich kenne ihn: {k.Beziehungen.Kennt(ich, y)}; Ansehen {k.Ruhm.Gehoer(ich):0}");
+        Person(t, y); Console.WriteLine("Seite des Fremden: " + Reden(t));
+        Person(t, f); Console.WriteLine("Seite des Freundes: " + Reden(t)); t.Klick("tun", ("id", "einladen")); Weg(t);
+        var open = Knoepfe(t).FirstOrDefault(x => x["text"]?.ToString() == "Open"); if (open is not null) { t.Klick("knopf", ("id", open["id"]!.ToString())); Weg(t); }
+        var wer = L(t.Werte["bloecke"]).FirstOrDefault(b => L(b!["zeilen"]).Any(z => L(z!["knoepfe"]).Any(x => x!["id"]!.ToString().StartsWith("mit"))));
+        Console.WriteLine($"Planen ({t.Seite}) Leute zur Wahl: " + string.Join(", ", L(wer?["zeilen"]).Select(z => z!["text"] ?? z["name"] ?? z["links"])));
+        Console.WriteLine($"Fremder in der Liste: {t.Werte.ToJsonString().Contains(k.Bestand[y].Name)}");
+    }
+
+    [Pruefung]
+    public static void K2_F_Vorhaben_und_alle_Seiten()
+    {
+        using var t = new GanzeTour(9103, kern => { var w = Karrierestart.Bringe(kern, "klein"); int ich = w.Spieler; w.Geld.KaufeWohnung(ich, Wohnung.Haus, w.Geld.Kaufkredit(ich, Wohnung.Haus)); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler;
+        t.Zeig(Karriereseitennamen.Vorhaben); Weg(t);
+        foreach (var b in L(t.Werte["bloecke"])) Console.WriteLine($"Vorhaben [{b!["titel"]}] " + string.Join(" | ", L(b["zeilen"]).Select(z => (z!["text"] ?? z["name"])?.ToString() + " {" + string.Join(",", L(z["knoepfe"]).Select(x => Txt(x!.AsObject()))) + "}")) + " Knoepfe: " + string.Join(",", L(b["knoepfe"]).Concat(L(b["wahl"]).SelectMany(x => L(x!["knoepfe"]))).Select(x => Txt(x!.AsObject()))));
+        var alles = new Dictionary<string, string>();
+        foreach (var s in new[] { "zuhause", "vorhaben", "welt", "alle", "tour", "ausruestung", "woche", "arbeit", "kredit", "buecher", "wohnung", "familie", "tagebuch", "post", "kalender", "zeitung", "genehmigung", "leiten", "verein", "halle", "mentor" })
+        {
+            try { t.Zeig("karriere_" + s); Weg(t); alles[s] = t.Werte.ToJsonString(); } catch (Exception e) { alles[s] = "(Fehler " + e.GetType().Name + ")"; }
+        }
+        foreach (var wort in new[] { "Alpine Club", "alpine club", "Alpenverein", "Mortgage", "mortgage", "against the house", "Buy photo", "Buy a photo", "Buy book", "guidebook", "painkiller", "pill" })
+            Console.WriteLine($"Suche '{wort}': " + string.Join(",", alles.Where(x => x.Value.Contains(wort)).Select(x => x.Key)));
+        foreach (var s in new[] { "kredit", "wohnung", "arbeit", "buecher" }) { t.Zeig("karriere_" + s); Weg(t); Console.WriteLine($"{s}: " + string.Join(" | ", Knoepfe(t).Select(x => Txt(x)).Distinct().Take(30))); }
+    }
+
+    [Pruefung]
+    public static void K2_G_Trennung_mit_Haus()
+    {
+        using var t = new GanzeTour(9104, kern => { var (w, ich, fr) = Karrierestart.Welt(kern, Berufe.Reich, 200000); int p = w.Bestand.Lebende.First(x => x.Art == Personenart.Kletterer && x.Nummer != ich && x.Kletterer.Frau != w.Bestand[ich].Kletterer.Frau && w.Bestand.Alter(x.Nummer) >= 20).Nummer; w.Allein(ich, p); w.Paar(ich, p); w.Geld.KaufeWohnung(ich, Wohnung.Haus, w.Geld.Kaufkredit(ich, Wohnung.Haus)); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler; int p = k.Beziehungen.PartnerNummer(ich);
+        var h = k.Geld.Haushalt(ich); Console.WriteLine($"vorher: Partner {p}, Wohnung {h.Wohnung} eigen {h.Eigen}, Konto {k.Geld.Konto(ich)}");
+        Person(t, p); Console.WriteLine("Reden mit Partner: " + Reden(t));
+        var knopf = L(t.Werte["reden"]).SelectMany(g => L(g!["dinge"])).Select(d => d!["id"]!.ToString()).FirstOrDefault(i => i.Contains("trenn") || i.Contains("schluss") || i.Contains("ende_paar"));
+        if (knopf is null) return; t.Klick("tun", ("id", knopf)); Weg(t); t.Klick("tun", ("id", knopf)); Weg(t);
+        foreach (var q in k.Fragen.Offen) Console.WriteLine($"offene Frage: {q.Art}");
+        h = k.Geld.Haushalt(ich); Console.WriteLine($"nachher: Partner {k.Beziehungen.PartnerNummer(ich)}, Wohnung {h.Wohnung} eigen {h.Eigen}, Konto {k.Geld.Konto(ich)}");
+    }
+
+    [Pruefung]
+    public static void K2_H_Mentor_anbieten()
+    {
+        using var t = new GanzeTour(9105, kern => { var (w, ich, fr) = Karrierestart.Welt(kern, Berufe.Reich, 200000, koennen: 9); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler;
+        var jung = k.Bestand.Lebende.Where(x => x.Art == Personenart.Kletterer && x.Nummer != ich && k.Bestand.Alter(x.Nummer) is >= 14 and <= 20).Take(1).Select(x => x.Nummer).FirstOrDefault();
+        if (jung == 0) { Console.WriteLine("kein junger"); return; }
+        k.Beziehungen.LerntKennen(ich, jung, Kennenlernort.Tour); k.Beziehungen.Aendere(jung, ich, 30, 40); k.Beziehungen.Aendere(ich, jung, 30, 40);
+        Console.WriteLine($"Junger Kletterer {k.Bestand[jung].Name}, {k.Bestand.Alter(jung)} Jahre, ich {k.Bestand.Alter(ich)}");
+        Person(t, jung); Console.WriteLine("Reden: " + Reden(t));
+    }
+}

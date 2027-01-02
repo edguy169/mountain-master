@@ -1,0 +1,57 @@
+using System.IO;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Seiten;
+using MountainMaster.Tests.Karriere.Fix11;
+
+namespace MountainMaster.Tests;
+
+public static class K2Vier
+{
+    private static void Aus(GanzeTour t, string was)
+    {
+        var s = t.Werte.ToJsonString();
+        var ids = System.Text.RegularExpressions.Regex.Matches(s, "\"(?:text|name|knopf|titel)\":\"([^\"]{1,60})\"").Select(m => m.Groups[1].Value).Distinct().Take(90);
+        Console.WriteLine($"== {was}: Seite {t.Seite} drueber {t.Drueber}: " + string.Join(" | ", ids));
+    }
+
+    [Pruefung]
+    public static void K2_I_Am_Berg_mit_Partner()
+    {
+        using var t = new GanzeTour(9106, kern => { var w = Karrierestart.Bringe(kern, "tour"); int ich = w.Spieler; var f = w.Fahrten.Laufende(ich)!; int fr = f.Leute.First(x => x != ich); w.Allein(ich, fr); w.Paar(ich, fr); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler;
+        Console.WriteLine($"Lage {k.Lage}, Partner {k.Beziehungen.PartnerNummer(ich)} am Berg dabei: {k.Fahrten.Laufende(ich)?.Leute.Contains(k.Beziehungen.PartnerNummer(ich))}");
+        t.Zeig(Karriereseitennamen.Reise); Aus(t, "Reise");
+        foreach (var b in (t.Werte["bloecke"] as JsonArray ?? new JsonArray())) foreach (var x in (b!["knoepfe"] as JsonArray ?? new JsonArray())) Console.WriteLine($"  Reise Knopf {x!["id"]} {x["text"]}");
+        var los = (t.Werte["bloecke"] as JsonArray ?? new JsonArray()).SelectMany(b => b!["knoepfe"] as JsonArray ?? new JsonArray()).FirstOrDefault(x => x!["id"]!.ToString() is "zum_berg" or "berg" or "los");
+        if (los is not null) { t.Klick("knopf", ("id", los["id"]!.ToString())); Aus(t, "nach " + los["id"]); }
+        if (t.Seite == "packliste") t.Klick("los");
+        var alle = new SortedSet<string>(); int szenen = 0;
+        void Sammle(JsonNode? n, string pfad)
+        {
+            if (n is JsonArray a) foreach (var x in a) Sammle(x, pfad);
+            else if (n is JsonObject o) foreach (var (key, v) in o) { if (key is "wand" or "karte" or "toene") continue; if (v is JsonValue w && w.TryGetValue<string>(out var str) && key is "name" or "text" or "titel" or "hilfe") alle.Add($"{pfad}.{key}: {str}"); else if (key == "knoepfe" && v is JsonArray kn && kn.Count > 0 && kn[0] is JsonValue) foreach (var x in kn) alle.Add($"{pfad}.knopf: {x}"); else Sammle(v, pfad + "." + key); }
+        }
+        var z = new System.Random(5);
+        for (int i = 0; i < 220; i++)
+        {
+            var hier = t.Drueber ?? t.Seite; Sammle(t.Werte, hier);
+            if (hier == "bericht" || hier == "karriere_zuhause") break;
+            try
+            {
+                if (hier == Karriereseitennamen.Frage) { var an = t.Werte["antworten"] as JsonArray; if (an is { Count: > 0 }) t.Klick("antwort", ("nr", 0)); else t.Klick("schliessen"); }
+                else if (hier == "frage") t.Klick("antwort", ("nr", 0));
+                else if (hier == "expedition") { var j = t.Werte["jetzt"] as JsonArray; if (i % 3 == 0 && j is { Count: > 0 }) t.Klick("jetzt", ("nr", 0), ("knopf", 0)); else if (t.Werte["kann_vorspulen"]!.GetValue<bool>()) t.Klick("vorspulen", ("wie", "ereignis")); else t.Klick("seite", ("id", "amberg")); }
+                else if (hier == "amberg" || t.Werte["wahl"] is JsonArray) { szenen++; var w = (t.Werte["wahl"] as JsonArray)!.Where(x => x!["geht"]!.GetValue<bool>()).ToList(); t.Klick("wahl", ("nr", w[i % 4 == 0 ? z.Next(w.Count) : 0]!["nr"]!.GetValue<int>())); }
+                else if (hier == "packliste") t.Klick("los");
+                else { Console.WriteLine("Halt auf " + hier + " " + t.Werte.ToJsonString()[..Math.Min(500, t.Werte.ToJsonString().Length)]); break; }
+            }
+            catch (Exception ex) { Console.WriteLine($"Fehler auf {hier}: {ex.Message}"); break; }
+        }
+        Console.WriteLine($"Szenen {szenen}, Seite {t.Seite}, Eintraege {alle.Count}, Medizin: {string.Join(" / ", alle.Where(x => System.Text.RegularExpressions.Regex.IsMatch(x, "(?i)pill|tablet|painkill|medic|stimul|marry|propos|wedding|engage")).Take(30))}");
+        File.WriteAllLines("/tmp/k2_berg_alle.txt", alle);
+    }
+}

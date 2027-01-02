@@ -1,0 +1,31 @@
+using System.Reflection;
+using System.Collections;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+namespace MountainMaster.Tests.Karriere.Fix11;
+public static class K2_Ziele
+{
+    [Pruefung]
+    public static void K2_Ziele_moeglich()
+    {
+        var k = Weltprobe.Neu(600, 3); var uhr = System.Diagnostics.Stopwatch.StartNew();
+        var nr = new[] { 47, 49, 52, 81, 85, 96, 107, 112, 113, 118, 123, 165 };
+        const BindingFlags F = BindingFlags.NonPublic | BindingFlags.Public | BindingFlags.Instance;
+        var t = k.Planung.GetType(); var m = t.GetMethod("TraeumtDavon", F)!; var wesen = t.GetMethod("Wesen", F)!;
+        object R = t.GetProperty("R", F)?.GetValue(k.Planung) ?? t.GetField("R", F)!.GetValue(k.Planung)!; var ziel = R.GetType().GetMethod("Ziel", F)!;
+        var kopf = (IDictionary)t.GetField("_kopf", F)!.GetValue(k.Planung)!;
+        var schon = new Dictionary<int,int>();
+        for (int j = 1963; j <= 1990 && uhr.Elapsed.TotalMinutes < 14; j++)
+        {
+            Weltprobe.Laufe(k, new DateOnly(j + 1, 1, 1));
+            if (j % 3 != 0 && j != 1963) continue;
+            var zahl = nr.ToDictionary(n => n, n => 0);
+            foreach (var w in k.Bestand.Lebende.ToArray())
+            {
+                if (!kopf.Contains(w.Nummer)) continue;
+                foreach (int n in nr) if ((bool)m.Invoke(k.Planung, new[] { (object)w.Nummer, ziel.Invoke(R, new object[] { n })!, wesen.Invoke(k.Planung, new object[] { w.Nummer })!, kopf[w.Nummer]! })!) zahl[n]++;
+            }
+            Console.WriteLine($"Ende {j} ({uhr.Elapsed.TotalMinutes:0.0} min), Leute im Kopf {kopf.Count}: " + string.Join(", ", zahl.Select(x => x.Key + "=" + x.Value)));
+        }
+    }
+}

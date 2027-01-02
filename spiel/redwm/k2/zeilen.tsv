@@ -25,7 +25,7 @@ K	rechnet	spieler	nachweis	notiz
 355	halb	entfällt	Leiten/Zusammenhalt.cs:33, ExpeditionTag.cs:536, BergtourGehen.cs:327	Dauer im Zelt zählt nicht stärker, nur einmal ab 3 Sturmtagen
 356	ja	ja (berg.streit, berg.zelt_freunde)	Leiten/Zusammenhalt.cs Schwer, daten schwere_tage	
 357	ja	ja (Buchrechte nur als Eingeladener zu sehen)	Expeditionen/Einladen.cs:86	siehe Fund N-RECHTE für den Leiter
-358	ja	Beerdigung und Trauer über Fragen und Tagebuch	BERICHT_FIX11 (Trauer); Anschluss/ILeute.cs:94-105	Behoben laut Bericht, Programmstelle gelesen
+358	ja	ja	Anschluss/ILeute.cs, Leute/LeuteGesundheit.cs:150-240, daten/verfassung.json (80/10/15/20/5/10); Privatleben.cs:557	Runde 2: Werte geprüft, 25 nach großem Projekt fehlt (C26)
 359	halb	Personenseite	schon gemeldet (BERICHT_REDWM 56)	Fehler zugeben siehe Fund N-STEIN
 360	halb	Personenseite	schon gemeldet (BERICHT_REDWM 56)	
 361	ja	ja	NachDerTour.cs:138-153 und :176 ff., nur Betroffene, Dabeigewesene, Nahe; wer nicht dabei war glaubt nur, wenn er dem Erzähler mehr vertraut	einzeln in Runde 2
@@ -71,17 +71,17 @@ K	rechnet	spieler	nachweis	notiz
 401	ja	Frage ob noch	Planung/PlanungSpieler.cs:50-53	
 402	ja	ja	PlanungSpieler.cs SetzeTraum (-10 außer größer), GibtAuf; Fragen noch und schneller; nach Erfolg neue Frage PlanungZiele.cs Geschafft	einzeln in Runde 2
 403	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327, FrageSchneller	
-404	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327	
-405	ja	Frage wenn ein anderer schneller war	Planung/PlanungZiele.cs:323-327	
+404	ja	ja	Planung/PlanungZiele.cs:16,215,321-335, Planungsregeln.cs:145-151, Frage planung/schneller	einzeln in Runde 2
+405	ja	ja	PlanungZiele.cs:321-335, Planungsregeln.cs:148-150	einzeln in Runde 2
 406	ja	entfällt (Spieler wählt selbst)	Planung/PlanungZiele.cs Darf, Traeume, TraeumtDavon	
-407	ja	Auswahl der Träume	BERICHT_FIX11 K F5	behoben, nicht nachgemessen
+407	ja	ja	daten/ziele.json 173 Ziele, 106 Traeume (100 Ja, 6 als Organisator), 50 Eigenschaften, 16 Vorlieben, jedes mit geschafft; Versuch mit 600 Leuten 1963 bis 1989	Verdacht: 12 Ziele waehlt in 27 Jahren nie jemand (47,49,52,81,85,96,107,112,113,118,123,165), Ursache offen
 408	ja	ja	lebenstraum_1963 in TraumAmAnfang, sonst NeuerTraum; Spieler wird gefragt	einzeln in Runde 2
 409	ja	ja	bedeutung_des_kletterns.json plus und minus gleich Konzept, Elite +1, außergewöhnlich +2 (Planungsregeln.cs:156)	einzeln in Runde 2, Zahlen verglichen
 410	ja	ja	Grenzen 0 und 2, Elite mindestens 0 (Planungsregeln.cs:158-160); Anteile nicht neu gemessen	einzeln in Runde 2
 411	halb	entfällt (beim Spieler wählt er selbst)	daten/bedeutung_des_kletterns.json; PlanungSaison.cs:52 DarfFehlen; GeldBeruf BerufVerbautTour	Lebensinhalt wechselt nicht schon bei jeder verbauten Tour, nur beim Traum
 412	ja	ja (Beruf auf der Seite Arbeit)	Geld/Geldregeln.cs Berufswuerfel	
 413	ja	ja	PlanungZiele.cs:384 MussVerdienen (Profi, kein Jahr gedeckt), Familie zählt halb Planungsregeln.cs:162	einzeln in Runde 2
-414	ja	entfällt (Spieler hat keine Halbrente)	BERICHT_FIX11 K F22, Ruhm/RuhmKarriere.cs	behoben
+414	ja	entfällt	RuhmKarriere.cs:58-66, PlanungZiele.cs:378-384, Planungsregeln.cs:160-165	einzeln in Runde 2
 415	ja	ja	NPC planen selbst (PlanungSaison), Spieler wählt selbst; Einladung gleiche Gründe (KaemeMit)	einzeln in Runde 2
 416	ja	ja	Gefahrgrenze und Vorliebengewicht getrennt vom Können	einzeln in Runde 2
 417	ja	ja	PlanungSaison.cs:38 (nach Anlass und spätestens nach 183 Tagen)	einzeln in Runde 2
@@ -132,8 +132,8 @@ K	rechnet	spieler	nachweis	notiz
 462	ja	Frage nach der Tour, Zimmer wird abgebucht	Planung/PlanungSpieler.cs:117-125; daten/weiterziehen.json 60+100 mal Landeskosten	
 463	ja	Frage bleiben, weiter, heim	Planung/PlanungSpieler.cs:101-112	behoben (F19)
 464	ja	ja	PlanungRoute.cs:199 Verfassung, Familie, Geld, Arbeit (OhneDienst)	einzeln in Runde 2
-465	ja	Frage bei Abwerben	BERICHT_FIX11 K F8 (1.069 Mal in 18 Jahren)	behoben
-466	ja	Frage mit Wortbruch	Planung/PlanungMitkommen.cs:137ff; BERICHT_FIX11	
+465	halb	halb	PlanungRoute.cs:238-241 (beidesGeht immer false)	Fund B27
+466	ja	ja	PlanungsregelnZahlen.cs:103-110, PlanungMitkommen.cs:53	einzeln in Runde 2
 467	ja	ja	WieWichtig und RouteWechseln (Krisenregeln.cs:62-66), benutzt in Krisenregeln.cs:76 und ExpeditionMorgen.cs:165; Anführer und Absagen in Leiten	einzeln in Runde 2
 468	halb	nein, wird für den Spieler entschieden	Zeit/ZeitthemaBerg.cs:276-285, Planung/PlanungRoute.cs:30, Ruhm/RuhmEreignisse.cs:35	Fund N-KONKURRENZ; nur Erster wird geprüft, allein und schneller nicht
 469	ja	entfällt (Antworten der anderen)	Planung/PlanungMitkommen.cs:33 Antwort	Anteile nicht nachgemessen
@@ -142,10 +142,10 @@ K	rechnet	spieler	nachweis	notiz
 472	ja	ja (Gäste als Frage)	Geld/GeldFahrt.cs:98-126	
 473	ja	bekannt (AUFTRAG_WM_BEHEBEN Teil C)	Planung/PlanungMitkommen.cs:168	
 474	ja	ja (Knopf Mitfragen auf der Genehmigungsseite)	Seiten/Karriere/GenehmigungSeite.cs:43	
-475	ja	Einladen auf Personenseite	BERICHT_FIX11 K F11	behoben, nicht nachgemessen
-476	ja	Antwort kommt als Nachricht	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
-477	ja	Liste der Fragbaren	BERICHT_FIX11 K F18	behoben, nicht nachgemessen
-478	ja	Nachricht und Frage beim Abwerben	BERICHT_FIX11 K F8	behoben, nicht nachgemessen
+475	halb	halb	PlanenSeite.cs:30, PlanungMitkommen.cs:175, Hindernisse.cs:22	Fund B26
+476	ja	halb	PlanungsregelnZahlen.cs:20, Einladen.cs:72, PlanenSeite.cs:72-73,125	Fund C27
+477	ja	ja	PlanungMitkommen.cs:72,101	einzeln in Runde 2
+478	ja	ja	PlanungMitkommen.cs:60-61,107	einzeln in Runde 2
 479	ja	ja	PlanungMitkommen.cs:22-34 Gesundheit, Vertrauen, Antwort (Planungsregeln Antwort), Zeit und Geld; Spieler sagt selbst (Einladen.cs:88)	einzeln in Runde 2
 480	ja	ja	Antwort: Training auf Expedition nur für großes Ziel; ohne Grund nur Pro (Einladen.cs:56)	einzeln in Runde 2
 481	ja	entfällt (Probezahlen)	einladung_probe, Werte in einladung.json	einzeln in Runde 2, nicht neu gemessen
@@ -163,13 +163,13 @@ K	rechnet	spieler	nachweis	notiz
 493	ja	ja	was_vor verheimlichen oder Falsches, Lawine entscheidet er selbst (Lawine.cs:59), NachTourTricks nie für den Spieler	einzeln in Runde 2, Beschuldigen siehe B13
 494	ja	Personenseite nach Plan fragen	Beziehungen/Tricks.cs:144-176, Seiten/Karriere/PersonReden.cs:111	behoben (F4)
 495	fehlt	fehlt: Vorwurf wegen Flaschen, Essen, Zelt gibt es nicht	Beziehungen/Tricks.cs:237 (nur OpferBeschuldigen)	Fund N-VORWURF
-496	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
-497	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
-498	ja	entfällt	Beziehungen/Tricks.cs:32,66; BERICHT_FIX11 K F14	behoben
+496	ja	entfällt	Beziehungen/Tricks.cs:276-293	Fund C28
+497	ja	entfällt	Beziehungen/Tricks.cs:296-322, Ruhm/RuhmPrivat.cs:18-24	einzeln in Runde 2
+498	ja	entfällt	daten/erzaehlen.json trickst, Beziehungen/Tricks.cs:63-66	einzeln in Runde 2
 499	halb	Der Weg Gegen die Absprache (weitererzählen, zur Rede stellen) entsteht nie	MerkeTrick mit GegenDieAbsprache nur in kern.tests; Beziehungen/Tricks.cs:315-318; Text frage_zur_rede_gegendieabsprache nie erreichbar	Fund N-ABSPRACHE
 500	halb	Keine Warnung und Rückfrage vor dem Brechen einer Absprache am Berg	Seiten/Spiel/SpielwerteExpedition.cs:410 (Gipfelteam ohne Hinweis auf Versprochene); Leiten/ExpeditionMorgen.cs:248-257	Fund N-ABSPRACHE
 501	halb	Figur sagt ihre Meinung erst nach der Tat, mit Strafe	Beziehungen/Tricks.cs:72-76 (GegenDieArt); Knopf ohne Hinweis PersonReden.cs:57; Zweifel an fremder Auskunft vorhanden (Text berg_passt_nicht)	Fund N-MEINUNG
-502	ja	Personen-Seite: Wahr, Gelogen, Nach Berg, Antwortkarte mit sechs Wegen; Folgen in Zeitung	Seiten/Karriere/PersonReden.cs:50-57; Beziehungen/Tricks.cs:61,191,307; Ruhm/RuhmPrivat.cs:20	-
+502	ja	ja	Beziehungen/Tricks.cs:191-200, daten/erzaehlen.json erkannt_ab_abweichung 2	einzeln in Runde 2
 503	ja	ja	Beziehungen/Tricks.cs Beschuldige	
 504	ja	ja	FamilieSeite.cs Allein mit Offen niemand, Frauen, Männer, beide; mit Partner wirkt der Schalter nicht (Privatleben.cs:229)	einzeln in Runde 2
 505	ja	ja	kennenlernen.json 0,025 und Sympathie 6/2/-5; Treffen im Wochenplan mit Art (WocheSeite.cs Unternehmungen)	einzeln in Runde 2
@@ -216,8 +216,8 @@ K	rechnet	spieler	nachweis	notiz
 546	fehlt	fehlt: am Berg kein Knopf für die Frage	Seiten/Karriere/FamilieSeite.cs:37 ist der einzige Weg	Fund N-ANTRAG
 547	ja	ja	Haken mit Knopf, 75, Wille WillKind je Jahr, Ansprechen nach 2 Jahren (Privatleben.cs:394,435)	einzeln in Runde 2
 548	ja	ja	Knöpfe Vater bleibt zuhause und Mutter bleibt zuhause (Privatleben.cs:440-441)	einzeln in Runde 2
-549	ja	ja (Fragen besser leben, kaufen)	Beziehungen/Zuhause.cs:194-232	nur gelesen
-550	ja	ja (Worte des Partners)	Beziehungen/Zuhause.cs:194-232	nur gelesen
+549	ja	ja	daten/lebensstandard.json, GeldregelnHaushalt.cs:80-98, Privatleben.cs:282-291	einzeln in Runde 2
+550	halb	halb	GeldHaushalt.cs:312-320 (ohne sparen), Privatleben.cs:282-291	Fund C29
 551	halb	ja (Frage kaufen)	Beziehungen/Zuhause.cs:224-232; Planung/PlanungSaison.cs:77	Verdacht: nach Warten zählt das Geld bei der nächsten Tour nicht als Hausgeld
 552	ja	ja	trennung Punkt 45, frueher und spaeter je 5, treu 10, ehe_tiefer, Kinder 5	einzeln in Runde 2
 553	ja	ja	0,05 je Punkt bis 0,9, ohne Anlass ab 10 je Punkt 0,01	einzeln in Runde 2
@@ -258,8 +258,8 @@ K	rechnet	spieler	nachweis	notiz
 588	ja	entfällt	Wert/Leistung.cs Rekordart FreiRoute, RangRoute, Zeit	
 589	ja	ja	achttausender_zuschlag.json 50 und 200 Menschen	einzeln in Runde 2
 590	ja	ergibt sich am Berg	Ruhm/RuhmWertung.cs:145-178 Direttissima	behoben (F9), nicht nachgemessen
-591	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
-592	ja	ergibt sich am Berg	BERICHT_FIX11 K F9	behoben, nicht nachgemessen
+591	ja	ja	Wert/Tourwertung.cs:178-179,342-346, daten/linien.json 0.3; RuhmFundeTests grün	einzeln in Runde 2
+592	ja	ja	daten/ueberschreitungen_1963.json, Fern/Liniensucher.cs:72; AnfragenTests grün	einzeln in Runde 2
 593	ja	ja	rang zuschlag 1 bis 1,5, ab 6000 m, Rekord ab Rang 3	einzeln in Runde 2
 594	ja	entfällt	Wert/Leistung.cs Gipfelleistung.Frei, Stufenrechnung.Stelle	
 595	ja	entfällt	Wert/Wertregeln.cs:69 FreiJeBegehung, FreiBergMehr	
@@ -284,8 +284,8 @@ K	rechnet	spieler	nachweis	notiz
 614	ja	ja	Stufen 100/300/2000/5000, Film ab 2000, Legende benennt Schule, Straße, Hütte; Talkshow nur als Brief ohne Antwort	einzeln in Runde 2
 615	ja	ja	rueckgang für Ruhm gleich	einzeln in Runde 2
 616	ja	ja	Winterstufen gelten für alle	einzeln in Runde 2
-617	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85 (Tour und Überschreitung gemerkt); laut BERICHT_FIX11 F10 ergänzt	
-618	ja	kein Wahlbedarf, nur Anzeige	Karriere/Ruhm/RuhmChronik.cs:85,99-100 (Altersrekorde); laut BERICHT_FIX11 F21 ergänzt	
+617	ja	entfällt	Ruhm/RuhmChronik.cs:79-84	einzeln in Runde 2
+618	ja	entfällt	Ruhm/RuhmChronik.cs:85,99-104	einzeln in Runde 2
 619	halb	halb	Verschwunden und ferne Regel da (Fernlauf.cs:84), Seite zeigt nur Berg und Jahr, nicht wo zuletzt gesehen (PersonSeite.cs:140)	Fund C23
 620	ja	ja	verschollen.json 0,5/0,2, Nacht 0,2, Route 0,5/0,005, Gletscher 40 bis 90	einzeln in Runde 2
 621	ja	ja	RuhmGeschichte.cs Suchen und Berichtige, News Gefunden	einzeln in Runde 2
@@ -294,7 +294,7 @@ K	rechnet	spieler	nachweis	notiz
 624	nein	nein	Neue Routen benennt der Erste; Schalter für echte Routennamen fehlt (Einstellungen.cs nur Sprache, Einheiten, Anzeige)	Fund C24
 625	ja	ja	altes Ergebnis Anschluss, Haken aus der Chronik	einzeln in Runde 2
 626	ja	ja	Zeitung am Monatsende, Briefe sofort (RuhmNews.cs, RuhmPost.cs)	einzeln in Runde 2
-627	ja	News	BERICHT_FIX11 K F23	behoben, nicht nachgemessen
+627	ja	ja	Ruhm/RuhmNews.cs:21-30,62-82, RuhmKarriere.cs:82	einzeln in Runde 2
 628	ja	ja	eigene Ziele und Bekannte immer, Wiederholung nur bei großer Expedition (RuhmNews.cs:111)	einzeln in Runde 2
 629	ja	ja	Weltneuerungen immer rein	einzeln in Runde 2
 630	ja	ja	news Schwellen 25/100/500 und 100/300/3000	einzeln in Runde 2

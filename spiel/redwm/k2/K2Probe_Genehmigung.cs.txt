@@ -1,0 +1,47 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Karriere.Fix11;
+using MountainMaster.Tests.Seiten;
+
+namespace MountainMaster.Tests;
+
+public static class K2Sechs
+{
+    [Pruefung]
+    public static void K2_X9_Genehmigung_umbuchen()
+    {
+        int nr = 0;
+        using var t = new GanzeTour(9108, k =>
+        {
+            var (w, ich, fr) = Karrierestart.Welt(k, Berufe.Reich, 200000); var f = Karrierestart.Plane(w, ich, Karrierestart.Pumori, Fahrtart.Expedition, fr.Append(ich).ToArray()); nr = f.Nr;
+            Karriere.Expeditionen.Expeditionsprobe.Raeume(w); w.Verteiler.Schritt(() => w.Expeditionen.Beantrage(f.Nr)); if (w.Offen("expeditionen/antrag") is { } q) w.Fragen.Beantworte(q.Nr, 0);
+            for (int i = 0; i < 200 && !w.Expeditionen.DarfLos(f.Nr) && w.Heute < f.Abreise.AddDays(-14); i++) { w.Weiter(1); Karrierestart.Antworte(w); }
+            Console.WriteLine($"Genehmigung da: {w.Expeditionen.DarfLos(f.Nr)}, heute {w.Heute}, Abreise {f.Abreise}, Stand {f.Stand}");
+        }, Console.Out);
+        var k = t.Kern.Karrierewelt!; var fahrt = k.Fahrten.Finde(nr)!;
+        t.Zeig(Karriereseitennamen.Genehmigung); for (int i = 0; i < 5 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen");
+        var offen = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["knoepfe"]!.AsArray()).First(x => x!["text"]!.ToString() == "Open the trip"); t.Klick("knopf", ("id", offen!["id"]!.ToString())); for (int i = 0; i < 5 && t.Drueber == Karriereseitennamen.Frage; i++) t.Klick("schliessen");
+        K2Fuenf.Dump(t, "Fahrtseite vorher");
+        string Antrag() { var d = Karriere.Fix11.Innen.Feld<System.Collections.IDictionary>(k.Expeditionen, "_antrag"); if (!d.Contains(nr)) return "keiner"; var a = d[nr]!; return string.Join(" ", a.GetType().GetFields().Select(x => $"{x.Name}={x.GetValue(a)}")); }
+        Console.WriteLine("Antrag vorher: " + Antrag() + " Kosten: " + string.Join(", ", k.Geld.Kosten(fahrt.Leiter, fahrt.Ziel, fahrt.Art, fahrt.Leute.Count, fahrt.Abreise, 40).Posten.Select(x => x.ToString())));
+        for (int i = 1; i <= 26; i++)
+        {
+            int vorher = k.Geld.Konto(k.Spieler); var ab = fahrt.Abreise;
+            t.Klick("zeile_aendern", ("zeile", "ab"), ("richtung", 1));
+            if (t.Drueber is not null || k.Geld.Konto(k.Spieler) != vorher || i == 1)
+            {
+                Console.WriteLine($"Druck {i}: Abreise {ab} -> {fahrt.Abreise}, Konto {vorher} -> {k.Geld.Konto(k.Spieler)}, drueber {t.Drueber}, darf los {k.Expeditionen.DarfLos(nr)}");
+                if (t.Drueber is not null) { Console.WriteLine("  " + t.Werte.ToJsonString()[..Math.Min(700, t.Werte.ToJsonString().Length)]); break; }
+                if (i > 1) break;
+            }
+        }
+        Console.WriteLine("Antrag nachher: " + Antrag());
+        var g = k.Expeditionen.Genehmigung(fahrt.Leiter, fahrt.Ziel, fahrt.Abreise, fahrt.Leute.Count); Console.WriteLine($"Regel fuer das neue Datum: {g.Stand} Preis {g.Preis}; Zeile Erlaubnis: " + t.Werte["bloecke"]![0]!["zeilen"]!.AsArray()[4]!.ToJsonString());
+        for (int i = 0; i < 900 && fahrt.Stand is Fahrtstand.Geplant or Fahrtstand.Hinreise; i++) { k.Weiter(1); Karrierestart.Antworte(k); }
+        Console.WriteLine($"Danach: heute {k.Heute}, Stand {fahrt.Stand}, Abreise {fahrt.Abreise}, darf los {k.Expeditionen.DarfLos(nr)}; " + Antrag());
+        Console.WriteLine($"Ende: Abreise {fahrt.Abreise}, Konto {k.Geld.Konto(k.Spieler)}, darf los {k.Expeditionen.DarfLos(nr)}, Meldung " + t.Werte["meldung"]);
+    }
+}
