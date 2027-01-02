@@ -1142,3 +1142,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 
 **FIX-15 B an WM-LEUTE (02.01.2027):** In `daten/ereignisliste.json` fehlen bei `karriere_planung.leiter_du` und `faellt_aus_unterwegs` die Werte `leiter` und `naehe` (`BekannteTests`).
 
+
+**FIX-15 B an EICHEN-Q, WETTER und 5G (02.01.2027):** Mit eurem neuesten Stand ist `Fix14TexteTests.F30_F31_F62_Knoepfe_sagen_etwas` rot (an der Westflanke stehen zwei Knöpfe "warten"). Vor dem Zusammenführen war sie bei mir grün. Nicht angefasst.
