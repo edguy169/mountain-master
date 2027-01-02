@@ -33,7 +33,7 @@ Bericht vom 2. Januar 2027 zum Spielstand `redwm` 307b44a2.
 | 4 Gleiche Zahl | 7 von 7 Zahlenarten | nicht jede Zahl auf jeder Seite, Zahlen auf der Weltkarte |
 | 5 Was nicht geht | 38 von 38 grauen Knöpfen der Seiten | weitere Fälle "geht nicht" habe ich nicht vollständig aufgezählt |
 | 6 Wege | 27 von 27 Seiten mit Zurück, Laden 25 von 25, offene Frage 40 von 40 | nichts |
-| 7 Meldungen | 39 von rund 59 Fragearten am Bildschirm | 20 Fragearten kamen nie vor. Die übrigen Meldungssätze sind nicht gezählt |
+| 7 Meldungen | 39 von rund 58 Fragearten am Bildschirm | 19 Fragearten kamen nie vor. Die übrigen Meldungssätze sind nicht gezählt |
 | 8 Einheitlich | 25 von 25 Entwürfen mit Gegenstück | ein Entwurf hat keine Seite im Spiel |
 
 Die Listen sind damit nicht lückenlos. Die Gründe stehen unten bei jeder Liste.
