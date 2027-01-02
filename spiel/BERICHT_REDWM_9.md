@@ -4,13 +4,13 @@ Zwischenbericht vom 2. Januar 2027. Die Prüfung läuft noch. Stand des Spiels: 
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind zwanzig Fehler. Drei wiegen schwer.
+Bisher gefunden und nachgestellt sind dreiundzwanzig Fehler. Drei wiegen schwer.
 
 1. "Reise absagen" am Berg wirft einen aus der Karriere ins Hauptmenü. Was am Berg passiert ist, auch ein Tod, ist danach ungeschehen, auch wenn "Tod ist endgültig" eingestellt ist (F18).
 2. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis. Er sagt 0 M und bucht 795 M ab (F8).
 3. Vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
-Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17). Und wer etwas verkauft oder kündigt und dann beendet, verliert das ohne Rückfrage (F20).
+Dazu kommt: Beim Warten am Fuß des Bergs kann der Partner sterben, ohne dass das Spiel ein Wort sagt (F17). Und wer etwas verkauft oder kündigt und dann beendet, verliert das ohne Rückfrage (F20). Neu: Am Berg heißt die gebuchte Route anders als zuhause (F21), und die Meldung, dass Freunden etwas passiert ist, sagt nicht was (F23).
 
 Zu entscheiden: Nach "Load" steht man immer auf der Seite "Trip" oder "Home", nicht auf der Seite von vorher. Ich werte das nicht als Fehler und schlage vor, es so zu lassen.
 
@@ -174,6 +174,32 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Ursache:** `Seiten/Karriere/Blattseite.cs:72` meldet die Knöpfe nur als Auswahl an, nicht als Entscheidung. Nur Entscheidungen zählen als ungespeichert (`Seiten/SpielkernSeiten.cs`, `NachEntscheidung`).
 - **Wo noch:** vermutlich alle Knöpfe in den Kästen (Kaufen, Mieten, Anträge) und "Fahrt absagen" (`VorhabenSeite.cs:14`). Nachgestellt nur die drei. Mit endgültigem Tod wird nach dem Verkaufen nicht gleich gespeichert, "Quit" holt es nach.
 - **Vorschlag:** Jeder Knopf, der am Spielstand etwas ändert, zählt als Entscheidung.
+
+### F21, Art 9 und Einheitlich, Schwere B: Dieselbe Route heißt zuhause anders als am Berg
+- **Was der Spieler erlebt:** Gebucht ist "Eiger, Harlin Direttissima". Auf der Packliste und am Berg steht "Vaudrin-Route", ohne ein Wort dazu. Man glaubt, auf der falschen Route zu sein. Dazu ist "Vaudrin-Route" die deutsche Schreibweise im englischen Spiel.
+- **Nachstellen:** Karriere bis 2005 (`!karriere leben 2005`), Seite Reise, dann "Go to the mountain". Bilder `redwm9/bilder/F21_zuhause_harlin.jpg` und `F21_berg_vaudrin.jpg`.
+- **Erwartet:** überall derselbe Name, oder ein Satz, dass die Route hier nach dem Erstbegeher heißt.
+- **Bekommen:** 2 von 2 Karrieren: "Harlin Direttissima" wird am Berg "Vaudrin-Route", "American Direttissima" (1973, Aiguille du Dru) wird "Creswell Route". Im Spielstand steht am Berg weiter die gebuchte Route.
+- **Ursache:** so gelesen, nicht im Einzelnen nachgewiesen: Am Berg gilt der Name, den die Route in dieser Welt trägt (`Welt/Weltgeschichte.cs:42-52`), zuhause der Name aus den Büchern (`Seiten/Karriere/Blattseite.cs:125`, `Seiten/Spiel/SpielwerteZiel.cs:20`).
+- **Wo noch:** Reise, Startseite, Frage zum Mitkommen und Post von zuhause gegen Packliste, Bergseite und Bericht.
+- **Vorschlag:** Alle Seiten fragen denselben Namen ab, den dieser Welt.
+
+### F22, Art 7 (Anzeige), Schwere C: "Change the route" ist nur als Strich zu sehen
+- **Was der Spieler erlebt:** Nach dem Umkehren steht im Kasten "What now?" zweierlei nebeneinander. Vom letzten Knopf sieht man nur die Oberkante. Mit dem Mausrad kommt man hin, aber wer nur schaut, weiß nicht, dass es ihn gibt.
+- **Nachstellen:** am Berg losgehen, umkehren bis "Back where you started". Bild `redwm9/bilder/F22_knopf_halb.jpg` (1600x900, Englisch).
+- **Erwartet:** alle Knöpfe lesbar, Platz nach unten ist genug.
+- **Bekommen:** Kasten 266 hoch, Inhalt 296. Einmal gesehen.
+- **Wo noch:** jeder Kasten "What now?" mit langer fehlender Ausrüstung und zwei Spalten.
+- **Vorschlag:** den Kasten in diesem Fall höher machen.
+
+### F23, Art 21 (Meldung), Schwere B: "Something has happened to Fritz Haas." und sonst nichts
+- **Was der Spieler erlebt:** Oben steht eine Leiste mit dem Namen eines Freundes. Was passiert ist, ob er lebt und was man tun kann, steht nicht da. Die Leiste lässt sich nicht anklicken und bleibt auf jeder Seite stehen.
+- **Nachstellen:** Karriere `leben 2005`, nach der Eiger-Fahrt zuhause, 8. Juni 2005. Bild `redwm9/bilder/F23_etwas_passiert.jpg`.
+- **Erwartet:** was passiert ist und wohin man klicken kann.
+- **Bekommen:** nur "Something has happened to {name}." (zweimal, für zwei Leute). Auf Home, World, Climbers, Planning und in "Mail" steht nichts Weiteres dazu. Die Seite der Person selbst konnte ich nicht öffnen (Browser im Prüfaufbau aus Speichermangel abgestürzt).
+- **Ursache:** Text `karriere_zuhause.halt_unfallbeifreunden` nennt nur den Namen; ausgelöst u. a. in `Karriere/Leute/LeuteGesundheit.cs:31` und `:54`.
+- **Wo noch:** alle Anlässe, die "Unfall bei Freunden" melden.
+- **Vorschlag:** ein halber Satz mit dem, was war (gestürzt, verletzt, gestorben), und die Leiste führt zur Person.
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
