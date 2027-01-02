@@ -231,8 +231,10 @@ public sealed partial class Spielwerte
     /// <summary>Volle Stunden wie im Satz am Berg (P38).</summary>
     private static int Aufzeit(double uhr) => (((int)Math.Round(uhr, MidpointRounding.AwayFromZero) % 24) + 24) % 24;
     private string Nachsteigersatz(int wer) => T("seite.nachsteiger", ("wer", Rufname(wer)));
-    private string Gipfelsatz(Gipfelfrage f) => T(f.Los < 0 ? "seite.gipfeltag_abend" : "seite.gipfeltag", ("uhr", Fmt.Uhr(Aufzeit(f.Los))), ("um", Fmt.Uhr(Aufzeit(f.Umkehr))));
-    private IEnumerable<string> Gipfelantworten(Gipfelfrage f) => new[] { T("seite.gipfeltag_so"), T("seite.gipfeltag_frueher"), T("seite.gipfeltag_spaeter") }.Concat(f.Oben ? Array.Empty<string>() : new[] { T("seite.gipfeltag_zu_spaet_" + (int)Ex!.Spaet) });
+    private string Gipfelsatz(Gipfelfrage f) => !f.Leitet ? T("seite.gipfeltag_mit") : T(f.Los < 0 ? "seite.gipfeltag_abend" : "seite.gipfeltag", ("uhr", Fmt.Uhr(Aufzeit(f.Los))), ("um", Fmt.Uhr(Aufzeit(f.Umkehr))));
+    /// <summary>Welche Antworten es gibt, als Nummern für <see cref="Leiten.Expedition.AntworteGipfel"/>.</summary>
+    private static int[] Gipfelwahl(Gipfelfrage f) => new[] { 0, 1, 2, 3, 4 }.Where(w => w switch { 0 => true, 1 or 2 => f.Leitet, 3 => !f.Oben, _ => f.Reicht is not null }).ToArray();
+    private IEnumerable<string> Gipfelantworten(Gipfelfrage f) => Gipfelwahl(f).Select(w => T(w switch { 0 => "seite.gipfeltag_so", 1 => "seite.gipfeltag_frueher", 2 => "seite.gipfeltag_spaeter", 3 => "seite.gipfeltag_zu_spaet_" + (int)Ex!.Spaet, _ => "seite.gipfeltag_trotzdem_" + (f.Trotzdem ? 1 : 0) }));
     private string Seilsatz(int etappe) => T("seite.seil_schaden", ("lager", Satzlager(etappe)));
     private static string Mitmachtitel(Mitmachfrage f) => f.Grund switch { Mitmachgrund.Krank => "seite.mitmachen_krank", Mitmachgrund.Todesfall => "seite.mitmachen_tod", Mitmachgrund.NachVersuch => "seite.mitmachen_versuch", _ => "seite.mitmachen_vertrauen" };
     /// <summary>Weiter, unten bleiben, heimgehen. Wer leitet, kann nicht einfach unten bleiben.</summary>
@@ -594,7 +596,7 @@ public sealed partial class Spielwerte
         if (_t.Frage == Bitten && Bitte is { } um) return Bau(T("seite.bitten", ("name", Rufname(um.Von.Sprecher().Nummer))), Enumerable.Range(0, 3).Select(w => T("seite.bitten_" + w)));
         if (_t.Frage == Bittantwort) return Bau(T(_bittenJa ? "seite.bitten_erlaubt" : "seite.bitten_nein", ("name", _bittenWer)), new[] { T("seite.bitten_weiter") });
         if (_t.Frage == Leihen && Leihbitte is { } bitte) return Bau(Leihsatz(bitte), new[] { T("seite.leihen_so"), T("seite.leihen_ja"), T("seite.leihen_nein"), T("seite.leihen_wissen") });
-        if (_t.Frage == GipfelTag && Ex?.Gipfelfrage is { } g) return Bau(Gipfelsatz(g), Gipfelantworten(g));
+        if (_t.Frage == GipfelTag && Ex?.Gipfelfrage is { } g) { var gipfel = Bau(Gipfelsatz(g), Gipfelantworten(g)); if (g.Reicht is { } reicht) gipfel["gruende"] = Texteliste(new[] { T(reicht ? "seite.rueckweg_reicht" : "seite.rueckweg_knapp") }); return gipfel; }
         if (_t.Frage == NachsteigerDa && Ex?.Nachsteigerfrage is { } steigt) return Bau(Nachsteigersatz(steigt), Enumerable.Range(0, 3).Select(w => T("seite.nachsteiger_" + w)));
         if (_t.Frage == SeilDa && Ex?.Seilfrage is { } seil) return Bau(Seilsatz(seil), Enum.GetValues<Seilwahl>().Select(w => T("seite.seil_" + (int)w)));
         if (_t.Frage == NochDabei && Ex?.MitmachFrage is { } mf) return Bau(T(Mitmachtitel(mf)), Mitmachwege().Select(w => T("seite.mitmachen_" + (w == Mitmachen.GehtHeim ? Ex.Leiter == _t.Ich && mf.Grund == Mitmachgrund.Todesfall ? "schluss" : "heim" : w == Mitmachen.BleibtUnten ? mf.Grund == Mitmachgrund.NachVersuch ? "genug" : "bleibt" : mf.Grund == Mitmachgrund.NachVersuch ? "nochmal" : "weiter"))), T("seite.mitmachen_rat_" + (mf.Grund == Mitmachgrund.NachVersuch ? mf.Rat == Mitmachen.MachtMit ? "nochmal" : "genug" : mf.Rat >= Mitmachen.GehtHeim ? "heim" : mf.Rat == Mitmachen.BleibtUnten ? "unten" : "weiter")));
@@ -638,7 +640,7 @@ public sealed partial class Spielwerte
             case Bitten:
                 if (nr < 0 || Bitte is not { } wen) return NachFremden(); _bittenWer = Rufname(wen.Von.Sprecher().Nummer); _bittenJa = _kern.Gemeinschaft!.AntworteBitte(nr); return nr >= 2 ? NachFremden() : Frage(Bittantwort);
             case Bittantwort: return NachFremden();
-            case GipfelTag: if (nr < 0 || Ex is not { } gx) return Seitennamen.Expedition; gx.AntworteGipfel(nr); return nr == 0 ? NachTag() : Frage(GipfelTag);
+            case GipfelTag: if (nr < 0 || Ex is not { Gipfelfrage: { } gq } gx || nr >= Gipfelwahl(gq).Length) return Seitennamen.Expedition; gx.AntworteGipfel(Gipfelwahl(gq)[nr]); return nr == 0 ? NachTag() : Frage(GipfelTag);
             case NachsteigerDa: if (nr < 0 || Ex is not { } nx) return Seitennamen.Expedition; nx.AntworteNachsteiger(nr); return NachTag();
             case SeilDa: if (nr < 0 || Ex is not { } sx) return Seitennamen.Expedition; sx.AntworteSeil((Seilwahl)Math.Min(nr, 3)); return NachTag();
             case NochDabei: if (nr >= 0 && Ex is { } md && Mitmachwege().ElementAtOrDefault(nr) is var weg && nr < Mitmachwege().Count) md.AntworteMitmachen(weg); return nr < 0 || Ex is null ? Seitennamen.Expedition : NachTag();

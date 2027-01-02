@@ -336,4 +336,22 @@ public static class Fix15DTests
         Ist.Wahr(stuerze > 20, $"es wird gestürzt, {stuerze}");
         Ist.Wahr(helm > 0, $"der Helm leidet bei {helm} von {stuerze} Stürzen"); Ist.Wahr(haken > 0, $"die Sicherung leidet bei {haken} von {stuerze} Stürzen");
     }
+
+    /// <summary>V11: Wer selbst zum Gipfel geht, sieht seine Einschätzung zum Rückweg und darf trotzdem weiter (K359).</summary>
+    [Pruefung("gegend")]
+    public static void V11_Auch_der_Spieler_schaetzt_den_Rueckweg()
+    {
+        const System.Reflection.BindingFlags Alles = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+        using var t = Fix13BKnoepfeTests.Everest(3); var x = Ex(t);
+        var team = x.Da.Where(l => !l.Hochtraeger && l.M.Lebt).Take(3).ToList(); var ich = team.First(l => l.M.Spieler);
+        foreach (var l in x.Lager) Setze(l, "Steht", true); foreach (var l in team) { Setze(l, "Wo", x.Letztes); Setze(l.M.Koerper, "Energie", 6.0); }
+        Setze(x, "Angriff", new MountainMaster.Kern.Leiten.Gipfelangriff { Leute = team.Select(l => l.Nummer).ToArray(), Helfer = System.Array.Empty<int>(), Weg = System.Array.Empty<int>() });
+        var plane = typeof(MountainMaster.Kern.Leiten.Expedition).GetMethod("PlaneGipfel", Alles)!; var gut = typeof(MountainMaster.Kern.Leiten.Expedition).GetProperty("Gipfelwetter", Alles)!;
+        for (int tag = 0; tag < 60 && !(bool)gut.GetValue(x)!; tag++) Setze(x, "Heute", x.Heute.AddDays(1));
+        plane.Invoke(x, null);
+        var f = x.Gipfelfrage!; Ist.Wahr(f is not null && f.Reicht == false, "mit 6 von 100 an Kraft sieht er, dass es nicht reicht");
+        x.AntworteGipfel(4); Ist.Wahr(x.Gipfelfrage!.Trotzdem, "er darf es übergehen");
+        Setze(x, "Leiter", team.First(l => !l.M.Spieler).Nummer); plane.Invoke(x, null); var m = x.Gipfelfrage; Ist.Wahr(m is { Leitet: false, Reicht: false }, "auch wer nur mitgeht, sieht die Einschätzung");
+        void Setze(object o, string name, object? wert) { var typ = o.GetType(); if (typ.GetProperty(name, Alles) is { } p) p.SetValue(o, wert); else typ.GetField(name, Alles)!.SetValue(o, wert); }
+    }
 }

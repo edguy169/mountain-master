@@ -385,7 +385,7 @@ public sealed partial class Expedition
         if (Plan.Gipfelseile && !b.Schnell && LegtGipfelseile(t, b, los)) { foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) Schluss(false, Umkehrgrund.Unfall); else if (WartetOben(an, t, true)) Melde("berg.ruhetag", 15, Letztes, dazu: Nr(t)); else Schluss(false, Umkehrgrund.Kraft); return; }
         bool dunkel, geschlafen = false;
         // Jeder schätzt selbst, ob es für den Rückweg noch reicht, und kann sich irren. Der Irrtum ist so groß wie beim Leiter (P68), nur zählt hier sein Überleben (Konzept, Höhe: „Reicht es noch für den Rückweg?“)
-        var irrt = t.ToDictionary(x => x.Nummer, x => P.Lager.Irrtum(x.M.Koerper.Koennen(Faehigkeit.Ueberleben), _w.Uniform(-1, 1)));
+        var irrt = t.ToDictionary(x => x.Nummer, x => { double i = P.Lager.Irrtum(x.M.Koerper.Koennen(Faehigkeit.Ueberleben), _w.Uniform(-1, 1)); return x.M.Spieler && an.EigenIrrt is { } e ? e : i; });   // der Spieler hat schon am Morgen geschätzt
         // Vor dem Losgehen und auf halbem Weg reden sie, ob sie weitergehen
         for (int halb = 0; halb < 2; halb++)
         {
@@ -399,7 +399,7 @@ public sealed partial class Expedition
             if (halb == 1 && (geschlafen ? Berg.ObenSturm(Heute.AddDays(1), 6) : Berg.ObenSturm(Heute, los + hinauf / 2))) { Um(geschlafen ? 4 : los + hinauf / 2, Umkehrgrund.Wetter); return; }          // das Wetter schlägt um
             pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); if (pers.Length == 0) { Schluss(false, Umkehrgrund.Unfall); return; } double rest = halb == 0 ? hinauf : hinauf / 2;
             // Jeder schätzt selbst, ob es noch reicht: Auf den Rückweg kommt seine Reserve, bei Sturen die halbe. Wer sieht, dass es nicht reicht, dreht um, die anderen gehen weiter (Konzept, Höhe: „Reicht es noch für den Rückweg?“, EICHEN-E)
-            var knapp = pers.Where(p => Von(p.Nummer).M.Koerper.Energie < (Kosten(Von(p.Nummer), rest, hinunter, b) + EigeneReserve(p) * Kosten(Von(p.Nummer), 0, hinunter, b)) * irrt[p.Nummer]).Select(p => Von(p.Nummer)).ToArray();
+            var knapp = pers.Where(p => !(an.Trotzdem && Von(p.Nummer).M.Spieler) && Von(p.Nummer).M.Koerper.Energie < (Kosten(Von(p.Nummer), rest, hinunter, b) + EigeneReserve(p) * Kosten(Von(p.Nummer), 0, hinunter, b)) * irrt[p.Nummer]).Select(p => Von(p.Nummer)).ToArray();
             if (knapp.Length > 0 && knapp.Length < pers.Length)
             {
                 foreach (var x in knapp) { if (halb == 0) LegtFlaschenAb(x); else { Melde("berg.umkehr", los + hinauf / 2, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }).Mit(("grund", Umkehrgrund.Kraft), ("gipfeltag", true)); VomGipfel(x, b, hinunter * .6, los + hinauf / 2, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); } t.Remove(x); }
