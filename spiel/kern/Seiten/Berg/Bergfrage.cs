@@ -63,6 +63,13 @@ public sealed class Planlinie
     /// <summary>Höhenmeter, damit man eigene Linien auseinanderhält.</summary>
     public double Hoehenmeter { get; set; }
 
+    /// <summary>Andere Gipfel, über die sie geht, und ob sie gerade durch eine Wand führt. Nur beim Planen in der Karriere gemessen.</summary>
+    public string[] Weitere { get; set; } = Array.Empty<string>();
+    public bool Gerade { get; set; }
+    /// <summary>Die schwerste Stelle im Fels und im Eis.</summary>
+    public int Fels { get; set; }
+    public int Eis { get; set; }
+
     public bool Eigene => Route.Length == 0;
 }
 

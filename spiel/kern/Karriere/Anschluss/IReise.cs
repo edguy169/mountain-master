@@ -3,7 +3,8 @@ namespace MountainMaster.Kern.Karriere;
 /// <summary>Womit der Spieler fährt (P73, WM-BEHEBEN D). Leer heißt: wie vorgeschlagen.</summary>
 /// <param name="Hin">Die Kennung einer <see cref="Reisezeile"/>, ebenso <paramref name="Zurueck"/>.</param>
 /// <param name="Bergflug">Zum Berg fliegen oder zu Fuß gehen, null wie vorgeschlagen.</param>
-public sealed record Reisewahl(string Hin = "", string Zurueck = "", bool? Bergflug = null)
+/// <param name="Bleibt">Er fährt danach nicht heim, sondern bleibt erst einmal dort (P226). Nur wer leitet.</param>
+public sealed record Reisewahl(string Hin = "", string Zurueck = "", bool? Bergflug = null, bool Bleibt = false)
 {
     /// <summary>Im eigenen Auto andere mitnehmen, und vor der Nummer dessen, bei dem man mitfährt.</summary>
     public const string Mitnehmen = "mitnehmen", Mitfahren = "mit_";
@@ -34,7 +35,18 @@ public sealed record Bergwegzeile(bool Fliegt, string Nach, bool Hubschrauber, i
 /// <param name="AmBerg">Der Tag, an dem das ganze Team da ist.</param>
 /// <param name="Daheim">Der Morgen, an dem er wieder zuhause ist.</param>
 /// <param name="Kosten">Alles zusammen für ihn, mit dem übrigen Gepäck.</param>
-public sealed record Reiseauskunft(string Von, string Nach, IReadOnlyList<Reisezeile> Hin, IReadOnlyList<Reisezeile> Zurueck, IReadOnlyList<Bergwegzeile> Berg, DateOnly AmBerg, DateOnly Daheim, int Kosten);
+public sealed record Reiseauskunft(string Von, string Nach, IReadOnlyList<Reisezeile> Hin, IReadOnlyList<Reisezeile> Zurueck, IReadOnlyList<Bergwegzeile> Berg, DateOnly AmBerg, DateOnly Daheim, int Kosten)
+{
+    /// <summary>Wer seine Reise zahlt. Ist er es nicht selbst, kostet sie ihn nichts.</summary>
+    public Reisezahler Zahlt { get; init; }
+    /// <summary>Der Leiter hat gebucht, es gibt nichts zu wählen. Hin und zurück stehen nur die gebuchten Wege.</summary>
+    public bool Gebucht { get; init; }
+    /// <summary>Kann er danach dort bleiben, was er dort im Monat braucht, sonst 0.</summary>
+    public int BleibenImMonat { get; init; }
+    public bool Bleibt { get; init; }
+    /// <summary>Der Tag, an dem die Tour vorbei ist und er dort bleibt oder heimfährt.</summary>
+    public DateOnly Fort { get; init; }
+}
 
 /// <summary>Eine Fahrt, die man sich erst vorstellt, bevor sie im Fahrtenbuch steht.</summary>
 public sealed record Reiseentwurf(string Ziel, DateOnly Abreise, int Bergtage, IReadOnlyList<int> Leute, Fahrtart Art, Reisewahl Wahl);

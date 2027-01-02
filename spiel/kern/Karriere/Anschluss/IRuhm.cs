@@ -6,6 +6,17 @@ public enum Karrierestand : byte { Aktiv, Halbrente, Rente }
 /// <summary>Was in der Chronik steht (P211).</summary>
 public enum Chronikart : byte { Erstbesteigung, NeueRoute, ErsteImWinter, ErsterAllein, ErsteOhneFlasche, ErsteFrau, ErsterAusDemLand, Schnellste, Ueberschreitung, Direttissima, ErsteFrei, ErsterAlpinstil, Sammelziel, HoechsterPunkt, Juengster, Aeltester }
 
+/// <summary>Eine Tour, die es noch nicht gibt: Was wäre sie wert?</summary>
+/// <param name="NeueLinie">Eine Linie, die noch niemand gegangen ist.</param>
+/// <param name="Weitere">Andere Gipfel auf derselben Linie.</param>
+/// <param name="Gerade">Sie geht gerade durch die Wand.</param>
+public sealed record Tourfrage(string Ziel, string Route, DateOnly Gipfeltag, int Leute, bool Expedition = false, int Hochtraeger = 0, bool Flaschen = false, Kletterstil Stil = Kletterstil.Ueblich, bool NeueLinie = false, IReadOnlyList<string>? Weitere = null, bool Gerade = false, int Fels = 0, int Eis = 0, double Hoehenmeter = 0);
+/// <summary>Was eine Tour ungefähr bringt, wenn sie gelingt (P193, P316).</summary>
+/// <param name="Erste">Womit sie die Ersten wären.</param>
+/// <param name="SchonGemacht">Er hat diese Route schon, dann zählt sie nur mit einem neuen Rekord noch einmal.</param>
+/// <param name="WandOffen">Durch diese Wand führt noch keine gerade Linie.</param>
+public sealed record Tourwert(double Ansehen, double Ruhm, IReadOnlyList<Chronikart> Erste, bool SchonGemacht, bool WandOffen);
+
 /// <param name="Wer">Alle Beteiligten nach Nummer. Leer bei allem vor 1963 von Leuten, die nicht im Bestand stehen, dann steht der Name in <paramref name="Name"/>.</param>
 public sealed record Chronikeintrag(DateOnly Tag, Chronikart Art, string Ziel, string Route, IReadOnlyList<int> Wer, string Name = "")
 {
@@ -164,6 +175,8 @@ public interface IRuhm
 {
     // ---- Fragen ----
     /// <summary>Was die Szene von ihm hält, die letzten Jahre zählen mehr (P32, P316).</summary>
+    /// <summary>Was ihm diese Tour ungefähr bringt, nach dem, was man über den Berg weiß. Ändert nichts.</summary>
+    Tourwert? WasWaereEsWert(int wer, Tourfrage t) => null;
     double Ansehen(int wer);
     /// <summary>Wie bekannt er in der Öffentlichkeit ist (P33).</summary>
     double Ruhm(int wer);

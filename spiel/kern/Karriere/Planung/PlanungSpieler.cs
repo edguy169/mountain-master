@@ -14,7 +14,7 @@ public sealed partial class Planungsthema
         K.Fragen.BeiAntwort("planung/tour", (f, wahl) => { var l = f.Angabe.Split('\n'); if (wahl > l.Length) FahrHeim(K.Spieler); else if (wahl < l.Length && _kopf.ContainsKey(K.Spieler)) { if (Plane(K.Spieler, Lies(l[wahl])) is null) Merke(K.Heute.AddDays(1), "planung/vorschlag", K.Spieler); } else Merke(K.Heute.AddDays(60), "planung/vorschlag", K.Spieler); });
         K.Fragen.BeiAntwort("planung/weiter", (f, wahl) => { if (K.Fahrten.Finde((int)f.Zahl) is not { Stand: Fahrtstand.Rueckreise } alt) return; bool etwas = f.Angabe.Length > 0; if (wahl == (etwas ? 1 : 0)) { Bleibe(alt, K.Spieler); return; } if (!etwas || wahl != 0) { K.Zeit.WillHeim(alt); return; } var v = Lies(f.Angabe); if (BesteWahl(K.Spieler, v.Ziel, v.Route) is { } x) Weiter(alt, x, v.Ab, v.Tage, K.Spieler); });
         K.Fragen.BeiAntwort("planung/weiter_mit", (f, wahl) => { if (K.Fahrten.Finde((int)f.Zahl) is not { } alt) return; if (wahl == 1 && alt.Stand == Fahrtstand.Rueckreise) { Bleibe(alt, K.Spieler); return; } if (wahl == 2 && alt.Stand == Fahrtstand.Rueckreise) { K.Zeit.WillHeim(alt); return; } if (wahl != 0 || K.Fahrten.Finde(int.Parse(f.Angabe, System.Globalization.CultureInfo.InvariantCulture)) is not { Stand: Fahrtstand.Geplant } neu || !K.Fahrten.Dazu(neu, K.Spieler)) return; Teilnehmer(neu); SpartDieHeimreise(K.Spieler, alt, neu.Nr, neu.Ziel, neu.Abreise); });
-        Auf<BleibtDort>(m => { K.Zeit.BleibeBei(m.Wer, m.Fahrt.Ziel); if (!m.Fahrt.OhneHeimreise || m.Wer != m.Fahrt.Leiter) K.Geld.Bekomme(m.Wer, K.Zeit.Heimweg(m.Wer).Kosten, Einnahme.Zurueck);      // die Heimfahrt hat er vor der Reise schon bezahlt
+        Auf<BleibtDort>(m => { K.Zeit.BleibeBei(m.Wer, m.Fahrt.Ziel); if (K.Zeit.HeimfahrtGezahlt(m.Fahrt, m.Wer) is > 0 and var heim) K.Geld.Bekomme(m.Wer, heim, Einnahme.Zurueck);      // die Heimfahrt hat er vor der Reise schon bezahlt, außer jemand anders hat sie bezahlt
              Merke(m.Fahrt.Rueckkehr > K.Heute ? m.Fahrt.Rueckkehr : K.Heute, "planung/dort", m.Wer); if (SelbstDran(m.Wer)) Merke(K.Heute.AddDays(1), "planung/vorschlag", m.Wer); else DenktNach(m.Wer, 1); });
         VerbindeMeldungen();
         Faellig("planung/dort", v => WocheDort(v.Wer));
@@ -41,7 +41,7 @@ public sealed partial class Planungsthema
     /// <summary>Ein Text in einem Text. Er geht als Schlüssel mit und wird erst beim Zeigen zu Worten (REDWM 77).</summary>
     private static string T(TextRef t) => Ruhm.Ruhmtexte.Verpackt(t);
     private TextRef Zielname(Vorsatz v) => v.Berg.Length > 0 && R.Ziel(v.Nr).Suche.Berge.Length != 1 ? TextRef.Von("karriere_planung.ziel_mit_berg", ("ziel", T(Planungstexte.Ziel(v.Nr))), ("berg", K.Regeln.Berge[v.Berg].Name)) : Planungstexte.Ziel(v.Nr);
-    private string Routenname(string ziel, string route) => Route(ziel, route) is { Route.Name.Length: > 0 } r ? K.Regeln.Berge[ziel].Name + ", " + (K.Kern.Werte?.Routenname(r.Route.Id, K.Zeit.KarteVon(ziel)) is { Length: > 0 } n ? n : r.Route.Name) : K.Regeln.Berge[ziel].Name;
+    private string Routenname(string ziel, string route) => Route(ziel, route) is { Route.Name.Length: > 0 } r ? K.Regeln.Berge[ziel].Name + ", " + (K.Kern.Werte?.Routenname(r.Route.Id, K.Zeit.KarteVon(ziel)) is { Length: > 0 } n ? n : r.Route.Jahr < Startregeln.ErstesJahr ? K.Kern.Bergnamen.Menschen(r.Route.Name) : r.Route.Name) : K.Regeln.Berge[ziel].Name;
 
     // ---- Der Traum --------------------------------------------------------------------------------------------------------------------------------
 
@@ -82,6 +82,13 @@ public sealed partial class Planungsthema
         if (k.Traum is { } t && R.Ziel(t.Nr) is { Suche.AmBerg: true } z && TrautSichDran(wer, k, t, z, w)) Dazu(Traumrouten(wer, k, t, z, w), Vorhabenart.Traum, 1, R.VorausJahre * 365); Dazu(Projekte(wer, k, w), Vorhabenart.Projekt, 1, R.VorausJahre * 365); Dazu(Tourziele(wer, k, w, kraft).Take(12).ToArray(), Vorhabenart.Tour, hoechstens, R.NeuNachdenken); return aus;
     }
 
+    public TextRef WarumVorschlag(int wer, Tourvorschlag v)
+    {
+        string s = v.Art switch { Vorhabenart.Traum => "traum", Vorhabenart.Projekt => "projekt", Vorhabenart.Erkundung => "erkundung", _ => "" }; if (s.Length == 0 && _kopf.TryGetValue(wer, out var k))
+            s = k.Merkliste.Any(m => m.Ziel == v.Ziel) ? "merkliste" : k.Kleine.Any(z => z.Berg == v.Ziel) ? "ziel" : WasSagtEr(wer, wer, v.Ziel, v.Route, v.Ab, v.Ab.AddDays(v.Tage), Art(R.Berg(v.Ziel)), v.Mit.Count + 1, false) is { Ja: true, Grund: Jagrund.Mag } ? "mag" : K.Zeit.IstHausberg(wer, v.Ziel) ? "nah" : "";
+        return TextRef.Von("karriere_planung.warum_" + (s.Length == 0 ? "passt" : s));
+    }
+
     public void SchlagVor(int wer)
     {
         // Im Staatskader schlägt niemand etwas vor, der Staat setzt an (P187)
@@ -93,7 +100,7 @@ public sealed partial class Planungsthema
 
     public Fahrt? Plane(int wer, Tourvorschlag t, bool ohneHeimreise = false)
     {
-        if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || t.Ab < K.Heute || R.Finde(t.Ziel) is not { } b) return null; if (K.Expeditionen.StaatPlant(wer) && !K.Zeit.IstHausberg(wer, t.Ziel)) { if (SelbstDran(wer)) K.Halte(Anhaltegrund.Termin, 0, TextRef.Von("karriere_expeditionen.staat_plant")); return null; } var r = K.Zeit.Reise(wer, t.Ziel, t.Ab); var bis = t.Ab.AddDays(r.TageHin + t.Tage + r.TageZurueck);
+        if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || t.Ab < K.Heute || R.Finde(t.Ziel) is not { } b) return null; if (K.Expeditionen.DarfSelbstPlanen(wer, t.Ziel) is { } verbot) { if (SelbstDran(wer)) K.Halte(Anhaltegrund.Termin, 0, verbot); return null; } var r = K.Zeit.Reise(wer, t.Ziel, t.Ab); var bis = t.Ab.AddDays(r.TageHin + t.Tage + r.TageZurueck);
         // Beim Fragen hört man die Antwort. Wer Nein sagt, fährt nicht mit
         int hoechstens = K.Expeditionen.HoechstensLeute(wer, t.Ziel, t.Ab); var team = new List<int> { wer }; foreach (int x in t.Mit.Distinct()) { if (x == wer || !K.Bestand.Lebt(x)) continue; if (team.Count >= hoechstens) { if (SelbstDran(wer)) K.Beziehungen.Notiere(0, TextRef.Von("karriere_planung.team_voll", ("ziel", b.Info.Name), ("zahl", hoechstens))); break; } var m = WasSagtEr(x, wer, t.Ziel, t.Route, t.Ab, bis, Art(b), t.Mit.Count + 1, true); if (m.Ja) team.Add(x); SagtObErMitkommt(wer, x, t.Ziel, m); Melde(m.Ja ? new Zugesagt(x, wer, t.Ziel) : new Abgesagt(x, wer, t.Ziel, m.Nein)); }
         var e = K.Fahrten.Plane(new Fahrtplan(Kennung, Art(b), t.Ziel, t.Route, wer, team, t.Ab, Math.Max(1, t.Tage)) { OhneHeimreise = ohneHeimreise }); if (e.Fahrt is not { } f) return null; Notiere(f, 0, t.Art); Beitraege(f); return f;
@@ -115,9 +122,9 @@ public sealed partial class Planungsthema
     /// <summary>Weiterziehen, bleiben oder heimfahren (P226). In der Nähe ohne ein Ziel gibt es nichts zu fragen.</summary>
     private void FrageWeiter(Fahrt f, (Routenwahl Wahl, DateOnly Ab, int Tage, int Kosten)? was)
     {
-        int ich = K.Spieler; if (f.OhneHeimreise && f.Leiter == ich && was is null) { Bleibe(f, ich); return; } bool fremd = !R.Berg(f.Ziel).Info.Laender.Contains(Landname(ich)); if (was is null && !fremd) return; int leben = (int)R.UnterwegsImMonat(R.Berg(f.Ziel).Info.Laender[0], K.Heute.Year);
+        int ich = K.Spieler; if (ImKader(ich)) return; if (f.OhneHeimreise && f.Leiter == ich && was is null) { Bleibe(f, ich); return; } int leben = (int)R.UnterwegsImMonat(R.Berg(f.Ziel).Info.Laender[0], K.Heute.Year);
         var bleiben = TextRef.Von("karriere_planung.weiter_bleiben", ("kosten", leben)); var heim = TextRef.Von("karriere_planung.weiter_nein"); int sonst = f.OhneHeimreise && f.Leiter == ich ? 0 : 1;
-        if (was is not var (x, ab, tage, kosten)) { K.Fragen.Stelle("planung/weiter", TextRef.Von("karriere_planung.frage_bleiben"), new[] { bleiben, heim }, sonst, sonst, K.Heute.AddDays(3), 0, f.Nr); return; }
+        if (was is not var (x, ab, tage, kosten)) { K.Fragen.Stelle("planung/weiter", K.Zeit.HeimUebersMeer(f.Ziel) is { } schiff ? TextRef.Von("karriere_planung.frage_bleiben_meer", ("kosten", schiff)) : TextRef.Von("karriere_planung.frage_bleiben"), new[] { bleiben, heim }, sonst, sonst, K.Heute.AddDays(3), 0, f.Nr); return; }
         K.Fragen.Stelle("planung/weiter", TextRef.Von("karriere_planung.frage_weiter", ("tour", Routenname(x.Berg.Id, x.Route)), ("tage", tage), ("kosten", kosten)), new[] { TextRef.Von("karriere_planung.weiter_ja"), bleiben, heim }, 0, sonst + 1, Datum(Math.Max(HeuteNr, Math.Min(Tag(ab) - 1, HeuteNr + 3))), 0, f.Nr, Schreibe(new Tourvorschlag(Vorhabenart.Tour, x.Berg.Id, x.Route, ab, tage, kosten, Array.Empty<int>())));
     }
     private void FrageObMitWeiter(Fahrt alt, Fahrt neu)
@@ -128,12 +135,15 @@ public sealed partial class Planungsthema
 
     // ---- Dort bleiben (P226, Anfrage 65) ----------------------------------------------------------------------------------------------------------------
 
+    public int LebenDort(string ziel) => (int)R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], K.Heute.Year);
     private void Bleibe(Fahrt f, int wer) { if (f.Stand == Fahrtstand.Rueckreise) K.Fahrten.BleibtDort(f, wer); }
     /// <summary>Eine Woche in der Fremde: ein Zimmer und sparsames Leben, und wer einen Job hat, fehlt weiter unbezahlt. Ist das Geld weg, fährt er heim.</summary>
     private void WocheDort(int wer)
     {
         string ziel = K.Zeit.WohntBei(wer); if (ziel.Length == 0 || !K.Bestand.Lebt(wer)) return; Merke(K.Heute.AddDays(7), "planung/dort", wer); if (K.Fahrten.Laufende(wer) is not null) return;
-        K.Geld.Muss(wer, (int)Math.Round(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], K.Heute.Year) * 7 / 30.4), Zahlgrund.Wohnen); K.Geld.NimmFrei(wer, K.Heute, K.Heute.AddDays(6)); if (K.Geld.Konto(wer) <= 0) { FahrHeim(wer); return; }
+        int vorher = K.Geld.Konto(wer), imMonat = LebenDort(ziel); K.Geld.Muss(wer, (int)Math.Round(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], K.Heute.Year) * 7 / 30.4), Zahlgrund.Wohnen); K.Geld.NimmFrei(wer, K.Heute, K.Heute.AddDays(6)); if (K.Geld.Konto(wer) <= 0) { if (SelbstDran(wer)) K.Halte(Anhaltegrund.GeldAus, wer, TextRef.Von("karriere_planung.geld_weg_heim")); FahrHeim(wer); return; }
+        // Über das Meer kann er nicht trampen, davor warnt die Figur, solange das Geld noch für die Heimreise und einen Monat reicht (P226)
+        if (SelbstDran(wer) && K.Zeit.HeimUebersMeer(ziel) is { } heim && vorher >= heim + imMonat && K.Geld.Konto(wer) < heim + imMonat) K.Halte(Anhaltegrund.GeldAus, wer, TextRef.Von("karriere_planung.geld_knapp_meer", ("kosten", heim)));
         // Die anderen bleiben nur, solange sie noch können, das Geld reicht und sie etwas in der Gegend vorhaben. Hat er sich nach einer Woche nichts ausgesucht, geht er heim
         if (SelbstDran(wer) || !_kopf.TryGetValue(wer, out var k)) return; var plan = K.Fahrten.Naechste(wer); if (plan is null && k.Plaene.Count == 0 || !BleibtGern(wer, k, ziel)) FahrHeim(wer);
     }

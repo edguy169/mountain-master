@@ -9,6 +9,9 @@ namespace MountainMaster.Kern.Leiten;
 /// <summary>Was die Gruppe an einem Tag unterwegs tut.</summary>
 public enum Marschtag : byte { Gehen, Ruhen, ZweiEtappen }
 
+/// <summary>Warum zwei Etappen an einem Tag gerade nicht gehen.</summary>
+public enum Zweietappen : byte { Geht, Gestern, ZuHoch, ZuKurz }
+
 /// <summary>Was unterwegs passieren kann (P171).</summary>
 public enum Marschereignis : byte { Streik, WegKaputt, SturmAmPass, Krank, Kopfweh, LastWeg, BleibtZurueck, WiederDa, ZumArzt, Verunglueckt, Gestorben, EssenAus, Angekommen, AufTier }
 
@@ -98,7 +101,9 @@ public sealed class Marsch
         if (Gehtage <= 0 && Wartetage <= 0) Angekommen = true;
     }
     /// <summary>Verteilt die Pausen gleichmäßig auf das Stück über 3.000 m, unten braucht sie niemand.</summary>
-    public void SetzeRuhetage(int zahl) { Ruhetage.Clear(); double ab = Weg.Hoehe <= Weg.StartHoehe ? 0 : Math.Clamp((3000 - Weg.StartHoehe) / (Weg.Hoehe - Weg.StartHoehe), 0, 1) * Geplant; for (int i = 0; i < zahl; i++) Ruhetage.Add(ab + (Geplant - ab) * (i + 1) / (zahl + 1)); }
+    public void SetzeRuhetage(int zahl) { Ruhetage.Clear(); double ab = Math.Max(Fort, Weg.Hoehe <= Weg.StartHoehe ? 0 : Math.Clamp((3000 - Weg.StartHoehe) / (Weg.Hoehe - Weg.StartHoehe), 0, 1) * Geplant), bis = Math.Max(ab, Geplant); for (int i = 0; i < zahl; i++) Ruhetage.Add(ab + (bis - ab) * (i + 1) / (zahl + 1)); }
+    /// <summary>Ob die Gruppe morgen zwei Etappen gehen kann: höchstens jeden zweiten Tag, nur unter 4.000 m und nur, wenn der Weg noch so lang ist (P171).</summary>
+    public Zweietappen ZweiEtappen => Wartetage > 0 || Gehtage - Fort < 2 ? Zweietappen.ZuKurz : _gestern2 ? Zweietappen.Gestern : Hoehe(Fort + 2) >= R.ZweiEtappenUnter ? Zweietappen.ZuHoch : Zweietappen.Geht;
 
     // ---- Nachsehen ----------------------------------------------------------------------------------------------------------------------------------
 

@@ -137,6 +137,10 @@ public interface IPlanung
     /// <summary>Plant eine Tour so wie vorgeschlagen und fragt die Leute. Der Spieler darf alles planen, auch wovon seine Figur abrät. Gibt die Fahrt oder nichts, wenn schon er selbst nicht kann.</summary>
     /// <param name="ohneHeimreise">Danach bleibt er erst einmal dort (P226).</param>
     Fahrt? Plane(int wer, Tourvorschlag t, bool ohneHeimreise = false) => null;
+    /// <summary>Warum seine Figur gerade das vorschlägt, in einem kurzen Satz.</summary>
+    TextRef WarumVorschlag(int wer, Tourvorschlag v) => TextRef.Von("karriere_planung.warum_passt");
+    /// <summary>Was Zimmer, Essen und Leben bei diesem Berg im Monat kosten (P226).</summary>
+    int LebenDort(string ziel) => 0;
     /// <summary>Bitte: Wer nach einer Tour dort geblieben ist, fährt jetzt heim.</summary>
     void FahrHeim(int wer) { }
     /// <summary>

@@ -29,16 +29,20 @@ public sealed class AnreiseSeite : Blattseite
 
     private IEnumerable<Block> Wahl(Reiseauskunft q)
     {
-        if (q.Hin.Count > 0) yield return new Block("hin", T("karriere_anreise.hin"), "links", false, q.Hin.Select(z => Zeile("hin_", z, () => Nimm(w => w with { Hin = z.Id }))).ToArray());
-        if (q.Berg.Count > 0) yield return new Block("berg", T("karriere_anreise.berg"), "links", false, q.Berg.Select(Bergzeile).ToArray());
-        if (q.Zurueck.Count > 0) yield return new Block("zurueck", T("karriere_anreise.zurueck"), q.Hin.Count > 0 ? "rechts" : "links", false, q.Zurueck.Select(z => Zeile("zurueck_", z, () => Nimm(w => w with { Zurueck = z.Id }))).ToArray());
+        if (q.Hin.Count > 0) yield return new Block("hin", T("karriere_anreise.hin"), "links", false, q.Hin.Select(z => q.Gebucht ? Fest(z) : Zeile("hin_", z, () => Nimm(w => w with { Hin = z.Id }))).ToArray());
+        if (q.Berg.Count > 0) yield return new Block("berg", T("karriere_anreise.berg"), "links", false, q.Berg.Where(b => b.An || !q.Gebucht).Select(b => Bergzeile(b, q.Gebucht)).ToArray());
+        if (q.Zurueck.Count > 0) yield return new Block("zurueck", T("karriere_anreise.zurueck"), q.Hin.Count > 0 ? "rechts" : "links", false, q.Zurueck.Select(z => q.Gebucht ? Fest(z) : Zeile("zurueck_", z, () => Nimm(w => w with { Zurueck = z.Id, Bleibt = false }))).Concat(Bleiben(q)).ToArray());
         yield return new Block("ergebnis", T("karriere_anreise.ergebnis"), "rechts", true, Ergebnis(q).ToArray());
     }
 
+    /// <summary>Danach nicht heimfahren, sondern erst einmal dort leben (P226).</summary>
+    private IEnumerable<Blattzeile> Bleiben(Reiseauskunft q) { if (q.BleibenImMonat > 0) { string name = T("karriere_anreise.bleiben"); yield return new(name, T("karriere_anreise.im_monat", ("m", M(q.BleibenImMonat))), "") { Unten = "", Klick = new Knopf("zurueck_bleiben", name, () => { Nimm(w => w with { Bleibt = true }); return null; }) { An = q.Bleibt } }; } }
+
     private IEnumerable<Blattzeile> Ergebnis(Reiseauskunft q)
     {
-        var f = Die; var ab = Plant ? A.Plan.Ab : f!.Abreise; bool los = f is { Laeuft: true }; if (!los) yield return new(T("karriere_tour.abreise"), F.Tag(ab)); if (f is not { Stand: Fahrtstand.Rueckreise or Fahrtstand.AmBerg }) yield return new(T("karriere_anreise.am_berg"), F.Tag(q.AmBerg)); yield return new(T("karriere_reise.daheim_am"), F.Tag(q.Daheim));
-        if (!los) { yield return new(T("karriere_anreise.kosten"), M(q.Kosten)); if (Plant) { var u = K.Geld.Urlaub(K.Spieler, ab, q.Daheim.AddDays(-1)); if (u.VerlorenerLohn > 0) yield return new(T("karriere_tour.urlaub"), T("karriere_tour.urlaub_lohn", ("m", M(u.VerlorenerLohn)))); } }
+        var f = Die; var ab = Plant ? A.Plan.Ab : f!.Abreise; bool los = f is { Laeuft: true }; if (!los) yield return new(T("karriere_tour.abreise"), F.Tag(ab)); if (f is not { Stand: Fahrtstand.Rueckreise or Fahrtstand.AmBerg }) yield return new(T("karriere_anreise.am_berg"), F.Tag(q.AmBerg)); yield return q.Bleibt ? new(T("karriere_anreise.bleibt_ab"), F.Tag(q.Fort)) : new(T("karriere_reise.daheim_am"), F.Tag(q.Daheim));
+        if (q.Zahlt != Reisezahler.Selbst) yield return new(T("karriere_anreise.zahlt"), Zahler(q)); if (q.Gebucht && f is { } g) yield return new(T("karriere_anreise.bucht"), NameVon(g.Leiter)); if (q.Gebucht) yield break;
+        if (!los) { if (q.Zahlt == Reisezahler.Selbst) yield return new(T("karriere_anreise.kosten"), M(q.Kosten)); if (Plant) { var u = K.Geld.Urlaub(K.Spieler, ab, q.Daheim.AddDays(-1)); if (u.VerlorenerLohn > 0) yield return new(T("karriere_tour.urlaub"), T("karriere_tour.urlaub_lohn", ("m", M(u.VerlorenerLohn)))); } }
         else if (q.Daheim > f!.BergBis.AddDays(1) && K.Geld.Urlaub(K.Spieler, f.Rueckkehr, q.Daheim.AddDays(-1)) is { VerlorenerLohn: > 0 } mehr) yield return new(T("karriere_tour.urlaub"), T("karriere_tour.urlaub_lohn", ("m", M(mehr.VerlorenerLohn))), "achtung");
         yield return new(T("karriere_zuhause.konto"), M(K.Geld.Konto(K.Spieler)));
     }
@@ -52,20 +56,23 @@ public sealed class AnreiseSeite : Blattseite
 
     // ---- Die Zeilen --------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Schon gebucht: Es steht nur da, womit, wie lange und wie viel Gepäck.</summary>
+    private Blattzeile Fest(Reisezeile z) => new(Womit(z), Dauer(z.Dauer) + ", " + T("karriere_anreise.frei", ("kg", F.Gewicht(Math.Floor(z.FreiKg))))) { Unten = Haefen(z) };
+    private string Haefen(Reisezeile z) => z.Hafen.Length == 0 ? "" : T("karriere_anreise.haefen", ("von", Ort(z.Hafen)), ("nach", Ort(z.Zielhafen)));
+    private string Womit(Reisezeile z) => z.Id == Reisewahl.Mitnehmen ? T("karriere_anreise.mitnehmen", ("namen", Namen(z.Mit!))) : z.Fahrer == 0 ? T("karriere_anreise.art_" + z.Art.ToString().ToLowerInvariant()) : z.Mit!.Any(w => w != z.Fahrer) ? T("karriere_anreise.mitfahren_mit", ("name", NameVon(z.Fahrer)), ("namen", Namen(z.Mit!.Where(w => w != z.Fahrer)))) : T("karriere_anreise.mitfahren", ("name", NameVon(z.Fahrer)));
     private Blattzeile Zeile(string vor, Reisezeile z, Action nimm)
     {
-        string name = z.Id == Reisewahl.Mitnehmen ? T("karriere_anreise.mitnehmen", ("namen", Namen(z.Mit!))) : z.Fahrer == 0 ? T("karriere_anreise.art_" + z.Art.ToString().ToLowerInvariant()) : z.Mit!.Any(w => w != z.Fahrer) ? T("karriere_anreise.mitfahren_mit", ("name", NameVon(z.Fahrer)), ("namen", Namen(z.Mit!.Where(w => w != z.Fahrer)))) : T("karriere_anreise.mitfahren", ("name", NameVon(z.Fahrer)));
-        string grund = Grund(z); bool gibtEs = z.Da != default; string wert = gibtEs ? T("karriere_anreise.wert", ("m", z.Preis == 0 ? T("karriere_anreise.umsonst") : M(z.Preis)), ("tage", Dauer(z.Dauer)), ("kg", F.Gewicht(Math.Floor(z.FreiKg)))) : ""; if (z.GepaeckM > 0) wert += ", " + T("karriere_anreise.uebrig", ("m", M(z.GepaeckM)));
-        return new(name, wert, "") { Unten = z.Vorschlag && grund.Length == 0 ? T("karriere_anreise.vorschlag") : "", Klick = new Knopf(vor + z.Id, name, () => { nimm(); return null; }, grund) { An = z.An } };
+        string name = Womit(z), grund = Grund(z); bool gibtEs = z.Da != default; string wert = gibtEs ? T("karriere_anreise.wert", ("m", z.Preis == 0 ? T("karriere_anreise.umsonst") : M(z.Preis)), ("tage", Dauer(z.Dauer)), ("kg", F.Gewicht(Math.Floor(z.FreiKg)))) : ""; if (z.GepaeckM > 0) wert += ", " + T("karriere_anreise.uebrig", ("m", M(z.GepaeckM)));
+        return new(name, wert, "") { Unten = grund.Length > 0 ? "" : string.Join(", ", new[] { z.Vorschlag ? T("karriere_anreise.vorschlag") : "", Haefen(z) }.Where(s => s.Length > 0)), Klick = new Knopf(vor + z.Id, name, () => { nimm(); return null; }, grund) { An = z.An } };
     }
     private string Dauer(double tage) => tage <= 0 ? T("karriere_anreise.gleich") : tage == .5 ? T("karriere_anreise.halber") : tage == 1 ? Tage(1) : T("karriere_anreise.tage", ("zahl", F.Zahl(tage, tage == Math.Floor(tage) ? 0 : 1)));
     private string Grund(Reisezeile z) => z.Grund switch
     {
         Reisegrund.Geht => "", Reisegrund.ZuSpaet => T("karriere_anreise.grund_zuspaet", ("tag", F.TagMonat(z.Da)), ("tage", Tage(z.Tage))), Reisegrund.TeamKannNicht => T("karriere_anreise.grund_teamkannnicht", ("name", NameVon(z.Wer)), ("tag", F.TagMonat(z.Da))), _ => T("karriere_anreise.grund_" + z.Grund.ToString().ToLowerInvariant()),
     };
-    private Blattzeile Bergzeile(Bergwegzeile b)
+    private Blattzeile Bergzeile(Bergwegzeile b, bool fest)
     {
-        string name = T(!b.Fliegt ? "karriere_anreise.zu_fuss" : b.Hubschrauber ? "karriere_anreise.flug_lager" : "karriere_anreise.flug"), wert = b.Gehtage > 0 ? T("karriere_anreise.gehtage", ("tage", Tage((int)Math.Ceiling(b.Gehtage)))) : T("karriere_anreise.ohne_gehen"); if (b.Fliegt) wert = T("karriere_anreise.hin_zurueck", ("m", M(b.Preis))) + ", " + wert + ", " + T("karriere_anreise.frei", ("kg", F.Gewicht(Math.Floor(b.FreiKg))));
+        string name = T(!b.Fliegt ? "karriere_anreise.zu_fuss" : b.Hubschrauber ? "karriere_anreise.flug_lager" : b.Nach.StartsWith("Landung", StringComparison.Ordinal) ? "karriere_anreise.flug" : "karriere_anreise.flug_nach", ("ort", Ort(b.Nach))), wert = b.Gehtage > 0 ? T("karriere_anreise.gehtage", ("tage", Tage((int)Math.Ceiling(b.Gehtage)))) : T("karriere_anreise.ohne_gehen"); if (b.Fliegt) wert = (fest ? "" : T("karriere_anreise.hin_zurueck", ("m", M(b.Preis))) + ", ") + wert + ", " + T("karriere_anreise.frei", ("kg", F.Gewicht(Math.Floor(b.FreiKg)))); if (fest) return new(name, wert);
         string grund = b.Grund == Reisegrund.Geht ? "" : b.Grund == Reisegrund.NurLeiter && Die is { } f ? T("karriere_fahrt.nur_leiter", ("name", NameVon(f.Leiter))) : T("karriere_anreise.grund_" + b.Grund.ToString().ToLowerInvariant());
         return new(name, wert, "") { Unten = b.Fliegt && b.Hubschrauber ? T("karriere_anreise.hoehe") : b.Vorschlag && grund.Length == 0 ? T("karriere_anreise.vorschlag") : "", Klick = new Knopf(b.Fliegt ? "berg_flug" : "berg_fuss", name, () => { Nimm(w => w with { Bergflug = b.Fliegt }); return null; }, grund) { An = b.An } };
     }

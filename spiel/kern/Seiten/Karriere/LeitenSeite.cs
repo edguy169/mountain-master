@@ -53,7 +53,7 @@ public sealed class LeitenSeite : Lebensseite
 
     private Block Material(Fahrt f)
     {
-        var m = K.Expeditionen.Material(f.Nr); string ort = K.Expeditionen.Startort(f.Ziel); var weg = Fussweg(f); var reise = K.Zeit.Reise(Ich, f.Ziel, f.Abreise); var z = new List<Blattzeile>();
+        var m = K.Expeditionen.Material(f.Nr); string ort = Ort(K.Expeditionen.Startort(f.Ziel)); var weg = Fussweg(f); var reise = K.Zeit.Reise(Ich, f.Ziel, f.Abreise); var z = new List<Blattzeile>();
         if (m.Dort > 0) z.Add(new(T("karriere_leiten.dort", ("ort", ort)), F.Gewicht(m.Dort), "ok")); if (m.Daheim > 0) z.Add(new(T("karriere_leiten.daheim"), F.Gewicht(m.Daheim), "ok")); if (m.Fehlt >= 1) z.Add(new(T("karriere_leiten.noch"), F.Gewicht(m.Fehlt)));
         if (K.Expeditionen.Fristen(f.Nr).FirstOrDefault(x => x.Art == Fristart.Material) is { Erledigt: false } frist) z.Add(new(T("karriere_leiten.schicken"), T("karriere_leiten.bis", ("tag", F.TagMonat(frist.Bis))), frist.Bis <= K.Heute.AddDays(30) ? "achtung" : ""));
         z.Add(new(T("karriere_leiten.reise", ("ort", ort)), T("karriere_leiten.reise_wert", ("tage", Tage(reise.TageHin)), ("m", M(reise.Kosten))), "", K.Zeit.Reisewege(f) is null ? Array.Empty<Knopf>() : new[] { Zu("anreise", T("karriere_anreise.waehlen"), Karriereseitennamen.Anreise, () => A.Anreise = f.Nr) })); if (weg.Gehtage >= 1) z.Add(new(T("karriere_fahrt.anmarsch"), weg.Ruhetage > 0 ? T("karriere_leiten.marsch", ("tage", Tage((int)Math.Ceiling(weg.Gehtage))), ("ruhe", weg.Ruhetage)) : Tage((int)Math.Ceiling(weg.Gehtage))));

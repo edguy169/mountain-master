@@ -213,7 +213,7 @@ public sealed partial class Planungsthema
         foreach (var b in MitBlatt)
         {
             if (b.Expedition && (b.Id == f.Ziel || DiesesJahrDort(wer, b.Id, ab.Year))) continue;      // war die Zeit um, fahren sie heim und kommen frühestens im nächsten Jahr wieder (BERICHT_WM_EXPEDITIONEN Frage 4)
-            if (b.Info.Gebiet != hier.Info.Gebiet || b.Expedition && f.Leute.Count < 2 || !(Darf(wer, b, ab) || K.Expeditionen.WuerdeHeimlich(wer, b.Id, ab)) || !K.Zeit.GuteMonate(b.Id).Contains(ab.Month) || K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) continue; bool eigenes = k.Traum?.Berg == b.Id || k.Kleine.Any(z => z.Berg == b.Id) || k.Merkliste.Any(m => m.Ziel == b.Id);
+            if (b.Info.Gebiet != hier.Info.Gebiet || K.Expeditionen.DarfSelbstPlanen(wer, b.Id) is not null || b.Expedition && f.Leute.Count < 2 || !(Darf(wer, b, ab) || K.Expeditionen.WuerdeHeimlich(wer, b.Id, ab)) || !K.Zeit.GuteMonate(b.Id).Contains(ab.Month) || K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) continue; bool eigenes = k.Traum?.Berg == b.Id || k.Kleine.Any(z => z.Berg == b.Id) || k.Merkliste.Any(m => m.Ziel == b.Id);
             if (!eigenes && v < 60 || b.Id == f.Ziel && !gescheitert) continue; foreach (var r in Machbar(k, b.Id)) if ((nochmal || !(b.Id == f.Ziel && r.Route.Id == f.Route)) && Bewerte(sinn, b, r, eigenes ? Zielgewicht.Gross : gewicht, false, false, R.ProjektLuftAb) is { } x) { x = x with { Gefallen = x.Gefallen * (eigenes ? 4 : 1) }; if (best is null || x.Gefallen > best.Gefallen) best = x; }
         }
         if (best is null || best.Gefallen < 1) return null; if (!SelbstDran(wer) && K.Expeditionen.VonHierAus(f.Nr, wer, best.Berg.Id, ab) == Weiterweg.Nein) return null; int tage = Bergtage(best.Berg.Id, best.Route); var reise = K.Zeit.Reise(wer, best.Berg.Id, ab); var bis = ab.AddDays(tage + reise.TageZurueck + reise.TageHin); if (!Kalenderfrei(wer, k, ab, bis, 0) || !DarfFehlen(wer, ab, bis, best.Groesse >= Zielgroesse.Gross ? Zielgewicht.Gross : Zielgewicht.Normal)) return null;
@@ -235,7 +235,8 @@ public sealed partial class Planungsthema
     {
         // Der Spieler wählt selbst, womit er weiterfährt. Er zahlt die neue Strecke, wenn es losgeht, und bekommt die alte Heimfahrt zurück
         if (wer == K.Spieler && K.Zeit.ZiehtWeiter(neu, von.Nr) is { } schon) { K.Geld.SpartHeimreise(neu, wer, schon); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen); return; }
-        var weiter = K.Zeit.Weiterreise(von.Ziel, ziel, K.Heute); int preis = weiter.Count > 0 ? weiter.Min(a => a.Preis) : 0, gespart = (K.Zeit.Reise(wer, von.Ziel, von.Abreise).Kosten + K.Zeit.Reise(wer, ziel, ab).Kosten) / 2 - preis; if (gespart > 0) K.Geld.SpartHeimreise(neu, wer, gespart); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen);
+        // Was andere bezahlt haben, spart er nicht. Ab jetzt zahlt er selbst
+        int preis = K.Zeit.Weiterweg(wer, von.Ziel, ziel, K.Heute)?.Preis ?? 0, gespart = (K.Geld.WerZahltReise(von.Nr, wer) == Reisezahler.Selbst ? K.Zeit.Reise(wer, von.Ziel, von.Abreise).Kosten / 2 : 0) + (K.Geld.ReiseFrei(neu, wer) ? 0 : K.Zeit.Reise(wer, ziel, ab).Kosten / 2 - preis); if (gespart > 0) K.Geld.SpartHeimreise(neu, wer, gespart); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen);
     }
 
     // ---- Besseres Angebot (P227) ------------------------------------------------------------------------------------------------------------------

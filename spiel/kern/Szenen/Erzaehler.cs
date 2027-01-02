@@ -37,16 +37,21 @@ public sealed class Bergnamen
         static Dictionary<string, string> L(JsonElement e) => e.EnumerateObject().ToDictionary(x => x.Name, x => x.Value.GetString()!, StringComparer.Ordinal);
         static (Regex, string)[] M(JsonElement e) => e.EnumerateArray().Select(x => (new Regex(x[0].GetString()!, RegexOptions.CultureInvariant), x[1].GetString()!)).ToArray();
         foreach (var k in d.GetProperty("karten").EnumerateObject()) _karten[k.Name] = (L(k.Value.GetProperty("orte")), L(k.Value.GetProperty("routen")));
-        _orte = M(d.GetProperty("muster_orte")); _routen = M(d.GetProperty("muster_routen")); _deutscherOrt = new(d.GetProperty("deutsch_orte").GetString()!, RegexOptions.CultureInvariant); _deutscheRoute = new(d.GetProperty("deutsch_routen").GetString()!, RegexOptions.CultureInvariant);
+        var me = d.GetProperty("menschen"); _menschen = L(me.GetProperty("namen")); _unsicher = me.GetProperty("unsicher").EnumerateArray().Select(x => x.GetString()!).ToHashSet(StringComparer.Ordinal); _stelle = new(@"(" + me.GetProperty("stellen").GetString() + ")", RegexOptions.CultureInvariant); _orte = M(d.GetProperty("muster_orte")); _routen = M(d.GetProperty("muster_routen")); _deutscherOrt = new(d.GetProperty("deutsch_orte").GetString()!, RegexOptions.CultureInvariant); _deutscheRoute = new(d.GetProperty("deutsch_routen").GetString()!, RegexOptions.CultureInvariant);
     }
     private readonly Dictionary<(string Karte, string Name), string> _hier = new();
     /// <summary>Namen, die es nur in dieser Welt oder in diesem Jahr gibt, mit ihrem englischen Namen (Merkliste 54).</summary>
     internal void Merke(string karte, IEnumerable<Welt.Ortsname> namen) { foreach (var k in _hier.Keys.Where(k => k.Karte == karte).ToArray()) _hier.Remove(k); foreach (var n in namen) if (n.En.Length > 0) { _hier[(karte, n.De)] = n.En; _hier[(karte, Kurz(n.De))] = Kurz(n.En); } }
+    /// <summary>Echte Namen von Menschen in Routen und Stellen und wie sie im Spiel heißen (P211). In den Einstellungen kann man auf die echten umstellen.</summary>
+    internal Func<bool>? Echt { get; set; }
+    private readonly Dictionary<string, string> _menschen; private readonly HashSet<string> _unsicher; private readonly Regex _stelle; private static readonly Regex Wort = new(@"[\p{L}]+(?:'[\p{L}]+)?", RegexOptions.Compiled);
+    public string Menschen(string name, string? erstbegeher = null) => Echt?.Invoke() == true ? name : Wort.Replace(name, m => _menschen.TryGetValue(m.Value, out var n) && (!_unsicher.Contains(m.Value) || erstbegeher?.Contains(m.Value, StringComparison.Ordinal) == true) ? n : m.Value);
+    private string Stelle(string name) => _stelle.IsMatch(name) ? Menschen(name) : name;
     private static readonly Regex Klammer = new(@"\s*\([^)]*\)", RegexOptions.Compiled), Punkt = new(@"^Punkt (\d)\.?(\d{3})$", RegexOptions.Compiled);
     /// <summary>Wie in der Karte, ohne das, was in Klammern steht.</summary>
     public static string Kurz(string name) { string s = Klammer.Replace(name, "").Split(" / ")[0].Trim(); return s.Length == 0 ? name : s; }
     /// <summary>Wie der Ort auf den Seiten heißt. Wer nicht in der Liste steht, heißt wie in der Karte.</summary>
-    public string Ort(string karte, string name, bool englisch) => Masse(!englisch ? Kurz(name) : _hier.TryGetValue((karte, name), out var neu) ? neu : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Ganz(Kurz(name)));
+    public string Ort(string karte, string name, bool englisch) => Stelle(Masse(!englisch ? Kurz(name) : _hier.TryGetValue((karte, name), out var neu) ? neu : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Ganz(Kurz(name))));
     /// <summary>Steht in einem Namen eine Höhe, kommt sie in der eingestellten Einheit (FIX-13, Fund 119).</summary>
     internal Func<double, string>? Hoehe { get; set; } internal Func<bool>? InFuss { get; set; } private bool Fuss => InFuss?.Invoke() == true;
     private static readonly Regex Meter = new(@"\b(\d{1,2}[.,]?\d{3}) ?m\b", RegexOptions.Compiled), Fuesse = new(@"\b(\d{1,2}[.,]?\d{3}) ?(Fuß|Fuss|ft|feet)\b", RegexOptions.Compiled);
@@ -66,10 +71,10 @@ public sealed class Bergnamen
         if (Lagername.Match(kurz) is { Success: true } m) { string art = m.Groups[1].Value switch { "Vorgeschobenes Basislager" => "Advanced Base Camp", "Basislager" => "Base Camp", "Sturmlager" or "Hochlager" => "High Camp", "Zwischenlager" => "Intermediate Camp", "Lager" => "Camp", _ => "Bivouac" }; return art + (m.Groups[2].Success ? " " + m.Groups[2].Value : "") + (m.Groups[3].Success ? " " + m.Groups[3].Value : ""); }
         foreach (var (muster, x) in _orte) if (muster.IsMatch(kurz)) { string s = muster.Replace(kurz, x, 1); if (s.StartsWith("the ", StringComparison.Ordinal)) s = s[4..]; return NochDeutsch.IsMatch(s) || s.Length == 0 ? kurz : char.ToUpperInvariant(s[0]) + s[1..]; } return kurz;
     }
-    public string Route(string karte, Route r, bool englisch) => r.NurHier ? r.Name : englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name);
+    public string Route(string karte, Route r, bool englisch) => r.NurHier ? r.Name : Menschen(englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name), r.Erstbegeher);
     /// <summary>Wie er in einem Satz heißt, dort steht nie eine deutsche Beschreibung im englischen Text. null heißt, dafür gibt es keinen Namen.</summary>
-    public string? OrtImSatz(string karte, string name, bool englisch) => name.Length == 0 ? null : !englisch || _hier.ContainsKey((karte, name)) || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true);
-    public string? RouteImSatz(string karte, Route r, bool englisch) => r.NurHier || !englisch || _karten.TryGetValue(karte, out var k) && k.Routen.ContainsKey(r.Id) ? Route(karte, r, englisch) : Uebersetzt(Kurz(r.Name), false);
+    public string? OrtImSatz(string karte, string name, bool englisch) => name.Length == 0 ? null : !englisch || _hier.ContainsKey((karte, name)) || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true) is { } o ? Stelle(o) : null;
+    public string? RouteImSatz(string karte, Route r, bool englisch) => r.NurHier || !englisch || _karten.TryGetValue(karte, out var k) && k.Routen.ContainsKey(r.Id) ? Route(karte, r, englisch) : Uebersetzt(Kurz(r.Name), false) is { } o ? Menschen(o, r.Erstbegeher) : null;
     private string? Uebersetzt(string kurz, bool ort)
     {
         if (_schon.TryGetValue((kurz, ort), out var da)) return da is null ? null : Masse(da); string? wird = null; bool passt = false;
