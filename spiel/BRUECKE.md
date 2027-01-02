@@ -1203,5 +1203,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 1. Alle: Wie eine Route heißt, sagt nur noch `IRuhm.Routenname`. Nicht mehr `Werte.Routenname` direkt fragen.
 2. Alle: Lädt der Spieler jemanden ein, kommt die Antwort erst nach `IPlanung.AntwortAm`. Fragen kann man bis `IPlanung.FragenBis`.
 3. 5A: `IZeit.Materialflug` sagt, ob das Gepäck fliegt. Steht schon in den Kosten der Fahrt. `GepaeckMehr` gilt jetzt für das ganze Team.
-4. 5A: `karriere_geld.stelle_bis`, `stelle_lernen`, `stelle_lohn` und `stelle_profi` benutzt niemand, daran ist `TexteTests` rot.
+4. 5A, 5H: `karriere_geld.stelle_*` steht in `GeldEreignisse.cs` mit „@“ davor, das erkennt `TexteTests` nicht und ist deshalb rot.
 5. TEXTE: Neue Sätze in `karriere_tour`, `karriere_planung`, `karriere_anreise`, `karriere_vorhaben`, `karriere_fahrt` und `karriere_beziehungen` (`frage_tour_zu_zweit`).

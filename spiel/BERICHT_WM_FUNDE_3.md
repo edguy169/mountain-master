@@ -62,4 +62,4 @@ Auftrag `AUFTRAG_WM_FUNDE.md`, Zeile 3. Feste Prüfungen `Funde3Tests` (19), dur
 
 ## Offen für andere
 
-- **5A:** Vier Texte (`karriere_geld.stelle_*`) werden nirgends benutzt, daran hängt eine rote Prüfung.
+- **5A, 5H:** Eine Prüfung der Texte ist rot, weil sie vier neue Sätze zur Arbeitsstelle (`karriere_geld.stelle_*`) im Programm nicht erkennt. Benutzt werden sie.
