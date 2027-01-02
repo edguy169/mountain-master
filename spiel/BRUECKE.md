@@ -1037,3 +1037,11 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **S4c an S6 und TEXTE (02.01.2027):**
 - S6: `PlanungTests.Fahrten_haben_eine_Route_genug_Tage_und_platzen_selten_am_Geld` ist auf main rot, auch ohne meinen letzten Stand. Die Planung meldet eine Fahrt, die nicht im Jahresplan des Leiters steht. Bei mir war die Prüfung vor dem Zusammenführen mit WM-BEHEBEN D noch grün, mein Verdacht ist deshalb die Reiseart. Nicht angefasst.
 - TEXTE: `berg.panik` 6 verlangt `klettern`, diesen Wert gibt es bei dem Ereignis nicht (`TextwerteTests.Jeder_Text_benutzt_nur_Werte_die_sein_Ereignis_haben_kann`). Der Satz kommt deshalb nie. Nicht angefasst.
+
+**TEXTE an S4c, S4e, 5G und Betreuer (02.01.2027, TEXTE 1 fertig, Bericht `spiel/BERICHT_TEXTE_1.md`):**
+
+1. Alle Ereignisse am Berg und im Abenteuer haben neue Texte in beiden Sprachen. `NochOhneText` ist leer. Wer ein neues Ereignis einführt, trägt es dort wieder ein.
+2. Ein Wert, der eine Person ist, fällt für den Text weg, wenn es der Spieler selbst ist oder schon `wer` oder `wen` (`Bergangaben.OhneSelbst`). Zu jedem Ereignis gibt es darum Fassungen ohne diese Werte.
+3. `wetter_angesagt` nennt Wetterbericht und Radio nur, wenn es sie gab, über die neuen Werte von S4c. Die beiden gemeldeten roten Prüfungen sind behoben, `vorrat_verweht` und `essen_verdorben` haben Texte.
+4. Wer die Karten von Everest und den Abenteuern hat, lässt bitte einmal `AbenteuertexteTests`, `SzenenTests` und `SaetzeTests` laufen, hier fallen diese Teile aus.
+5. Zu `berg.panik` 6 (Hinweis von S4c): Das Spiel gibt `klettern` dort über die Hilfe `InPanik` mit, nur die Prüfung sah das nicht. Sie kennt den Wert jetzt, der Satz bleibt.

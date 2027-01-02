@@ -23,6 +23,7 @@ Aus dem Programm erzeugt mit `dotnet run -- textwerte`, nicht von Hand ändern. 
 | `auf_dem_weg` | Wort | Kommt es auf ihrem Weg herunter |  |
 | `aufgebrochen` | Wort | Waren sie schon aufgebrochen |  |
 | `ausgeloest` | Wort | Haben sie die Lawine selbst losgetreten oder kam sie von oben |  |
+| `bericht` | Wort | Haben sie einen Wetterbericht gehört oder gelesen, sonst sehen sie es nur am Himmel |  |
 | `besser` | Wort | Ist es besser oder schlechter als vorhergesagt |  |
 | `bis_uhr` | Uhr | Bis zu dieser Uhrzeit |  |
 | `bis_umkehrzeit` | Zahl | Volle Stunden bis zur ausgemachten Umkehrzeit | ja, soweit es ihn dort gibt |
@@ -103,6 +104,7 @@ Aus dem Programm erzeugt mit `dotnet run -- textwerte`, nicht von Hand ändern. 
 | `platz_weg` | Meter | So viele Meter Weg sind es bis dorthin | ja, soweit es ihn dort gibt |
 | `posten` | Wort | Um welche Aufgabe es geht |  |
 | `prozent` | Zahl | So viel vom Weg ist fertig |  |
+| `radio` | Wort | Kam der Wetterbericht aus dem Radio |  |
 | `reserve` | Wort | War er als Ersatz dabei |  |
 | `richtung` | Wort | auf oder ab |  |
 | `richtung_andere` | Wort | Wohin die anderen gehen |  |
@@ -542,6 +544,8 @@ Hier stehen die Werte, die dieses Ereignis zusätzlich hat oder genauer meint al
 | `lager_verschneit` | Das Lager liegt unter Schnee (P118) | – | – | {ort} | `schnee_cm`, `stunden` |
 | `depot_gefunden` | Man findet das Depot wieder (P118) | – | 25 | `kilo` (0,8 bis 23), `was` (flaschen, essen) |  |
 | `depot_weg` | Das Depot ist nicht zu finden oder weggeweht (P118) | – | – |  | `grund`, `kilo`, `schnee_cm` |
+| `vorrat_verweht` | Der Wind hat aus einem Lager Vorräte geholt (P118) | – | – | {ort} | `kilo` |
+| `essen_verdorben` | Essen in einem Lager ist verdorben (P118) | – | – | {ort} | `kilo` |
 | `zelte_flachgelegt` | Man legt die Zelte flach, bevor man das Lager verlässt oder ein Sturm kommt (P118) | – | 75 | {ort}, `grund` (sturm_kommt) |  |
 | `huette_voll` | Die Hütte ist voll, sie schlafen auf dem Boden (P169) | – | – |  | `sommer`, `wochenende` |
 | `lager_verlassen` | Sie finden ein altes Lager von anderen (P118) | – | – |  |  |

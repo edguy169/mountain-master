@@ -33,7 +33,7 @@ public static class Textwertliste
         ("stein_trifft", "folge seil helm verletzung stufe klettern von losgetreten"), ("eis_trifft blitz steinschlag eisschlag", "folge seil helm verletzung stufe klettern"), ("lawine_trifft kleine_lawine_trifft lawine_obenauf verschuettet", "folge verletzung stufe helfer lage leute groesse ausgeloest vorn"), ("in_der_spalte spalte_gehalten beide_in_der_spalte", "meter folge gehalten seil verletzung stufe helfer"),
         ("kalt erfroren", "stelle_am_koerper stufe verletzung"), ("unterkuehlt durchnaesst hunger durst", "grund stufe verletzung"), ("hitze_krank schneeblind krank kopfweh hoehenkrank oedem besser erschoepft leer wird_schlimmer rippe_vom_husten wunde_entzuendet", "stufe verletzung"), ("tiefer_besser", "meter stufe verletzung"), ("flasche_leer", "flaschen ersatz"),
         ("zurueck_ohne", "zahl um_wen fehlen"), ("verletzt_leicht verletzt_schwer", "stufe kann grund meter seil helm"), ("tot", "sofort grund halt meter seil"), ("seil_klemmt", "folge helfer meter"),
-        ("will_weiter will_umkehren will_warten will_biwakieren will_umweg", "grund zahl"), ("wird_zu_heiss weigert_sich", "grund was"), ("tour_zu_ende", "oben alle_gesund tage"),
+        ("will_weiter will_umkehren will_warten will_biwakieren will_umweg", "grund zahl"), ("wird_zu_heiss weigert_sich", "grund was"), ("panik", "grund klettern um_wen"), ("tour_zu_ende unten_im_tal", "oben alle_gesund tage"),
     };
 
     /// <summary>Welche Werte das Programm einem Ereignis mitgeben kann, aus dem Quelltext gelesen. Das fängt auch, was in den Probetouren nie vorkam.</summary>
