@@ -117,7 +117,7 @@ public static class Messberge
     /// Eingestellt wird an den üblichen Routen, die anderen sind nur Gegenprobe.</summary>
     private static readonly (string Basis, string Kurz, string Route, int Niveau)[] RoutenPlan =
     {
-        ("everest", "ueblich", "", 7), ("everest", "westgrat", "ROUTE_MOUNT_EVEREST_WEST_RIDGE_HORNBEIN_COULOIR", 7), ("everest", "suedwest", "ROUTE_MOUNT_EVEREST_SOUTHWEST_FACE", 8),
+        ("everest", "ueblich", "", 7), ("everest", "westgrat", "ROUTE_MOUNT_EVEREST_WEST_RIDGE_HORNBEIN_COULOIR", 7), ("everest", "suedwest", "ROUTE_MOUNT_EVEREST_SOUTHWEST_FACE", 8), ("everest", "nord", "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL", 7),   // FIX-20
         ("k2", "ueblich", "", 7), ("k2", "nordost", "ROUTE_K2_NORTHEAST_RIDGE", 6), ("k2", "polen", "ROUTE_K2_POLISH_LINE_SOUTH_FACE", 7),
         ("annapurna", "ueblich", "", 7), ("annapurna", "sued", "ROUTE_ANNAPURNA_I_SOUTH_FACE_BRITISH_ROUTE", 8),
         ("manaslu", "ueblich", "", 7), ("manaslu", "nordwest", "ROUTE_MANASLU_NORTHWEST_FACE_WEST_ROUTE", 9),

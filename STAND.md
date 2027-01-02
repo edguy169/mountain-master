@@ -170,7 +170,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | NACHKONTROLLE WM 2 | **Chat 5E.** Sind die Funde von WM-NACHFIX weg. Auftrag `spiel/AUFTRAG_NACHKONTROLLE_WM2.md` | Vergeben (02.01.2027) |
 | WM-NACHFIX, WM-ZEIT | **Chat WM-ZEIT.** Ablauf, Tod, Berg, Speichern | **Fertig (02.01.2027), wartet auf Abnahme.** Alle Funde der Zeile behoben, zwei Fragen mit Vorschlag. Bericht `spiel/BERICHT_WM_NACHFIX_WM_ZEIT.md` |
 | WM-NACHFIX, S6 | **Chat S6.** Planen, Reise, Genehmigung | **Fertig (02.01.2027), wartet auf Abnahme.** Alle 15 Funde der Zeile behoben, keine Fragen. Bericht `spiel/BERICHT_WM_NACHFIX_S6.md` |
-| FIX-20 | **Chat 5D.** Lasten in Lager 2, kein Plan über den Nordsattel. Auftrag `spiel/AUFTRAG_FIX20.md` | Vergeben (02.01.2027) |
+| FIX-20 | **Chat 5D.** Lasten in Lager 2, kein Plan über den Nordsattel. Bericht `spiel/BERICHT_FIX20.md`. Nordsattel: Plan und Lager gehen, der Gipfel hängt an Werten | Fertig (02.01.2027), zur Prüfung |
 | WM-NACHFIX 2 | **Chat 5I.** Speicher in langer Karriere, Funde von TEXTE. Auftrag `spiel/AUFTRAG_WM_NACHFIX2.md` | Vergeben (02.01.2027) |
 | KONZEPT-NACHTRAG | **Chat 5E.** Liste für die nächste Konzeptfassung. Auftrag `spiel/AUFTRAG_KONZEPT_NACHTRAG.md` | **Fertig (02.01.2027).** `spiel/KONZEPT_NACHTRAG_v1.md`, Teil C offen |
 | FIX-21 | **Chat S4e.** Verhalten auf Expeditionen aus der Nachkontrolle 5C. Auftrag `spiel/AUFTRAG_FIX21.md` | Vergeben (02.01.2027) |

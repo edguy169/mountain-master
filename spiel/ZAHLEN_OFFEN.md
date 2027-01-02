@@ -291,3 +291,5 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | WM-LEUTE, WM-NACHFIX | Firma, Absagen nach der Zusage | Was es ohne guten Grund kostet | ANNAHME: Zählt wie eine abgesagte Vereinsfahrt, und im nächsten Januar fragt ihn keine Firma | So lassen |
 | 02.01.2027 | WM-LEUTE, WM-NACHFIX | Neue Linie angesehen | Was danach noch unbekannt ist | ANNAHME: So viel wie auf einem gekauften Bild verdeckt ist | So lassen |
 | 02.01.2027 | WM-LEUTE, WM-NACHFIX | Erkunden | Wie viele mindestens fahren | ANNAHME: Geplant zu viert wie im Konzept, zu zweit geht es auch | So lassen |
+| 02.01.2027 | 5D, FIX-20 | Everest über den Nordsattel | Zweite Stufe | Kein neuer Wert. Kletterwert 6 auf 8.600 m kostet ohne Seile rund 17 Stunden, die Metallleiter seit 1975 fehlt im Spiel | Beim Eichen ansehen |
+| 02.01.2027 | 5D, FIX-20 | Oberstes Lager | Höchste Höhe | Kein neuer Wert. Aus den vorhandenen folgt 7.000 + 1.450 = 8.450 m, die Chinesen hatten 1960 ein Lager auf 8.500 m | Beim Eichen ansehen |

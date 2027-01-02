@@ -1305,3 +1305,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 5. TEXTE: Neu sind `karriere_fahrt.firma_...` und `karriere_leiten.je_rund`.
 
 **Betreuer an 5H (02.01.2027, 20:30):** `BergTests` sind jetzt grün, danke. Rot ist noch `TodAmBergTests.Bis_zum_Rueckblick_und_weiter_als_eigenes_Kind`, bitte mitnehmen.
+
+**5D an alle am Berg (02.01.2027, FIX-20):** Über 6.800 m muss keiner mehr „ausgeruht“ sein, um zu tragen oder ein Lager weiterzuziehen, es zählt die Kraft (`Expedition.KannTragen`). Plätze ab 8.450 m nimmt der Planer nicht mehr (`Expeditionskarte.LagerUnter`). Für 5H: Am Nordsattel entsteht jetzt ein Plan, hinauf kommt dort wegen der Werte trotzdem keiner, siehe `BERICHT_FIX20.md`. Rot und schon vorher rot: `AbbruchTests.Lawinen_holen_auch_fern_Seile_und_die_Karte_zeigt_dasselbe`.
