@@ -4,7 +4,7 @@ Zwischenbericht vom 2. Januar 2027, 00:15 Uhr. Die Prüfung läuft noch. Stand d
 
 ## In einfachen Worten
 
-Bisher gefunden und nachgestellt sind elf Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
+Bisher gefunden und nachgestellt sind zwölf Fehler. Zwei wiegen schwer. Der Knopf zum Kaufen der Ausrüstung nennt einen falschen Preis: Er sagt 0 M und bucht 795 M ab (F8). Und vor dem Losgehen zur Pumori steht "7 Tage zu Fuß", danach dauert der Marsch 27 Tage (F1).
 
 Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 
@@ -94,6 +94,14 @@ Noch nicht fertig sind alle acht Listen. Die Zahlen dazu kommen am Ende.
 - **Nachstellen:** `!karriere heim`, weiter bis eine Einladung mit vierstelligem Preis kommt. `!karriere tour`, Home, "What happened".
 - **Ursache:** Die Seiten nutzen `M()` in `Seiten/Karriere/Blattseite.cs`, die Sätze der Rückfragen und Meldungen bekommen die rohe Zahl.
 - **Vorschlag:** Auch in Sätzen dieselbe Zahlenschreibweise.
+
+### F12, Art 21 (Meldung), Schwere B: "Kündigen und machen", aber was?
+- **Was der Spieler erlebt:** Rückfrage "You could do something else for a living now." mit "Quit and do it" und "Keep my job". Kein Wort, welche Arbeit und warum. Wer zustimmt, ist danach Bergführer statt Büroangestellter.
+- **Nachstellen:** `!karriere heim`, weiter bis 13. Januar 1963 (erste Rückfrage).
+- **Erwartet:** Name der neuen Arbeit, Lohn, Folgen.
+- **Ursache:** `Geld/GeldEreignisse.cs:53` gibt Beruf und Grund mit, der Satz `karriere_geld.frage_stelle` hat dafür keine Lücken.
+- **Wo noch:** jede dieser Rückfragen, für jeden Beruf.
+- **Vorschlag:** "Du könntest jetzt als Bergführer arbeiten, 750 M im Monat."
 
 ## Noch nicht nachgeprüft
 - Blasse Schrift "Pay back in" und "Amount" im Kreditfenster (`redwm9/bilder/F03_kredit_schrift.jpg`).
