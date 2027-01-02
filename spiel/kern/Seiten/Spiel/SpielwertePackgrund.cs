@@ -64,7 +64,7 @@ public sealed partial class Spielwerte
             if (_kern.Marsch is not { Angekommen: true, Heimwaerts: false }) KommtAn(packs, linie.Start, Anfang); var leute = packs.Select(p => _kern.MitgliedMit(p, p.Wer == Ichnummer)).ToList(); var ht = Heuere(linie.Start, Anfang, _kern.Seitenland(_z.Berg, linie.Start, linie.Ziel)); leute.AddRange(ht); var nummern = ht.Select(h => h.Nummer).ToHashSet();
             int leitet = leute.Any(l => l.Nummer == _z.Leitet) ? _z.Leitet : leute.Any(l => l.Nummer == Ichnummer) ? Ichnummer : leute[0].Nummer; var wem = MeineFahrt is { } f ? Kw!.Expeditionen.GehoertWem(f.Nr) : Leiten.Traegerschaft.Freunde;
             _wollenOhne = WerOhne(leitet, leute, nummern, linie, Anfang, true).Ohne; var (flaschen, ohne) = WerOhne(leitet, leute, nummern, linie, Anfang); _gehenOhne = ohne;
-            if (_kern.PlaneExpedition(leitet, leute, nummern, linie, Anfang, flaschen, nurDieExpedition: wem == Leiten.Traegerschaft.Auftraggeber, ohne: ohne) is not { } v) return null;
+            if (_kern.PlaneExpedition(leitet, leute, nummern, linie, Anfang, flaschen, nurDieExpedition: wem == Leiten.Traegerschaft.Auftraggeber, ohne: ohne, gaeste: _z.Gaeste) is not { } v) return null;
             return v with { Plan = _kern.PlanNachAufbruch(v, leute, nummern, leitet, Anfang, Expeditionstage(v.Plan.Tage, Anfang), wem) };
         }, _z.Teams[0].Leute);
     }
@@ -113,7 +113,7 @@ public sealed partial class Spielwerte
     {
         // Im World Mode steht schon vor der Reise fest, wie viele und welche mitkommen und von welcher Seite. Eine Firma stellt ihre eigenen Führer
         var f = MeineFahrt; var wunsch = Firma ? new[] { 0, 0, _z.Hochtraeger, 0 } : f is not null ? Kw!.Expeditionen.Von(f.Nr)?.Hochtraeger ?? new int[4] : _z.Hochtraeger > 0 && MitTraegern ? Spielkern.Hochtraegerwunsch(_z.Hochtraeger) : new int[4];
-        if (wunsch.Sum() == 0) return new(); if (f is not null && Kw!.Expeditionen.SeiteVon(f) is { Length: > 0 } dort) seite = dort; string land = seite ?? _kern.Hochtraegerregeln.LandAm(_z.Berg);
+        if (wunsch.Sum() == 0) return new(); if (f is not null && Kw!.Expeditionen.SeiteVon(f) is { Length: > 0 } dort) seite = dort; string land = Firma ? "Nepal" : seite ?? _kern.Hochtraegerregeln.LandAm(_z.Berg);
         List<Entscheiden.Mitglied> Wer() => _kern.MitWurf($"hochtraeger|{_kern.Welt!.Wetter.Saat}|{_z.Berg}|{tag.DayNumber}|{_z.Hochtraeger}|{string.Join(',', _z.Teams[0].Leute)}", () => _kern.StelleHochtraeger(_z.Berg, wunsch, _kern.Gelaende!.Z[start], tag, land)); if (f is null) return Wer(); try { return Wer(); } catch (ArgumentException) { return new(); }
     }
 }

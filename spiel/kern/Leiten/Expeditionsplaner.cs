@@ -11,7 +11,7 @@ public sealed record Eingeteilt(int Wer, Bergaufgabe Rolle, int Gruppe, int Gipf
 
 /// <summary>Einer, der mitgeht, für den Planer.</summary>
 /// <param name="ZuSchwer">Um so viel ist die schwerste bekannte Stelle zu schwer für ihn.</param>
-public sealed record Expeditionsmitglied(Person Person, Kletterer Wer, bool Hochtraeger, double ZuSchwer, Zielgewicht Ziel = Zielgewicht.Normal, double Obergrenze = 100, bool Versprochen = false, bool Leiter = false)
+public sealed record Expeditionsmitglied(Person Person, Kletterer Wer, bool Hochtraeger, double ZuSchwer, Zielgewicht Ziel = Zielgewicht.Normal, double Obergrenze = 100, bool Versprochen = false, bool Leiter = false, bool Gast = false)
 {
     public int Nummer => Person.Nummer;
     public Anwaerter Anwaerter => new(Person, Obergrenze, ZuSchwer, Ziel, Versprochen);
@@ -46,6 +46,8 @@ public sealed record Expeditionsplan(Lagerzahl Zahl, IReadOnlyList<Geplant> Lage
     public double FlascheKg { get; init; } = 6;
     /// <summary>So viele Stunden rechnet der Plan für den Weg zu jedem Lager, ohne Last, an einem gewöhnlichen Tag.</summary>
     public double[] Stunden { get; init; } = Array.Empty<double>();
+    /// <summary>Wenigstens die Hälfte der Kletterer geht ohne Flasche. Dann werden wie ohne Flaschen nur die Lager bis rund 7.300 m vorher aufgebaut (P242, FIX-18).</summary>
+    public bool MeistOhne { get; init; }
     /// <summary>Wer ohne Flasche geht, obwohl das Team welche hat (EICHEN-P). Leer, wenn alle gleich gehen.</summary>
     public IReadOnlyList<int> Ohne { get; init; } = Array.Empty<int>();
     /// <summary>Nimmt er Flaschen? Hochträger tun es, sobald welche da sind.</summary>
@@ -78,7 +80,7 @@ public sealed class Expeditionsplaner
     /// <param name="ohne">Wer ohne Flasche geht, wenn das Team welche hat.</param>
     public Expeditionsplan? Plane(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int jahr, bool flaschen, double flascheKg = 6, double zufall = 0, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, bool nurDieExpedition = false, IReadOnlyList<int>? felderFest = null, IReadOnlyCollection<int>? ohne = null)
     {
-        var r = reserve ?? Charakter(leiter); double anteil = Lager.ReserveAnteil(r, leiter.Wesen.Hat(Wesen.Stur)); int team = leute.Count; double kraft = leute.Average(l => l.Person[Faehigkeit.Kraft]), pech = Pech(leiter[Faehigkeit.Fuehrung]);
+        var r = reserve ?? Charakter(leiter); double anteil = Lager.ReserveAnteil(r, leiter.Wesen.Hat(Wesen.Stur)); int team = leute.Count, arbeiter = Math.Max(2, leute.Count(l => !l.Gast)); double kraft = leute.Where(l => !l.Gast).DefaultIfEmpty(leute[0]).Average(l => l.Person[Faehigkeit.Kraft]), pech = Pech(leiter[Faehigkeit.Fuehrung]);
         int[] ohneLuft = !flaschen || ohne is null ? Array.Empty<int>() : leute.Where(l => !l.Hochtraeger && ohne.Contains(l.Nummer)).Select(l => l.Nummer).ToArray();
         // Ein kleines Team ohne Hochträger und ohne Flaschen zieht zusammen hinauf, wie im Alpinstil, solange oben keine Kletterstelle alle warten lässt (EICHEN-C, ANNAHME: bis sechs Leute)
         bool zusammen = !flaschen && team <= KleinBis && leute.All(l => !l.Hochtraeger) && berg.Oben != Gipfelgelaende.SteilOderUnbekannt;
@@ -128,7 +130,7 @@ public sealed class Expeditionsplaner
         (double Mitte, double Von, double Bis) Tage(List<Geplant> l, int gross, int gruppe)
         {
             var h = l.Select(x => berg.Plaetze[x.Platz].Hoehe).Prepend(berg.Plaetze[0].Hoehe).ToArray(); var st = new double[l.Count]; for (int i = 0; i < st.Length; i++) st[i] = berg.OhneLast(i == 0 ? 0 : l[i - 1].Platz, l[i].Platz);
-            return Aufbau.Tage(new Aufbaulage(h, st, Bedarf(l, gross, gruppe).Select(b => b.Kg).ToArray(), gross, team, jahr, kraft, pech, Aufbau.GutUnten, Aufbau.GutOben) { Hergerichtet = berg.Hergerichtet });
+            return Aufbau.Tage(new Aufbaulage(h, st, Bedarf(l, gross, gruppe).Select(b => b.Kg).ToArray(), gross, arbeiter, jahr, kraft, pech, Aufbau.GutUnten, Aufbau.GutOben) { Hergerichtet = berg.Hergerichtet });
         }
     }
 
@@ -153,8 +155,8 @@ public sealed class Expeditionsplaner
         var rolle = new Dictionary<int, (Bergaufgabe R, int G)>(); foreach (var l in kl) if (Gg(l) >= 0) rolle[l.Nummer] = (Bergaufgabe.Gipfel, Gg(l));
         // Der Weg: vier Starke, die nicht als Erste zum Gipfel sollen. In kleinen Teams reicht eine Seilschaft, und wenn sonst keiner da ist, macht es die zweite Gipfelgruppe oder auch die erste
         int vorne = leute.Count >= 8 ? 4 : 2; bool Kann(Expeditionsmitglied m) => -m.ZuSchwer >= FixseilUeberStelle;
-        foreach (var m in leute.OrderBy(l => Gg(l) switch { -1 => 0, 0 => 2, _ => 1 }).ThenByDescending(Kann).ThenByDescending(l => l.Person[f] + (l.Person[Faehigkeit.Hoehe] + l.Person[Faehigkeit.Ausdauer]) / 4.0).Where(l => leute.Count >= 8 ? Gg(l) != 0 : true).Take(vorne)) rolle[m.Nummer] = (Bergaufgabe.WegVorbereiten, 0);
-        var rest = leute.Where(l => !rolle.ContainsKey(l.Nummer)).ToList();
+        foreach (var m in leute.Where(l => !l.Gast).OrderBy(l => Gg(l) switch { -1 => 0, 0 => 2, _ => 1 }).ThenByDescending(Kann).ThenByDescending(l => l.Person[f] + (l.Person[Faehigkeit.Hoehe] + l.Person[Faehigkeit.Ausdauer]) / 4.0).Where(l => leute.Count >= 8 ? Gg(l) != 0 : true).Take(vorne)) rolle[m.Nummer] = (Bergaufgabe.WegVorbereiten, 0);
+        foreach (var m in leute.Where(l => l.Gast && !rolle.ContainsKey(l.Nummer))) rolle[m.Nummer] = (Bergaufgabe.Reserve, 0); var rest = leute.Where(l => !rolle.ContainsKey(l.Nummer)).ToList();          // Gäste einer Firma tragen nicht (FIX-18)
         if (leute.Count >= 8)
         {
             // Zwei Helfer tragen das letzte Lager hoch, das können die mit Kraft und Höhe

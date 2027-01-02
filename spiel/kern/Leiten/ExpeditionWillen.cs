@@ -31,11 +31,17 @@ public sealed partial class Expedition
     /// <summary>Weiß man nicht, wer Gast ist, sind es alle außer dem Leiter.</summary>
     private bool IstGast(Expeditionsteilnehmer x) => x.Gast || x.Nummer != Leiter && !x.Hochtraeger && Leute.All(l => !l.Gast);
 
+    /// <summary>Gäste einer Firma tragen keine Lasten und arbeiten nicht am Weg. Sie gehen nur zum Anpassen und zum Gipfel, im Rucksack haben sie ihre eigenen Sachen. Alles andere machen Führer und Hochträger (FIX-18, entschieden am 02.01.2027).</summary>
+    public bool NurGast(Expeditionsteilnehmer x) => Gehoert == Traegerschaft.Firma && x.Gast;
+    private static bool IstLastarbeit(Tagwerk was) => was is Tagwerk.WegVorbereiten or Tagwerk.LastenTragen or Tagwerk.SeilePruefen or Tagwerk.Abbauen;
+    /// <summary>Darf der Leiter ihm das auftragen?</summary>
+    public bool DarfArbeiten(Expeditionsteilnehmer x, Tagwerk was) => !NurGast(x) || !IstLastarbeit(was);
+
     /// <summary>Darf er nach den Regeln dieser Expedition noch hinauf, und will er? Ob er sich den Weg heute zutraut, steht in <see cref="TrautSich"/>.</summary>
     private bool DarfHinauf(Expeditionsteilnehmer x)
     {
         // FIX-17: Nach dem Gipfel geht nur noch, was geplant war: die zweite Gipfelgruppe, und wem ein Platz versprochen ist
-        if (x.HatGenug) return false; if (Gipfel.Count == 0 || _weiterNachGipfel) return true;
+        if (x.HatGenug) return false; if (Gehoert == Traegerschaft.Firma && !x.Gast && !x.Erlaubt && Leute.Any(NurGast)) return false; /* eine Firma bringt ihre Gäste hinauf, ein Führer geht mit ihnen, siehe GastFuehrer (FIX-18) */ if (Gipfel.Count == 0 || _weiterNachGipfel) return true;
         return Gehoert switch
         {
             // Wem ein Platz versprochen ist, der bekommt ihn einmal. Wer schon oben steht, geht im selben guten Wetter, siehe Nachruecken
@@ -126,6 +132,10 @@ public sealed partial class Expedition
     /// <param name="bald">Es reicht, wenn nach den Ruhetagen einer könnte.</param>
     private Expeditionsteilnehmer? Begleiter(Expeditionsteilnehmer x, bool bald = false) => Gipfel.Count == 0 || !(x.Versprochen || x.Erlaubt || Gehoert == Traegerschaft.Firma && IstGast(x)) ? null
         : Da.Where(o => o != x && !o.BleibtUnten && !Schwer(o) && L.FitFuerGipfel(Jetzt(o), o.M.Koerper.Obergrenze) && (bald || KannArbeiten(o) && !RuhtNachVersuch(o) && !BrauchtRunde(o) && o.M.Koerper.Energie >= 60 && (o.Hochtraeger || TrautSich(o, 0, Letztes + 1))) && (o.Hochtraeger || o.WarOben && !IstGast(o) || Gehoert != Traegerschaft.Firma && o.WarOben)).MaxBy(o => o.M.Koerper.Koennen(Faehigkeit.Hoehe));
+
+    /// <summary>Wer Gäste einer Firma zum Gipfel führt: ein ausgeruhter Führer, der Spieler zuerst, sonst ein Hochträger. Allein schickt eine Firma ihre Gäste nie hinauf (FIX-18, ANNAHME: einer je Gruppe).</summary>
+    private Expeditionsteilnehmer? GastFuehrer() => Da.Where(o => !NurGast(o) && !o.BleibtUnten && !Schwer(o) && L.FitFuerGipfel(Jetzt(o), o.M.Koerper.Obergrenze) && KannArbeiten(o) && !RuhtNachVersuch(o) && !BrauchtRunde(o) && o.M.Koerper.Energie >= 60 && (o.Hochtraeger || o.M.Spieler || TrautSich(o, 0, Letztes + 1)))
+        .OrderByDescending(o => o.M.Spieler).ThenBy(o => o.Hochtraeger).ThenByDescending(o => o.M.Koerper.Koennen(Faehigkeit.Hoehe)).FirstOrDefault();
 
     /// <summary>Kann der Spieler den Leiter fragen, ob er trotzdem noch hinauf darf? Nur, wenn es nach den Regeln dieser Expedition für ihn vorbei ist.</summary>
     public bool DarfFragen(int wer) => Stand == Expeditionsstand.Laeuft && !ZiehtAb && wer != Leiter && Von(wer) is { Da: true, WarOben: false, BleibtUnten: false, HatGenug: false, Hochtraeger: false, Gefragt: false } x && !DarfHinauf(x);
