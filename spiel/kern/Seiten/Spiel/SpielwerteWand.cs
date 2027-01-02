@@ -67,7 +67,7 @@ public sealed partial class Spielwerte
                 int glied = Naechstes(f, x.Lager[i].Feld, out _); belegt.Add(glied); var b = lage!.Lager[i]; bool da = i > 0 && b.Steht; string stand = i == 0 ? "" : da ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : T(x.NaechstesLager == i ? "seite.wand_als_naechstes" : "seite.wand_geplant");
                 // Was dort schon abgelegt ist, steht dabei (SPIELTEST-2, Punkt 14)
                 if (i > 0 && x.Lager[i].MaterialKg >= 1) stand = string.Join(", ", new[] { stand, T("seite.feld_kilo", ("kg", Fmt.Zahl(Math.Round(x.Lager[i].MaterialKg)))) }.Where(s => s.Length > 0));
-                Platz(i == 0 ? "unten" : da ? "lager" : "geplant", Lagerschild(i), glied, stand, x.Da.Where(l => l.Wo == i && !l.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)).Select(l => l.Nummer), x.Lager[i].Feld);
+                Platz(i == 0 ? "unten" : da ? "lager" : "geplant", Lagerschild(i), glied, stand, x.Da.Where(l => x.Kennt(_t.Ich, l.Nummer).Wo == i && !l.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)).Select(l => l.Nummer), x.Lager[i].Feld);
             }
         if (x is not null && _t.Lagerwahl) for (int i = 1; i < x.Lager.Count; i++) plaetze.First(o => o["name"]!.GetValue<string>() == Lagerschild(i))["feld"] = x.Lager[i].Feld;
         foreach (int frei in FreiePlaetze(g.Z)) { int glied = Naechstes(f, frei, out _); belegt.Add(glied); Platz("frei", T("seite.lager_platz"), glied, "", Array.Empty<int>(), frei); plaetze[^1]["feld"] = frei; }

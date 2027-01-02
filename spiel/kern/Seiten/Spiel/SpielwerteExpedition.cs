@@ -32,7 +32,7 @@ public sealed partial class Spielwerte
     /// <summary>Der Vorschlag des Leiters für heute, geändert um das, was der Spieler von Hand eingeteilt hat.</summary>
     private IReadOnlyList<Tagesauftrag> Auftraege()
     {
-        var l = Ex!.Vorschlag().ToDictionary(a => a.Wer); foreach (var h in _t.VonHand) if (Ex.Leute.FirstOrDefault(x => x.Nummer == h.Wer) is { Da: true, Erkundet: null } x && x.Wo == h.Von && Ex.GiltNoch(h.Auftrag)) l[h.Wer] = h.Auftrag; return l.Values.ToArray();
+        var l = Ex!.Vorschlag().ToDictionary(a => a.Wer); foreach (var h in _t.VonHand) if (Ex.Leute.FirstOrDefault(x => x.Nummer == h.Wer) is { Da: true, Erkundet: null, AmNachbarn: false } x && x.Wo == h.Von && Ex.GiltNoch(h.Auftrag)) l[h.Wer] = h.Auftrag; return l.Values.ToArray();
     }
     private Tagesauftrag? MeinAuftrag => Ex is { } x && x.Leute.Any(l => l.Nummer == _t.Ich && l.Da) && Auftraege().FirstOrDefault(a => a.Wer == _t.Ich) is { Wer: > 0 } a && a.Nach != a.Von ? a : null;
 
@@ -300,7 +300,7 @@ public sealed partial class Spielwerte
     private string Lagerschild(int nr) => OhneHoehe(Lagername(nr));
     private static string OhneHoehe(string name) => System.Text.RegularExpressions.Regex.Replace(name, @"(,| at| auf) [\d.,]+ (m|ft)$", "") is var k && k.Length > 0 ? char.ToUpperInvariant(k[0]) + k[1..] : name;
     private string Satzlager(int nr) => Lagername(nr) is var l && l.Contains(',') ? l + Texte.Beisatz : l;
-    private string Aufgabentext(Tagwerk was, int nach) => was is Tagwerk.WegVorbereiten or Tagwerk.LastenTragen or Tagwerk.Runde or Tagwerk.ZumLager or Tagwerk.Hinunter or Tagwerk.SeilePruefen or Tagwerk.Abbauen && nach <= Ex!.Letztes ? T("seite.spiel_auftrag_lager", ("was", T(Leitentexte.Schluessel(was))), ("lager", Satzlager(nach))) : T(Leitentexte.Schluessel(was));
+    private string Aufgabentext(Tagwerk was, int nach) => was == Tagwerk.Runde && nach == 0 && Ex!.Nachbar is { } nb ? T("seite.nachbar_runde", ("berg", Nachbarname(nb.Id))) : was is Tagwerk.WegVorbereiten or Tagwerk.LastenTragen or Tagwerk.Runde or Tagwerk.ZumLager or Tagwerk.Hinunter or Tagwerk.SeilePruefen or Tagwerk.Abbauen && nach <= Ex!.Letztes ? T("seite.spiel_auftrag_lager", ("was", T(Leitentexte.Schluessel(was))), ("lager", Satzlager(nach))) : T(Leitentexte.Schluessel(was));
 
     /// <summary>Wer am selben Ort dasselbe tut, steht zusammen. Von wem man ohne Funk nichts hört, steht dort, wo man ihn zuletzt wusste, mit dem Tag (F17).</summary>
     private List<(int Wo, Tagwerk Was, int Nach, List<Expeditionsteilnehmer> Leute, int Stand)> Gruppen()
@@ -397,7 +397,16 @@ public sealed partial class Spielwerte
     /// <summary>In einer großen Gruppe ist erst nur der erste gewählt, dazunehmen geht leichter als abwählen.</summary>
     public bool MorgenOeffnen(int gruppe)
     {
-        if (!_t.Laeuft || _t.Unterwegs || Ex is null || Gruppen().ElementAtOrDefault(gruppe) is not { Leute: not null } g || !DarfEinteilen(g.Leute)) return false; _t.MorgenGruppe = gruppe; _t.MorgenLeute = g.Leute.Take(Ex.Leiter != _t.Ich || g.Leute.Count > 6 ? 1 : 6).Select(l => l.Nummer).ToList(); _t.MorgenAufgabe = Kennung(g.Was, g.Nach); _t.MorgenRuhig = g.Leute.All(l => _t.VonHand.Any(h => h.Wer == l.Nummer && h.Ruhig)); return true;
+        if (!_t.Laeuft || _t.Unterwegs || Ex is null || Gruppen().ElementAtOrDefault(gruppe) is not { Leute: not null } g || !DarfEinteilen(g.Leute)) return false; _t.MorgenGruppe = gruppe; _t.MorgenLeute = g.Leute.Take(Ex.Leiter != _t.Ich || g.Leute.Count > 6 ? 1 : 6).Select(l => l.Nummer).ToList(); _t.MorgenAufgabe = Kennung(g.Was, g.Nach); _t.MorgenRuhig = g.Leute.All(l => _t.VonHand.Any(h => h.Wer == l.Nummer && h.Ruhig)) || AufListe(_t.MorgenAufgabe); return true;
+    }
+    /// <summary>Steht die Aufgabe im Lager auf der Liste für ruhige Tage der eigenen Figur (F19)?</summary>
+    private bool AufListe(string id) => NurIch && Ex!.Von(_t.Ich) is var ich && ich.Dauerliste.Any(t => Kennung(t, ich.Wo) == id);
+    private bool NurIch => Ex is not null && _t.MorgenLeute.Count == 1 && _t.MorgenLeute[0] == _t.Ich;
+    /// <summary>Ein Haken gilt für alle ruhigen Tage, auch in einem anderen Lager. Flicken steht vorne, denn es gilt nur, solange etwas angeschlagen ist.</summary>
+    private void SetzeAufListe(Tagwerk was, bool an)
+    {
+        var liste = Ex!.Von(_t.Ich).Dauerliste; liste.Remove(was); if (!an) return;
+        if (was == Tagwerk.Ruhen) liste.Clear(); liste.Insert(was == Tagwerk.Flicken || !liste.Contains(Tagwerk.Flicken) ? 0 : 1, was);
     }
     /// <summary>Der Leiter teilt alle ein, die er erreicht. Wer nicht leitet, nur sich selbst, und als Materialchef mit dem Vertrauen des Leiters die Lasten (F14).</summary>
     private bool DarfEinteilen(IReadOnlyList<Expeditionsteilnehmer> leute) => leute.Any(l => l.Nummer == _t.Ich) || leute.All(l => Ex!.Erreicht(_t.Ich, l.Nummer)) && (Ex!.Leiter == _t.Ich || Ex.PlantLasten(_t.Ich) && leute.All(l => l.Nummer != Ex.Leiter && l.Wo < Ex.Letztes && Ex.Lager[l.Wo + 1].Steht));
@@ -409,7 +418,8 @@ public sealed partial class Spielwerte
         var x = Ex!; int wo = wer.Wo, s = x.NaechstesLager; var b = new List<(Tagwerk, int, double)>(); void Dazu(Tagwerk was, int nach) { var leute = x.Da.Where(l => l.Wo == wo && _t.MorgenLeute.Contains(l.Nummer)).DefaultIfEmpty(wer).ToArray(); if (b.All(y => (y.Item1, y.Item2) != (was, nach))) b.Add((was, nach, x.Dauert(leute, was, wo, nach))); }
         if (x.ZiehtAb) { if (wo > 0) Hinunter(); return (b, Lagerliste()); }                                    // es ist Schluss, hinauf geht keiner mehr
         if (wo + 1 == s && s <= x.Letztes) Dazu(Tagwerk.WegVorbereiten, s); foreach (var a in x.Vorschlag().Where(a => a.Von == wo && a.Nach != wo && Math.Abs(a.Nach - wo) == 1 && a.Was is not (Tagwerk.Gipfelgang or Tagwerk.AufEigeneFaust))) Dazu(a.Was, a.Nach);
-        if (wo < x.Letztes && x.Lager[wo + 1].Steht) { Dazu(Tagwerk.LastenTragen, wo + 1); Dazu(Tagwerk.ZumLager, wo + 1); Dazu(Tagwerk.SeilePruefen, wo + 1); } if (s > x.Letztes && !wer.Hochtraeger && x.Angriff is null) b.Add((Tagwerk.Gipfelgang, x.Letztes + 1, 0)); if (wo > 0) Hinunter();
+        if (wo < x.Letztes && x.Lager[wo + 1].Steht) { Dazu(Tagwerk.LastenTragen, wo + 1); Dazu(Tagwerk.ZumLager, wo + 1); Dazu(Tagwerk.SeilePruefen, wo + 1); Dazu(Tagwerk.Runde, wo + 1); } if (s > x.Letztes && !wer.Hochtraeger && x.Angriff is null) b.Add((Tagwerk.Gipfelgang, x.Letztes + 1, 0)); if (wo > 0) Hinunter();
+        if (wo == 0 && x.Nachbar is not null && wer.Runden == 0 && !wer.Hochtraeger && !wer.AmNachbarn) Dazu(Tagwerk.Runde, 0);
         if (x.Leiter != _t.Ich) { b.RemoveAll(a => a.Item1 == Tagwerk.Gipfelgang); if (Andere(wer)) b.RemoveAll(a => a.Item1 != Tagwerk.LastenTragen); }          // zum Gipfel meldet man sich (F13), als Materialchef plant man nur Lasten (F14)
         return (b, Lagerliste());
         void Hinunter() => b.Add((Tagwerk.Hinunter, 0, Enumerable.Range(0, wo).Sum(i => x.Berg.Etappe(i, x.Heute, false).StundenHinunter)));
@@ -424,7 +434,7 @@ public sealed partial class Spielwerte
     public JsonObject Morgen()
     {
         var leute = Morgengruppe; if (leute.Count == 0) return new JsonObject { ["leute"] = new JsonArray(), ["am_berg"] = new JsonArray(), ["im_lager"] = new JsonArray(), ["lager"] = "", ["ruhig"] = false }; var wer = leute.FirstOrDefault(l => _t.MorgenLeute.Contains(l.Nummer)) ?? leute[0]; var (berg, lager) = Aufgaben(wer);
-        JsonObject Z(Tagwerk was, int nach, double h) => new() { ["id"] = Kennung(was, nach), ["name"] = Aufgabentext(was, nach), ["an"] = Kennung(was, nach) == _t.MorgenAufgabe, ["warnung"] = Warnung(was, nach, wer), ["zeit"] = h <= 0 ? "" : T(Math.Round(h) <= 1 ? "seite.spiel_etwa_stunde" : "seite.spiel_etwa_stunden", ("zahl", Math.Max(1, Math.Round(h)))) };
+        JsonObject Z(Tagwerk was, int nach, double h) => new() { ["id"] = Kennung(was, nach), ["name"] = Aufgabentext(was, nach), ["an"] = Kennung(was, nach) == _t.MorgenAufgabe, ["warnung"] = Warnung(was, nach, wer), ["zeit"] = h <= 0 ? nach == wer.Wo && AufListe(Kennung(was, nach)) ? T("seite.morgen_auf_liste") : "" : T(Math.Round(h) <= 1 ? "seite.spiel_etwa_stunde" : "seite.spiel_etwa_stunden", ("zahl", Math.Max(1, Math.Round(h)))) };
         return new JsonObject
         {
             ["leute"] = Liste(leute.Select(l => { var z = Zustand(l.M.Koerper); return new JsonObject { ["id"] = l.Nummer.ToString(), ["name"] = Rufname(l.Nummer), ["zustand"] = (string)z["art"]! == "ok" ? "" : (string)z["text"]!, ["an"] = _t.MorgenLeute.Contains(l.Nummer), ["gesicht"] = Gesicht(l.Nummer) }; })),
@@ -432,7 +442,7 @@ public sealed partial class Spielwerte
         };
     }
     public void MorgenPerson(string id) { if (!int.TryParse(id, out int n) || Morgengruppe.All(l => l.Nummer != n) || Ex!.Leiter != _t.Ich && n != _t.Ich && !Ex.PlantLasten(_t.Ich)) return; if (!_t.MorgenLeute.Remove(n)) _t.MorgenLeute.Add(n); if (_t.MorgenLeute.Count == 0) _t.MorgenLeute.Add(n); }      // einer muss gewählt sein
-    public void MorgenAufgabe(string id) { if (Morgengruppe.FirstOrDefault() is { } w && Aufgaben(w) is var (b, l) && (b.Any(a => Kennung(a.Was, a.Nach) == id) || l.Any(t => Kennung(t, w.Wo) == id))) _t.MorgenAufgabe = id; }
+    public void MorgenAufgabe(string id) { if (Morgengruppe.FirstOrDefault() is { } w && Aufgaben(w) is var (b, l) && (b.Any(a => Kennung(a.Was, a.Nach) == id) || l.Any(t => Kennung(t, w.Wo) == id))) { bool war = AufListe(_t.MorgenAufgabe); _t.MorgenAufgabe = id; if (AufListe(id)) _t.MorgenRuhig = true; else if (war) _t.MorgenRuhig = false; } }
     public void MorgenRuhig() => _t.MorgenRuhig = !_t.MorgenRuhig;
 
     private const string KrankHinauf = "krank_hinauf";
@@ -465,7 +475,7 @@ public sealed partial class Spielwerte
         if (lager.Cast<Tagwerk?>().FirstOrDefault(t => Kennung(t!.Value, leute[0].Wo) == _t.MorgenAufgabe) is not { } was) return;
         foreach (var l in leute)
         {
-            if (x.KannHeute(l.Nummer, was) != Lagergrund.Geht) continue; int mit = Rat(was) is { } vorschlag && l.Nummer == _t.Ich ? vorschlag : was is Tagwerk.Reden or Tagwerk.MutMachen or Tagwerk.StreitKlaeren or Tagwerk.Erkunden ? leute.Concat(x.Da).FirstOrDefault(o => o.Nummer != l.Nummer && o.Wo == l.Wo && x.KannHeute(l.Nummer, was, o.Nummer) == Lagergrund.Geht)?.Nummer ?? 0 : 0; Teile(l.Nummer, was, l.Wo, 0, _t.MorgenRuhig, mit); if (was == Tagwerk.Erkunden) break;      // erkundet wird zu zweit
+            if (x.KannHeute(l.Nummer, was) != Lagergrund.Geht) continue; int mit = Rat(was) is { } vorschlag && l.Nummer == _t.Ich ? vorschlag : was is Tagwerk.Reden or Tagwerk.MutMachen or Tagwerk.StreitKlaeren or Tagwerk.Erkunden ? leute.Concat(x.Da).FirstOrDefault(o => o.Nummer != l.Nummer && o.Wo == l.Wo && x.KannHeute(l.Nummer, was, o.Nummer) == Lagergrund.Geht)?.Nummer ?? 0 : 0; bool liste = NurIch && was != Tagwerk.Erkunden; if (liste) SetzeAufListe(was, _t.MorgenRuhig); Teile(l.Nummer, was, l.Wo, 0, _t.MorgenRuhig && !liste, mit); if (was == Tagwerk.Erkunden) break;      // erkundet wird zu zweit
         }
     }
 
@@ -488,15 +498,25 @@ public sealed partial class Spielwerte
             if (!_z.ExpeditionGemacht && VorDemStart && runden.Count > 0) z.Add(Z("runden", "seite.plan_warum_runden", T("seite.plan_runden_erklaert"), false));
             z.Add(Z("anpassung", "seite.plan_anpassung", hoehen, x.Letztes > 0 && x.Leiter == _t.Ich && x.Chef.M.Spieler));
             int seile = Math.Min(x.Fest, x.Letztes); z.Add(Z("fixseile", "seite.plan_fixseile", seile <= 0 ? T("seite.plan_fixseile_keine") : T("seite.plan_fixseile_bis", ("lager", seile), ("hoehe", Lagermeter(x.Lager[seile].Feld))), false));
-            if (x.Leiter == _t.Ich && x.Chef.M.Spieler) z.Add(Z("reden", "seite.plan_reden", T(x.RedetVonSelbst ? "seite.plan_reden_figur" : "seite.plan_reden_ich"), true)); z.Add(Z("reserve", "seite.plan_reserve", T(Reservenamen[(int)Reservestufe(x)]), VorDemStart));
+            if ((x.Nachbar is not null || VorDemStart && NaherBerg(x) is not null) && runden.Count > 0) z.Add(Z("nachbar", "seite.plan_nachbar", x.Nachbar is { } nb ? T("seite.nachbar_runde", ("berg", Nachbarname(nb.Id))) : T("seite.plan_nachbar_hier"), VorDemStart)); if (x.Leiter == _t.Ich && x.Chef.M.Spieler) z.Add(Z("reden", "seite.plan_reden", T(x.RedetVonSelbst ? "seite.plan_reden_figur" : "seite.plan_reden_ich"), true)); z.Add(Z("reserve", "seite.plan_reserve", T(Reservenamen[(int)Reservestufe(x)]), VorDemStart));
             z.Add(Z("funk", "seite.plan_funk", JaNein(x.Funk), VorDemStart)); z.Add(Z("bericht", "seite.plan_bericht", T(Wetterwort(x.Quelle)), VorDemStart && Wetterwahl.Length > 1)); if (x.Rollen.Count > 0) z.Add(Z("rollen", "seite.spiel_plan_rollen", string.Join(", ", x.Rollen.OrderBy(r => r.Key).GroupBy(r => r.Value).Select(g => T("szene.wer_was", ("wer", K(g.Key).Vorname), ("was", string.Join(", ", g.Select(r => T(Leitentexte.Schluessel(r.Key)))))))), KannRollen, x.Rollen.Values.Distinct())); } return new JsonObject { ["titel"] = Bergname(Berg), ["zurueck"] = T(_t.Unterwegs ? "seite.alle_nav_berg" : "seite.alle_nav_expedition"), ["zeilen"] = Liste(z), ["termine"] = Termine(), ["kann_absagen"] = !_t.Unterwegs && !ZiehtAb, ["leiste"] = Leiste(Seitennamen.Planung) };
     }
+    /// <summary>ANNAHME (ZAHLEN_OFFEN): "in der Nähe" ist bis 12 km vom Basislager, "leicht" heißt Fels höchstens 3 und Eis höchstens 4.</summary>
+    private const double NaheM = 12000;
+    /// <summary>Der nächste leichte Berg in der Nähe, der bis zur Höhe der ersten Runde reicht, sonst null (F25).</summary>
+    private Reiseberg? NaherBerg(Leiten.Expedition x)
+    {
+        if (_kern.Gelaende is not { } g || x.Anpassungshoehen.FirstOrDefault() is not (> 0 and var hoch)) return null; int unten = x.Lager[0].Feld;
+        double Weit(Reiseberg b) => b.Routen.Where(r => !r.OhneLinie && !r.Versuch && r.Felder.Length > 0 && r.WertFels <= 3 && r.WertEis <= 4).Select(r => Math.Sqrt(Math.Pow(g.X[r.Felder[^1]] - g.X[unten], 2) + Math.Pow(g.Y[r.Felder[^1]] - g.Y[unten], 2))).DefaultIfEmpty(double.MaxValue).Min();
+        return Gebiet.Berge.Where(b => b.Id != Berg.Id && b.Hoehe >= hoch && Weit(b) <= NaheM).MinBy(Weit);
+    }
+    private string Nachbarname(string id) => Gebiet.Berge.FirstOrDefault(b => b.Id == id) is { } b ? Bergname(b) : id;
     private static string Wetterwort(Wetterquelle q) => "seite.plan_wetter_" + q.ToString().ToLowerInvariant();
     /// <summary>Woher sie das Wetter wissen. In der Karriere ist das bestellt und bezahlt, bevor es losgeht, weniger geht immer.</summary>
     private Wetterquelle[] Wetterwahl => InKarriere && MeineFahrt is { } f && Kw is { } k ? Enumerable.Range(0, (int)k.Expeditionen.Wetterquelle(f.Nr) + 1).Select(i => (Wetterquelle)i).ToArray() : new[] { Wetterquelle.NurHimmel, Wetterquelle.Radio, Wetterquelle.EigenerDienst };
     public string PlanAendern(string id)
     {
-        if (!_t.Laeuft) return _kern.Ablauf.Seite; if (id == "tempo" && Lektion is null) { _t.Tempo = (_t.Tempo + 1) % Tempi.Length; return Seitennamen.Planung; } if (id == "umkehr" && !_t.Expedition && Kind is null && !InKarriere && _kern.Bergtour is { } um) { int jetzt = um.Gruppen.FirstOrDefault(g => g.Leute.Any(l => l.Spieler))?.Jetzt.Hour ?? 0; _z.Umkehrstunde = Naechstes(Loszeiten.Where(h => h is null || h > jetzt).ToArray(), _z.Umkehrstunde, 1); um.NimmUmkehrwunsch(); return Seitennamen.Planung; } if (id == "anpassung" && Ex is { Letztes: > 0 } ax && ax.Leiter == _t.Ich && ax.Chef.M.Spieler) { ax.Rundenwunsch = ax.Rundenwunsch is not { } n ? 0 : n >= 4 ? null : n + 1; return Seitennamen.Planung; } if (id == "reden" && Ex is { } rx && rx.Leiter == _t.Ich && rx.Chef.M.Spieler) { rx.RedetVonSelbst = !rx.RedetVonSelbst; return Seitennamen.Planung; } if (id == "lager" && LagerAenderbar) { _t.Lagerwahl = true; return Seitennamen.Expedition; } if (Ex is { } ex && VorDemStart && id is "reserve" or "funk" or "bericht") { if (id == "funk") ex.Funk = !ex.Funk; else if (id == "bericht") ex.Quelle = Wetterwahl[(Math.Max(0, Array.IndexOf(Wetterwahl, ex.Quelle)) + 1) % Wetterwahl.Length]; else ex.SetzeReserve((Kern.Reserve)(((int)Reservestufe(ex) + 1) % 3)); return Seitennamen.Planung; } if (id == "ausruestung") return Seitennamen.Packliste; if (id == "rollen" && KannRollen) return Seitennamen.Rollen; if (id == "route" && KannWechseln) return RouteSuchen(); if (id != "route" || !KannUmplanen) return Seitennamen.Planung; _kern.Ansicht.Dann(_kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie;
+        if (!_t.Laeuft) return _kern.Ablauf.Seite; if (id == "tempo" && Lektion is null) { _t.Tempo = (_t.Tempo + 1) % Tempi.Length; return Seitennamen.Planung; } if (id == "umkehr" && !_t.Expedition && Kind is null && !InKarriere && _kern.Bergtour is { } um) { int jetzt = um.Gruppen.FirstOrDefault(g => g.Leute.Any(l => l.Spieler))?.Jetzt.Hour ?? 0; _z.Umkehrstunde = Naechstes(Loszeiten.Where(h => h is null || h > jetzt).ToArray(), _z.Umkehrstunde, 1); um.NimmUmkehrwunsch(); return Seitennamen.Planung; } if (id == "anpassung" && Ex is { Letztes: > 0 } ax && ax.Leiter == _t.Ich && ax.Chef.M.Spieler) { ax.Rundenwunsch = ax.Rundenwunsch is not { } n ? 0 : n >= 4 ? null : n + 1; return Seitennamen.Planung; } if (id == "nachbar" && VorDemStart && Ex is { } nx && NaherBerg(nx) is { } nah) { nx.Nachbar = nx.Nachbar is null ? new(nah.Id, nah.Hoehe) : null; return Seitennamen.Planung; } if (id == "reden" && Ex is { } rx && rx.Leiter == _t.Ich && rx.Chef.M.Spieler) { rx.RedetVonSelbst = !rx.RedetVonSelbst; return Seitennamen.Planung; } if (id == "lager" && LagerAenderbar) { _t.Lagerwahl = true; return Seitennamen.Expedition; } if (Ex is { } ex && VorDemStart && id is "reserve" or "funk" or "bericht") { if (id == "funk") ex.Funk = !ex.Funk; else if (id == "bericht") ex.Quelle = Wetterwahl[(Math.Max(0, Array.IndexOf(Wetterwahl, ex.Quelle)) + 1) % Wetterwahl.Length]; else ex.SetzeReserve((Kern.Reserve)(((int)Reservestufe(ex) + 1) % 3)); return Seitennamen.Planung; } if (id == "ausruestung") return Seitennamen.Packliste; if (id == "rollen" && KannRollen) return Seitennamen.Rollen; if (id == "route" && KannWechseln) return RouteSuchen(); if (id != "route" || !KannUmplanen) return Seitennamen.Planung; _kern.Ansicht.Dann(_kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie;
     }
     public string AbsagenFragen() { if (!_t.Laeuft || _t.Unterwegs) return TourSeite; if (Ex is { } nicht && nicht.Leiter != _t.Ich) return nicht.DarfHeim(_t.Ich) ? Frage(HeimFrage) : TourSeite; return Frage(Ex is null ? Absagen : Abbrechen); }
 

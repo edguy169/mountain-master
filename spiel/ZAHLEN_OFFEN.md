@@ -199,3 +199,6 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | S6, WM-LÜCKEN B | Warnung vor dem Meer | Wann die Figur warnt, dass das Geld für die Heimreise knapp wird | ANNAHME: Sobald es unter die billigste Heimreise und einen Monat Leben dort fällt | So lassen |
 | 02.01.2027 | S6, WM-LÜCKEN B | Eigener Wetterdienst | Wer von den anderen ihn bestellt | ANNAHME: Vorsichtige Leiter mit Hochträgern. Der Preis je Tag stand schon in den Regeln | So lassen |
 | 02.01.2027 | S6, WM-LÜCKEN B | Tragtiere | Was sie anteilig kosten | ANNAHME: Der bisherige Preis geteilt durch die Zahl der Tiere, fehlende Tiere ersetzen Träger | So lassen |
+| 02.01.2027 | 5G, FIX-15 C (F25) | Nachbarberg zum Anpassen | Was "in der Nähe" ist | ANNAHME: bis 12 km vom Basislager | So lassen |
+| 02.01.2027 | 5G, FIX-15 C (F25) | Nachbarberg zum Anpassen | Was ein "leichter Berg" ist | ANNAHME: ein Weg mit Fels höchstens 3 und Eis höchstens 4, der Gipfel reicht bis zur Höhe der ersten Runde | So lassen |
+| 02.01.2027 | 5G, FIX-15 C (F25) | Nachbarberg zum Anpassen | Wie lange man dafür weg ist | ANNAHME: die Nächte wie bei der Runde am eigenen Berg, dazu ein Tag hin und einer zurück | So lassen |

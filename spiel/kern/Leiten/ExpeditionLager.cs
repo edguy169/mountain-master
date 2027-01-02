@@ -147,7 +147,7 @@ public sealed partial class Expedition
     public Func<int, bool>? SchreibtAnBuch { get; set; }
     public Lagergrund KannHeute(int wer, Tagwerk was, int mit = 0)
     {
-        var x = Von(wer); if (!x.Da || x.Erkundet is not null) return Lagergrund.Unterwegs; if (was is Tagwerk.Ruhen or Tagwerk.Frei) return Lagergrund.Geht; var k = x.M.Koerper; bool krank = k.Hoehenkrankheit >= P.Hoehe.Kopfweh || Koerperregeln.Schlimmste(k) >= Stufe.Mittel;
+        var x = Von(wer); if (!x.Da || x.Erkundet is not null || x.AmNachbarn) return Lagergrund.Unterwegs; if (was is Tagwerk.Ruhen or Tagwerk.Frei) return Lagergrund.Geht; var k = x.M.Koerper; bool krank = k.Hoehenkrankheit >= P.Hoehe.Kopfweh || Koerperregeln.Schlimmste(k) >= Stufe.Mittel;
         switch (was)
         {
             case Tagwerk.Reden: case Tagwerk.MutMachen: case Tagwerk.StreitKlaeren: return mit > 0 ? Mit(Von(mit)) : Da.Where(o => o != x).Select(Mit).DefaultIfEmpty(Lagergrund.NiemandDa).Min();

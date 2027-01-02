@@ -181,7 +181,7 @@ public sealed partial class Expedition
     /// <summary>Wer bis auf ein paar Punkte bei vollen Kräften ist und nicht hoch oben steht, braucht nach einem Tag Arbeit keinen Tag Ruhe (EICHEN-B). ANNAHME: ab 95 % seiner Obergrenze.</summary>
     private bool Frisch(Expeditionsteilnehmer t) => t.M.Koerper.Energie >= .95 * t.M.Koerper.Obergrenze && !Hoch(t.Wo);
     /// <summary>Kann er heute am Berg arbeiten?</summary>
-    private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && !t.OhneAusruestung && t.TrauertBis <= TagNr && (t.Pause <= 0 || t.Pause == 1 && (Frisch(t) || Verplant(t))) && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
+    private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && !t.AmNachbarn && !t.OhneAusruestung && t.TrauertBis <= TagNr && (t.Pause <= 0 || t.Pause == 1 && (Frisch(t) || Verplant(t))) && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
     /// <summary>Reicht seine Kraft für diese Etappen, und es bleibt noch etwas übrig? Wer sich völlig verausgabt, wird krank (P65).</summary>
     private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck)
     {
@@ -325,6 +325,7 @@ public sealed partial class Expedition
             var ziele = P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen); int rg = ++gruppe;
             foreach (var t in Da.Where(t => Frei(t) && KannArbeiten(t) && Angriff?.Leute.Contains(t.Nummer) != true).ToArray())
             {
+                if (GehtZumNachbarn(t)) { Gib(t, Tagwerk.Runde, 0, rg); continue; }
                 int ziel = t.RundeZiel > 0 ? t.RundeZiel : ziele.Count == 0 || !BrauchtRunde(t) ? -1 : ziele[Math.Min(t.Runden, ziele.Count - 1)] + 1; if (ziel < 0) continue;
                 while (ziel > 0 && (!Lager[ziel].Steht || Schlafplaetze(ziel) - r.Values.Count(a => Schlaeft(a) == ziel) - Da.Count(x => Frei(x) && x != t && x.Wo == ziel) <= 0)) ziel--; if (ziel <= 0) continue;
                 if (t.Wo == ziel) { if (t.RundeNaechte < P.Hoehe.Als(ziel - 1, HoeheVon(ziel), t.Runden).Naechte) Gib(t, Tagwerk.Runde, ziel, rg); else if (!LebtOben(t.Wo)) Gib(t, Tagwerk.Hinunter, 0, rg); else Gib(t, Tagwerk.Runde, ziel, rg); }
@@ -438,7 +439,7 @@ public sealed partial class Expedition
     public void Tag(IReadOnlyList<Tagesauftrag>? auftraege = null)
     {
         if (Stand != Expeditionsstand.Laeuft) return; if (Bebenfrage is not null) NachBeben(Bebenantwort.Weiter); if (MitmachFrage is { } mit) { AntworteMitmachen(mit.Rat); if (Stand != Expeditionsstand.Laeuft) return; } bool pause = TagNr < _pauseBis || GemeinsameRuhe(); if (GemeinsameRuhe() && P.Aufbau.Gemeinsam(Jahr, Da.Count()) is var (n10, st) && !(n10 > 0 && _arbeitstage % (10 + n10) >= 10)) { _ruhteVorDemSteilen = true; _pauseBis = TagNr + st; }
-        HoltNach(6); Folgen.Clear(); if (auftraege is not null && Da.FirstOrDefault(x => x.M.Spieler) is { } selbst) GehtEigenenWeg(selbst.Nummer, auftraege); /* F13 */ var heute = (auftraege ?? Vorschlag()).ToDictionary(a => a.Wer); if (ZiehtAb) foreach (var a in Abzug()) if (!heute.TryGetValue(a.Wer, out var er) || !GiltNoch(er)) heute[a.Wer] = a; foreach (var a in heute.Values.ToArray()) heute[a.Wer] = AmSeil(a);          // beim Abzug geht keiner mehr hinauf
+        HoltNach(6); Folgen.Clear(); if (auftraege is not null && Da.FirstOrDefault(x => x.M.Spieler) is { } selbst) GehtEigenenWeg(selbst.Nummer, auftraege); /* F13 */ var heute = (auftraege ?? Vorschlag()).ToDictionary(a => a.Wer); if (ZiehtAb) foreach (var a in Abzug()) if (!heute.TryGetValue(a.Wer, out var er) || !GiltNoch(er)) heute[a.Wer] = a; foreach (var a in heute.Values.ToArray()) heute[a.Wer] = AmSeil(a); BleibtDrueben(heute);          // beim Abzug geht keiner mehr hinauf
         int null_ = 0; foreach (var t in Da) if (!heute.ContainsKey(t.Nummer)) heute[t.Nummer] = SelbstEinteilen ? Freizeit(t, ref null_) : new(t.Nummer, Tagwerk.Ruhen, t.Wo, t.Wo); NichtVerhungern(heute); SagtAn(heute); MerkeRat(heute); var morgens = Da.ToDictionary(t => t.Nummer, t => t.Wo);
         foreach (var t in Da) { t.Heute = heute[t.Nummer].Was; t.Unterwegs = 0; if (t.Wo <= Plan.Gross) t.ObenHintereinander = 0; if (t.Pause > 0) t.Pause--; if (t.Heute is not (Tagwerk.Ruhen or Tagwerk.Frei) && !heute[t.Nummer].Frei) t.Mitgearbeitet++; }
         for (int i = 1; i <= Letztes; i++) if (Lager[i].Steht) { Lager[i].SeileSeit++; Lager[i].SeileFraglich |= Berg.Wetter(Heute) == Phase.Sturm || L.SeilePruefen(0, neuschneeCm: Berg.NeuschneeCm(Lager[i].Feld, Heute)); }
