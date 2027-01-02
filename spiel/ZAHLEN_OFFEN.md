@@ -202,3 +202,8 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 02.01.2027 | 5G, FIX-15 C (F25) | Nachbarberg zum Anpassen | Was "in der Nähe" ist | ANNAHME: bis 12 km vom Basislager | So lassen |
 | 02.01.2027 | 5G, FIX-15 C (F25) | Nachbarberg zum Anpassen | Was ein "leichter Berg" ist | ANNAHME: ein Weg mit Fels höchstens 3 und Eis höchstens 4, der Gipfel reicht bis zur Höhe der ersten Runde | So lassen |
 | 02.01.2027 | 5G, FIX-15 C (F25) | Nachbarberg zum Anpassen | Wie lange man dafür weg ist | ANNAHME: die Nächte wie bei der Runde am eigenen Berg, dazu ein Tag hin und einer zurück | So lassen |
+| 02.01.2027 | S4e, EICHEN-Q | Breite eines Wechtenabbruchs | Nur wer unter dem Stück steht, das fällt, wird getroffen | ANNAHME: 10 m bei mittleren, 25 m bei großen Wechten | Eingebaut |
+| 02.01.2027 | S4e, EICHEN-Q | Steinschlag aus der Karte | Wie viel vom Kartenwert einen trifft | ANNAHME: 0,002, gemeinsam geeicht an Mont Blanc, Rainier und Nordwand. Im Konzept 0,01 | Eingebaut, neu ansehen, wenn G1 die Steinbahnen prüft |
+| 02.01.2027 | S4e, EICHEN-Q | Fester alter Schnee | Ab wann ohne Neuschnee kein Schneebrett mehr abgeht | ANNAHME: Mittags über null Grad an einem der letzten drei Tage | Eingebaut |
+| 02.01.2027 | S4e, EICHEN-Q | Lager vor Schnee räumen | Mit wie viel Schnee sie rechnen, wenn es noch keinen schlechten Tag gab | ANNAHME: 20 cm je schlechtem Tag | Eingebaut |
+| 02.01.2027 | S4e, EICHEN-Q | Erschöpft im Orkan | Ab wann auch ein völlig Erschöpfter lieber im Zelt bleibt | ANNAHME: ab 10 % eigener Gefahr auf dem ersten Stück, höchstens zwei Tage | Eingebaut |

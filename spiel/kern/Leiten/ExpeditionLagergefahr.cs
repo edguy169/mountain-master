@@ -27,13 +27,16 @@ public sealed partial class Expedition
         double heil = 1; for (int i = von; i > bis; i--) { var b = Berg.Etappe(i - 1, Heute, false); heil *= 1 - Math.Min(1, (b.Her?.Droht.Sum() ?? b.Chance * .4) * Berg.Sieht(p[Faehigkeit.Risiko]) * Gemerkt(b, p.Nummer)); } return 1 - heil;
     }
     private bool ZuViel(Expeditionsteilnehmer x, Person p, double chance, int wo) => E.Gefahr(p, new Moeglichkeit(Was.Weiter) { Chance = chance, Wetter = Bergwetter.Gut }) > E.Grenze(p, Umstand(x, Math.Min(wo, Letztes), UeberHalb(Math.Min(wo, Letztes))));
-    /// <summary>Muss er heute hinunter, egal wie gefährlich der Weg ist? Krank, verletzt, ohne Essen oder so ausgezehrt, dass er sonst nicht mehr hinunterkommt.</summary>
-    private bool DraengtHinunter(Expeditionsteilnehmer x) => MussHinunter(x) && !HaeltDurch(x) || KnappHier(x.Wo) || x.OhneEssen > 0 || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh || Schwer(x) || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || x.Erkundet is not null;
+    /// <summary>Muss er heute hinunter, egal wie gefährlich der Weg ist? Krank, verletzt, einen ganzen Tag ohne Essen oder so ausgezehrt, dass er sonst nicht mehr hinunterkommt.</summary>
+    private bool DraengtHinunter(Expeditionsteilnehmer x) => MussHinunter(x) && !HaeltDurch(x) || x.OhneEssen >= 1 || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh || Schwer(x) || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || x.Erkundet is not null;
 
+    private const double LeerImWind = .1;
     /// <summary>Im Orkan ist der Weg hinunter oft gefährlicher als ein weiterer Tag im Zelt. Hat er bis zum nächsten angesagten Tag ohne Sturm noch genug Kraft übrig, wartet er ihn ab. Hinunter kostet dann auch weniger als gegen den Wind.</summary>
     private bool HaeltDurch(Expeditionsteilnehmer x)
     {
         if (Berg.Wetter(Heute) == Phase.Gut || x.Wo <= 0) return false; var v = Berg.Vorhersage(Heute, 4, Chef.M.Koerper.Koennen(Faehigkeit.Risiko)); int tage = 1; while (tage < v.Count && v[tage] == Phase.Sturm) tage++; if (tage >= v.Count) return false;
+        // Wer völlig leer ist, den wirft der Wind dort sicher um. Ein, zwei Tage im Zelt überlebt er eher. ANNAHME: ab einem Zehntel Gefahr für ihn selbst auf dem ersten Stück
+        if (tage <= 2 && Lager[x.Wo].Steht && Droht(x, Berg.Etappe(x.Wo - 1, Heute, false), 9, 1, Richtung.Hinunter, x.M.Koerper.Koennen(Faehigkeit.Risiko)) is { Chance: >= LeerImWind }) return true;
         return x.M.Koerper.Energie - tage * K.FestsitzenKostet(x.M.Koerper, new Rastplatz(Platzart.Zelt), HoeheVon(x.Wo), Lager[Math.Min(x.Wo, Letztes)].Flaschen >= JeNacht) >= Basislager.BleibtUebrig;
     }
 
@@ -48,6 +51,9 @@ public sealed partial class Expedition
         {
             var kopf = WerSagtEs(gr.Key.Von); var p = Jetzt(kopf); p.Energie = 80; if (ZuViel(kopf, p, ImZelt(p, gr.Key.Nach, ErwarteterSchnee(kopf, gr.Key.Nach)), gr.Key.Nach)) foreach (var a in gr) r[a.Wer] = new(a.Wer, Tagwerk.Ruhen, a.Von, a.Von);
         }
+        // Auch wenn alle Lager stehen, trägt, prüft und steigt heute keiner dort, wo es dem, der das Sagen hat, zu gefährlich ist, etwa im Orkan am Grat. Um den neuen Weg und das Gipfelteam kümmern sich ZuGefaehrlich und WegZuGefaehrlich
+        foreach (var gr in r.Values.Where(a => a.Nach > a.Von && a.Nach <= Letztes && a.Was is (Tagwerk.LastenTragen or Tagwerk.ZumLager or Tagwerk.Runde or Tagwerk.SeilePruefen) && !Von(a.Wer).M.Spieler && Angriff?.Leute.Contains(a.Wer) != true).GroupBy(a => (a.Von, a.Nach)).ToArray())
+            if (!TrautSich(WerSagtEs(gr.Key.Von), gr.Key.Von, gr.Key.Nach)) foreach (var a in gr) r[a.Wer] = new(a.Wer, Tagwerk.Ruhen, a.Von, a.Von);
         foreach (var hier in r.Values.Where(a => Von(a.Wer) is { Da: true, Wo: > 0, Erkundet: null }).GroupBy(a => Von(a.Wer).Wo).ToArray())
         {
             int wo = hier.Key; var kopf = WerSagtEs(wo); var p = Jetzt(kopf); p.Energie = 80; double schnee = ErwarteterSchnee(kopf, wo), bleiben = ImZelt(p, wo, schnee);
