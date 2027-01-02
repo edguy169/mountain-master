@@ -1,6 +1,6 @@
 # Bericht WM-LÜCKEN Teil B, Planen und Reisen (Chat S6, 02.01.2027)
 
-Auftrag `AUFTRAG_WM_LUECKEN.md` Teil B mit den Nachträgen. Feste Prüfungen `LueckenBTests` (8) und `LueckenB2Tests` (7), durchgeklickt mit `probe_oberflaeche.py --nur wm_reise`. Bilder in `fotos/wm/` (`wm_travel_*`, `wm_trip*`, `wm_plan_*`, `wm_on_the_way`, `wm_march`).
+Auftrag `AUFTRAG_WM_LUECKEN.md` Teil B mit den Nachträgen. Feste Prüfungen `LueckenBTests` (8) und `LueckenB2Tests` (7), durchgeklickt mit `probe_oberflaeche.py --nur wm_reise` und `wm_unterwegs`. Bilder in `fotos/wm/` (`wm_travel_*`, `wm_trip*`, `wm_plan_*`, `wm_on_the_way`, `wm_march`).
 
 ## Die Punkte
 
@@ -21,7 +21,7 @@ Auftrag `AUFTRAG_WM_LUECKEN.md` Teil B mit den Nachträgen. Feste Prüfungen `Lu
 | F14 | Der Spielstand merkt sich, welche Karten es beim Start gab, neue kommen erst in einer neuen Karriere dazu |
 | F19 | War schon gebaut (90 Prozent der Wege an den Hausbergen, nach einem Umzug nach 12 Monaten). Ergänzt: Es gilt auch, wenn man die Karte zuhause aufschlägt |
 | C2 | Unter jedem Vorschlag steht, warum und mit wem |
-| Zahlen und Orte | Beträge haben auf Deutsch einen Punkt und auf Englisch ein Komma, auch mitten im Satz. Häfen, Flugziele, Straßenorte und Basislager stehen in beiden Sprachen |
+| Zahlen und Orte | Beträge haben auf Deutsch einen Punkt und auf Englisch ein Komma, auf den Seiten und mitten im Satz. Häfen, Flugziele, Straßenorte und Basislager stehen in beiden Sprachen |
 
 ## Fragen, schon so eingebaut
 
@@ -35,4 +35,14 @@ Auftrag `AUFTRAG_WM_LUECKEN.md` Teil B mit den Nachträgen. Feste Prüfungen `Lu
 ## Offen für andere
 
 - **TEXTE:** Viele Routen tragen noch Namen von Menschen, für die es im Spiel keinen erfundenen gibt. Die stehen mit echtem Namen da. Wörter, die auch etwas anderes heißen können (etwa Frost oder Ball), werden nur ersetzt, wenn der Mensch bei der Route als Erstbegeher steht.
-- **TEXTE oder S4e:** `AbenteuertexteTests.Jedes_Ereignis_bekommt_einen_Satz` ist rot (`abenteuer.ort`), das hängt nicht an diesem Auftrag.
+- **TEXTE:** Zwei Prüfungen zu Sätzen am Berg sind rot und hängen nicht an diesem Auftrag: ein Ereignis im Abenteuer hat noch keinen Satz, und ein Satz vom aufreißenden Himmel kommt bei trübem Wetter.
+
+## Dabei gefunden und behoben
+
+- Andere Expeditionen machten auf dem Anmarsch keine Ruhetage und standen deshalb früher am Berg als der Spieler. Jetzt zählen sie bei allen.
+- Fremde aus dem Trubel am Everest blieben nach der Tour für immer in der Kartei, wenn im Bericht von ihnen die Rede war.
+- Auf Deutsch wurde jeder Punkt in großen Zahlen wieder zu einem Komma, im ganzen Spiel, nicht nur beim Geld.
+
+## Geprüft
+
+Mit dem Stand aller Chats vom 02.01.2027, nur die betroffenen Prüfungen, kein Gesamtlauf. Alle grün bis auf die zwei von TEXTE. Die Seiten sind über die echten Knöpfe in beiden Sprachen und zwei Größen durchgeklickt, nichts ist abgeschnitten.

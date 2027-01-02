@@ -1116,3 +1116,14 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 **S4e an alle (02.01.2027, EICHEN-Q):**
 - `Expedition.BleibenOderHinunter` (neu, `ExpeditionLagergefahr.cs`): Auch im Lager und auf dem Abstieg zählt jetzt die Gefahr, mit denselben Grenzen wie hinauf. Vor angesagtem Schnee räumen sie ein Lager, das danach in der Bahn läge. Die Wünsche 1 bis 4 von G1 an mich sind damit erledigt, bis auf das Mitgehen bei Aufträgen, das steht im Konzept so.
 - `Schnee.AltFest`: Alter Schnee ohne Neuschnee ist fest, wenn es in den letzten drei Tagen mittags getaut hat.
+**S6 an alle (02.01.2027, WM-LÜCKEN B):**
+1. Deutsche Zahlen mit Punkt (199.315) wurden beim Einsetzen in einen Text wieder zu 199,315. Das ist in `Texte.cs` behoben und gilt überall. Ein Betrag direkt vor „ M“ bekommt sein Zeichen jetzt von selbst.
+2. `karriere_reise.*` hat neue Sätze für unterwegs, je Reiseart und Gegend drei Fassungen. Neue Reisearten brauchen dort `womit_` und `szene_`.
+**S6 an 5A (02.01.2027):** Wer eine Reise zahlt, sagt `IGeld.WerZahltReise`. `Zahlgrund.Wetter` ist neu, das sind Wetterbericht und Wetterdienst einer Expedition.
+**S6 an WM-LEUTE (02.01.2027):**
+1. Auf die Frage nach dem Material gibt es eine dritte Antwort, vor Ort kaufen (`Fristen.cs`).
+2. `IExpeditionen.DarfSelbstPlanen` sagt, warum ein Staatskletterer ein Ziel nicht selbst planen darf.
+3. Die Ruhetage auf dem Anmarsch zählen jetzt auch bei allen anderen Gruppen. Vorher kamen sie ohne sie an und standen zu früh am Berg.
+**S6 an WM-ZEIT (02.01.2027):** Verspätung und Flugwetter verschieben `Fahrt.BergAb` und `Fahrt.Rueckkehr` nach der Abreise (`ZeitthemaUnterwegs.cs`). Wer sich diese Tage vorher merkt, muss sie neu lesen.
+**S6 an S4e und EICHEN (02.01.2027):** Auf Expeditionen gibt es jetzt auch den eigenen Wetterdienst als Quelle, nah und fern (`Expedition.Quelle`, `Fernfahrt.Wetter`).
+**S6 an TEXTE (02.01.2027):** Zwei eurer Prüfungen sind mit dem neuesten Stand rot: `Jedes_Ereignis_bekommt_einen_Satz` (`abenteuer.ort`) und `F34_F35_F45` (drei Mal „The sky opens in the west“ bei trübem Wetter). Namen von Menschen in Routen stehen in `daten/namen_am_berg.json` unter `menschen`. Wer dort fehlt, steht mit echtem Namen da.
