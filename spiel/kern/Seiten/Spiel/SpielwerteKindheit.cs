@@ -117,10 +117,18 @@ public sealed partial class Spielwerte
     /// <summary>Man antwortet auf eine Szene der Geschichte. Gehört eine Tour dazu, heißt die erste Antwort losgehen und die zweite überspringen.</summary>
     public string KindheitAntwort(int nr)
     {
-        if (Kind is not { } k) return Seitennamen.Start; if (k.Jetzt is not { } s) { if (k.Stand == Kindheitsstand.Fertig && k.NeueRoute == 0) { if (nr == 0) return StarteNeueRoute(); k.NeueRoute = 1; return Seitennamen.Kindheit; } if (k.Stand == Kindheitsstand.Fertig && (WeltOffen || !k.OhneWelt)) return NachDerKindheit(); _kern.Kindheit = null; _z = new Zustand(); return Seitennamen.Start; }
+        if (Kind is not { } k) return Seitennamen.Start; if (k.Jetzt is not { } s) { if (k.Stand == Kindheitsstand.Fertig && k.NeueRoute == 0) { if (nr == 0) return StarteNeueRoute(); k.NeueRoute = 1; return Seitennamen.Kindheit; } if (k.Stand == Kindheitsstand.Fertig && (WeltOffen || !k.OhneWelt)) return NachDerKindheit(); return KindheitVorbei(k); }
         if (PlanOffen(k)) return PlanFertig(k); if (s.Tour.Length > 0) { if (nr == 0) return StarteLehrtour(s.Tour); if (nr == 1) k.Antworte(s.Vorschlag); return Seitennamen.Kindheit; }
         if (_z.Kinderwarnung) { if (nr == 0) { _z.Kinderwarnung = false; k.Antworte(s.Antworten.Count - 1); } else if (nr == 1) { _z.Kinderwarnung = false; k.NochmalUeberlegen(); } return Seitennamen.Kindheit; }
         if (nr >= 0 && nr < s.Antworten.Count) { if (k.VorherWarnen(nr)) _z.Kinderwarnung = true; else k.Antworte(nr); } return Seitennamen.Kindheit;
+    }
+
+    /// <summary>Ohne World Mode endet sie auf der Startseite. Lebt er, darf er in Einzeltouren mit.</summary>
+    private string KindheitVorbei(Kindheit k)
+    {
+        int ich = k.Spieler, alter = k.Alter; _kern.Kindheit = null; _z = new Zustand();
+        if (_kern.Kartei.Finde(ich) is { } er && !_kern.Koerper(ich).Tot) { _z.Kindkletterer = ich; _z.Jahr = er.Geburtstag.Year + alter; NeueTour(); }
+        return Seitennamen.Start;
     }
 
     /// <summary>Ein Satz der Kindheit, mit den Namen, die darin vorkommen.</summary>

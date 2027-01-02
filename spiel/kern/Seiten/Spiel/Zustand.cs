@@ -127,6 +127,8 @@ public sealed class Zustand
     public int? Losgehzeit { get; set; }
     /// <summary>Nach einer gescheiterten Tour gewählt: vor dem Losgehen erst die Route ansehen.</summary>
     public bool ErstErkunden { get; set; }
+    /// <summary>Der Kletterer aus der durchgespielten Kindheit, er darf in Einzeltouren mit (Rest aus FIX-15 A).</summary>
+    public int Kindkletterer { get; set; }
     /// <summary>Wann spätestens umgekehrt wird, null heißt wie bisher (FIX-15, F16).</summary>
     public int? Umkehrstunde { get; set; }
     /// <summary>So viele Nächte rechnet der Planer.</summary>
