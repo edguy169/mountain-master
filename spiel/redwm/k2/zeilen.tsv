@@ -104,7 +104,7 @@ K	rechnet	spieler	nachweis	notiz
 434	ja	entfällt (Spieler ist Profi wann er will)	Geld/GeldJahresfrage.cs JahreBisProfi	
 435	ja	entfällt	GeldJahresfrage.cs JahreBisProfi	
 436	ja	entfällt	GeldJahresfrage.cs KlettergeldImMonat, KletterNeu	
-437	halb	entfällt	GeldJahresfrage.cs Rat	unter 1 Jahr erst große Tour noch zu prüfen
+437	ja	entfällt	GeldJahresfrage.cs:60-66 zurueck in den Job unter 6 Monaten; PlanungZiele.cs:381-384 MussVerdienen: Profi unter einem Jahr Geld traut sich eher an die grosse Tour	einzeln in Runde 2, erledigt
 438	ja	ja	WoLeben am Geburtstag (nur NPC), Spieler zieht über die Wohnungsseite selbst um (WohnungSeite.cs:50-66)	einzeln in Runde 2
 439	ja	entfällt (Spieler wählt auf der Seite Wohnung)	Geld/GeldHaushalt.cs:340-356; Planung/PlanungSaison.cs:352 WillUmziehen	
 440	ja	halb (Spieler wird bei Partner/Kind umgesetzt)	Geld/GeldHaushalt.cs:137 ZeltMitPartner	
@@ -159,7 +159,7 @@ K	rechnet	spieler	nachweis	notiz
 489	ja	ja	PlanungSaison.cs VorDerFrist und Expeditionen Fristen mit Frage an den Spieler; Stellvertreter PlanungMitkommen.cs:150	einzeln in Runde 2, Umbuchen siehe B15
 490	ja	ja	PlanungsregelnZahlen.cs:147 Monatslohn und Jahreslohn mit stur, ungeduldig, Traum, vorsichtig	einzeln in Runde 2, Zahlen verglichen
 491	ja	ja (Meldung je Geber)	Geld/GeldGeber.cs:419 TopfZurueck	
-492	ja	halb (Umbuchen geschieht von selbst mit Gebühr)	Expeditionen/Genehmigungen.cs:154	
+492	halb	fehlt	Genehmigungen.cs:18,152-159; Fahrten.cs:135 Verschiebe meldet nichts; FahrtSeite.cs:45. Versuch K2Probe_Genehmigung	Fund B15 und B28
 493	ja	ja	was_vor verheimlichen oder Falsches, Lawine entscheidet er selbst (Lawine.cs:59), NachTourTricks nie für den Spieler	einzeln in Runde 2, Beschuldigen siehe B13
 494	ja	Personenseite nach Plan fragen	Beziehungen/Tricks.cs:144-176, Seiten/Karriere/PersonReden.cs:111	behoben (F4)
 495	fehlt	fehlt: Vorwurf wegen Flaschen, Essen, Zelt gibt es nicht	Beziehungen/Tricks.cs:237 (nur OpferBeschuldigen)	Fund N-VORWURF
@@ -218,7 +218,7 @@ K	rechnet	spieler	nachweis	notiz
 548	ja	ja	Knöpfe Vater bleibt zuhause und Mutter bleibt zuhause (Privatleben.cs:440-441)	einzeln in Runde 2
 549	ja	ja	daten/lebensstandard.json, GeldregelnHaushalt.cs:80-98, Privatleben.cs:282-291	einzeln in Runde 2
 550	halb	halb	GeldHaushalt.cs:312-320 (ohne sparen), Privatleben.cs:282-291	Fund C29
-551	halb	ja (Frage kaufen)	Beziehungen/Zuhause.cs:224-232; Planung/PlanungSaison.cs:77	Verdacht: nach Warten zählt das Geld bei der nächsten Tour nicht als Hausgeld
+551	halb	ja (Frage kaufen)	Privatleben.cs:498 Stufe 3 nur wenn mehr als die Haelfte genommen ist. Versuch K2Probe_Hausgeld	Fund C30
 552	ja	ja	trennung Punkt 45, frueher und spaeter je 5, treu 10, ehe_tiefer, Kinder 5	einzeln in Runde 2
 553	ja	ja	0,05 je Punkt bis 0,9, ohne Anlass ab 10 je Punkt 0,01	einzeln in Runde 2
 554	ja	ja	erst Aussprache, gewarnt bis 10 darüber; Knopf trennen (FamilieSeite.cs:39)	einzeln in Runde 2
@@ -322,7 +322,7 @@ K	rechnet	spieler	nachweis	notiz
 652	ja	ja	Routennamen, Benanntes und Nachspiel auf der Ende Seite	einzeln in Runde 2
 653	ja	ja	Stand Aktiv, Halbrente, Rente mit NO_CLIMBING, Halbrente in den News (RuhmKarriere.cs:77)	einzeln in Runde 2
 654	ja	ja	Frage bei Traum erfüllt oder aufgegeben, Einstellung nach Punkten	einzeln in Runde 2
-655	teils	kein Wahlbedarf	Planung/PlanungZiele.cs:311 TraumGefahr gibt bei Abenteuern 0, PlanungMitkommen.cs:33 rechnet mit leichtem Berg	Fund N-ABENTEUER: Grenze 40 für Abenteuer gibt es nicht, Gefahr richtet sich nicht nach dem eigenen Können; Halbrente sonst ja (PlanungZiele.cs:381)
+655	nein	fehlt	Bergverzeichnis.cs:33 wirft alle 25 ADV Ziele ohne Koordinaten weg; PlanungZiele.cs:311 waere sonst 0 Gefahr	Fund B29 (ersetzt B3)
 656	ja	ja	Comeback aktiv, Kindheitsfreund über HoertNichtAuf höchstens Halbrente	einzeln in Runde 2
 657	ja	Spieler wird nie in Halbrente gesetzt	Planung/PlanungSpieler.cs:49	
 658	ja	ja	Anlässe Traum, Schaden, Toter, Kind, 40 und alle 5, gescheitert, Erlebnis	einzeln in Runde 2
@@ -330,7 +330,7 @@ K	rechnet	spieler	nachweis	notiz
 660	ja	ja	Ergebnis ab 0, -1 bis -2, -3 bis -5, -6, nur abwärts	einzeln in Runde 2
 661	halb	entfällt	bekannt (EICHEN)	
 662	ja	ja	halbrente_ziele mit Gewichten, erst kleineres Ziel	einzeln in Runde 2
-663	ja	entfällt	Ruhm/RuhmKarriere.cs:169 HalbrenteZiel Gewichte	Anteile der Tabelle nicht nachgemessen
+663	nein	entfällt	Ruhm Gewichte da, aber in der Karriere gibt es kein Abenteuerziel (Versuch K2Probe_Abenteuer: 6937 Ziele, 0 ADV)	Fund B29
 664	ja	ja	Rente bei -6 oder Körper, GehtBald, Mentor bleibt möglich	einzeln in Runde 2
 665	ja	ja	altern.json Chancen, Faktoren, Frauen 0,6	einzeln in Runde 2
 666	ja	ja	Nachruf in News, Trauer; Lebenserwartung aus Tabelle	einzeln in Runde 2

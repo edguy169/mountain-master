@@ -1,0 +1,37 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Kern.Seiten.Karriere;
+using MountainMaster.Tests.Seiten;
+using MountainMaster.Tests.Karriere.Fix11;
+
+namespace MountainMaster.Tests;
+
+public static class K2Acht
+{
+    [Pruefung]
+    public static void K2_Z_Expedition_Zeit_laeuft_ab()
+    {
+        using var t = new GanzeTour(9110, kern => { var (w, ich, fr) = Karrierestart.Welt(kern, Berufe.Reich, 200000); var ab = w.Heute.AddDays(20); var gut = w.Zeit.GuteMonate(Karrierestart.Pumori); while (gut.Count > 0 && !gut.Contains(ab.Month)) ab = ab.AddDays(10); var f = Karriere.Expeditionen.Expeditionsprobe.Plane(w, ich, fr.Append(ich).ToArray(), Karrierestart.Pumori, MountainMaster.Kern.Karriere.Expeditionsart.Unterstuetzt, 12 + (ab.Year - w.Heute.Year) * 12 + ab.Month - w.Heute.Month, 8); Karriere.Expeditionen.Expeditionsprobe.Raeume(w); w.Verteiler.Schritt(() => w.Expeditionen.Beantrage(f.Nr)); if (w.Offen("expeditionen/antrag") is { } q) w.Fragen.Beantworte(q.Nr, 0); Karrierestart.Fahre(w, f); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; t.Zeig("karriere_reise");
+        var los = (t.Werte["bloecke"] as JsonArray ?? new JsonArray()).SelectMany(b => b!["knoepfe"] as JsonArray ?? new JsonArray()).FirstOrDefault(x => x!["id"]!.ToString() == "zum_berg");
+        if (los is not null) t.Klick("knopf", ("id", "zum_berg"));
+        var da = new HashSet<string>();
+        for (int i = 0; i < 500; i++)
+        {
+            var hier = t.Drueber ?? t.Seite;
+            foreach (var j in t.Werte["jetzt"] as JsonArray ?? new JsonArray()) { var s = $"{j!["titel"]} [{string.Join(" | ", j["knoepfe"]!.AsArray().Select(x => x!.ToString()))}]"; if (da.Add(s)) Console.WriteLine($"  Tag {k.Heute}: {s}"); }
+            try
+            {
+                if (hier == Karriereseitennamen.Frage || hier == "frage") { var an = t.Werte["antworten"] as JsonArray; if (an is { Count: > 0 }) t.Klick("antwort", ("nr", 0)); else t.Klick("schliessen"); }
+                else if (hier == "packliste") t.Klick("los");
+                else if (hier == "expedition") { if (t.Werte["kann_vorspulen"]!.GetValue<bool>()) t.Klick("vorspulen", ("wie", "tag")); else t.Klick("seite", ("id", "amberg")); }
+                else if (t.Werte["wahl"] is JsonArray w) t.Klick("wahl", ("nr", w.First(x => x!["geht"]!.GetValue<bool>())!["nr"]!.GetValue<int>()));
+                else if (hier == "karriere_reise") { var kn = t.Werte["bloecke"]!.AsArray().SelectMany(b => b!["knoepfe"]!.AsArray()).ToList(); if (i % 40 == 0) Console.WriteLine("  Reise: " + string.Join(" | ", kn.Select(x => $"{x!["id"]}={x["text"]}")) + " Tag " + k.Heute); var z = kn.FirstOrDefault(x => x!["id"]!.ToString() == "zum_berg") ?? kn.FirstOrDefault(x => x!["id"]!.ToString().StartsWith("wahl")) ?? kn.FirstOrDefault(x => x!["id"]!.ToString() == "da"); if (z is not null && da.Add("W " + k.Heute + z["text"])) Console.WriteLine($"  {k.Heute}: " + string.Join(" | ", kn.Select(x => x!["text"]!.ToString()))); if (z is not null) t.Klick("knopf", ("id", z["id"]!.ToString())); else t.Klick("knopf", ("id", "ein_tag")); }
+                else { Console.WriteLine($"Ende auf {hier} am {k.Heute}"); break; }
+            }
+            catch (Exception ex) { Console.WriteLine($"Fehler auf {hier}: {ex.Message}"); break; }
+        }
+    }
+}

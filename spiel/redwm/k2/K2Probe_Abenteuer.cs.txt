@@ -1,0 +1,26 @@
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Tests.Seiten;
+
+namespace MountainMaster.Tests;
+
+public static class K2Sieben
+{
+    [Pruefung]
+    public static void K2_Y_Abenteuerziele()
+    {
+        using var t = new GanzeTour(9109, kern => { var (w, ich, fr) = Karrierestart.Welt(kern, Berufe.Reich, 200000, 1); }, Console.Out);
+        var k = t.Kern.Karrierewelt!;
+        var alle = k.Regeln.Berge.Alle.ToList();
+        Console.WriteLine($"Ziele in der Karriere: {alle.Count}, Kennung mit ADV: {alle.Count(b => b.Id.StartsWith("ADV"))}, Beispiele: {string.Join(" ; ", alle.Where(b => b.Id.StartsWith("ADV")).Take(8).Select(b => b.Id + "=" + b.Name))}");
+        const System.Reflection.BindingFlags F = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        var ty = k.Planung.GetType(); object R = ty.GetProperty("R", F)?.GetValue(k.Planung) ?? ty.GetField("R", F)!.GetValue(k.Planung)!;
+        var kand = ty.GetMethod("Kandidaten", F)!; var ziel = R.GetType().GetMethod("Ziel", F)!;
+        foreach (int n in new[] { 166, 167, 168, 169, 170, 171, 172 })
+        {
+            var z = ziel.Invoke(R, new object[] { n })!; var l = (System.Collections.IEnumerable)kand.Invoke(k.Planung, new[] { z })!;
+            Console.WriteLine($"Ziel {n}: Suche {z.GetType().GetProperty("Suche")!.GetValue(z)} -> moegliche Orte {l.Cast<object>().Count()}");
+        }
+    }
+}

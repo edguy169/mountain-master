@@ -1,0 +1,37 @@
+using System.Reflection;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+using MountainMaster.Kern.Karriere.Geld;
+using MountainMaster.Tests.Seiten;
+using MountainMaster.Tests.Karriere.Fix11;
+
+namespace MountainMaster.Tests;
+
+public static class K2Neun
+{
+    [Pruefung]
+    public static void K2_V_Hausgeld()
+    {
+        using var t = new GanzeTour(9111, kern => { var (w, ich, fr) = Karrierestart.Welt(kern, Berufe.Arzt, 200000); w.Paar(ich, fr[0]); }, Console.Out);
+        var k = t.Kern.Karrierewelt!; int ich = k.Spieler;
+        const BindingFlags F = BindingFlags.NonPublic | BindingFlags.Public | BindingFlags.Instance;
+        object b = k.Beziehungen; var ty = b.GetType();
+        object Z() { for (var x = ty; x is not null; x = x.BaseType) { var p = x.GetProperty("Z", F | BindingFlags.DeclaredOnly); if (p is not null) return p.GetValue(b)!; var f = x.GetField("Z", F | BindingFlags.DeclaredOnly); if (f is not null) return f.GetValue(b)!; } throw new PruefungFehlt("kein Z"); }
+        int er = k.Beziehungen.PartnerNummer(ich); var wirkt = ty.GetMethods(F).Concat(ty.BaseType!.GetMethods(F)).First(x => x.Name == "Wirkt" && x.GetParameters().Length >= 4);
+        for (int i = 0; i < 30 && k.Beziehungen.GeldGrenze(ich, false) > 2; i++) wirkt.Invoke(b, wirkt.GetParameters().Select((p, n) => n == 0 ? (object)er : n == 1 ? ich : n == 2 ? Convert.ChangeType(0, p.ParameterType) : n == 3 ? Convert.ChangeType(-4, p.ParameterType) : p.DefaultValue).ToArray());
+        Console.WriteLine($"Sympathie {k.Beziehungen.Sympathie(er, ich)}");
+        Console.WriteLine($"Partner {k.Beziehungen.PartnerNummer(ich)}, Grenze {k.Beziehungen.GeldGrenze(ich, false)}, Konto {k.Geld.Konto(ich)}");
+        var haus = k.Geld.KannKaufen(ich); Console.WriteLine($"Kann kaufen: {haus}, Preis {(haus is { } h0 ? k.Geld.Kaufpreis(ich, h0) : 0)}");
+        if (haus is not { } h) return;
+        // Anzahlung knapp da: Konto auf das Noetige bringen, dann ein Drittel davon fuer den Berg nehmen
+        int noetig = k.Geld.Konto(ich); while (noetig > 1000 && k.Geld.KannKaufen(ich) is not null) { k.Geld.Zahle(ich, 1000, Zahlgrund.Sonstiges); noetig = k.Geld.Konto(ich); }
+        var ein = k.Geld.GetType().GetMethod("Buche", F, new[] { typeof(int), typeof(int), typeof(string) })!; ein.Invoke(k.Geld, new object[] { ich, 2000, nameof(Zahlgrund.Sonstiges) });
+        int vorher = k.Geld.Konto(ich); Console.WriteLine($"Konto knapp ueber der Anzahlung: {vorher}, kann kaufen {k.Geld.KannKaufen(ich)}");
+        var z = Z(); z.GetType().GetField("Kaufwunsch")!.SetValue(z, k.Heute.DayNumber);
+        int berg = vorher / 3; k.Geld.Zahle(ich, berg, Zahlgrund.Ausruestung);
+        var geld = (int[])z.GetType().GetField("Geld")!.GetValue(z)!; var vor = geld.ToArray();
+        var m = ty.GetMethod("GemeinsamesGeld", F)!; m.Invoke(b, null);
+        var stufen = Enumerable.Range(0, geld.Length).Where(i => geld[i] != vor[i]);
+        Console.WriteLine($"Fuer den Berg {berg}, Konto jetzt {k.Geld.Konto(ich)}, kann noch kaufen: {k.Geld.KannKaufen(ich)?.ToString() ?? "nein"}; vermerkte Stufe(n): [{string.Join(",", stufen)}]");
+    }
+}
