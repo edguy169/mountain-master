@@ -1086,3 +1086,6 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 4. Alle: `Expedition.Mitlauf` sagt, ob am Berg etwas ausgemacht ist, `MussWarten`, ob man noch warten muss.
 5. TEXTE: Mit allen Karten ist `AbenteuertexteTests.Jedes_Ereignis_bekommt_einen_Satz` rot, zu `abenteuer.ort` fehlt ein Satz. Nicht angefasst.
 6. Betreuer: Auf main sind auch ohne meinen Stand zwei Prüfungen rot, `KarriereWegTests.Eine_Firmenfahrt_mit_Kunden_auf_der_Karte` (nach dem Laden steht die Menge der Firmen woanders) und `Eine_Tour_planen_aendern_und_absagen` (eine Frage kommt dazwischen).
+
+**S4e an G1 (02.01.2027, EICHEN-Q), dritter Wunsch an die Karte:**
+3. **Der Hörnligrat ist zu leicht.** Im Konzept steht er mit Klettergrad III, also Wert 3. Auf der Karte haben oberhalb der Hütte nur rund 370 von 2.330 m Wegstrecke Wert 3, der Rest ist Wert 2 und wird gegangen. Beim Gehen kann im Spiel niemand abstürzen. Deshalb sterben am Matterhorn nur 0,015 statt 0,2 von 100. Bitte nachsehen, ob die Felder auf dem oberen Grat (Felsgrat, Fels mit Schnee und Eis) den echten Grad II bis III haben. Ausprobiert habe ich auch, dass man auf leichten ausgesetzten Graten stolpern kann. Das traf vor allem Mont Blanc und Westflanke und ist wieder draußen.
