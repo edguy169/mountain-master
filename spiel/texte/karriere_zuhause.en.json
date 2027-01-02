@@ -22,7 +22,7 @@
   "karriere_zuhause.halt_gestorben": "{name} is dead.",
   "karriere_zuhause.halt_einladung": "Somebody has asked you something.",
   "karriere_zuhause.halt_freund_verletzt": "{name} is hurt and can't climb until {bis}.",
-  "karriere_zuhause.verletzt_los": "You're hurt until {tag}. You can go, but you climb worse, and the injury can get worse too.",
+  "karriere_zuhause.verletzt_los": "You aren't fit until {tag}. You can go, but you climb worse, and it can get worse too.",
   "karriere_zuhause.halt_unfallbeifreunden": "Something has happened to {name}.",
   "karriere_zuhause.halt_geldaus": "You have no money left.",
   "karriere_zuhause.halt_verletzungverheilt": "You're well again and can climb.",
@@ -96,5 +96,6 @@
   "karriere_zuhause.tat_vortrag": "Talk",
   "karriere_zuhause.tat_lesung": "Reading",
  "karriere_zuhause.und_weitere": "{namen} and {zahl} more",
- "karriere_zuhause.erst_am_berg": "You're on the mountain, and time passes there."
+ "karriere_zuhause.erst_am_berg": "You're on the mountain, and time passes there.",
+  "karriere_zuhause.krank_nicht_los": "You aren't fit until {tag}. You can't leave that early."
 }

@@ -93,7 +93,7 @@ public sealed partial class Geldthema
         int posten = plan?.Posten ?? 0, traeger = plan?.HochtraegerZahl ?? 0, alle = leute + posten + traeger;
         l.Add(new(Zahlgrund.Essen, essen * (art == Fahrtart.Expedition ? alle : leute)));
         var g = K.Expeditionen.Genehmigung(leiter, ziel, abreise, leute, plan?.HochtraegerZahl ?? 0);
-        if (g.Preis > 0) l.Add(new(Zahlgrund.Genehmigung, g.Preis));
+        int gebuehr = K.Expeditionen.Zusage(leiter, ziel, "", abreise, leute, bergtage) is { Grund: "" } zu ? zu.Anteil : g.Preis; if (gebuehr > 0) l.Add(new(Zahlgrund.Genehmigung, gebuehr));
         if (K.Expeditionen.FuehrerFehlt(ziel, abreise, Array.Empty<int>())) l.Add(new(Zahlgrund.Traeger, FuehrerVorOrt(ziel, abreise, bergtage)));
         // Den Wetterbericht im Radio oder einen eigenen Wetterdienst zahlt man für jeden Tag am Berg (P80)
         int wetter = art is Fahrtart.Klettergarten or Fahrtart.Abenteuer ? 0 : (int)Math.Round(bergtage * K.Expeditionen.Wetterkosten(plan?.Wetter ?? K.Expeditionen.Wettervorschlag(leiter, leute, plan?.Art ?? Expeditionsart.Alpinstil), jahr)); if (wetter > 0) l.Add(new(Zahlgrund.Wetter, wetter));

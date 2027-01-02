@@ -152,10 +152,13 @@ public sealed class Reiseregeln
         if (tag.Year > _schiffBis) return null; bool suezZu = Monat(tag) >= _suez.Von && Monat(tag) <= _suez.Bis; Reiseangebot? best = null; double bestM = double.PositiveInfinity;
         var ab = _haefen.Select(h => (h.Wo, h.Seite, Weg: Zubringer(a, h.Wo, tag.Year))).Where(h => h.Weg is not null).ToArray(); if (ab.Length == 0) return null;
         var an = _haefen.Select(h => (h.Wo, h.Seite, Weg: Zubringer(h.Wo, b, tag.Year))).Where(h => h.Weg is not null).ToArray();
+        double landweg = Faehren(a, b) is null ? double.PositiveInfinity : Fahrweg(Luftlinie(a, b));
         foreach (var x in ab) foreach (var y in an)
         {
             if (x.Wo == y.Wo) continue; double km = Fahrweg(Luftlinie(x.Wo, y.Wo)); if (km < 1500) continue;
             // Der Umweg um Afrika kostet nur Zeit, der Fahrpreis bleibt. ANNAHME
+            // Ist es zu den Häfen schon weiter als auf der Straße ans Ziel, nimmt niemand ein Schiff (WM-NACHFIX, 5E N13)
+            if (landweg < Fahrweg(Luftlinie(a, x.Wo)) + Fahrweg(Luftlinie(y.Wo, b))) continue;
             double see = km / _schiffKm * (suezZu && x.Seite.Length > 0 && y.Seite.Length > 0 && x.Seite != y.Seite && (Europa(x.Wo) || Europa(y.Wo)) ? 2 : 1), preis = km / 100 * _schiff + x.Weg!.Value.Preis + y.Weg!.Value.Preis, tage = see + x.Weg.Value.Tage + y.Weg.Value.Tage, m = preis + tage * Hafentag;
             if (m < bestM) (bestM, best) = (m, new(Reiseart.Schiff, Rund(preis), Halbe(tage), a.Name, b.Name, x.Wo.Name, y.Wo.Name));
         }

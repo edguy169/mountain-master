@@ -124,7 +124,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Der Spieler fragt von sich aus, ob er mit eigenem Team mitkann. Er sieht, was er bietet und was er dafür will, und ändert es, bis es passt.</summary>
     public bool FrageEigenesTeam(int dachNr, int eigene)
     {
-        if (!K.SpielerLebt || Geplant(dachNr) is not { } g || MitlaufHindernis(dachNr, K.Spieler, eigene).Length > 0 || K.Fragen.Offen.Any(q => q.Art == "expeditionen/mitlauf" && q.Zahl == dachNr)) return false;
+        if (!K.SpielerLebt || Geplant(dachNr) is not { } g || MitlaufHindernis(dachNr, K.Spieler, eigene).Length > 0 || MitlaufAntwortBis(dachNr) is not null || K.Fragen.Offen.Any(q => q.Art == "expeditionen/mitlauf" && q.Zahl == dachNr)) return false;
         var a = new Mitlaufabsprache(true, 0, Mitbenutzt.Alles, Gipfelvorrang.Offen); FrageMitlauf(Wer_.SpielerBittet, g, eigene, a, a, false, Text("mitlauf_bitte", ("wer", Name(g.Leiter)), ("ziel", Berg(g.Ziel)), ("monat", Monat(g.Abreise)), ("jahr", g.Abreise.Year))); return true;
     }
 
@@ -193,14 +193,24 @@ public sealed partial class Expeditionsthema
     /// <summary>Plant der Spieler eine Fahrt zu einem Berg, an dem ihm jemand zugesagt hat, geht sie auf dessen Genehmigung.</summary>
     private void LoeseEin(Fahrt f)
     {
-        if (f.Art != Fahrtart.Expedition || f.Leiter != K.Spieler || f.Stand != Fahrtstand.Geplant || Zugesagt(f.Ziel) is not { } z || Geplant(z.Dach) is not { } g || !SelbeSaison(f, g) || MitlaufHindernis(g.Nr, K.Spieler, f.Nr).Length > 0 && !(g.Abreise < K.Heute.AddMonths(R.LeuteMonate) && Passt(f, g))) return; _zugesagt.Remove(g.Nr); UnterDach(f, g, z.Was);
+        if (f.Art != Fahrtart.Expedition || f.Leiter != K.Spieler || f.Stand != Fahrtstand.Geplant || Zugesagt(f.Ziel) is not { } z || Geplant(z.Dach) is not { } g || !SelbeSaison(f, g)) return; string grund = MitlaufHindernis(g.Nr, K.Spieler, f.Nr);
+        // Passt etwas nicht, bleibt die Zusage stehen, und er erfährt, woran es liegt (WM-NACHFIX N25)
+        if (grund.Length > 0 && !(grund == "spaet" && Passt(f, g))) { Sage(Text("mitlauf_geht_nicht_" + grund, ("wer", Name(g.Leiter)), ("ziel", Berg(g.Ziel))), g.Leiter); return; }
+        _zugesagt.Remove(g.Nr); UnterDach(f, g, z.Was);
     }
+    public Zusageauskunft? Zusage(int wer, string ziel, string route, DateOnly ab, int leute, int bergtage)
+    {
+        if (wer != K.Spieler || Zugesagt(ziel) is not { } z || Geplant(z.Dach) is not { } g || !_antrag.TryGetValue(g.Nr, out var a) || R.Saison(ab) != R.Saison(g.Abreise) || Math.Abs(ab.DayNumber - g.Abreise.DayNumber) >= 200) return null; var r = Regel(g.Leiter, g.Ziel, g.Abreise, g.Leute.Count);
+        string grund = !DeckAb(a, r, ziel) ? "berg" : r.FesteRoute && route.Length > 0 && g.Route.Length > 0 && route != g.Route ? "route" : g.Leute.Count + leute > r.Hoechstens ? "voll" : r.Wochen > 0 && bergtage > r.Wochen * 7 ? "dauer" : ""; return new(g.Nr, g.Leiter, g.Abreise, z.Was.Geld ? Anteil(g, leute) : 0, grund);
+    }
+    public DateOnly? MitlaufAntwortBis(int dachNr) => K.Spieler == 0 ? null : K.Vormerkliste.Fuer(K.Spieler).Where(v => v.Art == "expeditionen/mitlauf_post" && v.Zahl == dachNr).Select(v => (DateOnly?)v.Tag).FirstOrDefault();
     /// <summary>Zugesagt ist zugesagt, auch wenn die Frist zum Fragen inzwischen vorbei ist. Platz, Zeit und Berg müssen trotzdem stimmen.</summary>
-    private bool Passt(Fahrt f, Fahrt g) => _antrag.TryGetValue(g.Nr, out var a) && Regel(g.Leiter, g.Ziel, g.Abreise, g.Leute.Count) is var r && DeckAb(a, r, f.Ziel) && g.Leute.Count + f.Leute.Count <= r.Hoechstens && KannMit(f, g) && !_dach.ContainsValue(g.Nr) && !(r.FesteRoute && f.Route.Length > 0 && g.Route.Length > 0 && f.Route != g.Route);
+    private bool Passt(Fahrt f, Fahrt g) => _antrag.TryGetValue(g.Nr, out var a) && Regel(g.Leiter, g.Ziel, g.Abreise, g.Leute.Count) is var r && DeckAb(a, r, f.Ziel) && g.Leute.Count + f.Leute.Count <= r.Hoechstens && KannMit(f, g) && !ZuLang(f, r) && !_dach.ContainsValue(g.Nr) && !(r.FesteRoute && f.Route.Length > 0 && g.Route.Length > 0 && f.Route != g.Route);
 
     private void UnterDach(Fahrt f, Fahrt g, Mitlaufabsprache a)
     {
         _dach[f.Nr] = g.Nr; _mitlauf[f.Nr] = a; _wirt[f.Nr] = g.Leiter; int teil = a.Geld ? Anteil(g, f.Leute.Count) : 0; K.Geld.SetzeKosten(f.Nr, Zahlgrund.Genehmigung, teil); K.Geld.SetzeKosten(g.Nr, Zahlgrund.Genehmigung, (_antrag.GetValueOrDefault(g.Nr)?.Preis ?? 0) - teil);
+        foreach (var q in K.Fragen.Offen.Where(q => q.Zahl == f.Nr && q.Art is "expeditionen/leer" or "expeditionen/antrag").ToArray()) K.Fragen.NimmZurueck(q.Nr);      // die Genehmigung ist da, die Frage danach hat sich erledigt
         if (!K.Beziehungen.Kennt(f.Leiter, g.Leiter)) K.Beziehungen.LerntKennen(f.Leiter, g.Leiter, Kennenlernort.UeberFreunde);
         if (f.Abreise != g.Abreise) K.Fahrten.Verschiebe(f, g.Abreise);
         if (f.Route.Length == 0 && f.Ziel == g.Ziel && g.Route.Length > 0) K.Fahrten.SetzeZiel(f, f.Ziel, g.Route);
