@@ -39,6 +39,7 @@ public sealed partial class Gemeinschaft
     private void Spur(IEnumerable<int> felder, DateOnly tag) { foreach (int f in felder) if (_welt.Schnee.Lage(tag, 10).Cm(f) > 0) _welt.Spuren.Tritt(f, tag, 10); }
 
     /// <summary>Die Firmen richten ihren Weg her: Seile an allen Kletterstellen bis oben und eine Spur (P166).</summary>
+    internal void GehoertDerFirma(Expeditionskarte k) { foreach (int f in k.Hinauf.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) if (_u.Fixseile.Felder.Contains(f)) _seile[f] = Firma; }
     internal void KommenFirmen(string route, Firmenregeln.Groesse g, Expeditionskarte k, double[] hoehen, DateOnly tag, DateOnly bis)
     {
         foreach (var st in k.Hinauf.Stellen) if (st.Klettern && !_u.Fixseile.Liegt(st)) _u.Fixseile.Lege(st, tag); foreach (int f in k.Hinauf.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) if (_u.Fixseile.Felder.Contains(f)) _seile[f] = Firma; V.Vergiss(); Spur(k.Felder(0, k.Lager.Length - 1), tag);

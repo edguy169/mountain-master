@@ -236,7 +236,7 @@ public sealed partial class Spielkern
     private IExpeditionsberg? Firmenberg(Firmenteam f) => Firmenkarte(f.Route);
     private Expeditionskarte? Firmenkarte(string route)
     {
-        if (_firmenkarten.TryGetValue(route, out var k) && ReferenceEquals(k.Hinauf.Gelaende, Gelaende)) return k; if (Gelaende!.Route(route) is not { Felder.Length: > 1 } r) return null; var weg = Weg.Auf(Gelaende, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht); k = Karte(weg);
+        if (_firmenkarten.TryGetValue(route, out var k) && ReferenceEquals(k.Hinauf.Gelaende, Gelaende)) return k; if (Gelaende!.Route(route) is not { Felder.Length: > 1 } r) return null; var weg = Weg.Auf(Gelaende, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht); k = Karte(weg, linie: Linien.Linie.Aus(r));
         // Die Lager stehen dort, wo sie jeder kennt: an den Lagerplätzen der Karte
         k.Setze(Enumerable.Range(1, weg.Stellen.Count - 1).Where(i => weg.Stellen[i - 1].Ort is >= 0 and var o && Gelaende.Orte[o].Art is "lager" or "huette").ToArray()); return _firmenkarten[route] = k;
     }
@@ -246,7 +246,9 @@ public sealed partial class Spielkern
     {
         foreach (var w in Teamregeln.Firmen.Wege)
         {
-            if (w.Routen.FirstOrDefault(r => Gelaende!.Route(r) is not null) is not { } route || Teamregeln.Firmen.Hergerichtet(route, tag) is null || x.Firmen.Any(f => f.Route == route && f.Beginn.Year == tag.Year) || Firmenkarte(route) is not { } k) continue;
+            if (w.Routen.FirstOrDefault(r => Gelaende!.Route(r) is not null) is not { } route || Teamregeln.Firmen.Hergerichtet(route, tag) is null || Firmenkarte(route) is not { } k) continue;
+            // Was seit gestern gerissen oder begraben ist, legen sie neu (FIX-16)
+            if (x.Firmen.Any(f => f.Route == route && f.Beginn.Year == tag.Year)) { if (x.Firmen.Any(f => f.Route == route && f.Stand != Firmenstand.Fertig)) { k.RichtetHer(tag); x.GehoertDerFirma(k); } continue; }
             // ANNAHME: Außer am Everest nennt das Konzept nur die Zahl der Teams, sie sind so groß wie die am Everest
             var g = Teamregeln.Firmen.Gruppe(w, tag.Year); x.KommenFirmen(route, g, k, k.Lager[..^1].Select((_, i) => (double)Gelaende!.Z[k.Feld(i)]).ToArray(), tag, Teamregeln.Firmen.Saisonende(w, tag));
         }
