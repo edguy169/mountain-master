@@ -50,7 +50,7 @@ public sealed class EndeSeite : Karriereseite
         o["wer"] = new JsonObject
         {
             ["id"] = Nr(ich), ["name"] = p.Name, ["gesicht"] = Gesicht(ich), ["stern"] = K.Ruhm.Ehrung(ich) == Ehrenart.HallOfFame, ["unter"] = T(P + (p.Lebt ? "unter_aufgehoert" : "unter"), ("von", Jahr((p.Lebt ? r?.Von ?? p.Seit : p.Kletterer.Geburtstag).Year)), ("bis", Jahr((p.Todestag ?? K.Heute).Year)), ("ort", Ort(p.Kletterer.Heimat))),
-            ["schluss"] = p.Lebt ? T(P + "aufgehoert", ("alter", alter)) : todestext is not null ? Satz(todestext.Text) : T(P + "gestorben", ("tag", F.TagMonatJahr(p.Todestag!.Value)), ("alter", alter)),
+            ["schluss"] = p.Lebt ? T(P + (K.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_expeditionen.staat_raus") ? "rausgeflogen" : "aufgehoert"), ("alter", alter)) : todestext is not null ? Satz(todestext.Text) : T(P + "gestorben", ("tag", F.TagMonatJahr(p.Todestag!.Value)), ("alter", alter)),
         };
         JsonObject Zahl(string name, string wert) => new() { ["name"] = T(P + "zahl_" + name), ["wert"] = wert }; var zahlen = new List<JsonObject>(); var kaesten = new List<JsonObject>();
         void Kasten(string titel, IEnumerable<JsonObject> zeilen) { var l = zeilen.ToArray(); if (l.Length > 0) kaesten.Add(new JsonObject { ["titel"] = T(P + titel), ["zeilen"] = Liste(l) }); }

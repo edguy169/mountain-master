@@ -41,11 +41,16 @@ public sealed partial class Expeditionsthema
     {
         bool grund = GuterGrund(wer), raus = !grund && Geweigert(wer); K.Fahrten.Heraus(f, wer, grund ? Ausfallgrund.Verletzt : Ausfallgrund.Abgesagt);
         if (f.Stand == Fahrtstand.Geplant) foreach (int w in Beste(Herkunft(wer))) if (w != wer && !f.Leute.Contains(w) && !SelbstDran(w) && K.Fahrten.Frei(w, f.Abreise, f.Rueckkehr) && K.Fahrten.Dazu(f, w)) break;
-        if (grund) return; _weigert[wer] = K.Heute.Year; if (raus) { if (SelbstDran(wer)) { Sage(Text("staat_raus"), 0); StaatWirftRaus(); } return; } int m = K.Geld.Lohn(wer); if (m > 0) K.Geld.Muss(wer, m, Zahlgrund.Sonstiges); if (SelbstDran(wer)) Sage(Text("staat_gestrichen", ("m", m)), 0);
+        if (grund) return; _weigert[wer] = K.Heute.Year; if (raus) { if (SelbstDran(wer)) { K.Halte(Anhaltegrund.Frage, 0, Text("staat_raus")); StaatWirftRaus(); } return; } int m = K.Geld.Lohn(wer); if (m > 0) K.Geld.Muss(wer, m, Zahlgrund.Sonstiges); if (SelbstDran(wer)) { Sage(Text("staat_gestrichen", ("m", m)), 0); WarneWartende(wer); }
+    }
+    /// <summary>Wartet schon die nächste Frage, sagt ihr Nein jetzt, dass es das Ende ist (WM-NACHFIX, 5B N6).</summary>
+    private void WarneWartende(int wer)
+    {
+        if (!GuterGrund(wer)) foreach (var q in K.Fragen.Offen.Where(q => q.Art == "expeditionen/staat").ToArray()) K.Fragen.Beschrifte(q.Nr, 1, Text("staat_nein_raus"));
     }
 
     /// <summary>Ist er gerade noch unterwegs, gilt es, sobald er zurück ist.</summary>
-    private void StaatWirftRaus() { if (!K.Ruhm.HoereAuf() && K.SpielerLebt && K.Fahrten.Laufende(K.Spieler) is not null) Merke(K.Heute.AddDays(1), "expeditionen/staat_raus", 0, 0); }
+    private void StaatWirftRaus() { if (K.Ruhm.HoereAuf()) K.Beziehungen.Notiere(0, Text("staat_raus")); else if (K.SpielerLebt && K.Fahrten.Laufende(K.Spieler) is not null) Merke(K.Heute.AddDays(1), "expeditionen/staat_raus", 0, 0); }
 
     public bool StaatPlant(int wer) => K.Bestand.Finde(wer) is { } p && Startregeln.Staatskader(p.Kletterer.Land, K.Heute.Year);      // auch wenn der Kader gerade niemanden an der Spitze hat oder ruht (F21)
     public TextRef? DarfSelbstPlanen(int wer, string ziel) => StaatPlant(wer) && !K.Zeit.IstHausberg(wer, ziel) ? TextRef.Von("karriere_expeditionen.staat_plant") : null;

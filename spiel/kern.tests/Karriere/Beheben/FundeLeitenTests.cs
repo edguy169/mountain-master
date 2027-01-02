@@ -116,4 +116,13 @@ public static class FundeLeitenTests
         var (k, ich) = Kader(); var q = BisFrage(k, "expeditionen/staat", 400)!; k.Fragen.NimmZurueck(q.Nr); var f = k.Fahrten.Finde((int)q.Zahl)!; k.Verteiler.Schritt(() => k.Leute.Verletze(ich, f.Abreise.AddMonths(2), 3)); k.Hat(ich, 5000); int geld = k.Geld.Konto(ich);
         if (!f.Leute.Contains(ich)) { Console.WriteLine("       er ist schon abgemeldet"); Ist.Gleich(geld, k.Geld.Konto(ich), "nichts bezahlt"); return; } Tue(k, k.Expeditionen, "Weigert", f, ich); Ist.Gleich((false, geld), (f.Leute.Contains(ich), k.Geld.Konto(ich)), "mit gutem Grund kostet es nichts"); Ist.Wahr(!(bool)Rufe(k.Expeditionen, "Geweigert", ich)!, "und zählt nicht");
     }
+    [Pruefung]
+    public static void N6_eine_schon_wartende_Frage_warnt_vor_dem_Ende()
+    {
+        var (k, ich) = Kader(); var q = BisFrage(k, "expeditionen/staat", 400)!; k.Hat(ich, 5000);
+        var zweite = k.Fragen.Stelle("expeditionen/staat", q.Text, q.Antworten, 0, 0, k.Heute.AddDays(5), 0, q.Zahl); Ist.Gleich("karriere_expeditionen.staat_nein", zweite.Antworten[1].Schluessel, "vorher kostet es Lohn");
+        k.Fragen.Beantworte(q.Nr, 1); Ist.Gleich("karriere_expeditionen.staat_nein_raus", k.Fragen.Finde(zweite.Nr)!.Antworten[1].Schluessel, "jetzt sagt der Knopf, dass es das Ende ist");
+        var f = k.Fahrten.Alle.First(x => x.Stand == Fahrtstand.Geplant && x.Nr != q.Zahl); k.Fahrten.Dazu(f, ich); Tue(k, k.Expeditionen, "Weigert", f, ich);
+        Ist.Wahr(k.Ruhm.Stand(ich) == Karrierestand.Rente, "die Karriere ist vorbei"); Ist.Wahr(k.Beziehungen.Tagebuch.Any(z => z.Text.Schluessel == "karriere_expeditionen.staat_raus"), "und das Tagebuch sagt warum");
+    }
 }

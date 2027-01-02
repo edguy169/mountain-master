@@ -143,7 +143,7 @@ public sealed partial class Beziehungsthema
     {
         if (K.Bestand.Alter(ich) < D.Treffen.AbAlter) return;
         // Einmal am Anfang gefragt, danach ist es ein Schalter
-        if (!Z.OffenGefragt) { Z.OffenGefragt = true; Stelle("offen", TextRef.Von("karriere_beziehungen.frage_offen"), new[] { "offen_niemand", "offen_frauen", "offen_maenner", "offen_beide" }, Wer(ich).Frau ? 2 : 1, 0, 30); }
+        if (!Z.OffenGefragt && K.Ruhm.Stand(ich) != Karrierestand.Rente) { Z.OffenGefragt = true; Stelle("offen", TextRef.Von("karriere_beziehungen.frage_offen"), new[] { "offen_niemand", "offen_frauen", "offen_maenner", "offen_beide" }, Wer(ich).Frau ? 2 : 1, 0, 30); }
         if (Z.Schwarm != 0) { if (!Lebt(Z.Schwarm)) Z.Schwarm = 0; else if (Tag - Z.Zuletzt > D.Treffen.Wochen * 7) { Schreibe(Z.Schwarm, TextRef.Von("karriere_beziehungen.eingeschlafen", ("wer", Name(Z.Schwarm)))); Schluss(); } else if (!K.Seiten.FragtSpieler && (Tag - Z.Zuletzt) % 14 == 13) Verabredet("wandern"); return; }
         if (!Ich.Allein || Z.Offen == Offen.Niemand || Wuerfel.Random() >= D.Treffen.Begegnung / 7) return;
         bool frau = Z.Offen == Offen.Beide ? Wuerfel.Random() < .5 : Z.Offen == Offen.Frauen;

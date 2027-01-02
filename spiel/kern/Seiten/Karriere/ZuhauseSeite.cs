@@ -56,6 +56,8 @@ public sealed class ZuhauseSeite : Blattseite
     /// <summary>Höchstens drei Dinge (P304): was zu entscheiden ist, die früheste Frist, was für den nächsten Termin fehlt, was nachlässt. Sonst steht da, was man tun könnte.</summary>
     private Block Jetzt(int ich)
     {
+        // Ist die Karriere vorbei, steht hier nicht "nichts geplant", sondern der Weg zum Rückblick (WM-NACHFIX, 5B N7)
+        if (Vorbei) return new Block("jetzt", T("karriere_zuhause.jetzt"), "breit", true, new[] { new Blattzeile(T("karriere_zuhause.vorbei"), "", "", new Knopf("rueckschau", T("karriere_zuhause.rueckschau"), () => Karriereseitennamen.Ende, "", true) { NurAnsehen = true }) });
         var l = new List<Blattzeile>(); foreach (var q in K.Fragen.Offen.OrderBy(q => q.Bis)) l.Add(new Blattzeile(Kern.Texte.Hole(q.Text), T("karriere_zuhause.antworte_bis", ("tag", F.TagMonat(q.Bis))), "", new Knopf("frage" + q.Nr, T("karriere_zuhause.antworten"), () => { A.Frage = q.Nr; return Karriereseitennamen.Frage; }, "", true)) { Gesicht = q.Von != 0 && K.Bestand.Finde(q.Von) is not null ? q.Von : 0 });
         if (K.Zeit.ImKrankenhaus(ich) is { } entlassen) l.Insert(0, new Blattzeile(T("karriere_zuhause.krankenhaus"), T("karriere_zuhause.krankenhaus_bis", ("tag", F.TagMonat(entlassen)))));
         else if (K.Zeit.HeimAm(ich) is { } daheim) l.Insert(0, new Blattzeile(T("karriere_zuhause.faehrt_heim", ("berg", Bergname(K.Zeit.WohntBei(ich)))), T("karriere_zuhause.faehrt_heim_bis", ("tag", F.TagMonat(daheim)))));

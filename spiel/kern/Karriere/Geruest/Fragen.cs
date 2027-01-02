@@ -61,6 +61,8 @@ public sealed class Fragen
 
     /// <summary>Die Frage hat sich erledigt, etwa weil der andere sich verletzt hat. Niemand bekommt eine Antwort.</summary>
     public bool NimmZurueck(long nr) => _offen.Remove(nr);
+    /// <summary>Was eine Antwort bedeutet, hat sich geändert, während die Frage wartete. Der Knopf sagt dann das Neue.</summary>
+    internal void Beschrifte(long nr, int wahl, TextRef neu) { if (_offen.TryGetValue(nr, out var f)) _offen[nr] = f with { Antworten = f.Antworten.Select((a, i) => i == wahl ? neu : a).ToArray() }; }
 
     internal void LetzterTag(Vormerkung v) { if (_offen.TryGetValue(v.Zahl, out var f)) _k.Halte(Anhaltegrund.Frage, f.Von, f.Text); }
     internal void FristVorbei(Vormerkung v) { if (_offen.TryGetValue(v.Zahl, out var f)) Beantworte(f.Nr, f.OhneAntwort); }
@@ -72,7 +74,7 @@ public sealed class Fragen
     /// <summary>Er ist tot oder klettert nicht mehr. Was er gefragt hat, hat sich erledigt (REDWM 35).</summary>
     internal void FragtNichtMehr(int wer, bool nurFahrten = false) { if (wer != 0 && wer != _k.Spieler) foreach (var f in _offen.Values.Where(f => f.Von == wer && (!nurFahrten || UeberFahrten(f.Art))).ToArray()) _offen.Remove(f.Nr); }
     /// <summary>Der Spieler hört auf. Alles, was noch zu Fahrten offen war, gilt als nicht beantwortet, so wie nach Ablauf der Frist (REDWM 34).</summary>
-    internal void KlettertNichtMehr() { foreach (var f in _offen.Values.Where(f => UeberFahrten(f.Art)).ToArray()) Beantworte(f.Nr, f.OhneAntwort); }
+    internal void KlettertNichtMehr() { foreach (var f in _offen.Values.Where(f => UeberFahrten(f.Art) || f.Art == "beziehungen/offen").ToArray()) Beantworte(f.Nr, f.OhneAntwort); }
 
     /// <summary>Eine geplante Fahrt ist weg, oder der Spieler fährt nicht mehr mit. Was dazu noch offen war, hat sich erledigt.</summary>
     internal void FahrtWeg(int nr) { foreach (var f in _offen.Values.Where(f => f.Zahl == nr && ZurFahrt.Contains(f.Art)).ToArray()) _offen.Remove(f.Nr); }
