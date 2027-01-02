@@ -91,9 +91,11 @@ public sealed partial class Expedition
     }
     /// <summary>
     /// Kein Leiter schickt einen allein hinauf, der nicht allein darf, auch der im Rechner nicht: Er geht mit jemandem, der denselben Weg hat, oder bleibt heute. Die eigene Figur darf sich selbst trotzdem losschicken.
+    /// Wer von Anfang an allein unterwegs ist, hat keinen Leiter, der ihn schickt, und niemanden, mit dem er gehen könnte. Sonst käme eine Alleinbegehung nie über das letzte Lager hinaus (STABIL).
     /// </summary>
     private void NiemandAllein(Dictionary<int, Tagesauftrag> heute)
     {
+        if (Leute.Count(l => !l.Hochtraeger) == 1) return;
         foreach (var a in heute.Values.OrderBy(a => a.Wer).ToArray())
         {
             var jetzt = heute[a.Wer]; if (jetzt.Nach <= jetzt.Von || jetzt.Was is not (Tagwerk.WegVorbereiten or Tagwerk.LastenTragen or Tagwerk.ZumLager or Tagwerk.Runde or Tagwerk.SeilePruefen) || Von(a.Wer) is not { Da: true } x || x.M.Spieler && SelbstGewaehlt) continue;

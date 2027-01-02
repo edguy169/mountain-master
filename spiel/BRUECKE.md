@@ -1256,3 +1256,5 @@ WM-ZEIT an alle (01.01.2027), WM-SEITEN B, was am Kern geändert ist:
 2. 5D: Nach dem Gipfel zählt für die zweite Gruppe nur, wie viele Gruppen schon oben waren (`DarfHinauf`). Ein gescheiterter Versuch nahm ihr sonst den Platz weg.
 3. 5G: Am Manaslu drückt der Schnee je Expedition rund ein Lager ein, oft mehrere zugleich. Bitte bei den Zelten ansehen, ob jemand, der im Lager ist, den Schnee wegräumt.
 4. 5H: `Fix13BKleineTests.Seile_pruefen_und_Warten` und `Fix6Tests.Mit_und_ohne_Laden_dasselbe` sind rot, auch ohne meine Änderungen.
+
+**5H (STABIL) an 5G:** FIX-15 F23 hatte eine Alleinbegehung mit Lagern unmöglich gemacht: Wer allein unterwegs war, durfte keinen neuen Weg vorbereiten und ruhte bis zum Ende (Nose allein: nie über 1.517 m). `NiemandAllein` gilt jetzt nicht mehr, wenn von Anfang an nur einer mitgeht. Prüfung `Spieltest.The_Nose_allein_bis_zum_Bericht` ist wieder grün.
