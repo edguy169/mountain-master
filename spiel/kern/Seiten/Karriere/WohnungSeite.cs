@@ -29,8 +29,9 @@ public sealed class WohnungSeite : Lebensseite
         foreach (var w in K.Geld.Wohnungen(Ich))
         {
             bool da = h.Wohnung == w.Wohnung; string name = Kern.Texte.Hole(Geldtexte.Von(w.Wohnung)); var art = w.Wohnung;
-            if (da) z.Add(new(name, T(h.Eigen ? "karriere_wohnung.gehoert_dir" : "karriere_wohnung.wohnst_du"), "ok") { Unten = h.Eigen ? "" : T("karriere_arbeit.im_monat", ("m", M(h.Wohnkosten))) });
-            else z.Add(new(name, w.Nein is Wohnhindernis.Keins or Wohnhindernis.ZuTeuer ? M(w.ImMonat) : "", "", w.Nein is Wohnhindernis.MitDerStelle or Wohnhindernis.MitKindern ? Array.Empty<Knopf>() : new[] { Sicher("miete_" + art, T("karriere_wohnung.mieten"), () => Bitte(() => K.Geld.MieteWohnung(Ich, art)), w.Nein == Wohnhindernis.ZuTeuer ? T("karriere_wohnung.umzug_teuer", ("m", M(w.Umzug))) : "") }) { Unten = w.Nein is Wohnhindernis.MitDerStelle ? T("karriere_wohnung.nicht_mit_stelle") : w.Nein is Wohnhindernis.MitKindern ? T("karriere_wohnung.nicht_mit_kindern") : "" });
+            string wirkt = Erholt(K.Geld.ErholtInDerWohnung(art));
+            if (da) z.Add(new(name, T(h.Eigen ? "karriere_wohnung.gehoert_dir" : "karriere_wohnung.wohnst_du"), "ok") { Unten = h.Eigen ? wirkt : T("karriere_wohnung.kostet_wirkt", ("kosten", T("karriere_arbeit.im_monat", ("m", M(h.Wohnkosten)))), ("wirkung", wirkt)) });
+            else z.Add(new(name, w.Nein is Wohnhindernis.Keins or Wohnhindernis.ZuTeuer ? M(w.ImMonat) : "", "", w.Nein is Wohnhindernis.MitDerStelle or Wohnhindernis.MitKindern ? Array.Empty<Knopf>() : new[] { Sicher("miete_" + art, T("karriere_wohnung.mieten"), () => Bitte(() => K.Geld.MieteWohnung(Ich, art)), w.Nein == Wohnhindernis.ZuTeuer ? T("karriere_wohnung.umzug_teuer", ("m", M(w.Umzug))) : "") }) { Unten = w.Nein is Wohnhindernis.MitDerStelle ? T("karriere_wohnung.nicht_mit_stelle") : w.Nein is Wohnhindernis.MitKindern ? T("karriere_wohnung.nicht_mit_kindern") : wirkt });
         }
         z.Add(Zwischen(T("karriere_wohnung.kaufen")));
         if (h.Eigen) z.Add(new(T("karriere_wohnung.verkaufen_fuer"), M(K.Geld.VerkaufWohnung(Ich)), "", Sicher("verkaufen", T("karriere_wohnung.verkaufen"), () => K.Geld.VerkaufeWohnung(Ich))));
@@ -42,8 +43,10 @@ public sealed class WohnungSeite : Lebensseite
     {
         var h = K.Geld.Haushalt(Ich); var z = new List<Blattzeile>(); if (h.Fahrzeug != Fahrzeug.Keins) z.Add(new(Kern.Texte.Hole(Geldtexte.Von(h.Fahrzeug)), T("karriere_arbeit.im_monat", ("m", M(h.Auto))), "", Sicher("auto_weg", T("karriere_ausruestung.verkaufen", ("m", M(K.Geld.FahrzeugKostet(h.Fahrzeug).Verkauf))), () => K.Geld.VerkaufeFahrzeug(Ich))));
         else foreach (var f in new[] { Fahrzeug.Motorrad, Fahrzeug.KleinesAuto, Fahrzeug.GrossesAuto }) { var (preis, monat, _) = K.Geld.FahrzeugKostet(f); z.Add(new(Kern.Texte.Hole(Geldtexte.Von(f)), M(preis), "", Sicher("auto_" + f, T("karriere_wohnung.kauf"), () => K.Geld.KaufeFahrzeug(Ich, f), K.Geld.Konto(Ich) < preis ? T("karriere_tour.kein_geld") : "")) { Unten = T("karriere_arbeit.im_monat", ("m", M(monat))) }); }
-        return new Block("leben", T("karriere_wohnung.leben"), "links", false, z) { Text = h.Schulden ? new[] { T("karriere_wohnung.schulden") } : Array.Empty<string>(), Wahl = new[] { new Wahlreihe("", Enum.GetValues<Lebensart>().Select(a => Tut("leben_" + a, T("karriere_wohnung.art", ("art", Kern.Texte.Hole(Geldtexte.Von(a))), ("m", M(K.Geld.LebenKostet(Ich, a)))), () => K.Geld.SetzeLebensart(Ich, a), h.Schulden ? " " : "") with { An = h.Lebensart == a }).ToArray()) } };
+        return new Block("leben", T("karriere_wohnung.leben"), "links", false, z) { Text = h.Schulden ? new[] { T("karriere_wohnung.schulden") } : Array.Empty<string>(), Wahl = new[] { new Wahlreihe("", Enum.GetValues<Lebensart>().Select(a => Tut("leben_" + a, T("karriere_wohnung.art", ("art", Kern.Texte.Hole(Geldtexte.Von(a))), ("m", M(K.Geld.LebenKostet(Ich, a))), ("wirkung", Erholt(K.Geld.ErholtMitDemEssen(a)))), () => K.Geld.SetzeLebensart(Ich, a), h.Schulden ? " " : "") with { An = h.Lebensart == a }).ToArray()) } };
     }
+
+    private string Erholt(int prozent) => prozent == 0 ? T("karriere_wohnung.erholung_normal") : T(prozent > 0 ? "karriere_wohnung.erholung_besser" : "karriere_wohnung.erholung_schlechter", ("p", Math.Abs(prozent)));
 
     /// <summary>Kaufen: Er sieht vorher, was er leiht, was es im Monat kostet und was übrig bleibt (P138). Vorgeschlagen ist, was die Bank höchstens gibt.</summary>
     private Block Kauf(Wohnung art)
@@ -51,7 +54,7 @@ public sealed class WohnungSeite : Lebensseite
         int hoechstens = K.Geld.Kaufkredit(Ich, art); int Betrag(int s) => hoechstens * s / Stufen; var v = K.Geld.KaufVorschau(Ich, art, Betrag(_stufe)); string Leihen(int m) => m > 0 ? M(m) : T("karriere_wohnung.ohne_kredit");
         var kredit = new Blattzeile(T("karriere_wohnung.kredit"), hoechstens > 0 ? Leihen(v.Kredit) : T("karriere_wohnung.kein_kredit"));
         if (hoechstens > 0) kredit = kredit with { Id = "kredit", Pfeile = r => _stufe = r >= SeitenHilfe.Stelle ? Math.Min(Stufen, r - SeitenHilfe.Stelle) : Math.Clamp(_stufe + Math.Sign(r), 0, Stufen), Liste = Enumerable.Range(0, Stufen + 1).Select(s => Leihen(Betrag(s))).ToArray(), Stelle = _stufe };
-        var z = new List<Blattzeile> { new(T("karriere_wohnung.preis"), M(v.Preis)), new(T("karriere_wohnung.moebel"), M(v.Umzug)), kredit };
+        var z = new List<Blattzeile> { new(T("karriere_wohnung.preis"), M(v.Preis)) { Unten = Erholt(K.Geld.ErholtInDerWohnung(art)) }, new(T("karriere_wohnung.moebel"), M(v.Umzug)), kredit };
         if (v.Rate > 0) z.Add(new(T("karriere_wohnung.rate"), T("karriere_kredit.rate_wert", ("m", M(v.Rate)), ("jahre", v.Jahre))));
         z.Add(new(T("karriere_wohnung.bleibt_monat"), M(v.ImMonatUebrig), v.ImMonatUebrig < 0 ? "achtung" : "")); z.Add(new(T("karriere_wohnung.ruecklage"), M(v.Bleibt), v.Bleibt < 0 ? "achtung" : ""));
         string name = Kern.Texte.Hole(Geldtexte.Von(art));

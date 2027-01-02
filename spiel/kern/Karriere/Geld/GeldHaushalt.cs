@@ -136,7 +136,28 @@ public sealed partial class Geldthema
     private void ZeltMitPartner(int wer)
     {
         if (!IstSpieler(wer) || _geld[wer] is not { Wohnung: Wohnung.Camping } g || KommtMitInsZelt(wer) && ZeltGeht(wer, g)) return;
-        Buche(wer, -R.UmzugImOrt(g.Wohnung, R.Lebenskosten(Land(wer), K.Heute.Year)), nameof(Zahlgrund.Umzug)); SetzeWohnung(wer, g, Wohnung.Klein, 0, false);
+        int umzug = R.UmzugImOrt(g.Wohnung, R.Lebenskosten(Land(wer), K.Heute.Year));
+        Buche(wer, -umzug, nameof(Zahlgrund.Umzug)); SetzeWohnung(wer, g, Wohnung.Klein, 0, false);
+        MusstRaus(wer, Wohnung.Klein, umzug);
+    }
+
+    /// <summary>Muss der Spieler umziehen, erfährt er es und sucht sich aus, wohin. Vorgeschlagen ist die kleinste Wohnung, die reicht (WM-LÜCKEN C3). Die anderen nehmen sie.</summary>
+    private void MusstRaus(int wer, Wohnung mindestens, int umzug)
+    {
+        if (!IstSpieler(wer) || !K.SpielerLebt) return;
+        foreach (var alt in K.Fragen.Offen.Where(f => f.Art == "geld/auszug").ToArray()) K.Fragen.NimmZurueck(alt.Nr);
+        double land = R.Lebenskosten(Land(wer), K.Heute.Year);
+        var wahl = Enum.GetValues<Wohnung>().Where(w => w >= mindestens && w != Wohnung.Camping).Select(w => "wohnung_" + w.ToString().ToLowerInvariant()).ToArray();
+        var werte = Enum.GetValues<Wohnung>().Where(w => w != Wohnung.Camping).Select(w => (w.ToString().ToLowerInvariant(), (object)(int)Math.Round(R.Miete(w) * land))).Append(("umzug", umzug)).ToArray();
+        Frage("auszug", wahl, wahl[0], wahl[0], 14, 0, "", werte);
+    }
+
+    private void SuchtAus(Karrierefrage f, string wahl)
+    {
+        int ich = K.Spieler; var g = _geld[ich]; var w = Enum.Parse<Wohnung>(wahl["wohnung_".Length..], true);
+        // Den Umzug hat er schon bezahlt
+        if (g.Eigen > 0 || w == g.Wohnung || w < R.Mindestens(K.Beziehungen.Kinder(ich))) return;
+        SetzeWohnung(ich, g, w, 0, false); Rechne(ich, g);
     }
 
     public bool MieteWohnung(int wer, Wohnung w)
@@ -193,13 +214,17 @@ public sealed partial class Geldthema
     private static Wohnung Max(Wohnung a, Wohnung b) => a > b ? a : b;
 
     /// <summary>95 % vom Preis, der offene Kredit darauf geht davon ab. Danach wohnt er noch nirgends, das setzt der Aufrufer.</summary>
-    private void VerkaufeEigenes(int wer, Geldstand g)
+    private void VerkaufeEigenes(int wer, Geldstand g, int ex = 0)
     {
-        double erloes = g.Eigen * R.VerkaufAnteil;
-        foreach (var k in g.Kredite.Where(k => k.Wohnung)) erloes -= Rest(wer, k);
+        int erloes = Erloes(wer, g);
         g.Kredite.RemoveAll(k => k.Wohnung);
         g.Eigen = 0;
-        Buche(wer, (int)Math.Round(erloes), nameof(Einnahme.Verkauf));
+        Buche(wer, erloes, nameof(Einnahme.Verkauf));
+        // Steht nach einer Trennung die Frage noch offen, gehört dem anderen die Hälfte, egal warum verkauft wird
+        if (IstSpieler(wer) && K.Fragen.Offen.FirstOrDefault(f => f.Art == "geld/haus_trennung") is { } frage) { ex = int.Parse(frage.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture); K.Fragen.NimmZurueck(frage.Nr); }
+        else if (ex == 0) return;
+        Buche(wer, -(erloes / 2), nameof(Zahlgrund.Familie));
+        if (_geld.Finde(ex) is { } e) { Buche(ex, erloes / 2, nameof(Zahlgrund.Familie)); Rechne(ex, e); }
     }
 
     partial void NachBerufswechsel(int wer, Geldstand g) { if (g.Wohnung == Wohnung.Camping && !ZeltGeht(wer, g)) SetzeWohnung(wer, g, Wohnung.Klein, 0, false); }
@@ -265,21 +290,28 @@ public sealed partial class Geldthema
         // Raus aus dem Zelt, wenn ein Kind kommt, und in die größere Wohnung (P137, P268). Beim Spieler geht der Umzug zur Not auf Schulden
         if (g.Wohnung < mindestens)
         {
-            Buche(wer, -R.UmzugImOrt(g.Wohnung, R.Lebenskosten(Land(wer), K.Heute.Year)), nameof(Zahlgrund.Umzug));
+            int umzug = R.UmzugImOrt(g.Wohnung, R.Lebenskosten(Land(wer), K.Heute.Year));
+            Buche(wer, -umzug, nameof(Zahlgrund.Umzug));
             if (g.Eigen > 0) VerkaufeEigenes(wer, g);
             SetzeWohnung(wer, g, mindestens, 0, false);
+            MusstRaus(wer, mindestens, umzug);
         }
         Rechne(wer, g);
     }
 
-    /// <summary>Konto und Schulden werden halbiert, das Eigene wird verkauft und der Erlös geteilt (P202). Ausrüstung und Expeditionsgeld behält jeder.</summary>
+    /// <summary>
+    /// Konto und Schulden werden halbiert, das Eigene wird verkauft und der Erlös geteilt (P202). Ausrüstung und Expeditionsgeld behält jeder.
+    /// Gehört das Eigene dem Spieler, sagt er, ob er es behält und die Hälfte auszahlt oder verkauft (WM-LÜCKEN F7).
+    /// </summary>
     private void Trennen(int wer, int partner)
     {
         if (_geld.Finde(wer) is not { } g) return;
-        if (g.Eigen > 0) { VerkaufeEigenes(wer, g); SetzeWohnung(wer, g, Wohnung.Klein, 0, false); }
+        int ich = K.SpielerLebt && (wer == K.Spieler || partner == K.Spieler) ? K.Spieler : 0;
+        bool fragen = ich != 0 && _geld.Finde(ich) is { Eigen: > 0 };
+        if (g.Eigen > 0 && !(fragen && wer == ich)) { VerkaufeEigenes(wer, g); SetzeWohnung(wer, g, Wohnung.Klein, 0, false); }
         if (partner != 0 && _geld.Finde(partner) is { } p)
         {
-            if (p.Eigen > 0) { VerkaufeEigenes(partner, p); SetzeWohnung(partner, p, Wohnung.Klein, 0, false); }
+            if (p.Eigen > 0 && !(fragen && partner == ich)) { VerkaufeEigenes(partner, p); SetzeWohnung(partner, p, Wohnung.Klein, 0, false); }
             int zusammen = Kontostand(g) + Kontostand(p);
             Buche(wer, zusammen / 2 - Kontostand(g), nameof(Zahlgrund.Familie));
             Buche(partner, zusammen - zusammen / 2 - Kontostand(p), nameof(Zahlgrund.Familie));
@@ -289,10 +321,37 @@ public sealed partial class Geldthema
         // Beide schulden danach zusammen genauso viel wie vorher (RED3-C, C1). Klettert der Partner nicht, nimmt er seine Hälfte mit
         var (meine, seine) = (g.Kredite.ToArray(), partner != 0 ? _geld.Finde(partner) : null);
         var vomPartner = seine?.Kredite.ToArray() ?? Array.Empty<Kredit>();
+        // Der Kredit auf das Eigene, über das er noch entscheidet, bleibt bei ihm
+        if (fragen) { if (wer == ich) meine = meine.Where(k => !k.Wohnung).ToArray(); else vomPartner = vomPartner.Where(k => !k.Wohnung).ToArray(); }
         foreach (var k in meine) { var h = Halbiert(wer, k); if (seine is not null) { seine.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", partner); } }
         foreach (var k in vomPartner) { var h = Halbiert(partner, k); g.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", wer); }
         if (seine is not null) Rechne(partner, seine);
         Rechne(wer, g);
+        if (fragen) FragtNachHaus(ich, ich == wer ? partner : wer);
+    }
+
+    /// <summary>Was ein Verkauf jetzt bringt, der offene Kredit auf das Eigene ist schon abgezogen.</summary>
+    private int Erloes(int wer, Geldstand g) => (int)Math.Round(g.Eigen * R.VerkaufAnteil - g.Kredite.Where(k => k.Wohnung).Sum(k => (double)Rest(wer, k)));
+
+    /// <summary>ANNAHME: Wer behält, zahlt genau das, was der andere bei einem Verkauf bekommen hätte. Reicht das Konto nicht, geht es auf Kredit, wenn die Bank ihn gibt.</summary>
+    private void FragtNachHaus(int ich, int ex)
+    {
+        var g = _geld[ich]; int haelfte = Math.Max(0, Erloes(ich, g) / 2), fehlt = haelfte - Math.Max(0, Konto(ich));
+        var wahl = new List<string> { "haus_verkaufen" };
+        if (fehlt <= 0) wahl.Add("haus_behalten");
+        else if (Kreditrahmen(ich).LastOrDefault() is { } a && fehlt <= a.Hoechstens) wahl.Add("haus_kredit");
+        Frage("haus_trennung", wahl.ToArray(), "haus_verkaufen", "haus_verkaufen", 30, haelfte, ex.ToString(System.Globalization.CultureInfo.InvariantCulture),
+            ("haelfte", haelfte), ("erloes", Erloes(ich, g)), ("kredit", Math.Max(0, fehlt)), ("rate", fehlt > 0 ? R.Rate(fehlt, Kreditrahmen(ich).LastOrDefault()?.Jahre ?? 1) : 0), ("wer", ex > 0 && K.Bestand.Finde(ex) is { } e ? e.Name : ""));
+    }
+
+    private void Haus(Karrierefrage f, string wahl)
+    {
+        int ich = K.Spieler; var g = _geld[ich]; if (g.Eigen == 0) return;
+        int haelfte = (int)f.Zahl, ex = int.Parse(f.Angabe.Split('|')[1], System.Globalization.CultureInfo.InvariantCulture), fehlt = haelfte - Math.Max(0, Konto(ich));
+        bool behalten = wahl != "haus_verkaufen" && (fehlt <= 0 || Kreditrahmen(ich).LastOrDefault() is { } a && NimmKredit(ich, fehlt, a.Jahre));
+        if (behalten) { Buche(ich, -haelfte, nameof(Zahlgrund.Familie)); if (_geld.Finde(ex) is { } e) { Buche(ex, haelfte, nameof(Zahlgrund.Familie)); Rechne(ex, e); } Rechne(ich, g); return; }
+        VerkaufeEigenes(ich, g, ex);
+        SetzeWohnung(ich, g, Max(Wohnung.Klein, R.Mindestens(K.Beziehungen.Kinder(ich))), 0, false); Rechne(ich, g);
     }
 
     /// <summary>Lässt die eine Hälfte stehen und gibt die andere.</summary>
