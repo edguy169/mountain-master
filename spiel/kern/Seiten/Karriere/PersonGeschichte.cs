@@ -106,5 +106,5 @@ public sealed partial class PersonSeite
         }
     }
     private static string Gross(string s) => s.Length == 0 ? s : char.ToUpperInvariant(s[0]) + s[1..];
-    private string Traum(int wer, int nr, string berg) { string z = Kern.Texte.Hole(MountainMaster.Kern.Karriere.Planung.Planungstexte.Ziel(nr, K.Bestand.Finde(wer)?.Kletterer.Frau == true)); return Berg(berg) is { Length: > 0 } b ? z + " (" + b + ")" : z; }
+    private string Traum(int wer, int nr, string berg) { bool frau = K.Bestand.Finde(wer)?.Kletterer.Frau == true; string z = Kern.Texte.Hole(Berg(berg).Length > 0 ? MountainMaster.Kern.Karriere.Planung.Planungstexte.ZielMitBerg(nr, frau) : MountainMaster.Kern.Karriere.Planung.Planungstexte.Ziel(nr, frau)); return Berg(berg) is { Length: > 0 } b ? z + " (" + b + ")" : z; }
 }

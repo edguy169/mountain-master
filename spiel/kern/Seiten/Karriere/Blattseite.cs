@@ -82,7 +82,7 @@ public abstract class Blattseite : Karriereseite
     private const string BlockText = "die Kästen der Seite, je id, titel, ort (links, rechts, breit), papier (ja oder nein), text (fertige Sätze), zeilen (je id, name, wert, art, gesicht (fehlt ohne), pfeile (ja oder nein), anschlag (-1, wenn es nach links nicht geht, fehlt sonst), liste und stelle, knoepfe, vorn, unten, klick (die ganze Zeile ist ein Knopf), kopf (Zwischenüberschrift) und balken (0 bis 10), die letzten fehlen ohne), knoepfe (je id, text, grund (warum er nicht geht, leer, wenn er geht), haupt, an und ton), hin (die Überschrift als Knopf, fehlt ohne), zahlen (wie zeilen, nebeneinander), wahl (je name und knoepfe), schilder, neben, gesicht, suche (Text im Suchfeld, fehlt ohne), suchwort (was im leeren Suchfeld steht) und foto (ordner, nebenan, ziel, route, felder, umriss (Punkte von 0 bis 1) und titel, fehlt ohne)";
 
     /// <summary>Ist er an diesem Tag noch verletzt oder krank? Er darf trotzdem los, aber es steht dabei, bis wann (WM-FUNDE, S F15).</summary>
-    protected IEnumerable<Blattzeile> NochVerletzt(DateOnly ab) { if (K.SpielerLebt && K.Leute.KrankBis(K.Spieler) is { } bis && bis > ab) yield return new Blattzeile(T("karriere_zuhause.gesundheit"), T("karriere_zuhause.verletzt_los", ("tag", F.TagMonat(bis))), "achtung"); }
+    protected IEnumerable<Blattzeile> NochVerletzt(DateOnly ab) { if (K.SpielerLebt && K.Leute.KrankBis(K.Spieler) is { } bis && bis > ab) yield return new Blattzeile(T("karriere_zuhause.gesundheit"), T(K.Leute.KannLos(K.Spieler, ab) ? "karriere_zuhause.verletzt_los" : "karriere_zuhause.krank_nicht_los", ("tag", F.TagMonat(bis))), "achtung"); }
     /// <summary>Was auf allen Seiten steht, wenn die eigene Figur tot ist.</summary>
     protected Block EndeBlock => new Block("ende", T("karriere_zuhause.ende"), "breit", true, Array.Empty<Blattzeile>()) { Text = new[] { K.Bestand.Finde(K.Spieler) is { Todestag: { } t } m ? T("karriere_zuhause.gestorben", ("name", m.Name), ("tag", F.Tag(t))) : T("karriere_zuhause.niemand") } };
     protected abstract IEnumerable<Block> Bloecke();
@@ -176,6 +176,18 @@ public abstract class Blattseite : Karriereseite
         if (w is null) return null; string Rund(double x) => F.Zahl(x < 10 ? Math.Round(x) : Math.Round(x / Math.Pow(10, Math.Floor(Math.Log10(x)) - 1)) * Math.Pow(10, Math.Floor(Math.Log10(x)) - 1)); string erste = string.Join(", ", w.Erste.Take(2).Select(a => T("karriere_ruhm.chronikart_" + a.ToString().ToLowerInvariant() + (abenteuer && a == Chronikart.Erstbesteigung ? "_abenteuer" : ""))));
         return new(T("karriere_tour.wert"), w.SchonGemacht && w.Erste.Count == 0 ? T("karriere_tour.wert_schon") : T(w.Ruhm < 1 ? "karriere_tour.wert_szene" : "karriere_tour.wert_etwa", ("ansehen", Rund(w.Ansehen)), ("ruhm", Rund(w.Ruhm)))) { Unten = erste };
     }
+    /// <summary>Was mit einer großen Expedition oder einem eigenen Team auf derselben Genehmigung ausgemacht ist (P235).</summary>
+    protected Block? Mitlauf(Fahrt f)
+    {
+        var x = K.Expeditionen; bool sie = false; int team = f.Nr; if (x.Mitlauf(f.Nr) is not { } m) { team = x.TeamBei(f.Nr); if (team == 0 || x.Mitlauf(team) is not { } n) return null; (m, sie) = (n, true); } if (K.Fahrten.Finde(sie ? team : m.Dach) is not { } andere || K.Fahrten.Finde(team) is not { } t) return null;
+        return new Block("mitlauf", T(sie ? "karriere_fahrt.mitlauf_sie" : "karriere_fahrt.mitlauf", ("name", NameVon(andere.Leiter))), "rechts", false, Array.Empty<Blattzeile>()) { Text = x.Mitlaufzeilen(m.Dach, t.Leute.Count, m.Was, sie).ToArray() };
+    }
+    /// <summary>Wofür das Geld der Expedition ist. Die eigene Reise zahlt jeder selbst, in der Kasse stehen nur Fracht und Gepäck und die Reise der Leute im Basislager (WM-NACHFIX N19).</summary>
+    protected string Postenname(Fahrt f, Zahlgrund was) => was == Zahlgrund.Reise && f.Art == Fahrtart.Expedition ? T(K.Expeditionen.Von(f.Nr)?.Posten > 0 ? "karriere_leiten.fracht_helfer" : "karriere_leiten.fracht") : Kern.Texte.Hole(MountainMaster.Kern.Karriere.Geld.Geldtexte.Von(new Buchung(K.Heute, was.ToString(), 0)));
+    /// <summary>Kann keiner von ihnen die schwerste Stelle vorsteigen, steht es da (WM-NACHFIX, 5B F14).</summary>
+    protected string KeinerVor(Fahrt f, IEnumerable<int> leute) => (K.Seiten as Seitenthema)?.Linien.ContainsKey(f.Nr) == true || leute.ToArray() is var l && K.Planung.KannVor(l, f.Ziel, f.Route) ? "" : T(l.Length == 1 ? "karriere_planung.keiner_vor_allein" : "karriere_planung.keiner_vor");
+    /// <summary>Die Fahrt, zu der ihn jemand einlädt, null bei allen anderen Fragen.</summary>
+    protected Fahrt? Eingeladen(Karrierefrage q) => q.Art is "expeditionen/einladung" or "planung/mitkommen" or "beziehungen/platz_angebot" ? K.Fahrten.Finde((int)q.Zahl) : q.Art == "planung/weiter_mit" && int.TryParse(q.Angabe, System.Globalization.CultureInfo.InvariantCulture, out int nr) ? K.Fahrten.Finde(nr) : null;
     /// <summary>Was ihm für diese Tour noch fehlt, mit dem Knopf zum Kaufen (P139, P140).</summary>
     /// <summary>Warum man diesen Betrag nicht zahlen kann, leer, wenn man kann. „Kein Geld“ nur, wenn wirklich keines da ist (WM-FUNDE S F22).</summary>
     protected string Geldgrund(int ich, int m) => K.Geld.Konto(ich) >= m ? "" : T(K.Geld.Konto(ich) <= 0 ? "karriere_tour.kein_geld" : "karriere_tour.zu_wenig");

@@ -7,6 +7,9 @@ public static class Planungstexte
 {
     /// <summary>Ein Ziel aus daten/ziele.json in Worten.</summary>
     public static TextRef Ziel(int nr) => TextRef.Von("karriere_planung.ziel_" + nr.ToString(CultureInfo.InvariantCulture));
+    /// <summary>Ein Ziel, hinter dem gleich sein Berg steht. Der Satz zu einem bestimmten Achttausender nennt sonst ein Beispiel, das fällt dann weg (WM-NACHFIX, 5I N36).</summary>
+    public static TextRef ZielMitBerg(int nr, bool frau = false) => nr == EinAchttausender ? TextRef.Von("karriere_planung.ziel_4_mit") : Ziel(nr, frau);
+    private const int EinAchttausender = 4;
     /// <summary>Das Ziel eines anderen. Ohne die Angabe ist der Spieler gemeint (TEXTE 3).</summary>
     public static TextRef Ziel(int nr, bool frau) => TextRef.Von("karriere_planung.ziel_" + nr.ToString(CultureInfo.InvariantCulture), ("frau", frau ? 1 : 0));
     public static TextRef Monat(int monat) => TextRef.Von("karriere_planung.monat_" + monat.ToString(CultureInfo.InvariantCulture));

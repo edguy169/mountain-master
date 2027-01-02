@@ -83,7 +83,7 @@ public sealed class AusruestungSeite : Lebensseite
     {
         if (Daheim) return new Block("laden", T("karriere_ausruestung.laden"), "rechts", false, Array.Empty<Blattzeile>()) { Text = new[] { T("karriere_ausruestung.waehle") } };
         var z = Hier().GroupBy(a => a.Teil).Select(g => g.OrderBy(a => a.Gebraucht).First()).Select((a, i) => new Blattzeile(Teilname(a.Teil), M(a.Zusammen), "", Tut("kauf" + i, T("karriere_ausruestung.kaufen"), () => K.Geld.Kaufe(Ich, a), Zuwenig(a.Zusammen)))).ToArray();
-        string ort = Reise() is { } f ? Ort(K.Expeditionen.Startort(f.Ziel)) : ""; return new Block("laden", T("karriere_ausruestung.laden_in", ("ort", ort)), "rechts", false, z.Length > 0 ? z : new[] { new Blattzeile(T("karriere_ausruestung.markt_leer"), "") }) { Neben = z.Length > 0 && Hier().All(a => a.Gebraucht) ? T("karriere_ausruestung.nur_gebraucht") : "" };
+        string ort = Reise() is { } f ? Ort(K.Expeditionen.Startort(f.Ziel)) : ""; return new Block("laden", Reise() is { } r && K.Expeditionen.Startort(r.Ziel) == K.Regeln.Berge[r.Ziel].Gebietsname ? T("karriere_ausruestung.laden_gegend") : T("karriere_ausruestung.laden_in", ("ort", ort)), "rechts", false, z.Length > 0 ? z : new[] { new Blattzeile(T("karriere_ausruestung.markt_leer"), "") }) { Neben = z.Length > 0 && Hier().All(a => a.Gebraucht) ? T("karriere_ausruestung.nur_gebraucht") : "" };
     }
     private Blattzeile Bestellung(Marktangebot a, int i)
     {

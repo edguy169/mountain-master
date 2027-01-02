@@ -15,7 +15,7 @@ public sealed partial class Planungsthema
         });
         Auf<NichtDabei>(m =>
         {
-            var f = m.Fahrt; if (m.Wer == K.Spieler) { K.Fragen.FahrtWeg(f.Nr); if (K.SpielerLebt && Wort(m.Grund) is { } ich && m.Grund != Ausfallgrund.Abgesagt) Wichtig(f.Leiter, "karriere_planung.ohne_dich_" + ich, f); return; }
+            var f = m.Fahrt; if (m.Wer == K.Spieler) { K.Fragen.FahrtWeg(f.Nr); if (K.SpielerLebt && Wort(m.Grund) is { } ich && m.Grund != Ausfallgrund.Abgesagt) Wichtig(f.Leiter, (f.Leute.Count == 0 ? "karriere_planung.allein_nicht_" : "karriere_planung.ohne_dich_") + ich, f); return; }
             if (Betrifft(f) && Wort(m.Grund) is { } w) K.Beziehungen.Notiere(m.Wer, Satz("karriere_planung.faellt_aus_" + w, f, ("wer", K.Bestand[m.Wer].Name)));
         });
         // Ohne Bergführer darf man hier nicht los, also nehmen sie einen vor Ort, und das kostet (REDWM 49)

@@ -42,6 +42,8 @@
   "karriere_planung.konkurrenz": "{wer} wants to do the same thing on {berg!the}, and be the first.",
   "karriere_planung.schon_oben": "{wer} got to the top of {berg!the} before you.",
   "karriere_planung.verschoben": "Your trip to {ziel!the} now starts on {tag}.",
+  "karriere_planung.verschoben_jahr": "Your trip to {ziel!the} has been postponed to {jahr}.",
+  "karriere_planung.verschoben_ohne": "The trip has been postponed to {jahr}.",
   "karriere_planung.monat_1": "January",
   "karriere_planung.monat_2": "February",
   "karriere_planung.monat_3": "March",
@@ -118,6 +120,7 @@
   "karriere_planung.ziel_2": "Climb K2 once",
   "karriere_planung.ziel_3": "Climb any 8,000er once",
   "karriere_planung.ziel_4": "Climb one particular 8,000er",
+  "karriere_planung.ziel_4_mit": "Climb one particular 8,000er",
   "karriere_planung.ziel_5": "Get above 7,000 m once",
   "karriere_planung.ziel_6": "Get above 6,000 m once",
   "karriere_planung.ziel_7": "Climb the mountain you can see from home",
@@ -342,5 +345,9 @@
   "karriere_planung.frage_zusammen": "{wer} is here too with {leute} {leute?person|people} and also wants to be first up {ziel!the}. If you climb together, you share the first ascent. {ja?You'd like to join them|You'd rather try it on your own}.",
   "karriere_planung.zusammen_ja": "Climb together",
   "karriere_planung.zusammen_nein": "Each team on its own",
-  "karriere_planung.heimfahren_umsonst": "Go home"
+  "karriere_planung.heimfahren_umsonst": "Go home",
+ "karriere_planung.allein_nicht_gesund": "You aren't well, so your trip to {ziel!the} is off.",
+ "karriere_planung.allein_nicht_unterwegs": "You aren't back yet, so your trip to {ziel!the} is off.",
+ "karriere_planung.allein_nicht_geld": "You couldn't pay for it, so your trip to {ziel!the} is off.",
+ "karriere_planung.allein_nicht_darf_nicht": "You aren't allowed into the country, so your trip to {ziel!the} is off."
 }

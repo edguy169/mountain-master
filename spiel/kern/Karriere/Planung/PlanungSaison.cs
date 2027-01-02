@@ -65,14 +65,14 @@ public sealed partial class Planungsthema
 
     private bool ImKader(int wer) => Startregeln.Staatskader(Wer(wer).Land, K.Heute.Year);
     /// <summary>Was diese Fahrt ihn kostet: sein Teil der Kasse, die Reise, was an Ausrüstung fehlt und der Lohn, der ihm entgeht (P218).</summary>
-    private int Braucht(int wer, string ziel, Fahrtart art, int leute, DateOnly ab, int tage, Reiseweg? weg = null, Aufstellung? plan = null, int zahlt = -1)
+    private int Braucht(int wer, string ziel, Fahrtart art, int leute, DateOnly ab, int tage, Reiseweg? weg = null, Aufstellung? plan = null, int zahlt = -1, string route = "")
     {
-        if (ImKader(wer) || art == Fahrtart.Klettergarten) return 0; var r = weg ?? K.Zeit.Reise(wer, ziel, ab); return (zahlt >= 0 ? zahlt : (int)Math.Ceiling(K.Geld.Kosten(wer, ziel, art, leute, ab, tage, plan).Summe / (double)Math.Max(1, leute))) + (zahlt == 0 ? 0 : r.Kosten) + K.Geld.FehlendeAusruestung(wer, ziel, art) + K.Geld.Urlaub(wer, ab, ab.AddDays(r.TageHin + tage + r.TageZurueck - 1)).VerlorenerLohn;
+        if (ImKader(wer) || art == Fahrtart.Klettergarten) return 0; var r = weg ?? K.Zeit.Reise(wer, ziel, ab); return (zahlt >= 0 ? zahlt : (int)Math.Ceiling(K.Geld.Kosten(wer, ziel, art, leute, ab, tage, plan).Summe / (double)Math.Max(1, leute))) + (zahlt == 0 ? 0 : r.Kosten) + K.Geld.FehlendeAusruestung(wer, ziel, art, route) + K.Geld.Urlaub(wer, ab, ab.AddDays(r.TageHin + tage + r.TageZurueck - 1)).VerlorenerLohn;
     }
     public Tourkosten WasKostetEs(int wer, Fahrt f)
     {
         if (ImKader(wer) || f.Art == Fahrtart.Klettergarten) return new(0, 0, 0, 0); if (K.Expeditionen.Firmenfahrt(f.Nr)) return new(0, 0, 0, K.Geld.LohnFuer(f.Nr, wer)); int kasse = K.Geld.GeldFuer(f.Nr)?.Teile.GetValueOrDefault(wer) ?? 0;
-        return new(kasse, K.Geld.WerZahltReise(f.Nr, wer) == Reisezahler.Selbst ? K.Zeit.Reisekosten(f, wer) : 0, K.Geld.FehlendeAusruestung(wer, f.Ziel, f.Art), K.Geld.LohnFuer(f.Nr, wer));
+        return new(kasse, K.Geld.WerZahltReise(f.Nr, wer) == Reisezahler.Selbst ? K.Zeit.Reisekosten(f, wer) : 0, K.Geld.FehlendeAusruestung(wer, f.Ziel, f.Art, f.Route), K.Geld.LohnFuer(f.Nr, wer));
     }
     public int Zurueckgelegt(int wer) => Zurueckgelegt(wer, 0);
     /// <summary>Was er für anderes braucht, das vorher bezahlt werden muss. Ist der Stichtag vorbei, ist es schon vom Konto weg.</summary>
@@ -91,9 +91,9 @@ public sealed partial class Planungsthema
     /// <summary>
     /// Reicht das Geld? Gefragt wird vorher, für alles zusammen, was er schon vorhat. Auf Stiftung und Verlag baut nur, wer das meiste selbst hat und dessen Antrag noch rechtzeitig dran ist.
     /// </summary>
-    private (bool Ja, int Braucht, int Da) Geld(int wer, string ziel, Fahrtart art, int leute, DateOnly ab, int tage, bool traum, long ausser = 0, Reiseweg? weg = null, Aufstellung? plan = null, int zahlt = -1)
+    private (bool Ja, int Braucht, int Da) Geld(int wer, string ziel, Fahrtart art, int leute, DateOnly ab, int tage, bool traum, long ausser = 0, Reiseweg? weg = null, Aufstellung? plan = null, int zahlt = -1, string route = "")
     {
-        if (ImKader(wer)) return (true, 0, 0); int braucht = Braucht(wer, ziel, art, leute, ab, tage, weg, plan, zahlt), da = Aufbringen(wer, art, ab, traum, ausser); /* reicht es nicht, verzichten sie lieber auf den Nachschub */ if (art == Fahrtart.Abenteuer && da < braucht * R.GeldLuft && !SelbstDran(wer) && zahlt < 0 && K.Geld.NachschubVerzichtbar(ziel, ab, leute) is > 0 and var spart) braucht = Math.Min(braucht, Braucht(wer, ziel, art, leute, ab, tage + K.Kern.Abenteuerplan(ziel, ab.Year, leute, true).Tage - K.Kern.Abenteuerplan(ziel, ab.Year, leute).Tage, weg, plan) - spart); if (da >= braucht * R.GeldLuft) return (true, braucht, da); if (art != Fahrtart.Expedition || da < braucht * R.MitHoffnungAb) return (false, braucht, da);
+        if (ImKader(wer)) return (true, 0, 0); int braucht = Braucht(wer, ziel, art, leute, ab, tage, weg, plan, zahlt, route), da = Aufbringen(wer, art, ab, traum, ausser); /* reicht es nicht, verzichten sie lieber auf den Nachschub */ if (art == Fahrtart.Abenteuer && da < braucht * R.GeldLuft && !SelbstDran(wer) && zahlt < 0 && K.Geld.NachschubVerzichtbar(ziel, ab, leute) is > 0 and var spart) braucht = Math.Min(braucht, Braucht(wer, ziel, art, leute, ab, tage + K.Kern.Abenteuerplan(ziel, ab.Year, leute, true).Tage - K.Kern.Abenteuerplan(ziel, ab.Year, leute).Tage, weg, plan) - spart); if (da >= braucht * R.GeldLuft) return (true, braucht, da); if (art != Fahrtart.Expedition || da < braucht * R.MitHoffnungAb) return (false, braucht, da);
         var frist = Datum(Tag(ab) - R.FristExpedition); bool termin = new[] { K.Heute.Year, K.Heute.Year + 1 }.SelectMany(j => new[] { new DateOnly(j, 1, 31), new DateOnly(j, 9, 30) }).Any(t => t > K.Heute.AddDays(14) && t < frist); return (termin && K.Geld.KannBezahlen(wer, ziel, art, leute, ab, tage, plan), braucht, da);
     }
 

@@ -10,7 +10,11 @@ public enum Bedeutung : byte { Hobby, SehrWichtig, Lebensinhalt }
 public sealed record Vorsatz(int Nr, string Berg, string Route = "");
 
 /// <param name="Gruppe">Nummer der Gruppe in daten/ziele.json, ab 1.</param>
-public sealed record Zielwahl(int Gruppe, Vorsatz Ziel, bool Geht);
+public sealed record Zielwahl(int Gruppe, Vorsatz Ziel, bool Geht)
+{
+    /// <summary>Warum es nicht geht, der Textschlüssel dazu, leer wenn es geht.</summary>
+    public string Grund { get; init; } = "";
+}
 
 /// <summary>Warum jemand nicht mitkommt (P149, P235, P247).</summary>
 public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene, KeineLust, ZuGefaehrlich, Kriegsgebiet, MachtErNie, KeineRechte, DarfNicht, NimmtKeineFrau, Aufgehoert, Babypause }

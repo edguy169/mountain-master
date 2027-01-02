@@ -336,7 +336,7 @@ public sealed partial class Spielwerte
 
     private JsonObject Abenteuerberichtseite()
     {
-        var k = Karte; return new JsonObject { ["titel"] = Abenteuertitel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = false, ["geschichte"] = false, ["taufe"] = new JsonObject(), ["nochmal"] = new JsonArray(), ["danach"] = new JsonObject(), ["abenteuer"] = true, ["relief"] = Relief(k, 716, 640, _z.Jahr, null, As.Bericht!.Km, null, false), ["zeilen"] = Liste(Abenteuerzeilen(k)) };
+        var k = Karte; return new JsonObject { ["titel"] = Abenteuertitel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = false, ["geschichte"] = InKarriere, ["taufe"] = new JsonObject(), ["nochmal"] = new JsonArray(), ["danach"] = new JsonObject(), ["abenteuer"] = true, ["relief"] = Relief(k, 716, 640, _z.Jahr, null, As.Bericht!.Km, null, false), ["zeilen"] = Liste(Abenteuerzeilen(k)) };
     }
     private List<JsonNode?> Abenteuerzeilen(Abenteuerkarte k)
     {

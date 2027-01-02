@@ -72,7 +72,7 @@ public sealed class LeitenSeite : Lebensseite
             // Jeder Anteil ist aufgerundet. Daneben steht, was zusammen wirklich gebraucht wird, damit es zur Summe darunter passt (WM-NACHFIX, 5I N42)
             int voll = t.Key * t.Count(), zusammen = voll - offen > 0 && voll - offen < t.Count() ? offen : voll; offen = Math.Max(0, offen - zusammen); z.Add(new(T(t.Count() == 1 ? "karriere_leiten.einer" : zusammen == voll ? "karriere_leiten.je" : "karriere_leiten.je_rund", ("zahl", t.Count()), ("m", M(t.Key))), M(zusammen), "plus"));
         }
-        z.Add(new(T("karriere_fahrt.summe"), M(g.Summe)) { Art = "summe" }); foreach (var p in g.Posten.Where(p => p.Betrag > 0).OrderByDescending(p => p.Betrag)) z.Add(new(Kern.Texte.Hole(Geldtexte.Von(new Buchung(K.Heute, p.Was.ToString(), 0))), M(p.Betrag)));
+        z.Add(new(T("karriere_fahrt.summe"), M(g.Summe)) { Art = "summe" }); foreach (var p in g.Posten.Where(p => p.Betrag > 0).OrderByDescending(p => p.Betrag)) z.Add(new(Postenname(f, p.Was), M(p.Betrag)));
         if (f.Leute.Count > 1 || f.Leiter == Ich) z.Add(Rechte(f)); if (NurLeiter(f).Length == 0) { k.Add(Zu("stiftung", T("karriere_leiten.stiftung"), Karriereseitennamen.Verein)); k.Add(Zu("verlag", T("karriere_leiten.verlag"), Karriereseitennamen.Buecher)); } return new Block("geld", T("karriere_leiten.geld"), "rechts", false, z, k.ToArray());
     }
 

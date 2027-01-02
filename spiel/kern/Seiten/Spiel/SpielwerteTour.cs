@@ -133,7 +133,7 @@ public sealed partial class Spielwerte
 
     /// <summary>Bremst sie der Wind, steht bei der Zeit bis zum Ziel, warum es länger dauert (WETTER Punkt 1). Es zählt der Wind, der dort ankommt, wo sie sind.</summary>
     /// <summary>Dauert es jetzt mehr Nächte, als eingepackt ist, steht das dabei (WM-FUNDE, O F40).</summary>
-    private string Mehrnaechte(TextRef bz) { int n = bz.Schluessel.StartsWith("szene.dauer_nacht_", StringComparison.Ordinal) ? 1 : bz.Werte.TryGetValue("naechte", out var wert) && int.TryParse(wert, out int x) ? x : 0; return _t.Expedition || n <= Math.Max(0, _z.Naechte) ? "" : " " + T(_z.Naechte <= 0 ? "seite.gepackt_keine" : _z.Naechte == 1 ? "seite.gepackt_eine" : "seite.gepackt_mehr", ("zahl", _z.Naechte)); }
+    private string Mehrnaechte(TextRef bz) { int n = bz.Schluessel.StartsWith("szene.dauer_nacht_", StringComparison.Ordinal) ? 1 : bz.Werte.TryGetValue("naechte", out var wert) && int.TryParse(wert, out int x) ? x : 0; return _t.Expedition || n <= Math.Max(0, _z.Naechte) ? "" : ". " + T(_z.Naechte <= 0 ? "seite.gepackt_keine" : _z.Naechte == 1 ? "seite.gepackt_eine" : "seite.gepackt_mehr", ("zahl", _z.Naechte)); }
     private string? Windgrund(Entscheiden.Berggruppe g)
     {
         string? s = _kern.Unterwegs.Rechnung.V.Um(g.Feld, DateOnly.FromDateTime(g.Jetzt), g.Jetzt.TimeOfDay.TotalHours).AmMann switch { Windstufe.Kraeftig => "seite.wind_kraeftig", Windstufe.Sturm => "seite.wind_sturm", Windstufe.Orkan => "seite.wind_orkan", _ => null };
@@ -159,11 +159,11 @@ public sealed partial class Spielwerte
 
     // ---- Am Berg --------------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Die Knöpfe für Schmerztablette und Aufputschmittel, am Berg und im Lager (FIX-15, F01). Leer, wenn keine Medizin dabei ist oder er nicht selbst entscheidet.</summary>
+    /// <summary>Die Knöpfe für Schmerztablette und Aufputschmittel, am Berg und im Lager (FIX-15, F01). Leer, wenn keine Medizin dabei ist oder er nicht selbst entscheidet. Kinder bekommen keine (WM-NACHFIX, 5I N22).</summary>
     private JsonArray Tablettenwahl()
     {
         int vorrat = 0; var k = (MountainMaster.Kern.Koerper?)null;
-        if (Lektion is null && _t.Laeuft && _t.Abenteuer is null)
+        if (Lektion is null && !_kern.InDerKindheit() && _t.Laeuft && _t.Abenteuer is null)
         {
             if (Ex is not { } x) { if (_kern.Bergtour is { Fertig: false, KannTablette: true } b) { vorrat = b.Tablettenvorrat; k = _kern.Koerper(_t.Ich); } }
             else if (_t.Unterwegs) { if (_kern.Bergtour is { Fertig: false, KannTablette: true } a) { vorrat = a.Tablettenvorrat; k = _kern.Koerper(_t.Ich); } }

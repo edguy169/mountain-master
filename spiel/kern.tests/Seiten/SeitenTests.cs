@@ -73,7 +73,8 @@ public static class SeitenTests
         var besucht = new HashSet<string>();
         var uhr = new Stopwatch();
         var zuLange = new List<string>(); var gesamt = Stopwatch.StartNew();
-        int seiten = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Count(x => x.Name is not (Seitennamen.Rueckfrage or Seitennamen.Rollen or Seitennamen.Karriere or Seitennamen.Kindheit or Seitennamen.Morgen)); for (int i = 0; (i < 30_000 || besucht.Count < seiten) && gesamt.Elapsed.TotalSeconds < 300; i++)
+        /* Rückfrage und Spielstandliste kommen nur mit Spielständen, und diese Prüfung schreibt keine */
+        static bool Zaehlt(string n) => n is not (Seitennamen.Rueckfrage or Seitennamen.Rollen or Seitennamen.Karriere or Seitennamen.Kindheit or Seitennamen.Morgen or Seitennamen.Staende); int seiten = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Count(x => Zaehlt(x.Name)); for (int i = 0; (i < 30_000 || besucht.Count(Zaehlt) < seiten) && gesamt.Elapsed.TotalSeconds < 300; i++)
         {
             besucht.Add(seite);
             var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art is not ("beenden" or "speichern" or "laden" or "karriere" or "kindheit")).ToList();
@@ -90,7 +91,7 @@ public static class SeitenTests
         }
         Ist.Gleich(geschrieben, Dateizugriff.Geschrieben, "geschriebene Dateien während des Klickens");
         Console.WriteLine($"       {zuLange.Count} Klicks über der Grenze {string.Join(", ", zuLange.Take(5))}, {betreten} mal eine Gegend betreten, {gesamt.Elapsed.TotalSeconds:0} s"); Ist.Wahr(zuLange.Count <= 5, "zu lange: " + string.Join(", ", zuLange.Take(12)));
-        var alle = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Select(x => x.Name).Where(n => !besucht.Contains(n) && n is not (Seitennamen.Rueckfrage or Seitennamen.Rollen or Seitennamen.Karriere or Seitennamen.Kindheit or Seitennamen.Morgen)).ToList();       // die Rückfrage kommt nur mit Spielstand, siehe SpielstandSeitenTests, die Rollen ab vier Leuten, siehe NachtraegeTests, und die Kindheit spielt KindheitSeitenTests, „morgen“ liegt tief in einer Expedition und wird zufällig nicht sicher getroffen, siehe SpielstandSeitenTests (EICHEN-G)
+        var alle = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Select(x => x.Name).Where(n => !besucht.Contains(n) && Zaehlt(n)).ToList();       // die Rückfrage kommt nur mit Spielstand, siehe SpielstandSeitenTests, die Rollen ab vier Leuten, siehe NachtraegeTests, und die Kindheit spielt KindheitSeitenTests, „morgen“ liegt tief in einer Expedition und wird zufällig nicht sicher getroffen, siehe SpielstandSeitenTests (EICHEN-G)
         Ist.Wahr(alle.Count == 0, "jede Seite ist durch Klicken erreichbar, nicht erreicht: " + string.Join(", ", alle));
         Ist.Wahr(s.Kern.Texte.Fehlende.Count == 0, "jeder Text ist da: " + string.Join(", ", s.Kern.Texte.Fehlende));
     }

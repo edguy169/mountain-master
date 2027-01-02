@@ -92,6 +92,8 @@ public sealed partial class Expeditionsthema
     public void Beantrage(int fahrtNr)
     {
         if (Geplant(fahrtNr) is not { } f || _antrag.ContainsKey(fahrtNr) || DarfLos(fahrtNr)) return;
+        // Hat ihm schon jemand einen Platz zugesagt, geht er auf dessen Genehmigung. Gefragt wird nur, wenn das nicht passt (WM-NACHFIX N25)
+        if (SelbstDran(f.Leiter)) LoeseEin(f); if (DarfLos(fahrtNr)) return;
         // Der Spieler entscheidet selbst, ob er den Antrag stellt oder es ohne versucht
         if (SelbstDran(f.Leiter)) { FrageAntrag(f); return; } StelleAntrag(f);
     }
@@ -152,6 +154,7 @@ public sealed partial class Expeditionsthema
     }
     private void NachAntrag(Fahrt f, string was)
     {
+        if (DarfLos(f.Nr)) return;      // inzwischen hat er eine
         if (was.StartsWith("ohne:", StringComparison.Ordinal)) { K.Fahrten.Heraus(f, int.Parse(was[5..], CultureInfo.InvariantCulture), Ausfallgrund.DarfNicht); if (f.Stand == Fahrtstand.Geplant) Beantrage(f.Nr); return; }
         switch (was)
         {

@@ -93,6 +93,7 @@ public sealed partial class Leutethema : Thema, ILeute
     /// <summary>Klettert er überhaupt noch selbst? Gesund muss er dafür nicht sein.</summary>
     private bool Klettert(int wer) => K.Bestand.Finde(wer) is { Lebt: true, Art: Personenart.Kletterer or Personenart.Hochtraeger } && Rolle(wer) is Leuterolle.Kletterer or Leuterolle.Organisator && K.Ruhm.Stand(wer) != Karrierestand.Rente;
 
+    public bool KannLos(int wer, DateOnly tag) => KannKlettern(wer) || KrankBis(wer) is { } bis && (bis <= tag || wer == K.Spieler && DarfTrotzdem(wer, tag.DayNumber));
     public bool KannKlettern(int wer) => K.Bestand.Finde(wer) is { Lebt: true } && Klettert(wer) && K.Bestand.Alter(wer) >= 14 && K.Beziehungen.Babypause(wer) is null && (KrankBis(wer) is null || wer == K.Spieler && DarfTrotzdem(wer));
 
     // ---- Tod --------------------------------------------------------------------------------------------------------------------------------

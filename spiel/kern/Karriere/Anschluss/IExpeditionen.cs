@@ -93,6 +93,9 @@ public sealed record Landsperre(string Land, DateOnly Bis, int Offen);
 /// <summary>Was ein Verein von seinem Leiter hält (P275).</summary>
 public enum Vereinsmeinung : byte { NochNichts, Zufrieden, Unzufrieden, WillNeuen }
 
+/// <summary>Ein Platz auf fremder Genehmigung, der zugesagt ist. Grund wie bei <see cref="IExpeditionen.MitlaufHindernis"/>, leer, wenn alles passt.</summary>
+public sealed record Zusageauskunft(int Dach, int Leiter, DateOnly Ab, int Anteil, string Grund);
+
 /// <summary>Anschluss von Thema 5, Expeditionen (WM4.1 bis WM4.4): Einladungen, große Teams, Genehmigungen, Vereine, Staaten, Firmen und Hochträger.</summary>
 public interface IExpeditionen
 {
@@ -279,6 +282,10 @@ public interface IExpeditionen
     (int Dach, Leiten.Mitlaufabsprache Was)? Mitlauf(int fahrtNr) => null;
     /// <summary>Was dem Spieler an diesem Berg zugesagt ist, solange er dafür noch keine Fahrt geplant hat.</summary>
     (int Dach, Leiten.Mitlaufabsprache Was)? Zugesagt(string ziel) => null;
+    /// <summary>Was eine Zusage für einen Plan heißt, der noch keine Fahrt ist: auf wessen Genehmigung er geht, was er dafür zahlt und was noch nicht passt. null, wenn ihm dort für diese Zeit niemand zugesagt hat (WM-NACHFIX N26).</summary>
+    Zusageauskunft? Zusage(int wer, string ziel, string route, DateOnly ab, int leute, int bergtage) => null;
+    /// <summary>Bis wann der Leiter auf die Frage nach einem eigenen Team antwortet, null, wenn keine unterwegs ist (WM-NACHFIX N27).</summary>
+    DateOnly? MitlaufAntwortBis(int dachNr) => null;
     /// <summary>Das eigene Team, das bei dieser Expedition mitläuft, 0 wenn keines.</summary>
     int TeamBei(int dachNr) => 0;
     /// <summary>Darf ein Team auf fremder Genehmigung auf dieser Route gehen?</summary>

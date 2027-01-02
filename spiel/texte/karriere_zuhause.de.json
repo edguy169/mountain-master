@@ -22,7 +22,7 @@
   "karriere_zuhause.halt_gestorben": "{name} ist tot.",
   "karriere_zuhause.halt_einladung": "Jemand hat dich etwas gefragt.",
   "karriere_zuhause.halt_freund_verletzt": "{name} ist verletzt und kann bis {bis} nicht klettern.",
-  "karriere_zuhause.verletzt_los": "Du bist bis {tag} verletzt. Du kannst losgehen, kletterst aber schlechter, und die Verletzung kann schlimmer werden.",
+  "karriere_zuhause.verletzt_los": "Bis {tag} bist du nicht fit. Du kannst losgehen, kletterst aber schlechter, und es kann schlimmer werden.",
   "karriere_zuhause.halt_unfallbeifreunden": "{name} ist etwas passiert.",
   "karriere_zuhause.halt_geldaus": "Du hast kein Geld mehr.",
   "karriere_zuhause.halt_verletzungverheilt": "Du bist wieder gesund und kannst klettern.",
@@ -96,5 +96,6 @@
   "karriere_zuhause.tat_vortrag": "Vortrag",
   "karriere_zuhause.tat_lesung": "Lesung",
  "karriere_zuhause.und_weitere": "{namen} und {zahl} weitere",
- "karriere_zuhause.erst_am_berg": "Du bist am Berg, dort vergeht die Zeit."
+ "karriere_zuhause.erst_am_berg": "Du bist am Berg, dort vergeht die Zeit.",
+  "karriere_zuhause.krank_nicht_los": "Bis {tag} bist du nicht fit. So früh kannst du noch nicht aufbrechen."
 }
